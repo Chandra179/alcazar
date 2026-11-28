@@ -192,7 +192,7 @@ func TestForceImportRebuildsCandidatesFromCachedPDFPages(t *testing.T) {
 		t.Fatal(err)
 	}
 	defer func() { _ = db.Close() }()
-	if err := store.EnsureBBCAFinancialSchema(context.Background(), db); err != nil {
+	if err := store.EnsureFinancialSchema(context.Background(), db); err != nil {
 		t.Fatal(err)
 	}
 	documents, err := inventoryDocuments(dataDir)

@@ -63,7 +63,7 @@ func run(args []string) error {
 		return err
 	}
 	defer func() { _ = db.Close() }()
-	if err := store.EnsureBBCAFinancialSchema(ctx, db); err != nil {
+	if err := store.EnsureFinancialSchema(ctx, db); err != nil {
 		return err
 	}
 	switch command {

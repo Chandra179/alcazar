@@ -28,8 +28,3 @@ func EnsureFinancialSchema(ctx context.Context, db *sql.DB) error {
 	}
 	return nil
 }
-
-// EnsureBBCAFinancialSchema is kept for backward compatibility.
-func EnsureBBCAFinancialSchema(ctx context.Context, db *sql.DB) error {
-	return EnsureFinancialSchema(ctx, db)
-}

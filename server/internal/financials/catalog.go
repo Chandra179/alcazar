@@ -89,7 +89,7 @@ func validateCatalogEntries(path string, entries, allowedDependencies []CatalogE
 // Initialize installs the BBCA schema and records the current analysis catalog
 // so API reads work before the first document import.
 func Initialize(ctx context.Context, db *sql.DB, path string) error {
-	if err := store.EnsureBBCAFinancialSchema(ctx, db); err != nil {
+	if err := store.EnsureFinancialSchema(ctx, db); err != nil {
 		return err
 	}
 	entries, hash, err := LoadCatalog(path)

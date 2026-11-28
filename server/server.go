@@ -61,7 +61,7 @@ func runHTTPServer() error {
 		return err
 	}
 	defer func() { _ = db.Close() }()
-	if err := store.EnsureBBCAFinancialSchema(context.Background(), db); err != nil {
+	if err := store.EnsureFinancialSchema(context.Background(), db); err != nil {
 		return fmt.Errorf("initialize BBCA financial data: %w", err)
 	}
 

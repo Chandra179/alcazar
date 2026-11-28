@@ -108,7 +108,7 @@ func Import(ctx context.Context, db *sql.DB, options ImportOptions) (ImportSumma
 	if options.ExtractedDir == "" {
 		options.ExtractedDir = filepath.Join(options.DataDir, "extracted")
 	}
-	if err := store.EnsureBBCAFinancialSchema(ctx, db); err != nil {
+	if err := store.EnsureFinancialSchema(ctx, db); err != nil {
 		return summary, err
 	}
 	entries, catalogHash, err := LoadCatalog(options.CatalogPath)
