@@ -1,7 +1,14 @@
-import type * as React from "react"
+import * as React from "react"
 import { Tooltip as TooltipPrimitive } from "radix-ui"
 
 import { cn } from "@/lib/utils"
+
+interface TooltipContextValue {
+  open: boolean
+  setOpen: React.Dispatch<React.SetStateAction<boolean>>
+}
+
+const TooltipContext = React.createContext<TooltipContextValue | null>(null)
 
 export function TooltipProvider({
   delayDuration = 200,
@@ -17,15 +24,55 @@ export function TooltipProvider({
 }
 
 export function Tooltip({
+  open: controlledOpen,
+  onOpenChange,
+  defaultOpen = false,
   ...props
 }: React.ComponentProps<typeof TooltipPrimitive.Root>) {
-  return <TooltipPrimitive.Root data-slot="tooltip" {...props} />
+  const [uncontrolledOpen, setUncontrolledOpen] = React.useState(defaultOpen)
+  const isControlled = controlledOpen !== undefined
+  const open = isControlled ? controlledOpen : uncontrolledOpen
+
+  const setOpen = React.useCallback<React.Dispatch<React.SetStateAction<boolean>>>(
+    (next) => {
+      const value = typeof next === "function" ? next(open) : next
+      if (!isControlled) setUncontrolledOpen(value)
+      onOpenChange?.(value)
+    },
+    [isControlled, onOpenChange, open],
+  )
+
+  return (
+    <TooltipContext.Provider value={{ open, setOpen }}>
+      <TooltipPrimitive.Root
+        data-slot="tooltip"
+        open={open}
+        onOpenChange={setOpen}
+        {...props}
+      />
+    </TooltipContext.Provider>
+  )
 }
 
 export function TooltipTrigger({
+  onClick,
   ...props
 }: React.ComponentProps<typeof TooltipPrimitive.Trigger>) {
-  return <TooltipPrimitive.Trigger data-slot="tooltip-trigger" {...props} />
+  const ctx = React.useContext(TooltipContext)
+
+  return (
+    <TooltipPrimitive.Trigger
+      data-slot="tooltip-trigger"
+      onClick={(event) => {
+        onClick?.(event)
+        if (!event.defaultPrevented && ctx) {
+          event.preventDefault()
+          ctx.setOpen((prev) => !prev)
+        }
+      }}
+      {...props}
+    />
+  )
 }
 
 export function TooltipContent({

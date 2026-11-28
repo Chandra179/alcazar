@@ -98,7 +98,7 @@ export function RatiosSection({ series }: RatiosSectionProps) {
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">
-                <TableHead className="sticky left-0 z-10 bg-background pr-4">Ratio</TableHead>
+                <TableHead className="pr-4">Ratio</TableHead>
                 <TableHead className="text-right">Latest</TableHead>
                 <TableHead className="text-right">Median</TableHead>
                 <TableHead className="text-right">Range</TableHead>
@@ -107,7 +107,7 @@ export function RatiosSection({ series }: RatiosSectionProps) {
             <TableBody>
               {rows.map((r) => (
                 <TableRow key={r.key}>
-                  <TableCell className="sticky left-0 z-10 bg-background pr-4 font-medium whitespace-nowrap">
+                  <TableCell className="pr-4 font-medium whitespace-nowrap">
                     {r.label}
                   </TableCell>
                   <TableCell className="text-right font-mono font-semibold tabular-nums whitespace-nowrap">

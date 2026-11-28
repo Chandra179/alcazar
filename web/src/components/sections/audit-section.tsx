@@ -148,14 +148,14 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
               <Table>
                 <TableHeader>
                   <TableRow className="hover:bg-transparent">
-                    <TableHead className="sticky left-0 z-10 bg-background pr-4">Term</TableHead>
+                    <TableHead className="pr-4">Term</TableHead>
                     <TableHead>Meaning</TableHead>
                   </TableRow>
                 </TableHeader>
                 <TableBody>
                   {filteredGlossary.map((item) => (
                     <TableRow key={item.term}>
-                      <TableCell className="sticky left-0 z-10 bg-background pr-4 font-medium whitespace-nowrap">
+                      <TableCell className="pr-4 font-medium whitespace-nowrap">
                         {item.term}
                       </TableCell>
                       <TableCell className="text-muted-foreground">{item.meaning}</TableCell>
@@ -170,7 +170,7 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
                 <TableHeader>
                   <TableRow className="hover:bg-transparent">
                     <TableHead className="w-10">#</TableHead>
-                    <TableHead className="sticky left-0 z-10 bg-background">Rule</TableHead>
+                    <TableHead>Rule</TableHead>
                     <TableHead>Status</TableHead>
                     <TableHead>Finding</TableHead>
                     <TableHead>Sources</TableHead>
@@ -182,7 +182,7 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
                       <TableCell className="font-mono text-muted-foreground">
                         {item.number}
                       </TableCell>
-                      <TableCell className="sticky left-0 z-10 bg-background align-top whitespace-nowrap">
+                      <TableCell className="align-top whitespace-nowrap">
                         <div className="font-medium">
                           {item.rule.title ?? item.rule.id}
                         </div>

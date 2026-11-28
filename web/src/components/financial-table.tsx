@@ -82,7 +82,7 @@ export function FinancialTable({ table }: FinancialTableProps) {
               <TableHead
                 key={`${header}-${idx}`}
                 className={cn(
-                  idx === 0 && "sticky left-0 z-10 bg-background pr-4",
+                  idx === 0 && "pr-4",
                   numericCols.has(idx) && "text-right",
                   idx === currentCol && "bg-muted/50 text-foreground font-semibold",
                 )}
@@ -102,7 +102,7 @@ export function FinancialTable({ table }: FinancialTableProps) {
                 >
                   <TableCell
                     colSpan={table.headers.length}
-                    className="sticky left-0 py-1.5 text-[11px] font-semibold tracking-wider text-muted-foreground uppercase"
+                    className="py-1.5 text-[11px] font-semibold tracking-wider text-muted-foreground uppercase"
                   >
                     {row[0]?.text}
                   </TableCell>
@@ -121,7 +121,7 @@ export function FinancialTable({ table }: FinancialTableProps) {
                     <TableCell
                       key={`cell-${rowIndex}-${colIndex}`}
                       className={cn(
-                        colIndex === 0 && "sticky left-0 z-10 bg-background pr-4 whitespace-nowrap",
+                        colIndex === 0 && "pr-4 whitespace-nowrap",
                         isNumeric && "text-right font-mono tabular-nums whitespace-nowrap",
                         isCurrent && "bg-muted/30 font-semibold",
                         isDelta && deltaToneClass(cell.text),
