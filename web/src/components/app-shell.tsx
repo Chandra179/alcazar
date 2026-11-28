@@ -1,5 +1,4 @@
 import {
-  ArrowUpRight,
   BookOpen,
   CalendarRange,
   Download,
@@ -7,7 +6,6 @@ import {
   LayoutDashboard,
   Menu,
   Moon,
-  MoreHorizontal,
   ShieldAlert,
   Sun,
   TrendingUp,
@@ -28,7 +26,6 @@ import {
 export function AppShell() {
   const [dark, setDark] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
-  const [menuOpen, setMenuOpen] = useState(false)
   const { report, companies, activeCompany, error, selectCompany, exportReport } = useReport()
 
   const annualSections = report ? getSectionsByKind(report, "annual") : []
@@ -172,46 +169,8 @@ export function AppShell() {
               >
                 {dark ? <Sun className="size-3.5" /> : <Moon className="size-3.5" />}
               </Button>
-              <Button
-                type="button"
-                size="icon-sm"
-                variant="ghost"
-                onClick={() => setMenuOpen((prev) => !prev)}
-                title="More actions"
-                aria-label="More actions"
-              >
-                <MoreHorizontal className="size-3.5" />
-              </Button>
             </div>
           </div>
-
-          {menuOpen ? (
-            <div className="absolute right-3 bottom-12 z-50 w-44 rounded-md border bg-popover py-1 text-xs shadow-md">
-              {report ? (
-                <button
-                  type="button"
-                  onClick={() => {
-                    exportReport()
-                    setMenuOpen(false)
-                  }}
-                  className="flex w-full items-center gap-2 px-3 py-1.5 text-left hover:bg-accent"
-                >
-                  <Download className="size-3.5" />
-                  Export JSON
-                </button>
-              ) : null}
-              <a
-                href="/swagger/index.html"
-                target="_blank"
-                rel="noreferrer"
-                onClick={() => setMenuOpen(false)}
-                className="flex w-full items-center justify-between px-3 py-1.5 hover:bg-accent"
-              >
-                <span>API docs</span>
-                <ArrowUpRight className="size-3.5 opacity-70" />
-              </a>
-            </div>
-          ) : null}
         </div>
       </aside>
 
