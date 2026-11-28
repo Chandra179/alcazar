@@ -2,6 +2,7 @@ import {
   ArrowUpRight,
   BookOpen,
   CalendarRange,
+  Download,
   Hexagon,
   LayoutDashboard,
   Menu,
@@ -9,9 +10,7 @@ import {
   MoreHorizontal,
   ShieldAlert,
   Sun,
-  Trash2,
   TrendingUp,
-  Upload,
   X,
 } from "lucide-react"
 import { useEffect, useState } from "react"
@@ -30,8 +29,7 @@ export function AppShell() {
   const [dark, setDark] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
-  const { report, companies, activeCompany, uploadError, selectCompany, clearReport, openFilePicker } =
-    useReport()
+  const { report, companies, activeCompany, error, selectCompany, exportReport } = useReport()
 
   const annualSections = report ? getSectionsByKind(report, "annual") : []
   const annualSeries = report ? extractAnnualSeries(report) : []
@@ -147,8 +145,8 @@ export function AppShell() {
         </div>
 
         <div className="relative border-t px-3 py-2.5">
-          {uploadError ? (
-            <p className="mb-2 text-xs text-rose-700 dark:text-rose-400">{uploadError}</p>
+          {error ? (
+            <p className="mb-2 text-xs text-rose-700 dark:text-rose-400">{error}</p>
           ) : null}
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span className="truncate font-mono">{span}</span>
@@ -157,11 +155,12 @@ export function AppShell() {
                 type="button"
                 size="icon-sm"
                 variant="ghost"
-                onClick={openFilePicker}
-                title="Load JSON report"
-                aria-label="Load JSON report"
+                onClick={exportReport}
+                disabled={!report}
+                title="Export JSON"
+                aria-label="Export JSON"
               >
-                <Upload className="size-3.5" />
+                <Download className="size-3.5" />
               </Button>
               <Button
                 type="button"
@@ -188,28 +187,17 @@ export function AppShell() {
 
           {menuOpen ? (
             <div className="absolute right-3 bottom-12 z-50 w-44 rounded-md border bg-popover py-1 text-xs shadow-md">
-              <button
-                type="button"
-                onClick={() => {
-                  openFilePicker()
-                  setMenuOpen(false)
-                }}
-                className="flex w-full items-center gap-2 px-3 py-1.5 text-left hover:bg-accent"
-              >
-                <Upload className="size-3.5" />
-                Load JSON
-              </button>
               {report ? (
                 <button
                   type="button"
                   onClick={() => {
-                    clearReport()
+                    exportReport()
                     setMenuOpen(false)
                   }}
                   className="flex w-full items-center gap-2 px-3 py-1.5 text-left hover:bg-accent"
                 >
-                  <Trash2 className="size-3.5" />
-                  Clear report
+                  <Download className="size-3.5" />
+                  Export JSON
                 </button>
               ) : null}
               <a
@@ -256,10 +244,11 @@ export function AppShell() {
               type="button"
               size="icon-sm"
               variant="ghost"
-              onClick={openFilePicker}
-              aria-label="Load JSON report"
+              onClick={exportReport}
+              disabled={!report}
+              aria-label="Export JSON"
             >
-              <Upload className="size-4" />
+              <Download className="size-4" />
             </Button>
             <Button
               type="button"

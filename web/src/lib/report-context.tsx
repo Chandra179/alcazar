@@ -3,12 +3,11 @@ import {
   useCallback,
   useContext,
   useEffect,
-  useRef,
   useState,
-  type ChangeEvent,
   type ReactNode,
 } from "react"
 
+import { getReportTicker } from "@/lib/report-data"
 import type { AnalysisReport } from "@/types/analysis"
 
 interface ReportContextValue {
@@ -16,11 +15,9 @@ interface ReportContextValue {
   companies: string[]
   activeCompany: string
   loading: boolean
-  uploadError: string
-  setReport: (next: AnalysisReport) => void
+  error: string
   selectCompany: (company: string) => Promise<void>
-  clearReport: () => void
-  openFilePicker: () => void
+  exportReport: () => void
 }
 
 const ReportContext = createContext<ReportContextValue | null>(null)
@@ -30,12 +27,11 @@ export function ReportProvider({ children }: { children: ReactNode }) {
   const [companies, setCompanies] = useState<string[]>([])
   const [activeCompany, setActiveCompany] = useState("")
   const [loading, setLoading] = useState(true)
-  const [uploadError, setUploadError] = useState("")
-  const fileInputRef = useRef<HTMLInputElement>(null)
+  const [error, setError] = useState("")
 
   const selectCompany = useCallback(async (company: string) => {
     setLoading(true)
-    setUploadError("")
+    setError("")
     try {
       const res = await fetch(`/__alcazar/reports/${encodeURIComponent(company)}.json`)
       if (!res.ok) throw new Error(`Failed to load ${company}`)
@@ -45,7 +41,7 @@ export function ReportProvider({ children }: { children: ReactNode }) {
         setActiveCompany(company)
       }
     } catch {
-      setUploadError(`Could not load ${company.toUpperCase()} from data/.`)
+      setError(`Could not load ${company.toUpperCase()} from data/.`)
     } finally {
       setLoading(false)
     }
@@ -79,27 +75,19 @@ export function ReportProvider({ children }: { children: ReactNode }) {
     }
   }, [selectCompany])
 
-  function handleFileChange(event: ChangeEvent<HTMLInputElement>) {
-    const file = event.target.files?.[0]
-    if (!file) return
-    const reader = new FileReader()
-    reader.onload = () => {
-      try {
-        const parsed = JSON.parse(String(reader.result)) as AnalysisReport
-        if (parsed && Array.isArray(parsed.yearly_sections)) {
-          setReport(parsed)
-          setActiveCompany("")
-          setUploadError("")
-        } else {
-          setUploadError("Invalid report JSON.")
-        }
-      } catch {
-        setUploadError("Could not parse JSON file.")
-      }
-    }
-    reader.readAsText(file)
-    event.target.value = ""
-  }
+  const exportReport = useCallback(() => {
+    if (!report) return
+    const ticker = (activeCompany || getReportTicker(report) || "alcazar").toLowerCase()
+    const blob = new Blob([JSON.stringify(report, null, 2)], {
+      type: "application/json",
+    })
+    const url = URL.createObjectURL(blob)
+    const link = document.createElement("a")
+    link.href = url
+    link.download = `${ticker}-analysis.json`
+    link.click()
+    URL.revokeObjectURL(url)
+  }, [report, activeCompany])
 
   return (
     <ReportContext.Provider
@@ -108,25 +96,11 @@ export function ReportProvider({ children }: { children: ReactNode }) {
         companies,
         activeCompany,
         loading,
-        uploadError,
-        setReport,
+        error,
         selectCompany,
-        clearReport: () => {
-          setReport(null)
-          setActiveCompany("")
-          setUploadError("")
-        },
-        openFilePicker: () => fileInputRef.current?.click(),
+        exportReport,
       }}
     >
-      <input
-        ref={fileInputRef}
-        type="file"
-        accept="application/json,.json"
-        onChange={handleFileChange}
-        className="hidden"
-        aria-label="Load analysis report JSON"
-      />
       {children}
     </ReportContext.Provider>
   )
@@ -134,8 +108,6 @@ export function ReportProvider({ children }: { children: ReactNode }) {
 
 export function useReport(): ReportContextValue {
   const ctx = useContext(ReportContext)
-  if (!ctx) {
-    throw new Error("useReport must be used within ReportProvider")
-  }
+  if (!ctx) throw new Error("useReport must be used within ReportProvider")
   return ctx
 }

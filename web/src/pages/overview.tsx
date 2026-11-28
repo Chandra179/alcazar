@@ -1,4 +1,4 @@
-import { ChevronDown, Info, Table2, Upload } from "lucide-react"
+import { ChevronDown, Info, Table2 } from "lucide-react"
 import { useMemo, useState } from "react"
 
 import { IndexedCompoundingChart } from "@/components/charts/indexed-compounding-chart"
@@ -49,7 +49,7 @@ export function OverviewPage() {
   const [span, setSpan] = useState<"5" | "10" | "all">("10")
   const [chartMode, setChartMode] = useState<"profit" | "compounding">("profit")
   const [showInterimTables, setShowInterimTables] = useState(false)
-  const { report, loading, openFilePicker } = useReport()
+  const { report, loading } = useReport()
 
   const ticker = report ? getReportTicker(report) : ""
   const allSeries = useMemo(() => (report ? extractAnnualSeries(report) : []), [report])
@@ -88,18 +88,13 @@ export function OverviewPage() {
 
   if (!report) {
     return (
-      <div className="flex min-h-[60vh] flex-col items-start justify-center space-y-4">
+      <div className="flex min-h-[60vh] flex-col items-start justify-center space-y-2">
         <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-          Load a financial analysis report
+          No financial analysis report
         </h1>
         <p className="max-w-md text-sm text-muted-foreground">
-          Select an Alcazar <code className="font-mono">AnalysisReport</code> JSON file to inspect
-          metrics, ratios, risk tables, and historical filings.
+          No report could be loaded from <code className="font-mono">data/</code>.
         </p>
-        <Button type="button" size="sm" onClick={openFilePicker}>
-          <Upload className="size-4" />
-          Load JSON
-        </Button>
       </div>
     )
   }
