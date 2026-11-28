@@ -1,5 +1,5 @@
 import { BarChart3, ExternalLink, FileText, HelpCircle, RotateCcw } from "lucide-react"
-import { useEffect, useMemo, useState } from "react"
+import { useMemo, useState } from "react"
 
 import { CasaPeersChart, type CasaPeerPoint } from "@/components/charts/casa-peers-chart"
 import { ScenarioValuationChart } from "@/components/charts/scenario-valuation-chart"
@@ -111,11 +111,11 @@ export function RiskStressSection({
   const [showCharts, setShowCharts] = useState(false)
 
   const defaultCases = useMemo(() => cloneDefaultCases(scenarios), [scenarios])
-  const [customCases, setCustomCases] = useState<BankScenarioCase[]>(defaultCases)
-
-  useEffect(() => {
-    setCustomCases(defaultCases)
-  }, [defaultCases])
+  const [override, setOverride] = useState<{
+    base: BankScenarioCase[]
+    cases: BankScenarioCase[]
+  } | null>(null)
+  const customCases = override && override.base === defaultCases ? override.cases : defaultCases
 
   const simInputs = useMemo(() => extractScenarioInputs(scenarios), [scenarios])
   const canSimulate = Boolean(simInputs && customCases.length > 0)
@@ -172,9 +172,13 @@ export function RiskStressSection({
 
   const updateCaseField = (idx: number, key: keyof BankScenarioCase, pctValue: number) => {
     const clamped = Math.min(1, Math.max(0, pctValue / 100))
-    setCustomCases((prev) =>
-      prev.map((c, i) => (i === idx ? { ...c, [key]: clamped } : c)),
-    )
+    setOverride((prev) => {
+      const current = prev && prev.base === defaultCases ? prev.cases : defaultCases
+      return {
+        base: defaultCases,
+        cases: current.map((c, i) => (i === idx ? { ...c, [key]: clamped } : c)),
+      }
+    })
   }
 
   const bankRiskTables = bankRisk?.tables ?? []
@@ -304,7 +308,7 @@ export function RiskStressSection({
                   type="button"
                   size="xs"
                   variant="ghost"
-                  onClick={() => setCustomCases(defaultCases)}
+                  onClick={() => setOverride(null)}
                   className="text-muted-foreground hover:text-foreground"
                 >
                   <RotateCcw className="size-3" />

@@ -22,7 +22,6 @@ import { useReport } from "@/lib/report-context"
 import {
   extractAnnualSeries,
   extractGlossaryTerms,
-  getReportTicker,
   getSectionById,
   getSectionsByKind,
 } from "@/lib/report-data"
@@ -34,7 +33,6 @@ export function AppShell() {
   const { report, companies, activeCompany, uploadError, selectCompany, clearReport, openFilePicker } =
     useReport()
 
-  const ticker = report ? getReportTicker(report) : ""
   const annualSections = report ? getSectionsByKind(report, "annual") : []
   const annualSeries = report ? extractAnnualSeries(report) : []
   const hasRatios = annualSeries.some(
