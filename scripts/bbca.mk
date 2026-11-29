@@ -37,7 +37,7 @@ bbca-analysis bbca-analysis-pdf:
 		input=$$(mktemp --suffix=.html); \
 		trap 'rm -f "$$input"' EXIT; \
 		$(GO) run ./server/cmd/bbca analysis "$$@" --format html > "$$input"; \
-		"$(PYTHON)" scripts/bbca_analysis_pdf.py "$$input" "$(ANALYSIS_PDF)"; \
+		"$(PYTHON)" scripts/analysis_pdf.py "$$input" "$(ANALYSIS_PDF)"; \
 	else \
 		$(GO) run ./server/cmd/bbca analysis "$$@" --format "$(ANALYSIS_FORMAT)"; \
 	fi

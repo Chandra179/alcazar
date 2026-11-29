@@ -1,11 +1,14 @@
 import {
   BookOpen,
   CalendarRange,
+  Check,
+  ChevronsUpDown,
   Download,
   Hexagon,
   LayoutDashboard,
   Menu,
   Moon,
+  Search,
   ShieldAlert,
   Sun,
   TrendingUp,
@@ -15,6 +18,7 @@ import { useEffect, useState } from "react"
 import { Outlet } from "react-router-dom"
 
 import { Button } from "@/components/ui/button"
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { useReport } from "@/lib/report-context"
 import {
   extractAnnualSeries,
@@ -26,7 +30,12 @@ import {
 export function AppShell() {
   const [dark, setDark] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
+  const [companyOpen, setCompanyOpen] = useState(false)
+  const [companyQuery, setCompanyQuery] = useState("")
   const { report, companies, activeCompany, error, selectCompany, exportReport } = useReport()
+  const filteredCompanies = companies.filter((c) =>
+    c.toLowerCase().includes(companyQuery.trim().toLowerCase()),
+  )
 
   const annualSections = report ? getSectionsByKind(report, "annual") : []
   const annualSeries = report ? extractAnnualSeries(report) : []
@@ -106,22 +115,71 @@ export function AppShell() {
 
           <nav className="space-y-0.5 p-2.5" aria-label="Report sections">
             {companies.length > 1 ? (
-              <div className="mb-2 px-1">
-                <select
-                  value={activeCompany}
-                  onChange={(e) => {
-                    void selectCompany(e.target.value)
-                    setDrawerOpen(false)
+              <div className="mb-2 px-0.5">
+                <Popover
+                  open={companyOpen}
+                  onOpenChange={(open) => {
+                    setCompanyOpen(open)
+                    if (!open) setCompanyQuery("")
                   }}
-                  aria-label="Select company from data directory"
-                  className="w-full border-b bg-transparent py-1.5 font-mono text-xs font-semibold uppercase focus:outline-none"
                 >
-                  {companies.map((c) => (
-                    <option key={c} value={c} className="bg-background text-foreground">
-                      {c.toUpperCase()}
-                    </option>
-                  ))}
-                </select>
+                  <PopoverTrigger asChild>
+                    <button
+                      type="button"
+                      role="combobox"
+                      aria-expanded={companyOpen}
+                      aria-label="Select company from data directory"
+                      className="flex w-full items-center justify-between rounded-md border bg-background px-3 py-1.5 font-mono text-xs font-semibold uppercase transition-colors hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+                    >
+                      <span className="truncate">
+                        {activeCompany ? activeCompany.toUpperCase() : "Select company"}
+                      </span>
+                      <ChevronsUpDown className="size-3.5 shrink-0 opacity-60" />
+                    </button>
+                  </PopoverTrigger>
+                  <PopoverContent align="start" className="w-[var(--radix-popover-trigger-width)] min-w-44 p-1.5">
+                    <div className="flex items-center gap-1.5 border-b px-2 pb-1.5">
+                      <Search className="size-3.5 shrink-0 text-muted-foreground" />
+                      <input
+                        type="text"
+                        value={companyQuery}
+                        onChange={(e) => setCompanyQuery(e.target.value)}
+                        placeholder="Search ticker…"
+                        aria-label="Search company ticker"
+                        className="w-full bg-transparent py-0.5 font-mono text-xs uppercase placeholder:normal-case placeholder:text-muted-foreground focus:outline-none"
+                      />
+                    </div>
+                    <div className="mt-1 max-h-60 overflow-y-auto space-y-0.5">
+                      {filteredCompanies.length === 0 ? (
+                        <p className="px-2 py-2 text-center text-xs text-muted-foreground">
+                          No matching company
+                        </p>
+                      ) : (
+                        filteredCompanies.map((c) => {
+                          const active = c === activeCompany
+                          return (
+                            <button
+                              key={c}
+                              type="button"
+                              onClick={() => {
+                                void selectCompany(c)
+                                setCompanyOpen(false)
+                                setCompanyQuery("")
+                                setDrawerOpen(false)
+                              }}
+                              className={`flex w-full items-center justify-between rounded-sm px-2 py-1.5 font-mono text-xs uppercase transition-colors hover:bg-accent ${
+                                active ? "bg-accent/60 font-semibold text-foreground" : "text-muted-foreground"
+                              }`}
+                            >
+                              <span>{c.toUpperCase()}</span>
+                              {active ? <Check className="size-3.5 text-foreground" /> : null}
+                            </button>
+                          )
+                        })
+                      )}
+                    </div>
+                  </PopoverContent>
+                </Popover>
               </div>
             ) : null}
             {navItems.map((item) => {

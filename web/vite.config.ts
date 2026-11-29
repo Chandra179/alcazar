@@ -21,7 +21,8 @@ function discoverCompanies(): string[] {
       const analysisDir = path.join(dataRoot, name, "analysis")
       return (
         fs.existsSync(path.join(analysisDir, "analysis.json")) ||
-        fs.existsSync(path.join(analysisDir, "analysis.db"))
+        (fs.existsSync(path.join(analysisDir, "analysis.db")) &&
+          fs.existsSync(path.join(analysisDir, "evidence.yaml")))
       )
     })
     .sort()
@@ -30,15 +31,13 @@ function discoverCompanies(): string[] {
 const reportCache = new Map<string, string>()
 
 function loadCompanyReportJson(company: string): string | null {
-  if (reportCache.has(company)) {
-    return reportCache.get(company) ?? null
-  }
   const analysisDir = path.join(dataRoot, company, "analysis")
   const jsonPath = path.join(analysisDir, "analysis.json")
   if (fs.existsSync(jsonPath)) {
-    const raw = fs.readFileSync(jsonPath, "utf8")
-    reportCache.set(company, raw)
-    return raw
+    return fs.readFileSync(jsonPath, "utf8")
+  }
+  if (reportCache.has(company)) {
+    return reportCache.get(company) ?? null
   }
 
   const dbPath = path.join(analysisDir, "analysis.db")

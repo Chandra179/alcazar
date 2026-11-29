@@ -23,7 +23,7 @@ def render_pdf(html_path: Path, output_path: Path) -> None:
     """Print the HTML file to PDF atomically using headless Chrome."""
     browser = find_browser()
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    with tempfile.TemporaryDirectory(prefix=".bbca-pdf-", dir=output_path.parent) as directory:
+    with tempfile.TemporaryDirectory(prefix=".analysis-pdf-", dir=output_path.parent) as directory:
         draft = Path(directory) / "report.pdf"
         cmd = [
             browser,
