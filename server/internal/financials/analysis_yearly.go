@@ -98,7 +98,7 @@ func (r *AnalysisReport) yearlySections(stories map[string]analysisYearStory, st
 			ID: "year-" + row.Period, Kind: "annual", PeriodLabel: row.Period,
 			Title: row.Period + " — " + story.Title,
 			Paragraphs: []reportCell{
-				{Label: "At the bank", Text: strings.TrimSpace(story.Bank + qualitativeProfitSummary(row.Facts["net_earnings"], prior))},
+				{Label: "At the bank", Text: strings.TrimSpace(story.Bank + r.qualitativeProfitSummary(row.Facts["net_earnings"], prior))},
 				{Label: "For shareholders", Text: r.yearlyStockSummary(row, close)},
 				{Label: "Why it mattered", Text: story.Impact},
 				{Label: "Sources", Links: yearlySourceLinks(sources, story.Sources, close.Source, false)},
@@ -118,7 +118,7 @@ func (r *AnalysisReport) yearlySections(stories map[string]analysisYearStory, st
 	return report.PrepareYearly(sections), nil
 }
 
-func qualitativeProfitSummary(current, prior Fact) string {
+func (r *AnalysisReport) qualitativeProfitSummary(current, prior Fact) string {
 	profit, ok := annualProfitInTrillions(current)
 	if !ok {
 		return ""
@@ -127,7 +127,7 @@ func qualitativeProfitSummary(current, prior Fact) string {
 		return " The group reported a loss for the year."
 	}
 	previous, ok := annualProfitInTrillions(prior)
-	if !ok || prior.Period != previousBalancePeriod(current.Period) || current.Period == bbcaListingYear || prior.Period == bbcaListingYear || previous == 0 {
+	if !ok || prior.Period != previousBalancePeriod(current.Period) || current.Period == r.listingYear() || prior.Period == r.listingYear() || previous == 0 {
 		return " The group remained profitable."
 	}
 	if previous < 0 && profit > 0 {
@@ -151,11 +151,12 @@ func annualProfitInTrillions(fact Fact) (float64, bool) {
 }
 
 func (r *AnalysisReport) yearlyStockSummary(row analysisPeriod, close analysisObservation) string {
-	if row.Period < bbcaListingYear {
+	listing := r.listingYear()
+	if row.Period < listing {
 		return "Before listing; the shares were not yet traded on the exchange."
 	}
-	if row.Period == bbcaListingYear {
-		return "BCA listed during the year, so there is no full-calendar shareholder return. The listing-year closing price is shown in the table."
+	if row.Period == listing {
+		return fmt.Sprintf("%s listed during the year, so there is no full-calendar shareholder return. The listing-year closing price is shown in the table.", r.companyShortName())
 	}
 	open := r.marketShareObservation("Year-end close", previousBalancePeriod(row.Period))
 	if open.Value == nil || *open.Value <= 0 || close.Value == nil || *close.Value <= 0 {
@@ -230,7 +231,7 @@ func (r *AnalysisReport) yearlyComparisonTable(index int) reportTable {
 			{Text: change},
 		})
 	}
-	if period == bbcaListingYear {
+	if period == r.listingYear() {
 		close := r.marketShareObservation("Year-end close", period)
 		if close.Value != nil && *close.Value > 0 {
 			price := yearlyValue{value: *close.Value, unit: "price", basis: "market", links: r.observationLinks(close), valid: true}
@@ -308,7 +309,7 @@ func (r *AnalysisReport) yearlyMeasures() []yearlyMeasure {
 		{group: "Shareholder outcome", label: "Share-price change", unit: "return", get: func(row analysisPeriod) yearlyValue {
 			close := r.marketShareObservation("Year-end close", row.Period)
 			open := r.marketShareObservation("Year-end close", previousBalancePeriod(row.Period))
-			if row.Period == bbcaListingYear || open.Value == nil || *open.Value <= 0 || close.Value == nil || *close.Value <= 0 {
+			if row.Period == r.listingYear() || open.Value == nil || *open.Value <= 0 || close.Value == nil || *close.Value <= 0 {
 				return yearlyValue{}
 			}
 			return yearlyValue{value: (*close.Value / *open.Value - 1) * 100, unit: "return", basis: "market", links: r.observationLinks(close, open), valid: true}

@@ -1,5 +1,6 @@
-import { ChevronDown, Info, Table2 } from "lucide-react"
+import { ArrowLeftRight, ChevronDown, Info, Table2 } from "lucide-react"
 import { useMemo, useState } from "react"
+import { Link } from "react-router-dom"
 
 import { IndexedCompoundingChart } from "@/components/charts/indexed-compounding-chart"
 import { ProfitRoeChart } from "@/components/charts/profit-roe-chart"
@@ -49,7 +50,12 @@ export function OverviewPage() {
   const [span, setSpan] = useState<"5" | "10" | "all">("10")
   const [chartMode, setChartMode] = useState<"profit" | "compounding">("profit")
   const [showInterimTables, setShowInterimTables] = useState(false)
-  const { report, loading } = useReport()
+  const { report, companies, activeCompany, loading } = useReport()
+  const comparePeer = companies.find((c) => c !== activeCompany)
+  const compareHref =
+    activeCompany && comparePeer
+      ? `/compare?tickers=${encodeURIComponent(`${activeCompany},${comparePeer}`)}`
+      : "/compare"
 
   const ticker = report ? getReportTicker(report) : ""
   const allSeries = useMemo(() => (report ? extractAnnualSeries(report) : []), [report])
@@ -164,18 +170,26 @@ export function OverviewPage() {
         "Return on Assets—measures how efficiently the bank uses its total assets (loans, investments, cash) to generate profit. For banks, above 1% is generally solid and 2%+ is strong.",
     },
     ...(bankRisk
-      ? [
-          {
-            label: `FY${latestAnnual?.period_label ?? "Latest"} CET1 Ratio`,
-            labelTooltip:
-              "The bank's strictest safety cushion—its core shareholder money compared to the riskiness of its loans and investments. Higher means safer (above 10–12% is generally well-capitalized).",
-            value: extractRowValue(bankRisk, "CET1 ratio"),
-            delta: "",
-            sub: `CAR ${extractRowValue(latestAnnual, "Capital adequacy")}`,
-            subTooltip:
-              "Regulators and investors use it to verify that a bank holds enough total capital relative to the riskiness of its loans and investments. Above 15% is generally a strong buffer.",
-          },
-        ]
+      ? (() => {
+          const riskTable = bankRisk.tables?.[0]
+          const riskCol =
+            riskTable?.current_column && riskTable.current_column > 0
+              ? riskTable.current_column
+              : Math.max(0, (riskTable?.headers?.length ?? 1) - 1)
+          const cet1Period = riskTable?.headers?.[riskCol] || `FY${latestAnnual?.period_label ?? "Latest"}`
+          return [
+            {
+              label: `${cet1Period} CET1 Ratio`,
+              labelTooltip:
+                "The bank's strictest safety cushion—its core shareholder money compared to the riskiness of its loans and investments. Higher means safer (above 10–12% is generally well-capitalized).",
+              value: extractRowValue(bankRisk, "CET1 ratio"),
+              delta: "",
+              sub: `FY${latestAnnual?.period_label ?? ""} CAR ${extractRowValue(latestAnnual, "Capital adequacy")}`,
+              subTooltip:
+                "Regulators and investors use it to verify that a bank holds enough total capital relative to the riskiness of its loans and investments. Above 15% is generally a strong buffer.",
+            },
+          ]
+        })()
       : [
           {
             label: `FY${latestAnnual?.period_label ?? "Latest"} Price / Earnings`,
@@ -213,14 +227,24 @@ export function OverviewPage() {
       {/* 1. OVERVIEW */}
       <section id="sec-overview" className="scroll-mt-14 space-y-8 border-b pb-10 min-w-0">
         <header className="space-y-2">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-              {ticker ? `${ticker} Financial Report` : "Financial Report"}
-            </h1>
-            {report.company?.industry || report.company?.currency ? (
-              <span className="rounded-md bg-muted px-2 py-0.5 font-mono text-xs text-muted-foreground">
-                {[report.company.industry, report.company.currency].filter(Boolean).join(" · ")}
-              </span>
+          <div className="flex flex-wrap items-center justify-between gap-2.5">
+            <div className="flex flex-wrap items-center gap-2.5">
+              <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+                {ticker ? `${ticker} Financial Report` : "Financial Report"}
+              </h1>
+              {report.company?.industry || report.company?.currency ? (
+                <span className="rounded-md bg-muted px-2 py-0.5 font-mono text-xs text-muted-foreground">
+                  {[report.company.industry, report.company.currency].filter(Boolean).join(" · ")}
+                </span>
+              ) : null}
+            </div>
+            {companies.length > 1 ? (
+              <Button asChild variant="outline" size="sm" className="h-7 gap-1.5 text-xs">
+                <Link to={compareHref}>
+                  <ArrowLeftRight className="size-3.5" />
+                  <span>Compare peers</span>
+                </Link>
+              </Button>
             ) : null}
           </div>
           <p className="max-w-2xl text-sm text-muted-foreground leading-relaxed">

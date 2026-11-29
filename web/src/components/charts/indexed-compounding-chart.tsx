@@ -49,7 +49,7 @@ export function IndexedCompoundingChart({ data }: IndexedCompoundingChartProps) 
             }}
             formatter={(value, name) => {
               if (value === null || value === undefined) return ["—", String(name)]
-              return [`${Number(value).toLocaleString(undefined, { maximumFractionDigits: 0 })}x (base 100)`, String(name)]
+              return [`${Number(value).toLocaleString(undefined, { maximumFractionDigits: 0 })} (base 100)`, String(name)]
             }}
           />
           <Line

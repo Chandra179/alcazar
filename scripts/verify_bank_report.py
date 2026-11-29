@@ -6,7 +6,27 @@ whenever any required or recommended fields are missing or '—'.
 """
 import json
 import os
+import re
 import sys
+
+RATIO_BOUNDS = {
+    "Low-cost deposit mix (CASA) (group)": (0.0, 100.0),
+    "Capital adequacy ratio (group)": (0.0, 100.0),
+    "Capital adequacy ratio (bank only)": (0.0, 100.0),
+    "Gross non-performing loans (bank only)": (0.0, 100.0),
+    "Net interest margin (bank only)": (0.0, 30.0),
+}
+
+
+def _parse_num(raw: str) -> float | None:
+    s = raw.strip().replace(",", "")
+    if not s or s == "—":
+        return None
+    s = re.sub(r"[%×T]$", "", s).strip()
+    try:
+        return float(s)
+    except ValueError:
+        return None
 
 REQUIRED_SECTIONS = [
     "yearly-cover",
@@ -105,7 +125,8 @@ def verify(company: str) -> tuple[list[str], dict]:
                 errors.append(f"Latest annual ({latest.get('period_label')}) missing or '—': {k}")
 
         listing_yr = int(comp.get("listing_year") or 2000)
-        for sec in annuals:
+        prev_by_metric: dict[str, tuple[int, float]] = {}
+        for sec in sorted(annuals, key=lambda s: int(s.get("period_label") or 0)):
             yr = int(sec.get("period_label") or 0)
             rows = {
                 r[0]["text"]: r[2]["text"]
@@ -116,6 +137,19 @@ def verify(company: str) -> tuple[list[str], dict]:
             missing = [k for k in REQUIRED_LATEST_ANNUAL_METRICS if yr > listing_yr and rows.get(k, "—") == "—"]
             if missing:
                 annual_gaps[str(yr)] = missing
+            for metric, (lo, hi) in RATIO_BOUNDS.items():
+                val = _parse_num(rows.get(metric, ""))
+                if val is not None and not (lo <= val <= hi):
+                    errors.append(f"Annual {yr} '{metric}' out of bounds [{lo}, {hi}]: {rows.get(metric)}")
+            for bal_key in ("Customer deposits (group)", "Loans (group)"):
+                val = _parse_num(rows.get(bal_key, ""))
+                if val is not None:
+                    prev = prev_by_metric.get(bal_key)
+                    if prev and prev[1] > 0 and (val / prev[1]) < 0.25:
+                        errors.append(
+                            f"Annual {yr} '{bal_key}' dropped >75% vs {prev[0]} ({prev[1]:.2f}T -> {val:.2f}T)"
+                        )
+                    prev_by_metric[bal_key] = (yr, val)
 
     br = sections.get("yearly-bank-risk", {})
     br_rows: dict[str, tuple[list[dict], int]] = {}

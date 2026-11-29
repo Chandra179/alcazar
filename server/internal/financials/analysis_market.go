@@ -1,5 +1,7 @@
 package financials
 
+import "fmt"
+
 // addAnnualObservations fills calculations with reviewed disclosures tied to the same period and basis.
 func addAnnualObservations(report *AnalysisReport) {
 	for _, row := range report.Annual {
@@ -130,6 +132,8 @@ func annualMarketMetrics(report *AnalysisReport, row analysisPeriod, prior strin
 		return report.marketShareObservation(key, year)
 	}
 	results := make(map[string]Metric)
+	listing := report.listingYear()
+	ticker := report.companyTicker()
 	for id, reason := range map[string]string{
 		"price-earnings-ratio":        "Requires a reviewed year-end close and positive basic EPS on the same split basis.",
 		"price-to-book-ratio":         "Requires a reviewed year-end close and positive book value per common share on the same split basis.",
@@ -139,15 +143,15 @@ func annualMarketMetrics(report *AnalysisReport, row analysisPeriod, prior strin
 		"fiscal-dividend-payout":      "Requires reviewed fiscal dividends and positive EPS on the same split basis.",
 	} {
 		status := "missing_inputs"
-		if period < bbcaListingYear {
-			status, reason = "not_applicable", "BBCA listed in 2000."
+		if period < listing {
+			status, reason = "not_applicable", fmt.Sprintf("%s listed in %s.", ticker, listing)
 		}
 		results[id] = Metric{EntityID: id, Period: period, Status: status, Reason: reason}
 	}
-	if period == bbcaListingYear {
+	if period == listing {
 		for _, id := range []string{"nominal-shareholder-return", "real-return-after-inflation"} {
 			results[id] = Metric{EntityID: id, Period: period, Status: "not_applicable",
-				Reason: "BBCA listed during 2000, so a full-calendar-year holding return is unavailable."}
+				Reason: fmt.Sprintf("%s listed during %s, so a full-calendar-year holding return is unavailable.", ticker, listing)}
 		}
 	}
 	eps := report.findObservation("Basic EPS on 2025 share basis", report.companyTicker(), period, "consolidated", "IDR/share")

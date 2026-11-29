@@ -1,4 +1,5 @@
 import {
+  ArrowLeftRight,
   BookOpen,
   CalendarRange,
   Check,
@@ -15,7 +16,7 @@ import {
   X,
 } from "lucide-react"
 import { useEffect, useState } from "react"
-import { Outlet } from "react-router-dom"
+import { Link, Outlet, useLocation } from "react-router-dom"
 
 import { Button } from "@/components/ui/button"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
@@ -32,6 +33,8 @@ export function AppShell() {
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [companyOpen, setCompanyOpen] = useState(false)
   const [companyQuery, setCompanyQuery] = useState("")
+  const location = useLocation()
+  const isCompare = location.pathname.startsWith("/compare")
   const { report, companies, activeCompany, error, selectCompany, exportReport } = useReport()
   const filteredCompanies = companies.filter((c) =>
     c.toLowerCase().includes(companyQuery.trim().toLowerCase()),
@@ -59,19 +62,26 @@ export function AppShell() {
     report && (extractGlossaryTerms(report).length > 0 || (report.rules?.length ?? 0) > 0),
   )
 
-  const navItems = report
+  const navItems = isCompare
     ? [
-        { id: "sec-overview", label: "Overview", icon: LayoutDashboard },
-        ...(hasRatios ? [{ id: "sec-ratios", label: "Ratios", icon: TrendingUp }] : []),
-        ...(hasRiskOrScenarios
-          ? [{ id: "sec-risk", label: "Risk & Stress", icon: ShieldAlert }]
-          : []),
-        ...(annualSections.length > 0
-          ? [{ id: "sec-history", label: "History", icon: CalendarRange }]
-          : []),
-        ...(hasAudit ? [{ id: "sec-audit", label: "Glossary & Audit", icon: BookOpen }] : []),
+        { id: "cmp-scorecard", label: "Scorecard", icon: LayoutDashboard },
+        { id: "cmp-trends", label: "Trends", icon: TrendingUp },
+        { id: "cmp-risk", label: "Pillar 3 & Risk", icon: ShieldAlert },
+        { id: "cmp-scenarios", label: "Valuation & Stress", icon: CalendarRange },
       ]
-    : []
+    : report
+      ? [
+          { id: "sec-overview", label: "Overview", icon: LayoutDashboard },
+          ...(hasRatios ? [{ id: "sec-ratios", label: "Ratios", icon: TrendingUp }] : []),
+          ...(hasRiskOrScenarios
+            ? [{ id: "sec-risk", label: "Risk & Stress", icon: ShieldAlert }]
+            : []),
+          ...(annualSections.length > 0
+            ? [{ id: "sec-history", label: "History", icon: CalendarRange }]
+            : []),
+          ...(hasAudit ? [{ id: "sec-audit", label: "Glossary & Audit", icon: BookOpen }] : []),
+        ]
+      : []
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", dark)
@@ -115,6 +125,34 @@ export function AppShell() {
 
           <nav className="space-y-0.5 p-2.5" aria-label="Report sections">
             {companies.length > 1 ? (
+              <div className="mb-2 grid grid-cols-2 gap-1 rounded-md border bg-muted/30 p-0.5">
+                <Link
+                  to="/"
+                  onClick={() => setDrawerOpen(false)}
+                  className={`flex items-center justify-center gap-1.5 rounded-sm px-2 py-1 text-xs font-medium transition-colors ${
+                    !isCompare
+                      ? "bg-background text-foreground shadow-xs"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  <LayoutDashboard className="size-3.5" />
+                  <span>Overview</span>
+                </Link>
+                <Link
+                  to="/compare"
+                  onClick={() => setDrawerOpen(false)}
+                  className={`flex items-center justify-center gap-1.5 rounded-sm px-2 py-1 text-xs font-medium transition-colors ${
+                    isCompare
+                      ? "bg-background text-foreground shadow-xs"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  <ArrowLeftRight className="size-3.5" />
+                  <span>Compare</span>
+                </Link>
+              </div>
+            ) : null}
+            {!isCompare && companies.length > 1 ? (
               <div className="mb-2 px-0.5">
                 <Popover
                   open={companyOpen}

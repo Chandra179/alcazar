@@ -619,6 +619,18 @@ sources:
     title: BCA FY2013 annual report
     url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=349
     where: "PDF pp. 349\u2013350, consolidated cash flow statements"
+  ar2018-highlights:
+    title: BCA FY2018 annual report
+    url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf
+    where: Financial Highlights, 2016-2018 ratios
+  ar2020-highlights:
+    title: BCA FY2020 annual report
+    url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf
+    where: Financial Highlights, 2018-2020 ratios
+  ar2023-highlights:
+    title: BCA FY2023 annual report
+    url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2024/20240215-buku-bca-ar-2023-eng-website.pdf
+    where: Financial Highlights, 2020-2023 CAR
 observations:
 - key: Net interest and sharia income
   period: '2024'
@@ -4290,6 +4302,167 @@ observations:
   source: dividend2026-q3
   subject: BBCA
   share_basis: october-2021-split
+- key: Net interest margin
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 6.8
+  source: ar2018-highlights
+  subject: BBCA
+- key: Net interest margin
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 6.2
+  source: ar2018-highlights
+  subject: BBCA
+- key: Net interest margin
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 6.1
+  source: ar2018-highlights
+  subject: BBCA
+- key: Net interest margin
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 6.2
+  source: ar2020-highlights
+  subject: BBCA
+- key: Net interest margin
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 5.7
+  source: ar2020-highlights
+  subject: BBCA
+- key: Gross NPL
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 1.3
+  source: ar2018-highlights
+  subject: BBCA
+- key: Gross NPL
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 1.5
+  source: ar2018-highlights
+  subject: BBCA
+- key: Gross NPL
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 1.4
+  source: ar2018-highlights
+  subject: BBCA
+- key: Gross NPL
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 1.3
+  source: ar2020-highlights
+  subject: BBCA
+- key: Gross NPL
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 1.8
+  source: ar2020-highlights
+  subject: BBCA
+- key: CASA ratio
+  period: '2016'
+  basis: consolidated
+  unit: '%'
+  value: 77.0
+  source: ar2018-highlights
+  subject: BBCA
+- key: CASA ratio
+  period: '2017'
+  basis: consolidated
+  unit: '%'
+  value: 76.3
+  source: ar2018-highlights
+  subject: BBCA
+- key: CASA ratio
+  period: '2018'
+  basis: consolidated
+  unit: '%'
+  value: 76.7
+  source: ar2018-highlights
+  subject: BBCA
+- key: CASA ratio
+  period: '2019'
+  basis: consolidated
+  unit: '%'
+  value: 75.9
+  source: ar2020-highlights
+  subject: BBCA
+- key: CASA ratio
+  period: '2020'
+  basis: consolidated
+  unit: '%'
+  value: 77.0
+  source: ar2020-highlights
+  subject: BBCA
+- key: Capital adequacy ratio
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 21.9
+  source: ar2018-highlights
+  subject: BBCA
+- key: Capital adequacy ratio
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 23.1
+  source: ar2018-highlights
+  subject: BBCA
+- key: Capital adequacy ratio
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 23.4
+  source: ar2018-highlights
+  subject: BBCA
+- key: Capital adequacy ratio
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 23.8
+  source: ar2020-highlights
+  subject: BBCA
+- key: Capital adequacy ratio
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 25.8
+  source: ar2020-highlights
+  subject: BBCA
+- key: Capital adequacy ratio
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 25.7
+  source: ar2023-highlights
+  subject: BBCA
+- key: Capital adequacy ratio
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 25.8
+  source: ar2023-highlights
+  subject: BBCA
+- key: Capital adequacy ratio
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 29.4
+  source: ar2023-highlights
+  subject: BBCA
 statement_inputs:
 - period: '2024'
   basis: unconsolidated

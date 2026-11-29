@@ -129,6 +129,9 @@ export function extractAnnualSeries(report: AnalysisReport): AnnualPoint[] {
           case "Capital adequacy ratio (group)":
             point.car = val
             break
+          case "Capital adequacy ratio (bank only)":
+            if (point.car === null) point.car = val
+            break
           case "Dividend yield":
             point.divYield = val
             break

@@ -38555,6 +38555,21 @@
       "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=15",
       "locator": "PDF 15–16"
     },
+    "ar2018-highlights": {
+      "title": "BCA FY2018 annual report",
+      "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf",
+      "locator": "Financial Highlights, 2016-2018 ratios"
+    },
+    "ar2020-highlights": {
+      "title": "BCA FY2020 annual report",
+      "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf",
+      "locator": "Financial Highlights, 2018-2020 ratios"
+    },
+    "ar2023-highlights": {
+      "title": "BCA FY2023 annual report",
+      "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2024/20240215-buku-bca-ar-2023-eng-website.pdf",
+      "locator": "Financial Highlights, 2020-2023 CAR"
+    },
     "archive00-balance": {
       "title": "BCA audited FY1999 and FY2000 split periods (Global Reports mirror)",
       "url": "https://studylibid.com/doc/1976703/pt-bank-central-asia-tbk-dan-anak-perusahaan",
@@ -44272,6 +44287,213 @@
       "source": "dividend2026-q3",
       "subject": "BBCA",
       "share_basis": "october-2021-split"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2016",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 6.8,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2017",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 6.2,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2018",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 6.1,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2019",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 6.2,
+      "source": "ar2020-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2020",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 5.7,
+      "source": "ar2020-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Gross NPL",
+      "period": "2016",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 1.3,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Gross NPL",
+      "period": "2017",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 1.5,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Gross NPL",
+      "period": "2018",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 1.4,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Gross NPL",
+      "period": "2019",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 1.3,
+      "source": "ar2020-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Gross NPL",
+      "period": "2020",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 1.8,
+      "source": "ar2020-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "CASA ratio",
+      "period": "2016",
+      "basis": "consolidated",
+      "unit": "%",
+      "value": 77,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "CASA ratio",
+      "period": "2017",
+      "basis": "consolidated",
+      "unit": "%",
+      "value": 76.3,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "CASA ratio",
+      "period": "2018",
+      "basis": "consolidated",
+      "unit": "%",
+      "value": 76.7,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "CASA ratio",
+      "period": "2019",
+      "basis": "consolidated",
+      "unit": "%",
+      "value": 75.9,
+      "source": "ar2020-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "CASA ratio",
+      "period": "2020",
+      "basis": "consolidated",
+      "unit": "%",
+      "value": 77,
+      "source": "ar2020-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2016",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 21.9,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2017",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 23.1,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2018",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 23.4,
+      "source": "ar2018-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2019",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 23.8,
+      "source": "ar2020-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2020",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 25.8,
+      "source": "ar2020-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2021",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 25.7,
+      "source": "ar2023-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2022",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 25.8,
+      "source": "ar2023-highlights",
+      "subject": "BBCA"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2023",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 29.4,
+      "source": "ar2023-highlights",
+      "subject": "BBCA"
     },
     {
       "key": "Gross loans and financing",
@@ -52175,11 +52397,12 @@
           "total-liabilities-to-equity"
         ],
         "periods": [
+          "2016",
           "2017",
           "2018"
         ],
         "corroborated": 24,
-        "role": "Corroborates approved facts"
+        "role": "Reviewed input or disclosure"
       },
       {
         "path": "audited_statements/BCA_audited_2018.pdf",
@@ -52473,7 +52696,7 @@
           "2023"
         ],
         "corroborated": 26,
-        "role": "Corroborates approved facts"
+        "role": "Reviewed input or disclosure"
       },
       {
         "path": "audited_statements/BCA_audited_2023.pdf",
@@ -76539,15 +76762,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=109"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2025/10/20251020-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2025-billingual.pdf#page=9"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=9"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=109"
                   }
                 ]
               },
@@ -77753,11 +77976,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=91"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=10"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=10"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=91"
                   }
                 ]
               },
@@ -77774,15 +77997,15 @@
                 "links": [
                   {
                     "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9"
+                  },
+                  {
+                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=7"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2024/20240125-final-lk-bca-1223-english.pdf#page=8"
-                  },
-                  {
-                    "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9"
                   }
                 ]
               },
@@ -77791,11 +78014,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=7"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=7"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9"
                   }
                 ]
               },
@@ -77812,15 +78035,15 @@
                 "links": [
                   {
                     "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=10"
+                  },
+                  {
+                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=8"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2024/20240125-final-lk-bca-1223-english.pdf#page=9"
-                  },
-                  {
-                    "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=10"
                   }
                 ]
               },
@@ -77975,11 +78198,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=452"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=455"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=455"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=452"
                   },
                   {
                     "text": "Source",
@@ -78011,11 +78234,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=9"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=13"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=13"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=9"
                   },
                   {
                     "text": "Source",
@@ -78365,12 +78588,12 @@
                 "text": "2.87%",
                 "links": [
                   {
-                    "text": "BCA AR 2025",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=18"
-                  },
-                  {
                     "text": "BCA FY2025 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=17"
+                  },
+                  {
+                    "text": "BCA AR 2025",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=18"
                   }
                 ]
               },
@@ -78900,10 +79123,6 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
                   },
                   {
@@ -78912,15 +79131,19 @@
                   },
                   {
                     "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
+                  },
+                  {
+                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=452"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=6"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=6"
                   },
                   {
                     "text": "Source",
@@ -78960,11 +79183,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=13"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=13"
                   }
                 ]
               },
@@ -79774,11 +79997,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=10"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=6"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=6"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=10"
                   },
                   {
                     "text": "Source",
@@ -79807,11 +80030,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
                   },
                   {
                     "text": "Source",
@@ -79823,11 +80046,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=6"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=6"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
                   },
                   {
                     "text": "Source",
@@ -79851,11 +80074,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=13"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=9"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=9"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=13"
                   },
                   {
                     "text": "Source",
@@ -79949,6 +80172,32 @@
               },
               {
                 "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "25.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2023 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2024/20240215-buku-bca-ar-2023-eng-website.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "29.40%",
+                "links": [
+                  {
+                    "text": "BCA FY2023 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2024/20240215-buku-bca-ar-2023-eng-website.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+3.60 pp"
               }
             ],
             [
@@ -80064,12 +80313,12 @@
                 "text": "+12.43%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA FY2025 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=17"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -80137,12 +80386,12 @@
                 "text": "1.81%",
                 "links": [
                   {
-                    "text": "BCA AR 2025",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=18"
-                  },
-                  {
                     "text": "BCA FY2025 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=17"
+                  },
+                  {
+                    "text": "BCA AR 2025",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=18"
                   }
                 ]
               },
@@ -80234,7 +80483,7 @@
               4,
               12,
               15,
-              18
+              19
             ]
           }
         }
@@ -80436,12 +80685,12 @@
                 "text": "255 Rp",
                 "links": [
                   {
-                    "text": "BCA audited 2021",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf#page=114"
-                  },
-                  {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf#page=7"
+                  },
+                  {
+                    "text": "BCA audited 2021",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf#page=114"
                   }
                 ]
               },
@@ -80530,15 +80779,15 @@
                 "links": [
                   {
                     "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=10"
+                  },
+                  {
+                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=8"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf#page=5"
-                  },
-                  {
-                    "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=10"
                   }
                 ]
               },
@@ -80619,11 +80868,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
                   },
                   {
                     "text": "Source",
@@ -80810,6 +81059,32 @@
               },
               {
                 "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "25.70%",
+                "links": [
+                  {
+                    "text": "BCA FY2023 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2024/20240215-buku-bca-ar-2023-eng-website.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "25.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2023 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2024/20240215-buku-bca-ar-2023-eng-website.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+0.10 pp"
               }
             ],
             [
@@ -81103,7 +81378,7 @@
               4,
               12,
               15,
-              18
+              19
             ]
           }
         }
@@ -81224,7 +81499,13 @@
                 "text": "Low-cost deposit mix (CASA) (group)"
               },
               {
-                "text": "—"
+                "text": "77.00%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
               },
               {
                 "text": "78.60%",
@@ -81236,7 +81517,7 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "+1.60 pp"
               }
             ],
             [
@@ -81364,15 +81645,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2020.pdf#page=7"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2020.pdf#page=5"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=5"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2020.pdf#page=7"
                   }
                 ]
               },
@@ -81402,7 +81683,13 @@
                 "text": "Net interest margin (bank only)"
               },
               {
-                "text": "—"
+                "text": "5.70%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
               },
               {
                 "text": "5.10%",
@@ -81414,7 +81701,7 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "-0.60 pp"
               }
             ],
             [
@@ -81452,11 +81739,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
                   },
                   {
                     "text": "Source",
@@ -81553,11 +81840,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=6"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=10"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=10"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=6"
                   },
                   {
                     "text": "Source",
@@ -81596,7 +81883,13 @@
                 "text": "Gross non-performing loans (bank only)"
               },
               {
-                "text": "—"
+                "text": "1.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
               },
               {
                 "text": "2.20%",
@@ -81608,7 +81901,7 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "+0.40 pp"
               }
             ],
             [
@@ -81643,6 +81936,32 @@
               },
               {
                 "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "25.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "25.70%",
+                "links": [
+                  {
+                    "text": "BCA FY2023 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2024/20240215-buku-bca-ar-2023-eng-website.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "-0.10 pp"
               }
             ],
             [
@@ -81827,12 +82146,12 @@
                 "text": "1.04%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA annual report FY2020",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf#page=20"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -81924,7 +82243,7 @@
               4,
               12,
               15,
-              18
+              19
             ]
           }
         }
@@ -81990,6 +82309,46 @@
             "Change"
           ],
           "rows": [
+            [
+              {
+                "text": "Business growth"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Low-cost deposit mix (CASA) (group)"
+              },
+              {
+                "text": "75.90%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "77.00%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+1.10 pp"
+              }
+            ],
             [
               {
                 "text": "Earnings"
@@ -82086,15 +82445,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2020.pdf#page=6"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2020.pdf#page=4"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=4"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2020.pdf#page=6"
                   }
                 ]
               },
@@ -82146,6 +82505,32 @@
             ],
             [
               {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "6.20%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "5.70%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "-0.50 pp"
+              }
+            ],
+            [
+              {
                 "text": "Operating cash flow"
               },
               {
@@ -82179,19 +82564,19 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=349"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=346"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=349"
                   },
                   {
                     "text": "Source",
@@ -82215,11 +82600,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=6"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=6"
                   },
                   {
                     "text": "Source",
@@ -82272,19 +82657,19 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=6"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=10"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=6"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=10"
                   },
                   {
                     "text": "Source",
@@ -82298,6 +82683,86 @@
               },
               {
                 "text": "-0.67 pp"
+              }
+            ],
+            [
+              {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "1.30%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "1.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+0.50 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "23.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "25.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+2.00 pp"
               }
             ],
             [
@@ -82536,7 +83001,10 @@
             ],
             "group_rows": [
               0,
-              7
+              2,
+              10,
+              12,
+              14
             ]
           }
         }
@@ -82602,6 +83070,46 @@
             "Change"
           ],
           "rows": [
+            [
+              {
+                "text": "Business growth"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Low-cost deposit mix (CASA) (group)"
+              },
+              {
+                "text": "76.70%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "75.90%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "-0.80 pp"
+              }
+            ],
             [
               {
                 "text": "Earnings"
@@ -82742,6 +83250,32 @@
               },
               {
                 "text": "-0.73 pp"
+              }
+            ],
+            [
+              {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "6.10%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "6.20%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+0.10 pp"
               }
             ],
             [
@@ -82894,6 +83428,86 @@
             ],
             [
               {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "1.40%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "1.30%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "-0.10 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "23.40%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "23.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+0.40 pp"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -82940,12 +83554,12 @@
                 "text": "+19.91%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA annual report FY2020",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf#page=20"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -82987,12 +83601,12 @@
                 "text": "28.81×",
                 "links": [
                   {
-                    "text": "BCA FY2021 annual report",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2022/20220217-buku-ar-bca-2021-EN.pdf#page=20"
-                  },
-                  {
                     "text": "BCA annual report FY2020",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf#page=20"
+                  },
+                  {
+                    "text": "BCA FY2021 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2022/20220217-buku-ar-bca-2021-EN.pdf#page=20"
                   }
                 ]
               },
@@ -83068,12 +83682,12 @@
                 "text": "32.38%",
                 "links": [
                   {
-                    "text": "BCA FY2021 annual report",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2022/20220217-buku-ar-bca-2021-EN.pdf#page=20"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA FY2021 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2022/20220217-buku-ar-bca-2021-EN.pdf#page=20"
                   }
                 ]
               },
@@ -83136,7 +83750,10 @@
             ],
             "group_rows": [
               0,
-              7
+              2,
+              10,
+              12,
+              14
             ]
           }
         }
@@ -83202,6 +83819,46 @@
             "Change"
           ],
           "rows": [
+            [
+              {
+                "text": "Business growth"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Low-cost deposit mix (CASA) (group)"
+              },
+              {
+                "text": "76.30%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "76.70%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+0.40 pp"
+              }
+            ],
             [
               {
                 "text": "Earnings"
@@ -83277,15 +83934,15 @@
                 "links": [
                   {
                     "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=6"
+                  },
+                  {
+                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=4"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=448"
-                  },
-                  {
-                    "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=6"
                   }
                 ]
               },
@@ -83346,6 +84003,32 @@
             ],
             [
               {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "6.20%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "6.10%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "-0.10 pp"
+              }
+            ],
+            [
+              {
                 "text": "Operating cash flow"
               },
               {
@@ -83379,15 +84062,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=105"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=108"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=132"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=105"
                   },
                   {
                     "text": "Source",
@@ -83444,11 +84127,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=129"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=132"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=132"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=129"
                   },
                   {
                     "text": "Source",
@@ -83472,11 +84155,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
                   },
                   {
                     "text": "Source",
@@ -83498,6 +84181,86 @@
               },
               {
                 "text": "-1.09 pp"
+              }
+            ],
+            [
+              {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "1.50%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "1.40%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "-0.10 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "23.10%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "23.40%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+0.30 pp"
               }
             ],
             [
@@ -83744,7 +84507,10 @@
             ],
             "group_rows": [
               0,
-              7
+              2,
+              10,
+              12,
+              14
             ]
           }
         }
@@ -83810,6 +84576,46 @@
             "Change"
           ],
           "rows": [
+            [
+              {
+                "text": "Business growth"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Low-cost deposit mix (CASA) (group)"
+              },
+              {
+                "text": "77.00%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "76.30%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "-0.70 pp"
+              }
+            ],
             [
               {
                 "text": "Earnings"
@@ -83927,15 +84733,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=452"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=450"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=404"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=452"
                   }
                 ]
               },
@@ -83958,6 +84764,32 @@
               },
               {
                 "text": "-1.29 pp"
+              }
+            ],
+            [
+              {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "6.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "6.20%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "-0.60 pp"
               }
             ],
             [
@@ -84031,11 +84863,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
                   },
                   {
                     "text": "Source",
@@ -84118,6 +84950,86 @@
             ],
             [
               {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "1.30%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "1.50%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+0.20 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "21.90%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "23.10%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "+1.20 pp"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -84168,16 +85080,16 @@
                 "text": "+17.86%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA annual report FY2015",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=28"
                   },
                   {
                     "text": "BCA annual report FY2020",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf#page=20"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -84300,12 +85212,12 @@
                 "text": "23.92%",
                 "links": [
                   {
-                    "text": "BCA FY2020 annual report",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf#page=18"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA FY2020 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf#page=18"
                   }
                 ]
               },
@@ -84368,7 +85280,10 @@
             ],
             "group_rows": [
               0,
-              7
+              2,
+              10,
+              12,
+              14
             ]
           }
         }
@@ -84434,6 +85349,40 @@
             "Change"
           ],
           "rows": [
+            [
+              {
+                "text": "Business growth"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Low-cost deposit mix (CASA) (group)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "77.00%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
             [
               {
                 "text": "Earnings"
@@ -84547,11 +85496,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=404"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=404"
                   }
                 ]
               },
@@ -84574,6 +85523,26 @@
               },
               {
                 "text": "-1.44 pp"
+              }
+            ],
+            [
+              {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "6.80%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
               }
             ],
             [
@@ -84635,11 +85604,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
                   },
                   {
                     "text": "Source",
@@ -84688,11 +85657,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
                   },
                   {
                     "text": "Source",
@@ -84726,6 +85695,74 @@
               },
               {
                 "text": "-0.54 pp"
+              }
+            ],
+            [
+              {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "1.30%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "21.90%",
+                "links": [
+                  {
+                    "text": "BCA FY2018 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20190313-ar-bca-eng.pdf"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
               }
             ],
             [
@@ -84878,12 +85915,12 @@
                 "text": "1.15%",
                 "links": [
                   {
-                    "text": "BCA annual report FY2015",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=28"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA annual report FY2015",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=28"
                   }
                 ]
               },
@@ -84891,12 +85928,12 @@
                 "text": "1.13%",
                 "links": [
                   {
-                    "text": "BCA annual report FY2020",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf#page=20"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA annual report FY2020",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20210226AR-2020-BCAInggris-Medium-Res.pdf#page=20"
                   }
                 ]
               },
@@ -84980,7 +86017,10 @@
             ],
             "group_rows": [
               0,
-              7
+              2,
+              10,
+              12,
+              14
             ]
           }
         }
@@ -85263,11 +86303,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
                   }
                 ]
               },
@@ -85300,11 +86340,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
                   },
                   {
                     "text": "Source",
@@ -85405,12 +86445,12 @@
                 "text": "+2.50%",
                 "links": [
                   {
-                    "text": "BCA annual report FY2015",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=28"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA annual report FY2015",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=28"
                   }
                 ]
               },
@@ -85486,12 +86526,12 @@
                 "text": "0.95%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA annual report FY2015",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=28"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -85763,11 +86803,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=344"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=346"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=346"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=344"
                   }
                 ]
               },
@@ -85776,11 +86816,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=404"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=404"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=406"
                   }
                 ]
               },
@@ -85906,11 +86946,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
                   },
                   {
                     "text": "Source",
@@ -86028,12 +87068,12 @@
                 "text": "16.58×",
                 "links": [
                   {
-                    "text": "BCA annual report FY2013",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=26"
-                  },
-                  {
                     "text": "BCA FY2015 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=24"
+                  },
+                  {
+                    "text": "BCA annual report FY2013",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=26"
                   }
                 ]
               },
@@ -86135,12 +87175,12 @@
                 "text": "22.12%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA FY2015 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=24"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -86344,11 +87384,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=346"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=342"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=342"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=346"
                   }
                 ]
               },
@@ -86365,15 +87405,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=346"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=344"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=148"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=346"
                   }
                 ]
               },
@@ -86568,12 +87608,12 @@
                 "text": "+15.17%",
                 "links": [
                   {
-                    "text": "BCA annual report FY2013",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=26"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA annual report FY2013",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=26"
                   }
                 ]
               },
@@ -87244,12 +88284,12 @@
                 "text": "1.42%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA annual report FY2013",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=26"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -87291,12 +88331,12 @@
                 "text": "23.85%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA FY2012 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2012.pdf#page=18"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -87487,15 +88527,15 @@
                 "links": [
                   {
                     "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
+                  },
+                  {
+                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=146"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=125"
-                  },
-                  {
-                    "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
                   }
                 ]
               },
@@ -87753,12 +88793,12 @@
                 "text": "+26.77%",
                 "links": [
                   {
-                    "text": "BCA annual report FY2013",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=26"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA annual report FY2013",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=26"
                   }
                 ]
               },
@@ -87847,12 +88887,12 @@
                 "text": "1.42%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA annual report FY2013",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=26"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -87868,12 +88908,12 @@
                 "text": "32.33%",
                 "links": [
                   {
-                    "text": "BCA FY2012 annual report",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2012.pdf#page=18"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA FY2012 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2012.pdf#page=18"
                   }
                 ]
               },
@@ -88077,15 +89117,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=129"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=125"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=101"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=129"
                   }
                 ]
               },
@@ -88094,15 +89134,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=146"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=125"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
                   }
                 ]
               },
@@ -88254,11 +89294,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=108"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=105"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=105"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=108"
                   },
                   {
                     "text": "Source",
@@ -88270,11 +89310,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=150"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
                   }
                 ]
               },
@@ -88338,16 +89378,16 @@
                 "text": "+53.54%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA annual report FY2008",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=15"
                   },
                   {
                     "text": "BCA annual report FY2009",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=9"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -88730,15 +89770,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=194"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=127"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=103"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=194"
                   }
                 ]
               },
@@ -88755,19 +89795,19 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://studylibid.com/doc/1976703/pt-bank-central-asia-tbk-dan-anak-perusahaan"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=2"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=100"
+                    "url": "https://studylibid.com/doc/1976703/pt-bank-central-asia-tbk-dan-anak-perusahaan"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=98"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=100"
                   },
                   {
                     "text": "Source",
@@ -88795,11 +89835,11 @@
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=108"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=105"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=105"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=108"
                   },
                   {
                     "text": "Source",
@@ -89022,12 +90062,12 @@
                 "text": "1.95%",
                 "links": [
                   {
-                    "text": "BCA annual report FY2008",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=15"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA annual report FY2008",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=15"
                   }
                 ]
               },
@@ -89056,12 +90096,12 @@
                 "text": "42.37%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA FY2008 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=12"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -89069,12 +90109,12 @@
                 "text": "39.43%",
                 "links": [
                   {
-                    "text": "BCA FY2012 annual report",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2012.pdf#page=18"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA FY2012 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2012.pdf#page=18"
                   }
                 ]
               },
@@ -89340,11 +90380,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://studylibid.com/doc/1976703/pt-bank-central-asia-tbk-dan-anak-perusahaan"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=2"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=2"
+                    "url": "https://studylibid.com/doc/1976703/pt-bank-central-asia-tbk-dan-anak-perusahaan"
                   },
                   {
                     "text": "Source",
@@ -89448,16 +90488,16 @@
                 "text": "+43.65%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA annual report FY2006",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2006.pdf#page=14"
                   },
                   {
                     "text": "BCA annual report FY2008",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=15"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -89593,12 +90633,12 @@
                 "text": "42.37%",
                 "links": [
                   {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
                     "text": "BCA FY2008 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=12"
+                  },
+                  {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -90052,12 +91092,12 @@
                 "text": "49.13%",
                 "links": [
                   {
-                    "text": "BCA FY2008 annual report",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=12"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA FY2008 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=12"
                   }
                 ]
               },
@@ -90257,11 +91297,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=79"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=82"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=82"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=79"
                   }
                 ]
               },
@@ -90270,15 +91310,15 @@
                 "links": [
                   {
                     "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2006.pdf#page=75"
+                  },
+                  {
+                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2006.pdf#page=11"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=79"
-                  },
-                  {
-                    "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2006.pdf#page=75"
                   }
                 ]
               },
@@ -90776,11 +91816,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=150"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=80"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=80"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=150"
                   }
                 ]
               },
@@ -90844,16 +91884,16 @@
                 "text": "+88.72%",
                 "links": [
                   {
+                    "text": "BCA dividend and entitlement history",
+                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
                     "text": "BCA annual report FY2003",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=4"
                   },
                   {
                     "text": "BCA annual report FY2004",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2004.pdf#page=7"
-                  },
-                  {
-                    "text": "BCA dividend and entitlement history",
-                    "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
                   }
                 ]
               },
@@ -90959,12 +91999,12 @@
                 "text": "3.82%",
                 "links": [
                   {
-                    "text": "BCA annual report FY2005",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=7"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA annual report FY2005",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=7"
                   }
                 ]
               },
@@ -91227,15 +92267,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=139"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=69"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=96"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=139"
                   }
                 ]
               },
@@ -91244,15 +92284,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=150"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=80"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=69"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=150"
                   }
                 ]
               },
@@ -91358,12 +92398,12 @@
                 "text": "8.42×",
                 "links": [
                   {
-                    "text": "BCA annual report FY2003",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=4"
-                  },
-                  {
                     "text": "BCA FY2003 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=1"
+                  },
+                  {
+                    "text": "BCA annual report FY2003",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=4"
                   }
                 ]
               },
@@ -91657,11 +92697,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=98"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=95"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=95"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=98"
                   }
                 ]
               },
@@ -91695,11 +92735,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=96"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=170"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=170"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=96"
                   }
                 ]
               },
@@ -91708,15 +92748,15 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=139"
-                  },
-                  {
-                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=69"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=96"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=139"
                   }
                 ]
               },
@@ -91776,12 +92816,12 @@
                 "text": "+78.98%",
                 "links": [
                   {
-                    "text": "BCA annual report FY2002",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=75"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA annual report FY2002",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=75"
                   }
                 ]
               },
@@ -91789,16 +92829,16 @@
                 "text": "+42.00%",
                 "links": [
                   {
-                    "text": "BCA annual report FY2002",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=75"
-                  },
-                  {
                     "text": "BCA annual report FY2003",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=4"
                   },
                   {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA annual report FY2002",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=75"
                   }
                 ]
               },
@@ -91814,12 +92854,12 @@
                 "text": "5.87×",
                 "links": [
                   {
-                    "text": "BCA annual report FY2002",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=75"
-                  },
-                  {
                     "text": "BCA FY2002 annual report",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=2"
+                  },
+                  {
+                    "text": "BCA annual report FY2002",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=75"
                   }
                 ]
               },
@@ -92113,15 +93153,15 @@
                 "links": [
                   {
                     "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=98"
+                  },
+                  {
+                    "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=95"
                   },
                   {
                     "text": "Source",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=2"
-                  },
-                  {
-                    "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=98"
                   }
                 ]
               },
@@ -92168,11 +93208,11 @@
                 "links": [
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=96"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=170"
                   },
                   {
                     "text": "Source",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=170"
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=96"
                   }
                 ]
               },
@@ -92364,12 +93404,12 @@
                 "text": "42.53%",
                 "links": [
                   {
-                    "text": "BCA FY2002 annual report",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=2"
-                  },
-                  {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
+                  },
+                  {
+                    "text": "BCA FY2002 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=2"
                   }
                 ]
               },
@@ -92677,16 +93717,16 @@
                 "text": "+86.27%",
                 "links": [
                   {
+                    "text": "Jakarta Stock Exchange Q4 2000 Statistics (university archive)",
+                    "url": "https://repository.unas.ac.id/id/eprint/2309/1/EKA%20WIDIA.pdf"
+                  },
+                  {
                     "text": "BCA annual report FY2002",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=75"
                   },
                   {
                     "text": "BCA dividend and entitlement history",
                     "url": "https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden"
-                  },
-                  {
-                    "text": "Jakarta Stock Exchange Q4 2000 Statistics (university archive)",
-                    "url": "https://repository.unas.ac.id/id/eprint/2309/1/EKA%20WIDIA.pdf"
                   }
                 ]
               },
@@ -92715,12 +93755,12 @@
                 "text": "2.79×",
                 "links": [
                   {
-                    "text": "BCA FY2002 annual report",
-                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=2"
-                  },
-                  {
                     "text": "BCA annual report FY2002",
                     "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=75"
+                  },
+                  {
+                    "text": "BCA FY2002 annual report",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=2"
                   }
                 ]
               },
