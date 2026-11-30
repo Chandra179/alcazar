@@ -1,4 +1,4 @@
-import { ArrowLeftRight, ChevronDown, Info, Table2 } from "lucide-react"
+import { ArrowLeftRight, ChevronDown, Table2 } from "lucide-react"
 import { useMemo, useState } from "react"
 import { Link } from "react-router-dom"
 
@@ -22,17 +22,16 @@ import {
   getSectionsByKind,
 } from "@/lib/report-data"
 
-function KpiInfoTooltip({ text }: { text: string }) {
+function KpiTooltip({ text, children }: { text: string; children: React.ReactNode }) {
   return (
     <Tooltip>
       <TooltipTrigger asChild>
-        <button
-          type="button"
-          aria-label={text}
-          className="inline-flex shrink-0 items-center text-muted-foreground/70 hover:text-foreground focus-visible:outline-none"
+        <span
+          tabIndex={0}
+          className="cursor-help underline decoration-dotted decoration-muted-foreground/60 underline-offset-4 focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
-          <Info className="size-3" />
-        </button>
+          {children}
+        </span>
       </TooltipTrigger>
       <TooltipContent className="max-w-xs">{text}</TooltipContent>
     </Tooltip>
@@ -260,8 +259,11 @@ export function OverviewPage() {
               return (
                 <div key={kpi.label} className="min-w-0">
                   <div className="flex items-center gap-1 min-w-0">
-                    <p className="truncate text-xs text-muted-foreground">{kpi.label}</p>
-                    {kpi.labelTooltip ? <KpiInfoTooltip text={kpi.labelTooltip} /> : null}
+                    <p className="truncate text-xs text-muted-foreground">
+                      {kpi.labelTooltip ? (
+                        <KpiTooltip text={kpi.labelTooltip}>{kpi.label}</KpiTooltip>
+                      ) : kpi.label}
+                    </p>
                   </div>
                   <p className="mt-1 font-mono text-xl font-semibold tabular-nums sm:text-2xl">
                     {kpi.value}
@@ -279,8 +281,11 @@ export function OverviewPage() {
                       </span>
                     ) : null}
                     <span className="inline-flex items-center gap-1 min-w-0 text-muted-foreground">
-                      <span className="truncate">{kpi.sub}</span>
-                      {kpi.subTooltip ? <KpiInfoTooltip text={kpi.subTooltip} /> : null}
+                      {kpi.subTooltip ? (
+                        <span className="truncate">
+                          <KpiTooltip text={kpi.subTooltip}>{kpi.sub}</KpiTooltip>
+                        </span>
+                      ) : <span className="truncate">{kpi.sub}</span>}
                     </span>
                   </div>
                 </div>

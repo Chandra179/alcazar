@@ -1,4 +1,4 @@
-import { BarChart3, ExternalLink, FileText, HelpCircle, RotateCcw } from "lucide-react"
+import { BarChart3, ExternalLink, FileText, RotateCcw } from "lucide-react"
 import { useMemo, useState } from "react"
 
 import { CasaPeersChart, type CasaPeerPoint } from "@/components/charts/casa-peers-chart"
@@ -198,9 +198,8 @@ export function RiskStressSection({
                   type="button"
                   size="xs"
                   variant="ghost"
-                  className="text-muted-foreground hover:text-foreground"
+                  className="text-muted-foreground underline decoration-dotted underline-offset-4 hover:text-foreground"
                 >
-                  <HelpCircle className="size-3.5" />
                   How it works
                 </Button>
               </PopoverTrigger>

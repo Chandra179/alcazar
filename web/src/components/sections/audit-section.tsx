@@ -1,5 +1,8 @@
 import { ChevronDown, ExternalLink, Search } from "lucide-react"
+import katex from "katex"
 import { useMemo, useState } from "react"
+
+import "katex/dist/katex.min.css"
 
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -29,10 +32,26 @@ function statusVariant(status: string): "positive" | "warning" | "negative" | "o
   return "outline"
 }
 
+function Formula({ expression }: { expression: string }) {
+  const html = katex.renderToString(expression, {
+    displayMode: true,
+    throwOnError: false,
+  })
+
+  return (
+    <div
+      className="mt-3 overflow-x-auto rounded-md bg-muted px-3 py-4 text-foreground"
+      role="img"
+      aria-label={expression}
+      dangerouslySetInnerHTML={{ __html: html }}
+    />
+  )
+}
+
 export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
   const mergedGlossary = useMemo(() => mergePlainEnglishGlossary(glossary), [glossary])
   const [expanded, setExpanded] = useState(false)
-  const [tab, setTab] = useState<"glossary" | "rules">(
+  const [tab, setTab] = useState<"glossary" | "formulas" | "rules">(
     mergedGlossary.length > 0 ? "glossary" : "rules",
   )
   const [hideNotApplicable, setHideNotApplicable] = useState(true)
@@ -109,6 +128,14 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
                   Glossary ({mergedGlossary.length})
                 </Button>
               ) : null}
+              <Button
+                type="button"
+                size="xs"
+                variant={tab === "formulas" ? "secondary" : "ghost"}
+                onClick={() => setTab("formulas")}
+              >
+                Formulas (2)
+              </Button>
               {rules.length > 0 ? (
                 <Button
                   type="button"
@@ -163,6 +190,33 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
                   ))}
                 </TableBody>
               </Table>
+            </div>
+          ) : tab === "formulas" ? (
+            <div className="grid gap-3 md:grid-cols-2">
+              <article className="rounded-lg border bg-card p-4">
+                <div className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
+                  Bank profitability
+                </div>
+                <h3 className="mt-2 text-base font-semibold">Net interest margin (NIM)</h3>
+                <Formula expression={String.raw`\mathrm{NIM} = \frac{\text{Net interest income}}{\text{Average earning assets}} \times 100\%`} />
+                <p className="mt-3 text-sm text-muted-foreground">
+                  Compares interest income after funding costs with the average assets earning that income.
+                  Match reporting scope and period. Label interim figures separately from annualized results.
+                </p>
+                <p className="mt-3 text-xs text-muted-foreground">Source: Bank-specific formula catalog</p>
+              </article>
+              <article className="rounded-lg border bg-card p-4">
+                <div className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
+                  Shareholder returns
+                </div>
+                <h3 className="mt-2 text-base font-semibold">Return on equity (ROE)</h3>
+                <Formula expression={String.raw`\mathrm{ROE} = \frac{\text{Net income available to common shareholders}}{\text{Average common shareholders' equity}} \times 100\%`} />
+                <p className="mt-3 text-sm text-muted-foreground">
+                  Uses the period’s average equity to match income earned over time. A small, near-zero,
+                  or negative equity balance can make ROE misleading.
+                </p>
+                <p className="mt-3 text-xs text-muted-foreground">Source: Fundamental analysis formula catalog</p>
+              </article>
             </div>
           ) : (
             <div className="max-h-[480px] min-w-0 overflow-y-auto">
