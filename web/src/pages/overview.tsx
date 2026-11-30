@@ -109,7 +109,7 @@ export function OverviewPage() {
 
   interface KpiCard {
     label: string
-    labelTooltip?: string
+    labelTooltip: string
     value: string
     delta: string
     sub: string
@@ -120,6 +120,7 @@ export function OverviewPage() {
     ? [
         {
           label: `FY${latestAnnual?.period_label ?? "Latest"} Revenue`,
+          labelTooltip: "Total sales or operating income reported for the financial year.",
           value: extractRowValue(corpSection, "Revenue"),
           delta: extractRowDelta(corpSection, "Revenue"),
           sub: `Profit ${extractRowValue(latestAnnual, "Group profit")}`,
@@ -152,6 +153,7 @@ export function OverviewPage() {
     : [
     {
       label: `FY${latestAnnual?.period_label ?? "Latest"} Profit`,
+      labelTooltip: "The bank's reported net profit for the financial year.",
       value: extractRowValue(latestAnnual, "Group profit"),
       delta: extractRowDelta(latestAnnual, "Group profit"),
       sub: `EPS ${extractRowValue(latestAnnual, "Earnings per share")}`,
@@ -192,6 +194,7 @@ export function OverviewPage() {
       : [
           {
             label: `FY${latestAnnual?.period_label ?? "Latest"} Price / Earnings`,
+            labelTooltip: "Share price divided by earnings per share; a measure of how the market values the company's earnings.",
             value: extractRowValue(latestAnnual, "Price / earnings"),
             delta: extractRowDelta(latestAnnual, "Price / earnings"),
             sub: `P/BV ${extractRowValue(latestAnnual, "Price / book value")}`,
@@ -201,6 +204,7 @@ export function OverviewPage() {
       ? [
           {
             label: latestInterim.period_label ?? "Interim",
+            labelTooltip: "Reported results for the latest interim period, which covers part of the financial year.",
             value: extractRowValue(latestInterim, "Group"),
             delta: extractRowDelta(latestInterim, "Group"),
             sub: "Interim update",
@@ -209,6 +213,7 @@ export function OverviewPage() {
       : [
           {
             label: "Total Return",
+            labelTooltip: "Return from share price changes plus cash dividends over the reported period.",
             value: extractRowValue(latestAnnual, "Return including cash dividends"),
             delta: "",
             sub: `Yield ${extractRowValue(latestAnnual, "Dividend yield")}`,
@@ -260,9 +265,7 @@ export function OverviewPage() {
                 <div key={kpi.label} className="min-w-0">
                   <div className="flex items-center gap-1 min-w-0">
                     <p className="truncate text-xs text-muted-foreground">
-                      {kpi.labelTooltip ? (
-                        <KpiTooltip text={kpi.labelTooltip}>{kpi.label}</KpiTooltip>
-                      ) : kpi.label}
+                      <KpiTooltip text={kpi.labelTooltip}>{kpi.label}</KpiTooltip>
                     </p>
                   </div>
                   <p className="mt-1 font-mono text-xl font-semibold tabular-nums sm:text-2xl">
