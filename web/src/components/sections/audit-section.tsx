@@ -1,6 +1,6 @@
-import { ChevronDown, ExternalLink, Search } from "lucide-react"
+import { ChevronDown, ExternalLink, Search, X } from "lucide-react"
 import katex from "katex"
-import { useMemo, useState } from "react"
+import { memo, useMemo, useState } from "react"
 
 import "katex/dist/katex.min.css"
 
@@ -32,20 +32,32 @@ function statusVariant(status: string): "positive" | "warning" | "negative" | "o
   return "outline"
 }
 
-function Formula({ expression }: { expression: string }) {
-  const html = katex.renderToString(expression, {
+function formulaLatex(expression: string): string {
+  return expression.replace(/\b[a-z][a-z0-9_]*\b/g, (name) => {
+    if (["sum", "over", "same"].includes(name)) return `\\text{${name}}`
+    return `\\text{${name.replaceAll("_", " ")}}`
+  }).replaceAll("*", "\\times ")
+}
+
+const Formula = memo(function Formula({ expression, latex }: { expression: string; latex?: string }) {
+  const html = katex.renderToString(latex || formulaLatex(expression), {
     displayMode: true,
     throwOnError: false,
   })
 
   return (
     <div
-      className="mt-3 overflow-x-auto rounded-md bg-muted px-3 py-4 text-foreground"
+      className="audit-formula min-w-0 overflow-x-auto rounded-md bg-muted px-2 py-3 sm:px-4 sm:py-5"
       role="img"
       aria-label={expression}
       dangerouslySetInnerHTML={{ __html: html }}
     />
   )
+})
+
+const formulaCategories: Record<string, string> = {
+  "bank-net-interest-margin": "Bank profitability",
+  "return-on-equity": "Shareholder returns",
 }
 
 export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
@@ -89,12 +101,22 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
     })
   }, [rules, query, hideNotApplicable])
 
+  const formulas = useMemo(
+    () => rules.filter((item) => item.rule.type === "formula" && item.rule.formula),
+    [rules],
+  )
+  const filter = query.trim().toLowerCase()
+  const visibleFormulas = formulas.filter(({ rule }) =>
+    !filter || [rule.id, rule.id.replaceAll("-", " "), rule.name, rule.description, rule.formula]
+      .some((value) => value?.toLowerCase().includes(filter)),
+  )
+
   if (mergedGlossary.length === 0 && rules.length === 0) return null
 
   return (
     <section id="sec-audit" className="scroll-mt-14 space-y-4 min-w-0">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-baseline gap-2.5">
+        <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
           <h2 className="text-xl font-semibold tracking-tight">Glossary &amp; Audit</h2>
           <span className="font-mono text-xs text-muted-foreground">
             {mergedGlossary.length} terms · {rules.length} rules
@@ -105,6 +127,7 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
           type="button"
           size="xs"
           variant="ghost"
+          aria-expanded={expanded}
           onClick={() => setExpanded((prev) => !prev)}
         >
           <span>{expanded ? "Hide" : "Show"}</span>
@@ -117,7 +140,7 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
       {expanded ? (
         <div className="space-y-4 pt-1">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex items-center gap-1.5">
+            <div className="flex flex-wrap items-center gap-1.5">
               {mergedGlossary.length > 0 ? (
                 <Button
                   type="button"
@@ -131,10 +154,11 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
               <Button
                 type="button"
                 size="xs"
+                aria-pressed={tab === "formulas"}
                 variant={tab === "formulas" ? "secondary" : "ghost"}
                 onClick={() => setTab("formulas")}
               >
-                Formulas (2)
+                Formulas ({formulas.length})
               </Button>
               {rules.length > 0 ? (
                 <Button
@@ -164,9 +188,18 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
               <Input
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Filter..."
-                className="h-8 pl-8 text-xs"
+                aria-label={tab === "formulas" ? "Search formulas" : "Filter results"}
+                placeholder={tab === "formulas" ? "Search formulas" : "Filter..."}
+                className="h-8 pr-9 pl-8 text-sm"
               />
+              {query && (
+                <Button type="button" size="icon-xs" variant="ghost"
+                  aria-label="Clear search" className="absolute top-1 right-1"
+                  onClick={() => setQuery("")}
+                >
+                  <X />
+                </Button>
+              )}
             </div>
           </div>
 
@@ -192,31 +225,31 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
               </Table>
             </div>
           ) : tab === "formulas" ? (
-            <div className="grid gap-3 md:grid-cols-2">
-              <article className="rounded-lg border bg-card p-4">
-                <div className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                  Bank profitability
-                </div>
-                <h3 className="mt-2 text-base font-semibold">Net interest margin (NIM)</h3>
-                <Formula expression={String.raw`\mathrm{NIM} = \frac{\text{Net interest income}}{\text{Average earning assets}} \times 100\%`} />
-                <p className="mt-3 text-sm text-muted-foreground">
-                  Compares interest income after funding costs with the average assets earning that income.
-                  Match reporting scope and period. Label interim figures separately from annualized results.
+            <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,26rem),1fr))] gap-3">
+              {visibleFormulas.length === 0 && (
+                <p role="status" className="col-span-full border-y py-6 text-sm text-muted-foreground">
+                  {filter ? "No formulas match your search." : "No formulas are available for this report."}
                 </p>
-                <p className="mt-3 text-xs text-muted-foreground">Source: Bank-specific formula catalog</p>
-              </article>
-              <article className="rounded-lg border bg-card p-4">
-                <div className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                  Shareholder returns
-                </div>
-                <h3 className="mt-2 text-base font-semibold">Return on equity (ROE)</h3>
-                <Formula expression={String.raw`\mathrm{ROE} = \frac{\text{Net income available to common shareholders}}{\text{Average common shareholders' equity}} \times 100\%`} />
-                <p className="mt-3 text-sm text-muted-foreground">
-                  Uses the period’s average equity to match income earned over time. A small, near-zero,
-                  or negative equity balance can make ROE misleading.
-                </p>
-                <p className="mt-3 text-xs text-muted-foreground">Source: Fundamental analysis formula catalog</p>
-              </article>
+              )}
+              {visibleFormulas.map(({ rule }) => (
+                <article key={rule.id} className="flex min-w-0 flex-col gap-3 rounded-lg border bg-card p-3 sm:p-4">
+                  <header>
+                    {(rule.category || formulaCategories[rule.id]) && (
+                      <p className="mb-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">
+                        {rule.category || formulaCategories[rule.id]}
+                      </p>
+                    )}
+                    <h3 className="text-base leading-snug font-semibold">{rule.name ?? rule.description ?? rule.id}</h3>
+                  </header>
+                  <Formula expression={rule.formula ?? ""} latex={rule.formula_latex} />
+                  {rule.name && rule.description && rule.description !== rule.name && (
+                    <p className="text-sm leading-relaxed text-muted-foreground">{rule.description}</p>
+                  )}
+                  {rule.source && (
+                    <p className="mt-auto text-xs leading-relaxed text-muted-foreground">Source: {rule.source}</p>
+                  )}
+                </article>
+              ))}
             </div>
           ) : (
             <div className="max-h-[480px] min-w-0 overflow-y-auto">
