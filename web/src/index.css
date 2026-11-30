@@ -5,6 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
+  --app-font: Inter, ui-sans-serif, system-ui, sans-serif;
   --radius: 0.625rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
@@ -86,6 +87,29 @@
 
   body {
     @apply bg-background text-foreground;
-    font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--app-font);
   }
+}
+
+.audit-formula {
+  container-type: inline-size;
+}
+
+.audit-formula .katex-display {
+  margin: 0;
+}
+
+.audit-formula .katex-display,
+.audit-formula .katex-display > .katex,
+.audit-formula .katex-display > .katex > .katex-html {
+  text-align: left;
+}
+
+.audit-formula .katex {
+  font-size: clamp(0.875rem, 4cqi, 1rem);
+}
+
+.audit-formula .katex .text,
+.audit-formula .katex .text .mord {
+  font-family: var(--app-font);
 }

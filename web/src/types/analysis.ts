@@ -54,9 +54,16 @@ export interface AnalysisSource {
 
 export interface CatalogRule {
   id: string
+  type?: string
   category?: string
   title?: string
   question?: string
+  description?: string
+  name?: string
+  formula?: string
+  formula_latex?: string
+  applies_when?: string
+  scope?: string
 }
 
 export interface AnalysisRule {

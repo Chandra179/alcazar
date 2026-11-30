@@ -14,7 +14,7 @@
       "BMRI"
     ]
   },
-  "catalog_hash": "254205888b94923034e81ab201aef30b2b900ffa90063165af8280f7b8927b42",
+  "catalog_hash": "d9d4336be8f1594515d73e5d560afacf3052a492953da6ca4a47b340a1bb094e",
   "bank_scenarios": {
     "period": "2026-09",
     "inputs": [
@@ -319,9 +319,9 @@
       }
     ]
   },
-  "bank_catalog_hash": "e9a4670578c6ef6995833b547b1b6d6de1693e7aa5307012347a66c248ff6162",
+  "bank_catalog_hash": "13cc592bba60b3caa5eda8d5a54225d69a51d62d34944912fd4fb9f94b54d304",
   "facts_hash": "29f0562762e59f152a50d22c1f91363b88d5f5b2b8b41359a61a10a3ebe85007",
-  "reviewed_catalog_hash": "254205888b94923034e81ab201aef30b2b900ffa90063165af8280f7b8927b42",
+  "reviewed_catalog_hash": "d9d4336be8f1594515d73e5d560afacf3052a492953da6ca4a47b340a1bb094e",
   "history": [
     {
       "period": "1998",
@@ -34339,7 +34339,9 @@
         "id": "gross-margin",
         "type": "formula",
         "description": "Share of revenue remaining after subtracting cost of revenue.",
+        "name": "Gross margin",
         "formula": "((revenue - cost_of_revenue) / revenue) * 100",
+        "formula_latex": "\\frac{\\text{revenue} - \\text{cost of revenue}}{\\text{revenue}} \\times 100",
         "applies_when": "Useful when comparing a company over time or with similar companies; interpretation depends on industry, business model, and how direct costs are classified.",
         "source": "Corporate accounting convention; revenue less direct cost of goods or services sold.",
         "exclude_sectors": [
@@ -34359,7 +34361,9 @@
         "id": "cost-of-goods-sold",
         "type": "formula",
         "description": "Direct inventory costs recognized as the cost of goods sold; service businesses may report a similar line as cost of revenue.",
+        "name": "Cost of goods sold (COGS)",
         "formula": "beginning_inventory + inventory_costs_added_during_period - ending_inventory",
+        "formula_latex": "\\begin{aligned} \u0026\\;\\text{Beginning inventory} \\\\ +{}\u0026\\;\\text{Inventory costs added} \\\\ -{}\u0026\\;\\text{Ending inventory} \\end{aligned}",
         "applies_when": "Use this general inventory relationship for goods businesses; inventory costs added may be purchases for a reseller or production costs for a manufacturer. Check the company's classifications, and do not apply the inventory formula to service costs without inventory.",
         "source": "Mary Buffett and David Clark, Warren Buffett and the Interpretation of Financial Statements (2008), chapter 9."
       },
@@ -34376,7 +34380,9 @@
         "id": "gross-profit",
         "type": "formula",
         "description": "Revenue remaining after subtracting the direct cost of goods or services sold, before operating expenses.",
+        "name": "Gross profit",
         "formula": "revenue - cost_of_revenue",
+        "formula_latex": "\\text{revenue} - \\text{cost of revenue}",
         "applies_when": "Use the company's reported cost-of-goods-sold or cost-of-revenue line; its absolute amount is less informative without comparing it with revenue and other periods.",
         "depends_on": [
           "cost-of-goods-sold",
@@ -34396,7 +34402,9 @@
         "id": "operating-profit",
         "type": "formula",
         "description": "Profit from operations after subtracting operating expenses such as SG\u0026A, research and development, and depreciation from gross profit, before financing and income-tax items.",
+        "name": "Operating profit",
         "formula": "gross_profit - operating_expenses",
+        "formula_latex": "\\text{gross profit} - \\text{operating expenses}",
         "applies_when": "Use to assess operating results before financing and taxes; verify the company's presentation because expense classifications can vary, and interest is generally shown separately from operating profit.",
         "depends_on": [
           "gross-profit"
@@ -34416,7 +34424,9 @@
         "id": "sga-to-gross-profit",
         "type": "formula",
         "description": "Selling, general, and administrative expenses as a share of gross profit.",
+        "name": "SG\u0026A as a share of gross profit",
         "formula": "(selling_general_and_administrative_expense / gross_profit) * 100",
+        "formula_latex": "\\frac{\\text{SG\\\u0026A expense}}{\\text{gross profit}} \\times 100",
         "applies_when": "Compare the ratio over time and with similar business models to assess how much gross profit SG\u0026A absorbs; when sales fall, check whether SG\u0026A adjusts, since sticky costs can consume a rising share of gross profit. Use only when gross profit is positive and avoid treating a fixed threshold as universal.",
         "depends_on": [
           "gross-profit"
@@ -34436,7 +34446,9 @@
         "id": "rd-to-gross-profit",
         "type": "formula",
         "description": "Research and development expense as a share of gross profit.",
+        "name": "R\u0026D as a share of gross profit",
         "formula": "(research_and_development_expense / gross_profit) * 100",
+        "formula_latex": "\\frac{\\text{R\\\u0026D expense}}{\\text{gross profit}} \\times 100",
         "applies_when": "Compare the ratio over time and with similar businesses to assess R\u0026D burden; a high ratio is not inherently bad, so consider whether the spending sustains an advantage and earns adequate returns. Use only when gross profit is positive.",
         "depends_on": [
           "gross-profit"
@@ -34456,7 +34468,9 @@
         "id": "depreciation-to-gross-profit",
         "type": "formula",
         "description": "Depreciation expense as a share of gross profit.",
+        "name": "Depreciation as a share of gross profit",
         "formula": "(depreciation_expense / gross_profit) * 100",
+        "formula_latex": "\\frac{\\text{depreciation expense}}{\\text{gross profit}} \\times 100",
         "applies_when": "- Compare over time and with similar asset-intensive businesses; use only when gross profit\n  is positive.\n- Depreciation is a noncash allocation in the period recorded, but productive assets\n  eventually need replacement, and replacement spending may differ in timing and amount.\n- Changes to useful lives, depreciation methods, or asset values can shift reported\n  earnings. A write-down that lowers future depreciation does not by itself improve the\n  business. Compare the policy with asset condition and replacement needs.\n- An EBITDA addback does not remove the economic cost of replacing productive assets;\n  accumulated depreciation reduces carrying value rather than creating a liability.",
         "depends_on": [
           "gross-profit"
@@ -34476,7 +34490,9 @@
         "id": "interest-to-operating-income",
         "type": "formula",
         "description": "Interest expense as a share of operating income; its inverse is an interest-coverage measure.",
+        "name": "Interest expense as a share of operating income",
         "formula": "(interest_expense / operating_income) * 100",
+        "formula_latex": "\\frac{\\text{interest expense}}{\\text{operating income}} \\times 100",
         "applies_when": "- Use only when operating income is positive; compare similar industries and business\n  models. Financing is part of operations for financial firms, so this ratio may not be\n  useful for them.\n- Review results through actual downturns where available and stress-test a prolonged\n  decline; peak-year earnings or short averages can hide thin protection. No industry is\n  immune to earnings declines, so consider the business's stability and survival prospects.\n- Calibrate the required cushion to earnings volatility and business durability. Past\n  coverage may not protect a smaller, unstable issuer through prolonged losses; size is a\n  resilience factor, not a substitute for viable economics.\n- For bond safety, supplement this ratio by assessing all fixed claims, issuer size, the\n  equity cushion, and asset security where relevant. A high coupon does not establish\n  repayment capacity, and Graham’s historical coverage cutoffs are not universal.",
         "depends_on": [
           "operating-profit"
@@ -34497,7 +34513,9 @@
         "id": "net-profit-margin",
         "type": "formula",
         "description": "Net earnings remaining as a share of revenue after expenses and income taxes.",
+        "name": "Net profit margin",
         "formula": "(net_earnings / revenue) * 100",
+        "formula_latex": "\\frac{\\text{net earnings}}{\\text{revenue}} \\times 100",
         "applies_when": "Use when revenue is positive to compare bottom-line profitability over time and with similar businesses; interpret financial companies and other distinct business models in their own context, and do not treat fixed percentage thresholds as universal.",
         "depends_on": [
           "income-statement"
@@ -34545,7 +34563,9 @@
         "id": "earnings-per-share",
         "type": "formula",
         "description": "Net earnings attributable to common shareholders per weighted-average common share for a reporting period.",
+        "name": "Basic earnings per share (EPS)",
         "formula": "net_income_available_to_common_shareholders / weighted_average_common_shares_outstanding",
+        "formula_latex": "\\frac{\\substack{\\text{net income available to common} \\\\ \\text{shareholders}}}{\\substack{\\text{weighted average common shares} \\\\ \\text{outstanding}}}",
         "applies_when": "- Compare basic with basic or diluted with diluted EPS, and separate earnings growth from\n  changes in weighted-average shares.\n- When options, warrants, or convertibles could materially increase shares, check diluted\n  EPS and the notes; assumed conversion may also change the earnings numerator.\n- Repurchases can raise EPS without earnings growth. Assess their price, funding, and\n  whether they offset stock-based compensation or other share issuance.\n- For share-financed acquisitions, compare the value of the business received with the value\n  of shares issued; EPS accretion alone does not establish value creation.\n- A lower share count alone does not establish value creation. Use a multi-year trend rather\n  than relying on one period.",
         "depends_on": [
           "income-statement"
@@ -34598,7 +34618,9 @@
         "id": "price-earnings-ratio",
         "type": "formula",
         "description": "Current share price relative to earnings per common share for a stated period; its inverse is the earnings yield.",
+        "name": "Price-to-earnings ratio (P/E)",
         "formula": "share_price / earnings_per_share",
+        "formula_latex": "\\frac{\\text{share price}}{\\text{earnings per share}}",
         "applies_when": "- Use only with positive EPS and label the basis, such as trailing or normalized multi-year\n  earnings. Prefer actual results as a starting point; treat forecasts as uncertain\n  scenarios and test them against history and base rates.\n- Compare similar businesses and account for cyclicality, accounting differences, expected\n  growth, and risk.\n- A low ratio can reflect deteriorating economics, while a high ratio may already price in\n  optimistic expectations; no fixed threshold proves value or predicts returns.",
         "depends_on": [
           "earnings-per-share"
@@ -34668,7 +34690,9 @@
         "id": "price-to-book-ratio",
         "type": "formula",
         "description": "Market price per common share relative to reported book value per common share.",
+        "name": "Price-to-book ratio (P/B)",
         "formula": "market_price_per_share / book_value_per_common_share",
+        "formula_latex": "\\frac{\\text{market price per share}}{\\text{book value per common share}}",
         "applies_when": "Use only when common book value per share is positive, and compare similar businesses using consistent accounting bases. Book value may omit internally developed brands, customer relationships, and other economic assets, while acquisition goodwill can inflate reported equity; asset-light companies and financial institutions need context-specific interpretation. A low ratio may reflect weak asset quality or earning power, while a high ratio needs support from durable earning power; neither establishes value by itself.",
         "depends_on": [
           "balance-sheet",
@@ -34745,7 +34769,9 @@
         "id": "dividend-yield",
         "type": "formula",
         "description": "Annual cash dividends per common share as a percentage of the current share price.",
+        "name": "Dividend yield",
         "formula": "(annual_dividends_per_share / share_price) * 100",
+        "formula_latex": "\\frac{\\text{annual dividends per share}}{\\text{share price}} \\times 100",
         "applies_when": "Use a clearly labeled trailing or expected annual dividend and a positive share price. Dividends can be reduced or suspended, and a high yield may result from a falling share price; assess coverage, business condition, and valuation rather than treating yield as guaranteed income or proof of a bargain.",
         "source": "Benjamin Graham, The Intelligent Investor (2003 edition), chapter 3; Benjamin Graham and David Dodd, Security Analysis, Sixth Edition (2008), Part IV, chapter 29."
       },
@@ -34814,7 +34840,9 @@
         "id": "earnings-yield-on-original-cost",
         "type": "formula",
         "description": "Current normalized earnings per share as a share of the original per-share purchase price; an earnings comparison on cost, not a contractual or cash yield.",
+        "name": "Normalized earnings yield on original cost",
         "formula": "(current_normalized_earnings_per_share / original_purchase_price_per_share) * 100",
+        "formula_latex": "\\frac{\\substack{\\text{current normalized earnings per} \\\\ \\text{share}}}{\\substack{\\text{original purchase price per} \\\\ \\text{share}}} \\times 100",
         "applies_when": "Use comparable normalized per-share earnings and the split-adjusted original price; keep pretax or after-tax earnings basis consistent. This shows earnings relative to purchase price, not realized return, cash received, or a promised coupon; earnings can decline and may not be distributed.",
         "depends_on": [
           "earnings-per-share",
@@ -34836,7 +34864,9 @@
         "id": "effective-tax-rate",
         "type": "formula",
         "description": "Income tax expense as a share of income before tax.",
+        "name": "Effective tax rate",
         "formula": "(income_tax_expense / income_before_tax) * 100",
+        "formula_latex": "\\frac{\\text{income tax expense}}{\\text{income before tax}} \\times 100",
         "applies_when": "Use when income before tax is positive and review the tax disclosures for context. Income tax expense and cash taxes paid can differ; reconcile unusually low or zero taxes with loss carryforwards, credits, and other disclosed items. A large gap between reported pretax income and income implied by tax accrual is a prompt to investigate, not proof of misstatement. Rates vary with jurisdiction and timing.",
         "depends_on": [
           "income-before-tax"
@@ -34887,7 +34917,9 @@
         "id": "net-receivables-to-sales",
         "type": "formula",
         "description": "Net receivables as a share of revenue; net receivables are reported receivables less the allowance for uncollectible accounts.",
+        "name": "Net receivables-to-sales ratio",
         "formula": "(net_receivables / revenue) * 100",
+        "formula_latex": "\\frac{\\text{net receivables}}{\\text{revenue}} \\times 100",
         "applies_when": "- Use when revenue is positive, align receivables with the same reporting period, and\n  compare over time and with similar businesses.\n- A sustained rise relative to sales warrants checking collection speed, customer terms and\n  credit quality, revenue timing, acquisitions, and customer mix; it is a signal to\n  investigate, not proof of misstatement.\n- Account for seasonality, receivables aging, and the allowance before drawing conclusions.\n  A lower ratio may reflect faster collection or less reliance on customer credit.",
         "depends_on": [
           "balance-sheet",
@@ -34955,7 +34987,9 @@
         "id": "working-capital",
         "type": "formula",
         "description": "Current assets remaining after current liabilities are subtracted; an absolute measure of short-term balance-sheet coverage.",
+        "name": "Net working capital",
         "formula": "current_assets - current_liabilities",
+        "formula_latex": "\\text{current assets} - \\text{current liabilities}",
         "applies_when": "- Interpret with the operating cycle, asset liquidity, liability due dates, cash generation,\n  and industry. Negative working capital can be sustainable in some business models, while\n  a positive amount does not by itself establish that obligations can be met.\n- For a distressed bond, compare net current assets with funded debt, but require a meaningful\n  cushion rather than assuming reported coverage guarantees repayment. Operating losses can\n  consume working capital, and receivables or inventory may realize below book value.\n- Distinguish temporary seasonal borrowing that supports profitable orders from debt tied to\n  inventory building up in an unprofitable market; compare the balance-sheet trend with\n  operating results and upcoming debt maturities.",
         "depends_on": [
           "balance-sheet"
@@ -34976,7 +35010,9 @@
         "id": "net-current-asset-value",
         "type": "formula",
         "description": "Estimated current assets remaining for common shareholders after deducting all liabilities and preferred stock; a historical asset-based bargain measure, not a liquidation guarantee.",
+        "name": "Net current asset value per share (NCAV)",
         "formula": "(current_assets - total_liabilities - preferred_stock) / diluted_common_shares_outstanding",
+        "formula_latex": "\\frac{\\begin{aligned}\u0026\\text{Current assets} - \\text{total liabilities} \\\\ \u0026-\\text{preferred stock}\\end{aligned}}{\\substack{\\text{Diluted common shares} \\\\ \\text{outstanding}}}",
         "applies_when": "- Compare the per-share amount with market price only after reviewing asset quality,\n  collectability, obsolescence, off-balance-sheet claims, liquidation costs, and ongoing\n  losses. Estimate recovery by asset class: cash may be near face value, while receivables,\n  inventory, and fixed assets can require substantial discounts.\n- Graham’s historical approach relied on a substantial discount, a diversified group of\n  bargains, and patience; an individual discount does not ensure realization.\n- Current assets can be overstated or consumed before liquidation, and a low price-to-NCAV\n  does not make a structurally failing business safe.\n- This measure subtracts all liabilities and preferred stock; working capital subtracts\n  current liabilities only.",
         "depends_on": [
           "balance-sheet",
@@ -34998,7 +35034,9 @@
         "id": "current-ratio",
         "type": "formula",
         "description": "Current assets divided by current liabilities, measuring short-term asset coverage on a balance-sheet date.",
+        "name": "Current ratio",
         "formula": "current_assets / current_liabilities",
+        "formula_latex": "\\frac{\\text{current assets}}{\\text{current liabilities}}",
         "applies_when": "Use when current liabilities are positive; compare over time and with similar business models. A ratio below one does not by itself prove distress, and a ratio above one does not guarantee liquidity. Consider due dates, cash generation, and how readily inventory and other current assets can be converted into cash; this is a liquidity measure, not a test of competitive advantage.",
         "depends_on": [
           "balance-sheet"
@@ -35018,7 +35056,9 @@
         "id": "quick-ratio",
         "type": "formula",
         "description": "Current assets excluding inventory relative to current liabilities, a stricter short-term coverage measure than the current ratio.",
+        "name": "Quick ratio (inventory exclusion method)",
         "formula": "(current_assets - inventory) / current_liabilities",
+        "formula_latex": "\\frac{\\text{current assets} - \\text{inventory}}{\\text{current liabilities}}",
         "applies_when": "Use when current liabilities are positive; compare over time and with similar business models. Receivables may still be difficult to collect, and some presentations also exclude prepayments or other less-liquid current assets, so state the method used. Seasonality and debt maturities matter, and no fixed threshold establishes adequate liquidity.",
         "depends_on": [
           "balance-sheet",
@@ -35040,7 +35080,9 @@
         "id": "total-liabilities-to-equity",
         "type": "formula",
         "description": "Total liabilities relative to shareholders' equity, a balance-sheet measure of obligations in relation to reported equity.",
+        "name": "Total liabilities-to-equity ratio",
         "formula": "total_liabilities / shareholders_equity",
+        "formula_latex": "\\frac{\\text{total liabilities}}{\\text{shareholders' equity}}",
         "applies_when": "This numerator includes all liabilities, not only interest-bearing debt, so label it accordingly. Compare within similar business models; share repurchases can reduce equity and inflate the ratio, while very small or negative equity makes it unstable or uninterpretable. Financial institutions have distinct balance-sheet structures, and no single threshold establishes a durable advantage.",
         "depends_on": [
           "balance-sheet"
@@ -35091,7 +35133,9 @@
         "id": "return-on-assets",
         "type": "formula",
         "description": "Net earnings generated per dollar of assets, measuring reported asset efficiency over a period.",
+        "name": "Return on assets (ROA)",
         "formula": "(net_earnings / average_total_assets) * 100",
+        "formula_latex": "\\frac{\\text{net earnings}}{\\text{average total assets}} \\times 100",
         "applies_when": "Use average total assets where available to align a period's earnings with the assets used to generate them; be consistent if using period-end assets instead. Compare similar business models. A high return does not by itself prove a durable advantage, since capital intensity, asset-light operations, unrecorded intangibles, and accounting choices affect the ratio.",
         "depends_on": [
           "income-statement",
@@ -35157,7 +35201,9 @@
         "id": "return-on-equity",
         "type": "formula",
         "description": "Net earnings available to common shareholders as a share of average shareholders' equity attributable to common shares.",
+        "name": "Return on common equity (ROE)",
         "formula": "(net_income_available_to_common_shareholders / average_common_shareholders_equity) * 100",
+        "formula_latex": "\\frac{\\substack{\\text{net income available to common} \\\\ \\text{shareholders}}}{\\substack{\\text{average common shareholders'} \\\\ \\text{equity}}} \\times 100",
         "applies_when": "Use when average common equity is positive and compare across periods and similar businesses. High ROE can reflect operating strength, leverage, repurchases that shrink equity, a small denominator, or unusual earnings; assess debt, treasury stock, and earnings quality. Negative or near-zero equity makes the ratio misleading, and ROE alone does not prove a durable advantage.",
         "depends_on": [
           "income-statement",
@@ -35224,7 +35270,9 @@
         "id": "return-on-invested-capital",
         "type": "formula",
         "description": "After-tax operating profit relative to the average capital committed to the operating business, a measure of operating capital efficiency.",
+        "name": "Return on invested capital (ROIC)",
         "formula": "(net_operating_profit_after_tax / average_invested_capital) * 100",
+        "formula_latex": "\\frac{\\text{net operating profit after tax}}{\\text{average invested capital}} \\times 100",
         "applies_when": "- Define after-tax operating profit and invested capital consistently; invested capital\n  commonly includes operating assets less non-interest-bearing current liabilities and\n  excess cash. Use average capital when available and adjust for acquisitions or accounting\n  choices.\n- Some practitioners use owner earnings instead of after-tax operating profit. State the\n  method and do not compare unlike calculations.\n- Compare similar business models. A high return alone does not prove a durable advantage or\n  attractive valuation.",
         "depends_on": [
           "operating-profit",
@@ -35247,7 +35295,9 @@
         "id": "capital-expenditure-to-net-earnings",
         "type": "formula",
         "description": "Total capital expenditures as a share of total net earnings over the same multi-year period.",
+        "name": "Capital expenditures as a share of net earnings",
         "formula": "(sum(capital_expenditures over period) / sum(net_earnings over same period)) * 100",
+        "formula_latex": "\\begin{aligned} \u0026\\frac{\\sum_{t \\in T} \\text{Capex}_{t}}{\\sum_{t \\in T} \\text{Net earnings}_{t}} \\times 100 \\\\ \u0026T=\\text{last 10 fiscal years} \\end{aligned}",
         "applies_when": "Use a consistent multi-year period (the book uses ten years) and require positive cumulative net earnings. Treat reported capital expenditures as a positive amount even if shown as a cash outflow; compare similar businesses and distinguish maintenance needs from growth investment. This is a reinvestment-burden clue, not a direct measure of maintenance capital or a test with a universal cutoff.",
         "depends_on": [
           "cash-flow-statement",
@@ -35617,7 +35667,9 @@
         "id": "owner-earnings",
         "type": "formula",
         "description": "An estimate of the cash a business can generate for owners after meeting the investment needs required to maintain its competitive position and operating volume.",
+        "name": "Owner earnings",
         "formula": "normalized_net_earnings + depreciation_depletion_amortization_and_other_noncash_charges - maintenance_capital_expenditures - incremental_working_capital_required",
+        "formula_latex": "\\begin{aligned}\u0026\\text{normalized net earnings} \\\\ \u0026+ \\substack{\\text{depreciation, depletion,} \\\\ \\text{amortization and other noncash} \\\\ \\text{charges}} \\\\ \u0026- \\substack{\\text{maintenance capital} \\\\ \\text{expenditures}} \\\\ \u0026- \\substack{\\text{incremental working capital} \\\\ \\text{required}}\\end{aligned}",
         "applies_when": "- Estimate maintenance capital spending from what is needed to preserve competitive position\n  and operating volume; reported capital expenditures may also include growth investment.\n- Historical-cost depreciation can understate current replacement needs. Compare multi-year\n  spending with asset condition and operating requirements.\n- Owner earnings is an estimate, not a reported accounting measure. Adding back a noncash\n  charge does not make the related assets costless to maintain.",
         "depends_on": [
           "income-statement",
@@ -35640,7 +35692,9 @@
         "id": "net-change-in-cash",
         "type": "formula",
         "description": "Net cash flows from operating, investing, and financing activities summed for a reporting period.",
+        "name": "Net cash flow before exchange rate effects",
         "formula": "net_cash_from_operating_activities + net_cash_from_investing_activities + net_cash_from_financing_activities",
+        "formula_latex": "\\begin{aligned} \u0026\\;\\text{Operating cash flow} \\\\ +{}\u0026\\;\\text{Investing cash flow} \\\\ +{}\u0026\\;\\text{Financing cash flow} \\end{aligned}",
         "applies_when": "Use to interpret cash movement, not profitability; borrowing or share issuance can increase cash despite weak operating cash generation. Add separately reported exchange-rate effects when reconciling beginning and ending cash.",
         "depends_on": [
           "cash-flow-statement"
@@ -36306,7 +36360,9 @@
         "id": "real-return-after-inflation",
         "type": "formula",
         "description": "The investment return adjusted for the change in purchasing power over the same period.",
+        "name": "Real return",
         "formula": "(((1 + nominal_return_rate) / (1 + inflation_rate)) - 1) * 100",
+        "formula_latex": "\\left[\\frac{1 + \\text{nominal return rate}}{1 + \\text{inflation rate}} - 1\\right] \\times 100",
         "applies_when": "Express nominal_return_rate and inflation_rate as decimal rates for the same period. This measures return after inflation but before taxes, fees, and other costs; a positive nominal return can still be a negative real return.",
         "source": "Jason Zweig, commentary on chapter 2 in Benjamin Graham, The Intelligent Investor (2003 edition), discussion of money illusion and real returns."
       },
@@ -36527,7 +36583,9 @@
         "id": "look-through-earnings",
         "type": "formula",
         "description": "An estimate of reported operating earnings plus an investor's share of investee earnings retained for its benefit, less the additional taxes that would apply if those earnings were distributed.",
+        "name": "Look-through earnings",
         "formula": "reported_operating_earnings + share_of_investee_earnings_not_recognized_in_reported_earnings - hypothetical_incremental_taxes_on_distribution",
+        "formula_latex": "\\begin{aligned} \u0026\\;\\text{Reported operating earnings} \\\\ +{}\u0026\\;\\text{Share of unrecognized} \\\\ \u0026\\;\\text{investee earnings} \\\\ -{}\u0026\\;\\text{Estimated additional tax} \\\\ \u0026\\;\\text{if distributed} \\end{aligned}",
         "applies_when": "Use for minority investments whose share of earnings is not included in the investor's reported income beyond dividends. Include only investee earnings that are retained and attributable to the investor, avoid counting earnings already recognized, and estimate the investor-level tax that a distribution would trigger. This is an economic analysis measure, not GAAP earnings or cash received.",
         "depends_on": [
           "income-statement",
@@ -37004,7 +37062,9 @@
         "id": "insurance-float-cost",
         "type": "formula",
         "description": "The underwriting profit or loss relative to the average insurance float held during a period; it estimates the cost or benefit of using policyholder funds before investment earnings on those funds.",
+        "name": "Cost of insurance float",
         "formula": "(-underwriting_profit / average_float) * 100",
+        "formula_latex": "-\\frac{\\text{underwriting profit}}{\\text{average float}} \\times 100",
         "applies_when": "Use underwriting profit before investment income and average float over the same period; a positive result is a cost, while a negative result means underwriting generated funds at a profit. Interpret cautiously for long-tail lines because reserve estimates can change as claims develop, and the true cost may remain unknown until claims are settled.",
         "depends_on": [
           "insurance-underwriting-cycle-discipline"
@@ -37126,7 +37186,9 @@
         "id": "closed-end-fund-discount-to-nav",
         "type": "formula",
         "description": "The percentage by which a closed-end fund's market price is below its net asset value per share; a negative result indicates a premium.",
+        "name": "Closed-end fund discount to NAV",
         "formula": "((net_asset_value_per_share - market_price_per_share) / net_asset_value_per_share) * 100",
+        "formula_latex": "\\frac{\\text{NAV/share} - \\text{price/share}}{\\text{NAV/share}} \\times 100",
         "applies_when": "Use when net asset value per share is positive. A discount can improve the entry price relative to underlying holdings, but it may persist or widen and does not prove the portfolio is attractive. Check fees, leverage, liquidity, distribution policy, portfolio quality, and the fund's discount history; compare with suitable alternatives rather than assuming the discount will close.",
         "depends_on": [
           "portfolio-diversification",
@@ -37226,7 +37288,9 @@
         "id": "dividend-payout-ratio",
         "type": "formula",
         "description": "Cash dividends per common share as a percentage of earnings per common share for the same period.",
+        "name": "Dividend payout ratio",
         "formula": "(annual_dividends_per_share / earnings_per_share) * 100",
+        "formula_latex": "\\frac{\\text{annual dividends per share}}{\\text{earnings per share}} \\times 100",
         "applies_when": "Use consistent per-share bases and positive earnings; for banks and capital-intensive firms, assess payout sustainability alongside regulatory capital targets and retention needs.",
         "depends_on": [
           "dividend-yield",
@@ -37250,7 +37314,9 @@
         "id": "return-on-tangible-common-equity",
         "type": "formula",
         "description": "Net income available to common shareholders as a share of average tangible common equity (common equity less goodwill and other intangible assets).",
+        "name": "Return on tangible common equity (ROTCE)",
         "formula": "(net_income_available_to_common_shareholders / average_tangible_common_equity) * 100",
+        "formula_latex": "\\frac{\\substack{\\text{Net income available to} \\\\ \\text{common shareholders}}}{\\substack{\\text{Average tangible} \\\\ \\text{common equity}}} \\times 100",
         "applies_when": "Use alongside ROE when acquisitions have created material goodwill or intangibles, and verify whether tangible equity is positive and economically meaningful.",
         "depends_on": [
           "return-on-equity",
@@ -37273,7 +37339,9 @@
         "id": "free-cash-flow",
         "type": "formula",
         "description": "Cash flow from operations less capital expenditures; for nonfinancial firms, a starting indicator of cash available before financing decisions.",
+        "name": "Free cash flow (operating cash flow less capex)",
         "formula": "net_cash_from_operating_activities - capital_expenditures",
+        "formula_latex": "\\text{Operating cash flow} - \\text{capex}",
         "applies_when": "Distinguish maintenance from growth capital spending and exclude working-capital swings or deposit inflows/outflows at financial institutions, where conventional free cash flow is not directly applicable.",
         "depends_on": [
           "cash-flow-statement",
@@ -37299,7 +37367,9 @@
         "id": "bank-credit-cost-ratio",
         "type": "formula",
         "description": "Loan impairment expense as a share of average gross loans for the same reporting period.",
+        "name": "Credit cost ratio",
         "formula": "(loan_impairment_expense / average_gross_loans) * 100",
+        "formula_latex": "\\frac{\\text{loan impairment expense}}{\\text{average gross loans}} \\times 100",
         "applies_when": "- Match the loan-only impairment charge, average gross loan balance, period, units, and reporting scope.\n- Average the opening and closing loan balances. For interim periods, use a matching period-to-date expense and label the result as interim; do not annualize it silently.\n- State whether the expense is before or after recoveries and write-offs. Do not substitute a broad asset-impairment total for a loan-only charge.\n- Compare across years and credit cycles; no single value is a pass threshold.",
         "depends_on": [
           "borrower-repayment-capacity",
@@ -37372,7 +37442,9 @@
         "id": "bank-npl-coverage-ratio",
         "type": "formula",
         "description": "The reported loan-loss allowance divided by gross non-performing loans at the same date.",
+        "name": "Non-performing loan coverage ratio",
         "formula": "(loan_loss_allowance / gross_nonperforming_loans) * 100",
+        "formula_latex": "\\frac{\\text{loan loss allowance}}{\\text{gross non-performing loans}} \\times 100",
         "applies_when": "Use an allowance and gross NPL amount with the same date, currency, and bank-only or consolidated scope. Do not substitute loan-at-risk coverage for NPL coverage. If the accounting allowance and prudential NPL definitions do not establish an identical loan perimeter, label the result a proxy and state the classification difference. Read the NPL classification, collateral, write-off policy, and allowance methodology before interpreting the ratio; higher coverage is not proof that expected losses are fully reserved.",
         "depends_on": [
           "borrower-repayment-capacity"
@@ -37430,7 +37502,9 @@
         "id": "bank-deposit-cost-ratio",
         "type": "formula",
         "description": "Interest expense on customer deposits divided by average customer deposits for the same period.",
+        "name": "Customer deposit cost ratio",
         "formula": "(interest_expense_on_customer_deposits / average_customer_deposits) * 100",
+        "formula_latex": "\\frac{\\substack{\\text{interest expense on customer} \\\\ \\text{deposits}}}{\\text{average customer deposits}} \\times 100",
         "applies_when": "- Match customer-deposit interest expense with opening and closing customer deposits for the same scope and period. For interim periods, use period-to-date expense without silent annualization and label the result as interim.\n- State whether sharia deposits and other bank funding are included. A deposit-cost measure that excludes them must not be compared with an all-in funding cost.\n- Compare the deposit cost with asset yields and changes in market rates; no single rate establishes a durable funding advantage.",
         "depends_on": [
           "liquidity-as-financial-optionality"
@@ -37619,7 +37693,9 @@
         "id": "bank-stage-2-loan-share",
         "type": "formula",
         "description": "Gross Stage 2 loans as a share of gross loans in the same staging table.",
+        "name": "Gross Stage 2 loan share",
         "formula": "(gross_stage_2_loans / gross_staged_loans) * 100",
+        "formula_latex": "\\frac{\\text{gross Stage 2 loans}}{\\text{gross staged loans}} \\times 100",
         "applies_when": "Match reporting date, scope, currency and balance basis. Interpret the share with Stage 1 to Stage 2 transfers, cures, new lending and write-offs. Stage 2 measures increased credit risk under the issuer’s accounting policy.",
         "depends_on": [
           "bank-underwriting-and-concentration"
@@ -37672,7 +37748,9 @@
         "id": "bank-stage-3-loan-share",
         "type": "formula",
         "description": "Gross Stage 3 loans as a share of gross loans in the same staging table.",
+        "name": "Gross Stage 3 loan share",
         "formula": "(gross_stage_3_loans / gross_staged_loans) * 100",
+        "formula_latex": "\\frac{\\text{gross Stage 3 loans}}{\\text{gross staged loans}} \\times 100",
         "applies_when": "Match reporting date, scope, currency and balance basis. Compare with prudential NPL, retaining both definitions and reconciling differences where disclosed.",
         "depends_on": [
           "bank-underwriting-and-concentration"
@@ -37725,7 +37803,9 @@
         "id": "bank-net-interest-margin",
         "type": "formula",
         "description": "Net interest income (including sharia margin where consolidated) as a percentage of average earning assets for the same period.",
+        "name": "Net interest margin (NIM)",
         "formula": "(net_interest_income / average_earning_assets) * 100",
+        "formula_latex": "\\frac{\\text{net interest income}}{\\text{average earning assets}} \\times 100",
         "applies_when": "Match scope, currency, and earning-asset definition; label interim period-to-date figures separately from annualized or full-year figures.",
         "depends_on": [
           "bank-deposit-cost-ratio",
@@ -37747,7 +37827,9 @@
         "id": "bank-cost-to-income-ratio",
         "type": "formula",
         "description": "Operating expenses as a percentage of total operating income (net interest income plus non-interest operating income).",
+        "name": "Cost-to-income ratio (CIR)",
         "formula": "(operating_expenses / operating_income) * 100",
+        "formula_latex": "\\frac{\\text{operating expenses}}{\\text{operating income}} \\times 100",
         "applies_when": "Match consolidated or bank-only scope and verify whether credit provisions are excluded from operating expenses.",
         "depends_on": [
           "bank-through-cycle-earnings-and-value"
@@ -37803,7 +37885,9 @@
         "id": "bank-loan-to-deposit-ratio",
         "type": "formula",
         "description": "Gross customer loans as a percentage of total customer deposits on the same balance-sheet date.",
+        "name": "Accounting loan-to-deposit ratio (LDR)",
         "formula": "(gross_loans / customer_deposits) * 100",
+        "formula_latex": "\\frac{\\text{gross loans}}{\\text{customer deposits}} \\times 100",
         "applies_when": "Match bank-only or consolidated scope and state whether sharia financing/deposits are included. Identify a calculation from accounting balances as such and show the separately published regulatory ratio where available, since its eligible loan and deposit perimeter can differ.",
         "depends_on": [
           "bank-deposit-franchise-resilience",
@@ -37859,7 +37943,9 @@
         "id": "bank-casa-ratio",
         "type": "formula",
         "description": "Current and savings account (CASA) deposits as a percentage of total customer deposits at the same date.",
+        "name": "Current and savings account ratio (CASA)",
         "formula": "(casa_deposits / customer_deposits) * 100",
+        "formula_latex": "\\frac{\\text{CASA deposits}}{\\text{customer deposits}} \\times 100",
         "applies_when": "Retain each issuer's funding denominator (customer deposits vs total funding) when comparing peers.",
         "depends_on": [
           "bank-deposit-franchise-resilience"
@@ -37882,7 +37968,9 @@
         "id": "bank-net-write-off-ratio",
         "type": "formula",
         "description": "Net loan write-offs (gross write-offs less recoveries) as a percentage of average gross loans for the period.",
+        "name": "Net loan write-off ratio",
         "formula": "(net_loan_write_offs / average_gross_loans) * 100",
+        "formula_latex": "\\frac{\\text{net loan write-offs}}{\\text{average gross loans}} \\times 100",
         "applies_when": "Compare alongside credit-cost ratio and allowance releases to distinguish accounting provisioning from realized loan losses.",
         "depends_on": [
           "bank-credit-cost-ratio",
@@ -37904,7 +37992,9 @@
         "id": "bank-leverage-ratio",
         "type": "formula",
         "description": "Basel III Tier 1 capital divided by the regulatory total exposure measure (on- and off-balance-sheet exposures).",
+        "name": "Basel III leverage ratio",
         "formula": "(tier_1_capital / basel_iii_exposure_measure) * 100",
+        "formula_latex": "\\frac{\\text{tier 1 capital}}{\\text{Basel III exposure measure}} \\times 100",
         "applies_when": "Use consolidated Pillar 3 Capital and Risk Exposure disclosures and compare against the OJK minimum requirement.",
         "depends_on": [
           "bank-capital-loss-resilience"
@@ -37957,7 +38047,9 @@
         "id": "bank-lcr-ratio",
         "type": "formula",
         "description": "Liquidity Coverage Ratio — High-Quality Liquid Assets (HQLA) divided by stressed 30-day net cash outflows.",
+        "name": "Liquidity coverage ratio (LCR)",
         "formula": "(high_quality_liquid_assets / net_cash_outflows_30d) * 100",
+        "formula_latex": "\\frac{\\text{high quality liquid assets}}{\\text{30-day net cash outflows}} \\times 100",
         "applies_when": "Use consolidated Pillar 3 liquidity disclosures and compare against the 100% regulatory minimum.",
         "depends_on": [
           "bank-rate-liquidity-and-contingent-risk"
@@ -38010,7 +38102,9 @@
         "id": "bank-nsfr-ratio",
         "type": "formula",
         "description": "Net Stable Funding Ratio — Available Stable Funding (ASF) divided by Required Stable Funding (RSF).",
+        "name": "Net stable funding ratio (NSFR)",
         "formula": "(available_stable_funding / required_stable_funding) * 100",
+        "formula_latex": "\\frac{\\text{available stable funding}}{\\text{required stable funding}} \\times 100",
         "applies_when": "Use consolidated Pillar 3 liquidity disclosures and compare against the 100% regulatory minimum.",
         "depends_on": [
           "bank-deposit-franchise-resilience",
@@ -96695,7 +96789,39 @@
                 "text": "CASA"
               },
               {
-                "text": "Current and savings accounts; a lower-cost source of customer deposits."
+                "text": "Current and savings accounts; a lower-cost source of customer deposits. Ratio: (casa_deposits / customer_deposits) * 100."
+              }
+            ],
+            [
+              {
+                "text": "Credit cost"
+              },
+              {
+                "text": "Loan impairment expense divided by average gross loans, times 100. Use matching period and scope. Interim results are period-to-date and are not annualized."
+              }
+            ],
+            [
+              {
+                "text": "NPL coverage"
+              },
+              {
+                "text": "Loan loss allowance divided by gross non-performing loans, times 100. Label as a proxy if the disclosed loan perimeters differ."
+              }
+            ],
+            [
+              {
+                "text": "Deposit cost"
+              },
+              {
+                "text": "Customer deposit interest expense divided by average customer deposits, times 100. The BMRI reported proxy uses interest expense on conventional deposit categories."
+              }
+            ],
+            [
+              {
+                "text": "Stage 2 / Stage 3 share"
+              },
+              {
+                "text": "Gross Stage 2 or Stage 3 loans divided by gross staged loans, times 100."
               }
             ],
             [
@@ -96703,7 +96829,55 @@
                 "text": "NIM"
               },
               {
-                "text": "Net interest margin: net interest income relative to earning assets."
+                "text": "Net interest income divided by average earning assets, times 100. Match scope and earning-asset definition."
+              }
+            ],
+            [
+              {
+                "text": "Cost-to-income"
+              },
+              {
+                "text": "Operating expenses divided by operating income, times 100. Check whether credit provisions are included."
+              }
+            ],
+            [
+              {
+                "text": "Loan-to-deposit"
+              },
+              {
+                "text": "Gross loans divided by customer deposits, times 100. Accounting-balance ratio; regulatory eligibility may differ."
+              }
+            ],
+            [
+              {
+                "text": "Net write-off ratio"
+              },
+              {
+                "text": "Net loan write-offs divided by average gross loans, times 100."
+              }
+            ],
+            [
+              {
+                "text": "Basel III leverage"
+              },
+              {
+                "text": "Tier 1 capital divided by the Basel III exposure measure, times 100."
+              }
+            ],
+            [
+              {
+                "text": "LCR"
+              },
+              {
+                "text": "High-quality liquid assets divided by 30-day net cash outflows, times 100."
+              }
+            ],
+            [
+              {
+                "text": "NSFR"
+              },
+              {
+                "text": "Available stable funding divided by required stable funding, times 100."
               }
             ],
             [
@@ -96735,7 +96909,7 @@
                 "text": "ROA / ROE"
               },
               {
-                "text": "Profit relative to average assets / average shareholders’ equity."
+                "text": "ROA: net earnings divided by average total assets, times 100. ROE: net income available to common shareholders divided by average common shareholders’ equity, times 100."
               }
             ],
             [
@@ -96751,7 +96925,7 @@
                 "text": "EPS"
               },
               {
-                "text": "Earnings per share. EPS and share-price figures use the October 2021 split-adjusted share basis."
+                "text": "Net income available to common shareholders divided by weighted average common shares outstanding. EPS and share-price figures use the October 2021 split-adjusted share basis."
               }
             ],
             [
@@ -96759,7 +96933,7 @@
                 "text": "P/E / P/B"
               },
               {
-                "text": "Share price compared with earnings per share / book value per share."
+                "text": "P/E: share price divided by earnings per share. P/B: market price per share divided by book value per common share."
               }
             ],
             [
@@ -96767,7 +96941,7 @@
                 "text": "Share-price return"
               },
               {
-                "text": "Calendar-year change in split-adjusted share price; dividends excluded."
+                "text": "(Current split-adjusted share price / prior-year split-adjusted share price - 1) * 100. Dividends excluded."
               }
             ],
             [
@@ -96775,7 +96949,7 @@
                 "text": "Total return"
               },
               {
-                "text": "Share-price change plus cash dividends, before tax and trading fees."
+                "text": "((Current share price - prior share price + cash dividends per share) / prior share price) * 100, before tax and trading fees."
               }
             ],
             [
@@ -96783,7 +96957,7 @@
                 "text": "Dividend yield / payout"
               },
               {
-                "text": "Cash dividends relative to share price / earnings per share."
+                "text": "Yield: annual cash dividends per share / share price * 100. Payout: annual cash dividends per share / earnings per share * 100."
               }
             ],
             [
@@ -96791,7 +96965,7 @@
                 "text": "Real return"
               },
               {
-                "text": "Total return adjusted for Indonesian CPI inflation over the same calendar year."
+                "text": "(((1 + nominal return) / (1 + inflation rate)) - 1) * 100, using matching-period returns and Indonesian CPI inflation."
               }
             ]
           ],
@@ -96804,7 +96978,7 @@
               0,
               6,
               12,
-              19
+              29
             ]
           }
         }
