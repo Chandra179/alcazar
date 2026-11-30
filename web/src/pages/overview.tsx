@@ -10,7 +10,6 @@ import { HistorySection } from "@/components/sections/history-section"
 import { RatiosSection } from "@/components/sections/ratios-section"
 import { RiskStressSection } from "@/components/sections/risk-stress-section"
 import { Button } from "@/components/ui/button"
-import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import { useReport } from "@/lib/report-context"
 import {
   extractAnnualSeries,
@@ -21,22 +20,6 @@ import {
   getSectionById,
   getSectionsByKind,
 } from "@/lib/report-data"
-
-function KpiTooltip({ text, children }: { text: string; children: React.ReactNode }) {
-  return (
-    <Tooltip>
-      <TooltipTrigger asChild>
-        <span
-          tabIndex={0}
-          className="inline-block cursor-help border-b-2 border-dotted border-foreground/50 pb-0.5 focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-        >
-          {children}
-        </span>
-      </TooltipTrigger>
-      <TooltipContent className="max-w-xs">{text}</TooltipContent>
-    </Tooltip>
-  )
-}
 
 function splitTitleSummary(title?: string): { label: string; summary?: string } {
   if (!title) return { label: "" }
@@ -109,42 +92,33 @@ export function OverviewPage() {
 
   interface KpiCard {
     label: string
-    labelTooltip: string
     value: string
     delta: string
     sub: string
-    subTooltip?: string
   }
 
   const kpis: KpiCard[] = isCorporate && corpSection
     ? [
         {
           label: `FY${latestAnnual?.period_label ?? "Latest"} Revenue`,
-          labelTooltip: "Total sales or operating income reported for the financial year.",
           value: extractRowValue(corpSection, "Revenue"),
           delta: extractRowDelta(corpSection, "Revenue"),
           sub: `Profit ${extractRowValue(latestAnnual, "Group profit")}`,
         },
         {
           label: "Operating Margin",
-          labelTooltip:
-            "Share of revenue left after paying all day-to-day operating costs. Higher means a more efficient business.",
           value: extractRowValue(corpSection, "Operating margin"),
           delta: extractRowDelta(corpSection, "Operating margin"),
           sub: `ROE ${extractRowValue(latestAnnual, "Return on equity")}`,
         },
         {
           label: "Free Cash Flow",
-          labelTooltip:
-            "Cash left over from operations after paying for equipment and upkeep (CapEx).",
           value: extractRowValue(corpSection, "Free cash flow"),
           delta: extractRowDelta(corpSection, "Free cash flow"),
           sub: `ROIC ${extractRowValue(corpSection, "ROIC")}`,
         },
         {
           label: "Net Debt / EBITDA",
-          labelTooltip:
-            "How many years of operating cash profit it would take to pay off total debt (minus cash). Lower is safer.",
           value: extractRowValue(corpSection, "Net debt / EBITDA"),
           delta: "",
           sub: `P/E ${extractRowValue(latestAnnual, "Price / earnings")}`,
@@ -153,22 +127,15 @@ export function OverviewPage() {
     : [
     {
       label: `FY${latestAnnual?.period_label ?? "Latest"} Profit`,
-      labelTooltip: "The bank's reported net profit for the financial year.",
       value: extractRowValue(latestAnnual, "Group profit"),
       delta: extractRowDelta(latestAnnual, "Group profit"),
       sub: `EPS ${extractRowValue(latestAnnual, "Earnings per share")}`,
-      subTooltip:
-        "The bank's net profit divided by its total number of shares—showing how much profit each single share earned.",
     },
     {
       label: `FY${latestAnnual?.period_label ?? "Latest"} Return on Equity`,
-      labelTooltip:
-        "Measures how efficiently the bank generates profit from shareholders' equity. Higher means more profit per rupiah of equity.",
       value: extractRowValue(latestAnnual, "Return on equity"),
       delta: extractRowDelta(latestAnnual, "Return on equity"),
       sub: `ROA ${extractRowValue(latestAnnual, "Return on assets")}`,
-      subTooltip:
-        "Return on Assets—measures how efficiently the bank uses its total assets (loans, investments, cash) to generate profit. For banks, above 1% is generally solid and 2%+ is strong.",
     },
     ...(bankRisk
       ? (() => {
@@ -181,20 +148,15 @@ export function OverviewPage() {
           return [
             {
               label: `${cet1Period} CET1 Ratio`,
-              labelTooltip:
-                "The bank's strictest safety cushion—its core shareholder money compared to the riskiness of its loans and investments. Higher means safer (above 10–12% is generally well-capitalized).",
               value: extractRowValue(bankRisk, "CET1 ratio"),
               delta: "",
               sub: `FY${latestAnnual?.period_label ?? ""} CAR ${extractRowValue(latestAnnual, "Capital adequacy")}`,
-              subTooltip:
-                "Regulators and investors use it to verify that a bank holds enough total capital relative to the riskiness of its loans and investments. Above 15% is generally a strong buffer.",
             },
           ]
         })()
       : [
           {
             label: `FY${latestAnnual?.period_label ?? "Latest"} Price / Earnings`,
-            labelTooltip: "Share price divided by earnings per share; a measure of how the market values the company's earnings.",
             value: extractRowValue(latestAnnual, "Price / earnings"),
             delta: extractRowDelta(latestAnnual, "Price / earnings"),
             sub: `P/BV ${extractRowValue(latestAnnual, "Price / book value")}`,
@@ -204,7 +166,6 @@ export function OverviewPage() {
       ? [
           {
             label: latestInterim.period_label ?? "Interim",
-            labelTooltip: "Reported results for the latest interim period, which covers part of the financial year.",
             value: extractRowValue(latestInterim, "Group"),
             delta: extractRowDelta(latestInterim, "Group"),
             sub: "Interim update",
@@ -213,7 +174,6 @@ export function OverviewPage() {
       : [
           {
             label: "Total Return",
-            labelTooltip: "Return from share price changes plus cash dividends over the reported period.",
             value: extractRowValue(latestAnnual, "Return including cash dividends"),
             delta: "",
             sub: `Yield ${extractRowValue(latestAnnual, "Dividend yield")}`,
@@ -265,7 +225,7 @@ export function OverviewPage() {
                 <div key={kpi.label} className="min-w-0">
                   <div className="flex items-center gap-1 min-w-0">
                     <p className="truncate text-xs text-muted-foreground">
-                      <KpiTooltip text={kpi.labelTooltip}>{kpi.label}</KpiTooltip>
+                      {kpi.label}
                     </p>
                   </div>
                   <p className="mt-1 font-mono text-xl font-semibold tabular-nums sm:text-2xl">
@@ -284,11 +244,7 @@ export function OverviewPage() {
                       </span>
                     ) : null}
                     <span className="inline-flex items-center gap-1 min-w-0 text-muted-foreground">
-                      {kpi.subTooltip ? (
-                        <span className="truncate">
-                          <KpiTooltip text={kpi.subTooltip}>{kpi.sub}</KpiTooltip>
-                        </span>
-                      ) : <span className="truncate">{kpi.sub}</span>}
+                      <span className="truncate">{kpi.sub}</span>
                     </span>
                   </div>
                 </div>
