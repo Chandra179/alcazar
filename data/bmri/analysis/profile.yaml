@@ -1,0 +1,11 @@
+ticker: BMRI
+name: PT Bank Mandiri (Persero) Tbk
+short_name: Mandiri
+industry: bank
+currency: IDR
+currency_symbol: Rp
+listing_year: '2003'
+first_fiscal_year: 1999
+share_basis: april-2023-split
+cpi_key: Indonesia CPI
+peers: [BMRI, BBCA, BBRI]

@@ -22,6 +22,7 @@ const (
 	bankLeverageRatioRule = "bank-leverage-ratio"
 	bankLCRRule           = "bank-lcr-ratio"
 	bankNSFRRule          = "bank-nsfr-ratio"
+	depositInterestProxy  = "Interest expense on conventional deposit categories"
 )
 
 type bankFormulaDefinition struct {
@@ -58,7 +59,7 @@ var bankFormulaDefinitions = []bankFormulaDefinition{
 		currentBalanceKey: "Operating expenses", coverageKey: "Operating income", unit: "percent", basis: "consolidated", optional: true,
 	},
 	{
-		// OJK/BCA statutory LDR uses bank-only gross loans and unconsolidated customer deposits.
+		// This ratio uses gross accounting loans and bank-only customer deposits.
 		id: bankLDRRule, formula: "(gross_loans / customer_deposits) * 100",
 		currentBalanceKey: "Gross loans and financing", coverageKey: "Customer deposits", unit: "percent", basis: "unconsolidated", optional: true,
 	},
@@ -96,6 +97,11 @@ func bankFormulaMatches(entry CatalogEntry) bool {
 
 func normalizeFormula(formula string) string {
 	return strings.Join(strings.Fields(formula), "")
+}
+
+func (definition bankFormulaDefinition) supportsBasis(basis string) bool {
+	return basis == definition.basis ||
+		(basis == "consolidated" && (definition.id == bankStage2Rule || definition.id == bankStage3Rule || definition.id == bankCreditCostRule))
 }
 
 func calculateBankMetrics(observations []analysisObservation, conflicts []bankInputConflict) []Metric {
@@ -139,10 +145,10 @@ func calculateBankMetrics(observations []analysisObservation, conflicts []bankIn
 		sort.Strings(bases)
 		for _, basis := range bases {
 			for _, definition := range bankFormulaDefinitions {
-				if basis != definition.basis {
+				if !definition.supportsBasis(basis) {
 					continue
 				}
-				if definition.optional && !optionalInputsPresent(definition, period, basis, observations, conflicts) {
+				if (definition.optional || basis != definition.basis) && !optionalInputsPresent(definition, period, basis, observations, conflicts) {
 					continue
 				}
 				metric := calculateBankMetric(definition, period, basis, observations, conflicts)
@@ -185,11 +191,12 @@ func optionalInputsPresent(definition bankFormulaDefinition, period, basis strin
 // Opening and closing balances for cost ratios can exist solely as supporting inputs.
 func bankReportInput(key, basis, periodType string) bool {
 	for _, definition := range bankFormulaDefinitions {
-		if basis != definition.basis {
+		if !definition.supportsBasis(basis) {
 			continue
 		}
 		if definition.flowKey != "" {
-			if key == definition.flowKey && periodType != "balance" {
+			if (key == definition.flowKey || (definition.id == bankDepositCostRule && key == depositInterestProxy)) &&
+				periodType != "balance" {
 				return true
 			}
 		} else if (key == definition.currentBalanceKey || key == definition.coverageKey) &&
@@ -210,7 +217,9 @@ func latestBankMetrics(metrics []Metric) map[string]Metric {
 		_, end, _ := expectedBankPeriod(metric.Period)
 		prior, exists := latest[metric.EntityID]
 		_, priorEnd, _ := expectedBankPeriod(prior.Period)
-		if !exists || end > priorEnd || (end == priorEnd && len(metric.Period) < len(prior.Period)) {
+		if !exists || end > priorEnd ||
+			(end == priorEnd && (len(metric.Period) < len(prior.Period) ||
+				(metric.Period == prior.Period && prior.Value == nil && metric.Value != nil))) {
 			latest[metric.EntityID] = metric
 		}
 	}
@@ -223,9 +232,16 @@ func calculateBankMetric(definition bankFormulaDefinition, period, basis string,
 	var missing []string
 	var reasons []string
 	conflicted := false
+	flowKey := definition.flowKey
 
-	if definition.flowKey != "" {
-		flow, ok, conflictReason, inputConflict := bankObservation(definition.flowKey, period, basis, observations, conflicts)
+	if flowKey != "" {
+		flow, ok, conflictReason, inputConflict := bankObservation(flowKey, period, basis, observations, conflicts)
+		if definition.id == bankDepositCostRule && !ok && conflictReason == "" {
+			proxy, available, reason, conflict := bankObservation(depositInterestProxy, period, basis, observations, conflicts)
+			if available || reason != "" {
+				flowKey, flow, ok, conflictReason, inputConflict = depositInterestProxy, proxy, available, reason, conflict
+			}
+		}
 		if conflictReason != "" {
 			conflicted = true
 			reasons = append(reasons, conflictReason)
@@ -233,7 +249,7 @@ func calculateBankMetric(definition bankFormulaDefinition, period, basis string,
 		} else if !ok {
 			missing = append(missing, definition.flowKey)
 		} else {
-			inputs[definition.flowKey] = flow
+			inputs[flowKey] = flow
 			opening, closing, missingBalances, balanceConflicts := averageBankBalance(
 				definition.currentBalanceKey, basis, flow, observations, conflicts)
 			for _, balanceConflict := range balanceConflicts {
@@ -296,10 +312,10 @@ func calculateBankMetric(definition bankFormulaDefinition, period, basis string,
 	}
 
 	var numerator, denominator float64
-	if definition.flowKey != "" {
-		numerator = *inputs[definition.flowKey].(analysisObservation).Value
+	if flowKey != "" {
+		flow := inputs[flowKey].(analysisObservation)
+		numerator = *flow.Value
 		denominator = inputs["average_"+definition.currentBalanceKey].(float64)
-		flow := inputs[definition.flowKey].(analysisObservation)
 		opening := inputs["opening_"+definition.openingBalanceKey].(*analysisObservation)
 		closing := inputs["closing_"+definition.currentBalanceKey].(*analysisObservation)
 		if flow.Unit != opening.Unit || flow.Unit != closing.Unit {
@@ -351,6 +367,10 @@ func calculateBankMetric(definition bankFormulaDefinition, period, basis string,
 	if definition.id == bankNPLCoverageRule {
 		metric.Status = "proxy_calculated"
 		metric.Reason = "Proxy: the accounting loan-loss allowance is compared with gross NPL classified under prudential rules; both are bank-only at the same date, but an identical regulatory loan perimeter has not been established."
+	}
+	if flowKey == depositInterestProxy {
+		metric.Status = "proxy_calculated"
+		metric.Reason = "The conventional deposit interest categories can include deposits from other banks. The issuer does not disclose the exact customer-only expense."
 	}
 	metric.Inputs = inputs
 	return metric

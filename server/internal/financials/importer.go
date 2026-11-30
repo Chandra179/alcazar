@@ -126,7 +126,8 @@ func Import(ctx context.Context, db *sql.DB, options ImportOptions) (ImportSumma
 		if err := ctx.Err(); err != nil {
 			return summary, err
 		}
-		processed, err := registerDocument(db, document)
+		parserVersion := documentParserVersion(document, options.SkipOCR)
+		processed, err := registerDocument(db, document, parserVersion)
 		if err != nil {
 			return summary, err
 		}
@@ -139,7 +140,7 @@ func Import(ctx context.Context, db *sql.DB, options ImportOptions) (ImportSumma
 		if err != nil {
 			return summary, fmt.Errorf("extract %s: %w", document.LocalPath, err)
 		}
-		if err := storeExtractedDocument(ctx, db, document, pages, facts); err != nil {
+		if err := storeExtractedDocument(ctx, db, document, pages, facts, parserVersion); err != nil {
 			return summary, err
 		}
 		summary.Pages += len(pages)
@@ -255,11 +256,19 @@ func readManifest(filename string) (map[string]sourceMetadata, error) {
 	return result, nil
 }
 
-func registerDocument(db *sql.DB, document importDocument) (bool, error) {
+func documentParserVersion(document importDocument, skipOCR bool) string {
+	if skipOCR && document.Format == "PDF" {
+		return statementParserVersion + ":text-only"
+	}
+	return statementParserVersion
+}
+
+func registerDocument(db *sql.DB, document importDocument, parserVersion string) (bool, error) {
 	var status, version string
 	err := db.QueryRow(`SELECT d.extraction_status, COALESCE(p.version, '') FROM financial_documents d
 		LEFT JOIN financial_document_parsers p ON p.document_id = d.id WHERE d.sha256 = ?`, document.SHA256).Scan(&status, &version)
-	processed := err == nil && status == "processed" && version == statementParserVersion
+	processed := err == nil && status == "processed" &&
+		(version == parserVersion || (version == statementParserVersion && parserVersion != version))
 	if err != nil && err != sql.ErrNoRows {
 		return false, fmt.Errorf("check document %s: %w", document.LocalPath, err)
 	}
@@ -290,11 +299,19 @@ func extractDocument(ctx context.Context, db *sql.DB, document importDocument, o
 		if err != nil {
 			return nil, nil, err
 		}
-		if len(pages) == 0 {
+		extracted := len(pages) == 0
+		if extracted {
 			pages, err = extractPDF(ctx, filename, options)
 			if err != nil {
 				return nil, nil, err
 			}
+		} else {
+			extracted, err = enrichSparsePagesWithOCR(ctx, filename, pages, options)
+			if err != nil {
+				return nil, nil, err
+			}
+		}
+		if extracted {
 			if err := writeExtractedPages(options.ExtractedDir, document.SHA256, pages); err != nil {
 				return nil, nil, err
 			}
@@ -320,7 +337,7 @@ func extractDocument(ctx context.Context, db *sql.DB, document importDocument, o
 				auditedStatus = "audited"
 			}
 			facts = append(facts, factCandidate{
-				ID: deterministicID(document.SHA256, 0, index, strings.Join([]string{statementParserVersion, candidate.Sheet, candidate.Cell, candidate.Label, candidate.Value, document.Period}, "|")), PageNumber: 0,
+				ID: deterministicID(document.SHA256, 0, index, strings.Join([]string{statementCandidateVersion, candidate.Sheet, candidate.Cell, candidate.Label, candidate.Value, document.Period}, "|")), PageNumber: 0,
 				SourceLocator: candidate.Sheet + "!" + candidate.Cell,
 				Period:        document.Period, PeriodStart: periodStart, PeriodEnd: periodEnd,
 				PeriodType: periodType, RawLabel: candidate.Sheet + " / " + candidate.Label,
@@ -369,19 +386,34 @@ func extractPDF(ctx context.Context, filename string, options ImportOptions) ([]
 	}
 	pages := make([]Page, 0, len(chunks))
 	for index, pageText := range chunks {
-		method := "pdftotext"
-		if !options.SkipOCR && nonSpaceCount(pageText) < options.MinPageChars {
-			ocrText, ocrErr := ocrPDFPage(ctx, filename, index+1, options.OCRLanguage)
-			if ocrErr != nil {
-				return nil, fmt.Errorf("OCR page %d: %w", index+1, ocrErr)
-			}
-			if nonSpaceCount(ocrText) > nonSpaceCount(pageText) {
-				pageText, method = ocrText, "tesseract"
-			}
-		}
-		pages = append(pages, Page{Number: index + 1, Text: pageText, ExtractionMethod: method})
+		pages = append(pages, Page{Number: index + 1, Text: pageText, ExtractionMethod: "pdftotext"})
+	}
+	if _, err := enrichSparsePagesWithOCR(ctx, filename, pages, options); err != nil {
+		return nil, err
 	}
 	return pages, nil
+}
+
+func enrichSparsePagesWithOCR(ctx context.Context, filename string, pages []Page, options ImportOptions) (bool, error) {
+	if options.SkipOCR {
+		return false, nil
+	}
+	changed := false
+	for i := range pages {
+		page := &pages[i]
+		if page.ExtractionMethod != "pdftotext" || nonSpaceCount(page.Text) >= options.MinPageChars {
+			continue
+		}
+		ocrText, err := ocrPDFPage(ctx, filename, page.Number, options.OCRLanguage)
+		if err != nil {
+			return false, fmt.Errorf("OCR page %d: %w", page.Number, err)
+		}
+		if nonSpaceCount(ocrText) > nonSpaceCount(page.Text) {
+			page.Text, page.ExtractionMethod = ocrText, "tesseract"
+			changed = true
+		}
+	}
+	return changed, nil
 }
 
 func ocrPDFPage(ctx context.Context, filename string, page int, languages string) (string, error) {
@@ -397,14 +429,17 @@ func ocrPDFPage(ctx context.Context, filename string, page int, languages string
 	}
 	imagePath := prefix + ".png"
 	ocr := exec.CommandContext(ctx, "tesseract", imagePath, "stdout", "-l", languages, "--psm", "6")
-	output, err := ocr.CombinedOutput()
+	output, err := ocr.Output()
 	if err != nil {
-		return "", fmt.Errorf("run tesseract: %w (%s)", err, strings.TrimSpace(string(output)))
+		if process, ok := err.(*exec.ExitError); ok {
+			return "", fmt.Errorf("run tesseract: %w (%s)", err, strings.TrimSpace(string(process.Stderr)))
+		}
+		return "", fmt.Errorf("run tesseract: %w", err)
 	}
 	return string(output), nil
 }
 
-func storeExtractedDocument(ctx context.Context, db *sql.DB, document importDocument, pages []Page, facts []factCandidate) error {
+func storeExtractedDocument(ctx context.Context, db *sql.DB, document importDocument, pages []Page, facts []factCandidate, parserVersion string) error {
 	tx, err := db.BeginTx(ctx, nil)
 	if err != nil {
 		return fmt.Errorf("begin document import: %w", err)
@@ -446,7 +481,7 @@ func storeExtractedDocument(ctx context.Context, db *sql.DB, document importDocu
 		return fmt.Errorf("mark document %s processed: %w", document.LocalPath, err)
 	}
 	if _, err := tx.ExecContext(ctx, `INSERT INTO financial_document_parsers (document_id, version) VALUES (?, ?)
-		ON CONFLICT(document_id) DO UPDATE SET version = excluded.version`, document.ID, statementParserVersion); err != nil {
+		ON CONFLICT(document_id) DO UPDATE SET version = excluded.version`, document.ID, parserVersion); err != nil {
 		return fmt.Errorf("record parser version: %w", err)
 	}
 	if err := tx.Commit(); err != nil {

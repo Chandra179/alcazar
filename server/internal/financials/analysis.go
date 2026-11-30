@@ -56,16 +56,17 @@ type analysisAssessment struct {
 }
 
 type analysisEvidence struct {
-	FactsHash        string                        `yaml:"facts_hash"`
-	Hash             string                        `yaml:"catalog_hash"`
-	Sources          map[string]analysisSource     `yaml:"sources"`
-	Observations     []analysisObservation         `yaml:"observations"`
-	Rules            map[string]analysisAssessment `yaml:"rules"`
-	Sections         []analysisSection             `yaml:"sections"`
-	HistoryNotes     map[string]string             `yaml:"history_notes"`
-	StatementInputs  []analysisStatementInput      `yaml:"statement_inputs"`
-	YearStories      map[string]analysisYearStory  `yaml:"year_stories"`
-	YearStorySources map[string]analysisSource     `yaml:"year_story_sources"`
+	FactsHash              string                        `yaml:"facts_hash"`
+	Hash                   string                        `yaml:"catalog_hash"`
+	Sources                map[string]analysisSource     `yaml:"sources"`
+	Observations           []analysisObservation         `yaml:"observations"`
+	Rules                  map[string]analysisAssessment `yaml:"rules"`
+	Sections               []analysisSection             `yaml:"sections"`
+	HistoryNotes           map[string]string             `yaml:"history_notes"`
+	StatementInputs        []analysisStatementInput      `yaml:"statement_inputs"`
+	YearStories            map[string]analysisYearStory  `yaml:"year_stories"`
+	YearStorySources       map[string]analysisSource     `yaml:"year_story_sources"`
+	PartialRuleAssessments bool                          `yaml:"partial_rule_assessments"`
 }
 
 type bankInputConflict struct {
@@ -268,6 +269,7 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 		}
 	}
 	report := &AnalysisReport{
+		Company:     &profile,
 		CatalogHash: hash, FactsHash: factsHash, ReviewedHash: evidence.Hash, Sections: evidence.Sections,
 		Sources: evidence.Sources, Observations: evidence.Observations,
 	}
@@ -281,7 +283,14 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 		}
 		report.Observations = append(report.Observations, bankEvidence.Observations...)
 	}
-	for year := 1998; year <= 2025; year++ {
+	firstYear := profile.FirstFiscalYear
+	if firstYear == 0 {
+		firstYear = 1998
+	}
+	if firstYear < 1900 || firstYear > 2024 {
+		return nil, fmt.Errorf("invalid first fiscal year %d", firstYear)
+	}
+	for year := firstYear; year <= 2025; year++ {
 		period := strconv.Itoa(year)
 		row, err := analysisPeriodFor(ctx, tx, period, "consolidated", facts, evidence.HistoryNotes[period])
 		if err != nil {
@@ -304,7 +313,6 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 	addAnnualObservations(report)
 	addInterimGrowth(report.Interim)
 	addInterimMargins(report)
-	report.Company = &profile
 	for _, item := range evidence.Observations {
 		if item.Subject == report.companyTicker() && item.Basis == "consolidated" && item.Unit == "%" && strings.HasSuffix(item.Key, " (KM1)") {
 			report.InterimRisk = append(report.InterimRisk, item)
@@ -317,13 +325,16 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 	report.Results = analysisResultsForTicker(report.companyTicker(), fy24, fy25, evidence.Observations, facts)
 	addBankValuation(report)
 	addInsurerFloatProxies(report)
-	if len(evidence.Rules) != len(catalog) {
+	if !evidence.PartialRuleAssessments && len(evidence.Rules) != len(catalog) {
 		return nil, fmt.Errorf("pinned report requires %d rule assessments; got %d", len(catalog), len(evidence.Rules))
 	}
 	for i, entry := range catalog {
 		assessment, ok := evidence.Rules[entry.ID]
 		if !ok {
-			return nil, fmt.Errorf("reviewed evidence lacks assessment for %s", entry.ID)
+			if !evidence.PartialRuleAssessments {
+				return nil, fmt.Errorf("reviewed evidence lacks assessment for %s", entry.ID)
+			}
+			assessment = analysisAssessment{Status: "unreviewed", Finding: "An issuer-specific assessment is pending."}
 		}
 		rule := analysisRule{Number: i + 1, Rule: entry, analysisAssessment: assessment}
 		if metric, exists := report.Results[entry.ID]; entry.Type == "formula" && exists {
@@ -371,7 +382,7 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 	}
 	if len(report.Yearly) > 0 {
 		report.YearlyTemplate = &yearlyTemplate{
-			ID: reportlayout.StandardTemplate, Title: "BBCA Year by Year", Footer: "BBCA fundamentals · year-by-year comparison",
+			ID: reportlayout.StandardTemplate, Title: profile.Ticker + " Year by Year", Footer: profile.Ticker + " fundamentals · year-by-year comparison",
 		}
 	}
 	return report, tx.Commit()
@@ -578,6 +589,13 @@ func analysisPeriodFor(ctx context.Context, tx *sql.Tx, period, basis string, fa
 	}
 	for _, metric := range metrics {
 		row.Values[metric.EntityID] = metric
+	}
+	if reported := row.Facts["reported_earnings_per_share"]; row.Values["earnings-per-share"].Status == "missing_inputs" &&
+		reported.Unit == "per share" && reported.Currency == "IDR" && samePeriodFlow(reported) {
+		if value, ok := parseCanonicalNumber(reported.NormalizedValue); ok {
+			row.Values["earnings-per-share"] = derived("earnings-per-share", period, "currency per share", value,
+				map[string]any{"reported_basic_eps": reported})
+		}
 	}
 	return row, nil
 }

@@ -2,7 +2,9 @@ package financials
 
 import (
 	"fmt"
+	"maps"
 	"math"
+	"slices"
 	"strings"
 
 	"github.com/Chandra179/alcazar/server/internal/report"
@@ -69,7 +71,7 @@ func (r *AnalysisReport) yearlySections(stories map[string]analysisYearStory, st
 		return nil, fmt.Errorf("yearly report requires at least one annual period")
 	}
 	cover := reportSection{ID: "yearly-cover", Kind: "cover", Paragraphs: []reportCell{{
-		Text: "A year-by-year comparison of BCA’s business, financial position and shareholder outcomes, from the first available annual record through FY2025, with a 2026 update.",
+		Text: "A year-by-year comparison of " + r.companyShortName() + "’s business, financial position and shareholder outcomes, from the first available annual record through FY2025, with a 2026 update.",
 	}}}
 	sections := []reportSection{cover, r.yearlyInterim(interim, sources)}
 	if r.profile().Industry != "corporate" {
@@ -255,6 +257,9 @@ func (r *AnalysisReport) yearlyComparisonTable(index int) reportTable {
 
 func (r *AnalysisReport) yearlyMeasures() []yearlyMeasure {
 	return []yearlyMeasure{
+		{group: "Business growth", label: "Total assets (group)", unit: "money", get: func(row analysisPeriod) yearlyValue {
+			return yearlyBalanceFact(row.Facts["total_assets"])
+		}},
 		{group: "Business growth", label: "Loans", unit: "money", getFor: func(row analysisPeriod, basis string) yearlyValue {
 			return r.yearlyObservation("Gross loans and financing", row.Period, basis, "IDR billion", "money", 1e-3)
 		}},
@@ -263,6 +268,9 @@ func (r *AnalysisReport) yearlyMeasures() []yearlyMeasure {
 		}},
 		{group: "Business growth", label: "Low-cost deposit mix (CASA)", unit: "percent", getFor: func(row analysisPeriod, basis string) yearlyValue {
 			return r.yearlyObservation("CASA ratio", row.Period, basis, "%", "percent", 1)
+		}},
+		{group: "Business growth", label: "Total equity (group)", unit: "money", get: func(row analysisPeriod) yearlyValue {
+			return yearlyBalanceFact(row.Facts["shareholders_equity"])
 		}},
 		{group: "Earnings", label: "Group profit", unit: "money", get: func(row analysisPeriod) yearlyValue {
 			return yearlyFact(row.Facts["net_earnings"], "money", "consolidated")
@@ -356,9 +364,23 @@ func (r *AnalysisReport) yearlyObservation(key, period, basis, unit, display str
 }
 
 func yearlyFact(fact Fact, display, basis string) yearlyValue {
+	if !samePeriodFlow(fact) {
+		return yearlyValue{}
+	}
+	return yearlyMoneyFact(fact, display, basis)
+}
+
+func yearlyBalanceFact(fact Fact) yearlyValue {
+	if fact.PeriodType != "instant" {
+		return yearlyValue{}
+	}
+	return yearlyMoneyFact(fact, "money", "consolidated")
+}
+
+func yearlyMoneyFact(fact Fact, display, basis string) yearlyValue {
 	value, ok := parseCanonicalNumber(fact.NormalizedValue)
 	scale, scaleOK := unitScale(fact.Unit)
-	if !ok || !scaleOK || fact.Currency != "IDR" || !isMoneyScale(fact.Unit) || fact.ReportingBasis != basis || !samePeriodFlow(fact) {
+	if !ok || !scaleOK || fact.Currency != "IDR" || !isMoneyScale(fact.Unit) || fact.ReportingBasis != basis {
 		return yearlyValue{}
 	}
 	value = value * scale / 1e12
@@ -426,8 +448,8 @@ func (r *AnalysisReport) metricInputLinks(metric Metric) []reportLink {
 				}
 				add(reportLink{Text: "Source", URL: pageURL(sourceURL, page)})
 			}
-			for _, nested := range item {
-				visit(nested)
+			for _, key := range slices.Sorted(maps.Keys(item)) {
+				visit(item[key])
 			}
 		case []any:
 			for _, nested := range item {
@@ -447,8 +469,8 @@ func (r *AnalysisReport) metricInputLinks(metric Metric) []reportLink {
 			}
 		}
 	}
-	for _, value := range metric.Inputs {
-		visit(value)
+	for _, key := range slices.Sorted(maps.Keys(metric.Inputs)) {
+		visit(metric.Inputs[key])
 	}
 	return links
 }
@@ -542,7 +564,7 @@ func (r *AnalysisReport) yearlyInterim(story analysisYearStory, sources map[stri
 			{Label: "For shareholders", Text: "A 2026 share return is not shown because a matching dated price and dividend record has not been verified."},
 			{Label: "Why it mattered", Text: story.Impact},
 			{Label: "Sources", Links: yearlySourceLinks(sources, story.Sources, "", true)},
-		}, Tables: []reportTable{r.interimEarningsTable(), r.interimRiskTable()}}
+		}, Tables: []reportTable{r.interimEarningsTable(), r.interimRiskTable(), r.interimPublishedRatios()}}
 }
 
 func (r *AnalysisReport) interimEarningsTable() reportTable {
@@ -617,6 +639,20 @@ func (r *AnalysisReport) interimRiskTable() reportTable {
 		}
 		table.Rows = append(table.Rows, []reportCell{{Text: measure.display}, yearlyCitationCell(priorValue, unit),
 			yearlyCitationCell(currentValue, unit), {Text: change}})
+	}
+	return table
+}
+
+func (r *AnalysisReport) interimPublishedRatios() reportTable {
+	table := reportTable{Title: "Published profitability and credit ratios (bank only)",
+		Headers: []string{"Measure", "Sep 2025", "Sep 2026", "Change"}, NumericColumns: []int{1, 2, 3}, CurrentColumn: 2}
+	for _, label := range []string{"Return on assets (after tax)", "Return on assets (before tax)", "Return on equity", "Net interest margin", "Gross NPL"} {
+		prior := r.yearlyObservation(label, "2025-09", "bank only", "%", "percent", 1)
+		current := r.yearlyObservation(label, "2026-09", "bank only", "%", "percent", 1)
+		if current.valid {
+			table.Rows = append(table.Rows, []reportCell{{Text: label}, yearlyCitationCell(prior, "percent"),
+				yearlyCitationCell(current, "percent"), {Text: yearlyChange(prior, current, "percent", "2026-09")}})
+		}
 	}
 	return table
 }

@@ -8,10 +8,12 @@ import (
 	"time"
 )
 
-const statementParserVersion = "statements-v4"
+const statementParserVersion = "statements-v6"
+
+// Unchanged rows retain the IDs used by published review decisions.
+const statementCandidateVersion = "statements-v4"
 
 var (
-	bcaHeading       = regexp.MustCompile(`(?i)\bpt\s+bank\s+ce\s*ntral\s+asia\b`)
 	publishedOrdinal = regexp.MustCompile(`^\d+\.\s*`)
 	publicationDate  = regexp.MustCompile(`(?i)^[a-z]+\s+\d{1,2},\s+(?:19|20)\d{2}$`)
 	auditorHeader    = regexp.MustCompile(`(?i)independent auditor[s’']*(?:s)? report|report of independent auditors|laporan auditor independen`)
@@ -71,6 +73,13 @@ var compiledStatementTitles = func() []*regexp.Regexp {
 	return rules
 }()
 
+type statementLayout interface {
+	columns(lines []string, period, kind, audit string) ([]statementColumn, int)
+	rowCells(line string, columns int, ocr bool) (string, []string)
+	noteHeading(rows *statementRowContext, label string)
+	rowKey(rows *statementRowContext, kind, label string) string
+}
+
 func parseStatements(document importDocument, pages []Page) []factCandidate {
 	var facts []factCandidate
 	lastAuditor := -100
@@ -81,22 +90,15 @@ func parseStatements(document importDocument, pages []Page) []factCandidate {
 		if auditorHeader.MatchString(header) {
 			lastAuditor = page.Number
 		}
-		kind := statementKind(header)
-		if kind == "" {
-			if isEPSNote(header) {
-				kind = "eps_note"
-			} else {
-				continue
-			}
-		}
-		if kind != "highlights" && !bcaHeading.MatchString(header) {
+		kind, layout := statementPageLayout(header, lower)
+		if layout == nil {
 			continue
 		}
 		audit := "unknown"
 		if document.Audited || (len(document.Period) == 4 && page.Number-lastAuditor <= 25) || kind == "highlights" {
 			audit = "audited"
 		}
-		columns, headerRow := statementColumns(lines, document.Period, kind, audit)
+		columns, headerRow := layout.columns(lines, document.Period, kind, audit)
 		if len(columns) == 0 {
 			continue
 		}
@@ -110,14 +112,37 @@ func parseStatements(document importDocument, pages []Page) []factCandidate {
 		if kind == "eps_note" && pageBasis(header) != "consolidated" {
 			continue
 		}
-		facts = append(facts, statementPageFacts(document, page, lines, headerRow, kind, columns, currency, unit)...)
+		facts = append(facts, statementPageFacts(document, page, lines, headerRow, kind, columns, currency, unit, layout)...)
 	}
 	return facts
 }
 
-func statementKind(header string) string {
-	lower := strings.ToLower(header)
-	if strings.Contains(lower, "entitas induk saja") || strings.Contains(lower, "parent entity only") || strings.Contains(lower, "parent entitiy only") {
+func statementPageLayout(header, lower string) (string, statementLayout) {
+	var layout statementLayout
+	var issuerTitle string
+	switch {
+	case bmriStatementHeading.MatchString(header):
+		layout = bmriStatementLayout{}
+		issuerTitle = bmriStatementTitle(lower)
+	case bbcaStatementHeading.MatchString(header):
+		layout = bbcaStatementLayout{}
+	}
+	kind := statementKind(header, lower, issuerTitle)
+	if kind == "" {
+		if !isEPSNote(lower) {
+			return "", nil
+		}
+		kind = "eps_note"
+	}
+	if kind == "highlights" && layout == nil {
+		layout = bbcaStatementLayout{}
+	}
+	return kind, layout
+}
+
+func statementKind(header, lower, issuerTitle string) string {
+	if strings.Contains(lower, "entitas induk saja") || strings.Contains(lower, "parent entity only") || strings.Contains(lower, "parent entitiy only") ||
+		strings.Contains(lower, "- entitas induk") {
 		return ""
 	}
 	if strings.Contains(lower, "individual") && strings.Contains(lower, "accounts") {
@@ -127,6 +152,9 @@ func statementKind(header string) string {
 		if strings.Contains(lower, "statements of profit or loss") {
 			return "published_income"
 		}
+	}
+	if issuerTitle != "" {
+		return issuerTitle
 	}
 
 	for _, line := range strings.Split(header, "\n") {
@@ -144,12 +172,26 @@ func statementKind(header string) string {
 	return ""
 }
 
-func isEPSNote(header string) bool {
-	return strings.Contains(strings.ToLower(header), "notes to the consolidated financial statements") ||
-		strings.Contains(strings.ToLower(header), "catatan atas laporan keuangan konsolidasian")
+func isEPSNote(lowerHeader string) bool {
+	return strings.Contains(lowerHeader, "notes to the consolidated financial statements") ||
+		strings.Contains(lowerHeader, "catatan atas laporan keuangan konsolidasian")
 }
 
-func statementColumns(lines []string, documentPeriod, kind, audit string) ([]statementColumn, int) {
+type statementColumnHeader struct {
+	cells []string
+	dates []statementColumnDate
+}
+
+type statementColumnDate struct {
+	month, day int
+}
+
+func (date statementColumnDate) isOpening(year string) bool {
+	y, _ := strconv.Atoi(year)
+	return date.day != 0 && date.day != time.Date(y, time.Month(date.month)+1, 0, 0, 0, 0, 0, time.UTC).Day()
+}
+
+func statementColumns(lines []string, documentPeriod, kind, audit string, readHeader func([]string, int, string) statementColumnHeader) ([]statementColumn, int) {
 	limit := min(len(lines), 18)
 	startRow := 0
 	if kind == "eps_note" {
@@ -170,14 +212,9 @@ func statementColumns(lines []string, documentPeriod, kind, audit string) ([]sta
 		return publishedColumns(lines[:limit], kind)
 	}
 	for lineIndex := startRow; lineIndex < limit; lineIndex++ {
-		line := lines[lineIndex]
-		cells := cellGap.Split(strings.TrimSpace(line), -1)
-		if len(cells) == 1 {
-			cells = strings.Fields(line)
-		}
+		header := readHeader(lines, lineIndex, kind)
 		var columns []statementColumn
-		for _, cell := range cells {
-			cell = strings.Trim(strings.TrimSpace(cell), "*)†")
+		for _, cell := range header.cells {
 			year := yearCell.FindString(cell)
 			if year == "" || (cell != year && statementMonth(cell) == 0) {
 				continue
@@ -188,12 +225,22 @@ func statementColumns(lines []string, documentPeriod, kind, audit string) ([]sta
 					continue
 				}
 				month = 12
+				if len(columns) < len(header.dates) {
+					date := header.dates[len(columns)]
+					if date.month != 0 {
+						month = date.month
+					}
+					if date.isOpening(year) {
+						// Preserve alignment without labeling an opening restatement as a closing balance.
+						columns = append(columns, statementColumn{})
+						continue
+					}
+				}
 			}
 			period := year
 			if month != 12 {
 				period = fmt.Sprintf("%s-%02d", year, month)
 			}
-			start, end, periodKind := periodBounds(period)
 			columnAudit := audit
 			if len(documentPeriod) == 7 {
 				columnAudit = "unaudited"
@@ -201,10 +248,7 @@ func statementColumns(lines []string, documentPeriod, kind, audit string) ([]sta
 					columnAudit = "audited"
 				}
 			}
-			if kind == "balance" {
-				start, periodKind = "", "instant"
-			}
-			columns = append(columns, statementColumn{period, start, end, periodKind, columnAudit, "consolidated"})
+			columns = append(columns, consolidatedStatementColumn(period, kind, columnAudit))
 		}
 		want := 2
 		if kind == "highlights" {
@@ -215,6 +259,14 @@ func statementColumns(lines []string, documentPeriod, kind, audit string) ([]sta
 		}
 	}
 	return nil, 0
+}
+
+func consolidatedStatementColumn(period, kind, audit string) statementColumn {
+	start, end, periodKind := periodBounds(period)
+	if kind == "balance" {
+		start, periodKind = "", "instant"
+	}
+	return statementColumn{period, start, end, periodKind, audit, "consolidated"}
 }
 
 func publishedColumns(lines []string, kind string) ([]statementColumn, int) {
@@ -272,52 +324,79 @@ func statementMonth(cell string) int {
 	return 0
 }
 
-func statementPageFacts(document importDocument, page Page, lines []string, headerRow int, kind string, columns []statementColumn, currency, unit string) []factCandidate {
+type statementRowContext struct {
+	wrapped              []string
+	parentIncome         bool
+	legacyMinorityProfit bool
+}
+
+func (rows *statementRowContext) noteHeading(label string) {
+	switch {
+	case strings.HasPrefix(label, "net income attributable to"), strings.HasPrefix(label, "laba bersih yang dapat"):
+		rows.parentIncome = true
+	case strings.Contains(label, "comprehensive income attributable"), strings.HasPrefix(label, "laba komprehensif"), strings.HasPrefix(label, "total penghasilan komprehensif"):
+		rows.parentIncome = false
+	}
+}
+
+func (rows *statementRowContext) addHeading(label string) {
+	rows.wrapped = append(rows.wrapped, label)
+	if len(rows.wrapped) > 2 {
+		rows.wrapped = rows.wrapped[1:]
+	}
+}
+
+func (rows *statementRowContext) rowLabels(label string) [3]string {
+	var previous string
+	if len(rows.wrapped) > 0 {
+		previous = rows.wrapped[len(rows.wrapped)-1]
+	}
+	return [3]string{label, strings.TrimSpace(previous + " " + label), strings.Join(append(rows.wrapped, label), " ")}
+}
+
+func statementAliasKey(aliases map[string]string, labels [3]string, key string) string {
+	for _, label := range labels {
+		if matched := aliases[label]; matched != "" {
+			key = matched
+		}
+	}
+	return key
+}
+
+func (rows *statementRowContext) finishRowKey(kind, label, key string) string {
+	wrapped := strings.Join(rows.wrapped, " ")
+	if kind == "balance" && label == "pemilik entitas induk" && strings.HasPrefix(wrapped, "jumlah ekuitas") {
+		key = "common_shareholders_equity"
+	}
+	if kind == "eps_note" && label == "(in full amount)" && strings.HasPrefix(wrapped, "weighted average number of ordinary shares") {
+		key = "weighted_average_common_shares_outstanding"
+	}
+	if rows.parentIncome && (label == "equity holders of parent entity" || label == "equity hold ers of parent entity" || label == "equity holders of the parent entity" || label == "pemilik entitas induk") {
+		key = "net_income_available_to_common_shareholders"
+		rows.parentIncome = false
+	}
+	return key
+}
+
+func statementPageFacts(document importDocument, page Page, lines []string, headerRow int, kind string, columns []statementColumn, currency, unit string, layout statementLayout) []factCandidate {
 	var facts []factCandidate
-	previousLabel := ""
-	var wrapped []string
-	parentIncome := false
+	var rows statementRowContext
 	for index := headerRow + 1; index < len(lines); index++ {
 		line := strings.TrimSpace(lines[index])
 		if line == "" {
 			continue
 		}
-		label, amounts := statementCells(line, len(columns), page.ExtractionMethod == "tesseract")
+		label, amounts := layout.rowCells(line, len(columns), page.ExtractionMethod == "tesseract")
 		if len(amounts) == 0 {
-			if strings.HasPrefix(label, "net income attributable to") || strings.HasPrefix(label, "laba bersih yang dapat") {
-				parentIncome = true
-			} else if strings.Contains(label, "comprehensive income attributable") || strings.HasPrefix(label, "laba komprehensif") {
-				parentIncome = false
-			}
-			wrapped = append(wrapped, label)
-			if len(wrapped) > 2 {
-				wrapped = wrapped[1:]
-			}
-			previousLabel = label
+			layout.noteHeading(&rows, label)
+			rows.addHeading(label)
 			continue
 		}
 		if strings.HasPrefix(kind, "published_") {
 			label = publishedOrdinal.ReplaceAllString(label, "")
 		}
-		key := statementKeys[label]
-		if joined := statementKeys[strings.TrimSpace(previousLabel+" "+label)]; joined != "" {
-			key = joined
-		}
-		if joined := statementKeys[strings.Join(append(wrapped, label), " ")]; joined != "" {
-			key = joined
-		}
-		if kind == "balance" && label == "pemilik entitas induk" && strings.HasPrefix(strings.Join(wrapped, " "), "jumlah ekuitas") {
-			key = "common_shareholders_equity"
-		}
-		if kind == "eps_note" && label == "(in full amount)" && strings.HasPrefix(strings.Join(wrapped, " "), "weighted average number of ordinary shares") {
-			key = "weighted_average_common_shares_outstanding"
-		}
-		if parentIncome && (label == "equity holders of parent entity" || label == "equity hold ers of parent entity" || label == "equity holders of the parent entity" || label == "pemilik entitas induk") {
-			key = "net_income_available_to_common_shareholders"
-			parentIncome = false
-		}
-		previousLabel = ""
-		wrapped = wrapped[:0]
+		key := layout.rowKey(&rows, kind, label)
+		rows.wrapped = rows.wrapped[:0]
 		if !statementKeyAllowed(strings.TrimPrefix(kind, "published_"), key) {
 			continue
 		}
@@ -327,6 +406,9 @@ func statementPageFacts(document importDocument, page Page, lines []string, head
 				continue
 			}
 			column := columns[columnIndex]
+			if column.period == "" {
+				continue
+			}
 			amountUnit, amountCurrency := unit, currency
 			if kind == "income" && (key == "income_tax_expense" || key == "interest_expense" || key == "interest_and_sharia_expense") {
 				// Primary statements present expenses as deductions. Keep benefits as negative expenses.
@@ -342,7 +424,7 @@ func statementPageFacts(document importDocument, page Page, lines []string, head
 			}
 			locator := fmt.Sprintf("page:%d/%s/row:%d/column:%d", page.Number, kind, index+1, columnIndex+1)
 			facts = append(facts, factCandidate{
-				ID:         deterministicID(document.SHA256, page.Number, index, strings.Join([]string{statementParserVersion, locator, raw, key, column.period, column.audit, amountUnit, amountCurrency}, "|")),
+				ID:         deterministicID(document.SHA256, page.Number, index, strings.Join([]string{statementCandidateVersion, locator, raw, key, column.period, column.audit, amountUnit, amountCurrency}, "|")),
 				PageNumber: page.Number, SourceLocator: locator, Period: column.period, PeriodStart: column.start, PeriodEnd: column.end, PeriodType: column.kind,
 				RawLabel: label, RawValue: raw, EvidenceText: line, CanonicalKey: key, NormalizedValue: strconv.FormatFloat(value, 'f', -1, 64),
 				Currency: amountCurrency, Unit: amountUnit, ReportingBasis: column.basis, AuditedStatus: column.audit, ExtractionMethod: page.ExtractionMethod,

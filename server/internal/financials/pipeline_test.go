@@ -560,3 +560,93 @@ func writeTestWorkbook(t *testing.T, filename string) {
 		t.Fatal(err)
 	}
 }
+
+func TestStatementProfitScopes(t *testing.T) {
+	tests := []struct {
+		name, period, method, page string
+		want                       map[string]string
+	}{
+		{"Mandiri annual", "2025", "pdftotext", `PT BANK MANDIRI (PERSERO) Tbk
+CONSOLIDATED STATEMENT OF PROFIT OR LOSS
+(Expressed in millions of Rupiah)
+Notes         2025          2024
+LABA TAHUN
+  BERJALAN    61.346.133    61.165.121    FOR THE YEAR
+Laba tahun berjalan yang
+  diatribusikan kepada:
+Pemilik Entitas Induk    56.293.950    55.782.742    Parent Entity
+Total penghasilan komprehensif
+  tahun berjalan yang
+  diatribusikan kepada:
+Pemilik Entitas Induk    63.192.562    55.740.401    Parent Entity`,
+			map[string]string{"net_earnings": "61346133", "net_income_available_to_common_shareholders": "56293950"}},
+		{"Mandiri interim", "2026-09", "pdftotext", `PT BANK MANDIRI (PERSERO) Tbk
+CONSOLIDATED STATEMENT OF PROFIT OR LOSS
+(Expressed in millions of Rupiah)
+Nine-month period ended
+30 September
+Notes           2026*)        2025
+Laba periode berjalan yang
+  diatribusikan kepada:
+Pemilik Entitas Induk    45.534.001    37.730.142    Parent Entity`,
+			map[string]string{"net_income_available_to_common_shareholders": "45534001"}},
+		{"Mandiri balance with an opening restatement", "2021", "pdftotext", `PT BANK MANDIRI (PERSERO) Tbk
+CONSOLIDATED STATEMENTS OF FINANCIAL POSITION
+AS OF 31 DECEMBER 2021 AND 2020
+(Expressed in millions of Rupiah)
+Notes          2021          2020*)        2019*)
+Total assets   1,725,611,128  1,541,964,567  1,411,244,042`,
+			map[string]string{"total_assets": "1725611128"}},
+		{"BCA pre-minority statement", "2006", "tesseract", `PT BANK CENTRAL ASIA Tbk DAN ANAK PERUSAHAAN
+LAPORAN LABA RUGI KONSOLIDASI (Lanjutan)
+(Dalam jutaan rupiah)
+Catatan 2006 2005
+LABA SEBELUM BAGIAN LABA HAK
+MINORITAS 4.242.809 3.597.681
+HAK MINORITAS ATAS LABA BERSIH ANAK
+PERUSAHAAN ay) (281)
+LABA BERSIH 4.242.692 3,597,400`,
+			map[string]string{"net_earnings": "4242809", "net_income_available_to_common_shareholders": "4242692"}},
+	}
+	for _, item := range tests {
+		t.Run(item.name, func(t *testing.T) {
+			doc := importDocument{Document: Document{Period: item.period, Audited: len(item.period) == 4}}
+			got := make(map[string]string)
+			for _, fact := range parseStatements(doc, []Page{{Number: 1, Text: item.page, ExtractionMethod: item.method}}) {
+				if fact.Period == item.period {
+					got[fact.CanonicalKey] = fact.NormalizedValue
+				}
+			}
+			for key, want := range item.want {
+				if got[key] != want {
+					t.Errorf("%s = %q, want %q (all facts: %v)", key, got[key], want, got)
+				}
+			}
+		})
+	}
+}
+
+func TestMandiriOpeningRestatementKeepsColumnAlignment(t *testing.T) {
+	const page = `PT BANK MANDIRI (PERSERO) Tbk
+CONSOLIDATED STATEMENTS OF FINANCIAL POSITION
+AS OF 31 DECEMBER 2021 AND 2020
+(Expressed in millions of Rupiah)
+          31 December    31 December    1 January
+Notes     2021           2020*)         2020*)
+Total assets    1,725,611,128    1,541,964,567    1,411,244,042`
+	doc := importDocument{Document: Document{Period: "2021", Audited: true}}
+	facts := parseStatements(doc, []Page{{Number: 7, Text: page, ExtractionMethod: "pdftotext"}})
+	want := []struct{ period, value, locator string }{
+		{"2021", "1725611128", "page:7/balance/row:7/column:1"},
+		{"2020", "1541964567", "page:7/balance/row:7/column:2"},
+	}
+	if len(facts) != len(want) {
+		t.Fatalf("got %d facts, want %d closing balances: %+v", len(facts), len(want), facts)
+	}
+	for i, fact := range facts {
+		if fact.Period != want[i].period || fact.NormalizedValue != want[i].value || fact.SourceLocator != want[i].locator ||
+			fact.CanonicalKey != "total_assets" || fact.ReportingBasis != "consolidated" || fact.PeriodType != "instant" {
+			t.Errorf("unexpected closing balance in column %d: %+v", i+1, fact)
+		}
+	}
+}

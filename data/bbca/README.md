@@ -7,7 +7,8 @@ PT Bank Central Asia Tbk (BBCA) source archive. The reviewed snapshot includes d
 - `annual_reports/` — 23 annual-report PDFs for FY2002–FY2025, excluding a standalone FY2007 report.
 - `audited_statements/` — BCA audited financial-statement PDFs for FY2018–FY2025.
 - `2026_interim/` — unaudited consolidated and published financial reports for March, June, and September 2026, plus the October 2025 and 2026 bank-only publications and archived 2025 quarterly comparatives.
-- `financial_data_archives/` — September 2026 capital and risk exposure publication in PDF and XLSX. This XLSX covers capital/risk disclosures, not the full annual financial statements.
+- `financial_data_archives/` — capital and risk exposure PDFs and the September 2026 XLSX disclosure.
+- `presentations/` — issuer presentations and dividend notices used in the report.
 - `subsidiary_statements/` — BCA Life and BCA Insurance standalone audited FY2025 summary statements with restated FY2024 comparatives.
 - `manifest.csv` — local filenames, reporting periods, document types, and direct source URLs.
 - `extracted/` — generated page-by-page text from PDFs, written by the importer and ignored by Git.
@@ -104,15 +105,13 @@ Use the `Sources` paragraph label for links displayed after the tables. A table 
 
 ### PDF export
 
-The PDF uses the same report sections as Markdown and has clickable source links. Install ReportLab once in a Python environment if needed.
+The PDF uses the same report sections as Markdown and has clickable source links. The export requires Python 3 and Chrome or Chromium.
 
 ```sh
-python3 -m venv .venv-bbca-pdf
-.venv-bbca-pdf/bin/python -m pip install reportlab==4.4.9
 make bbca-analysis ANALYSIS_FORMAT=pdf
 ```
 
-Make uses `.venv-bbca-pdf/bin/python` when it exists and `python3` otherwise. Set `PYTHON` to use a different interpreter with ReportLab. The default destination is `output/pdf/bbca-yearly.pdf`. Set `ANALYSIS_PDF=/path/to/report.pdf` to choose another file. PDF export uses the same dedicated analysis database and evidence as Markdown and JSON.
+The default destination is `output/pdf/bbca-yearly.pdf`. Set `ANALYSIS_PDF=/path/to/report.pdf` to choose another file. PDF export uses the same dedicated analysis database and evidence as Markdown and JSON.
 
 ## Official source pages
 

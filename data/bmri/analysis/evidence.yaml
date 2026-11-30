@@ -1,0 +1,2138 @@
+catalog_hash: 254205888b94923034e81ab201aef30b2b900ffa90063165af8280f7b8927b42
+facts_hash: 6d905a4b0c84be11222d5609034ef9ac06657cb74637503182288d361e65a48a
+partial_rule_assessments: true
+sources:
+  mandiri-year-1999:
+    title: Mandiri 1999 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+1999+Annual+Report+-+English.pdf/14964b34-e9ea-d6c4-cbba-b02d933a69e6?t=1531880549369
+    where: Issuer document
+  mandiri-year-2000:
+    title: Mandiri 2000 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2000+Annual+Report+-+English.pdf/bebfe0b8-bb34-a353-ddd1-41839af9ee70?t=1531880549468
+    where: Issuer document
+  mandiri-year-2001:
+    title: Mandiri 2001 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2001+Annual+Report+-+English.pdf/84a92fb3-6f5f-5936-c736-c844b9919772?t=1531880549549
+    where: Issuer document
+  mandiri-year-2002:
+    title: Mandiri 2002 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270
+    where: Issuer document
+  mandiri-year-2003:
+    title: Mandiri 2003 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2003.pdf/eec76013-1532-6e64-3a38-e03f34d31146?t=1532058473785
+    where: Issuer document
+  mandiri-year-2004:
+    title: Mandiri 2004 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357
+    where: Issuer document
+  mandiri-year-2005:
+    title: Mandiri 2005 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280
+    where: Issuer document
+  mandiri-year-2006:
+    title: Mandiri 2006 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2006.pdf/b73f576c-7b2a-bb71-fc62-56aca0a9f9b0?t=1532058475873
+    where: Issuer document
+  mandiri-year-2007:
+    title: Mandiri 2007 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2007.pdf/c5beb582-78fe-252c-5ff1-b08e5758d593?t=1532058476439
+    where: Issuer document
+  mandiri-year-2008:
+    title: Mandiri 2008 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2008.pdf/47567f86-7cde-08f0-c2fa-33f0675acc0d?t=1532058477243
+    where: Issuer document
+  mandiri-year-2009:
+    title: Mandiri 2009 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2009.pdf/042d9e3b-bca4-3e3c-8dc8-2f81c4aa47a6?t=1532058478095
+    where: Issuer document
+  mandiri-year-2010:
+    title: Mandiri 2010 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2010.pdf/55b73a7c-67f5-de62-8613-14d95dee83f9?t=1532058478697
+    where: Issuer document
+  mandiri-year-2011:
+    title: Mandiri 2011 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2011.pdf/7e3a8b37-3377-228d-f3ca-f012141faf43?t=1532058479509
+    where: Issuer document
+  mandiri-year-2012:
+    title: Mandiri 2012 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2012.pdf/08b83ec9-2fb6-3c03-8ae6-427ea753156c?t=1532058480312
+    where: Issuer document
+  mandiri-year-2013:
+    title: Mandiri 2013 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2013.pdf/00efe659-74de-f2cc-83d5-39db30a63434?t=1532058481127
+    where: Issuer document
+  mandiri-year-2014:
+    title: Mandiri 2014 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2014.pdf/b891fe19-e8dd-25b3-334c-158a834c2c91?t=1532058482450
+    where: Issuer document
+  mandiri-year-2015:
+    title: Mandiri 2015 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2015.pdf/042f08a4-2ede-48eb-f78f-993092c09ec6?t=1532058483336
+    where: Issuer document
+  mandiri-year-2016:
+    title: Mandiri 2016 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2016.pdf/5e9e58e9-3001-7e02-00fc-97412479e923?t=1532058484759
+    where: Issuer document
+  mandiri-year-2017:
+    title: Mandiri 2017 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2017.pdf/c5992930-11b1-e67f-11f9-470a0a377509?t=1532058486259
+    where: Issuer document
+  mandiri-year-2018:
+    title: Mandiri 2018 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2018.pdf/c0babd5e-2bfe-7c77-0f3a-94a003d16c3e?t=1550455591286
+    where: Issuer document
+  mandiri-year-2019:
+    title: Mandiri 2019 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2019.pdf/196b928e-a735-5ea1-0a7a-1f33887a5afa?t=1582533829290
+    where: Issuer document
+  mandiri-year-2020:
+    title: Mandiri 2020 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/LF+English+December+%281%29.pdf/3427a91f-667a-b9e0-14a4-38711e0345b7?t=1643361695509
+    where: Issuer document
+  mandiri-year-2021:
+    title: Mandiri 2021 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/BMRI+1221+-+Audited+Financial+Statements+31+December+2021++%283%29.pdf/1aa9c01c-3332-0a84-139c-89bfc7bf4fd0?t=1675226435994
+    where: Issuer document
+  mandiri-year-2022:
+    title: Mandiri 2022 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/%5BFinal%5D+BMRI+1222+-+Audited+Financial+Statements+31+Desember+2022+-+English+Version_signed+%282%29.pdf/46ae53fa-e8ad-24ba-7b04-50ce777bde12?t=1676350164918
+    where: Issuer document
+  mandiri-year-2023:
+    title: Mandiri 2023 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Keuangan+PT+Bank+Mandiri+%28Persero%29+Tbk+31+December+2023-Audited+%282%29.pdf/13b099a0-a79a-1169-b209-1c2671c5eb67?t=1706868022935
+    where: Issuer document
+  mandiri-year-2024:
+    title: Mandiri 2024 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Keuangan+Konsolidasian+Bank+Mandiri+-+Audit+31+Desember+2024+%282%29.pdf/03f92121-801c-b88b-7be7-4d9f2cb6a1df?t=1738833744515
+    where: Issuer document
+  mandiri-year-2025:
+    title: Mandiri 2025 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762
+    where: Issuer document
+  mandiri-early-highlights:
+    title: Mandiri 2002 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12
+    where: Consolidated historical financial highlights, IDR billions
+  mandiri-2026-published-ratios:
+    title: Mandiri 2026-09 interim/monthly financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Publikasi+Q3+2026_English+Final.pdf/2eb16d34-6e4b-0404-5ddd-95f1490e1c30?t=1792770058375#page=1
+    where: Published bank-only ratios for September 2026 and September 2025
+  mandiri-2026-sep:
+    title: Mandiri 2026-09 interim/monthly financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=13
+    where: Interim consolidated income statement
+  mandiri-income-2002:
+    title: Mandiri 2002 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=7
+    where: Consolidated net income before minority interests and profit attributable to the parent
+  mandiri-income-2003:
+    title: Mandiri 2004 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357#page=10
+    where: Consolidated net income before minority interests and profit attributable to the parent
+  mandiri-income-2004:
+    title: Mandiri 2004 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357#page=10
+    where: Consolidated net income before minority interests and profit attributable to the parent
+  mandiri-income-2005:
+    title: Mandiri 2005 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280#page=9
+    where: Consolidated net income before minority interests and profit attributable to the parent
+  mandiri-income-2006:
+    title: Mandiri 2006 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2006.pdf/b73f576c-7b2a-bb71-fc62-56aca0a9f9b0?t=1532058475873#page=10
+    where: Consolidated net income before minority interests and profit attributable to the parent
+  mandiri-income-2007:
+    title: Mandiri 2007 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2007.pdf/c5beb582-78fe-252c-5ff1-b08e5758d593?t=1532058476439#page=9
+    where: Consolidated net income before minority interests and profit attributable to the parent
+  mandiri-income-2008:
+    title: Mandiri 2008 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2008.pdf/47567f86-7cde-08f0-c2fa-33f0675acc0d?t=1532058477243#page=9
+    where: Consolidated net income before minority interests and profit attributable to the parent
+  mandiri-income-2009:
+    title: Mandiri 2009 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2009.pdf/042d9e3b-bca4-3e3c-8dc8-2f81c4aa47a6?t=1532058478095#page=9
+    where: Consolidated net income before minority interests and profit attributable to the parent
+  mandiri-income-2010:
+    title: Mandiri 2010 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2010.pdf/55b73a7c-67f5-de62-8613-14d95dee83f9?t=1532058478697#page=12
+    where: Consolidated net income before minority interests and profit attributable to the parent
+  mandiri-parent-income-2013:
+    title: Mandiri 2013 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2013.pdf/00efe659-74de-f2cc-83d5-39db30a63434?t=1532058481127#page=12
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-income-2014:
+    title: Mandiri 2014 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2014.pdf/b891fe19-e8dd-25b3-334c-158a834c2c91?t=1532058482450#page=11
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-income-2015:
+    title: Mandiri 2015 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2015.pdf/042f08a4-2ede-48eb-f78f-993092c09ec6?t=1532058483336#page=13
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-income-2016:
+    title: Mandiri 2016 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2016.pdf/5e9e58e9-3001-7e02-00fc-97412479e923?t=1532058484759#page=13
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-income-2017:
+    title: Mandiri 2017 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2017.pdf/c5992930-11b1-e67f-11f9-470a0a377509?t=1532058486259#page=13
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-income-2018:
+    title: Mandiri 2018 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2018.pdf/c0babd5e-2bfe-7c77-0f3a-94a003d16c3e?t=1550455591286#page=13
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-income-2019:
+    title: Mandiri 2019 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2019.pdf/196b928e-a735-5ea1-0a7a-1f33887a5afa?t=1582533829290#page=16
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-income-2020:
+    title: Mandiri 2020 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/LF+English+December+%281%29.pdf/3427a91f-667a-b9e0-14a4-38711e0345b7?t=1643361695509#page=16
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-income-2021:
+    title: Mandiri 2021 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/BMRI+1221+-+Audited+Financial+Statements+31+December+2021++%283%29.pdf/1aa9c01c-3332-0a84-139c-89bfc7bf4fd0?t=1675226435994#page=15
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-income-2022:
+    title: Mandiri 2022 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/%5BFinal%5D+BMRI+1222+-+Audited+Financial+Statements+31+Desember+2022+-+English+Version_signed+%282%29.pdf/46ae53fa-e8ad-24ba-7b04-50ce777bde12?t=1676350164918#page=22
+    where: Consolidated income attributable to the owners of the parent
+  mandiri-parent-equity-2021:
+    title: Mandiri 2022 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/%5BFinal%5D+BMRI+1222+-+Audited+Financial+Statements+31+Desember+2022+-+English+Version_signed+%282%29.pdf/46ae53fa-e8ad-24ba-7b04-50ce777bde12?t=1676350164918#page=19
+    where: Consolidated balance sheet, subtotal attributable to owners of parent before non-controlling interests
+  mandiri-parent-equity-2022:
+    title: Mandiri 2022 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/%5BFinal%5D+BMRI+1222+-+Audited+Financial+Statements+31+Desember+2022+-+English+Version_signed+%282%29.pdf/46ae53fa-e8ad-24ba-7b04-50ce777bde12?t=1676350164918#page=19
+    where: Consolidated balance sheet, subtotal attributable to owners of parent before non-controlling interests
+  mandiri-parent-equity-2023:
+    title: Mandiri 2023 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Keuangan+PT+Bank+Mandiri+%28Persero%29+Tbk+31+December+2023-Audited+%282%29.pdf/13b099a0-a79a-1169-b209-1c2671c5eb67?t=1706868022935#page=22
+    where: Consolidated balance sheet, subtotal attributable to owners of parent before non-controlling interests
+  mandiri-parent-equity-2024:
+    title: Mandiri 2024 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Keuangan+Konsolidasian+Bank+Mandiri+-+Audit+31+Desember+2024+%282%29.pdf/03f92121-801c-b88b-7be7-4d9f2cb6a1df?t=1738833744515#page=23
+    where: Consolidated balance sheet, subtotal attributable to owners of parent before non-controlling interests
+  mandiri-parent-equity-2025:
+    title: Mandiri 2025 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=29
+    where: Consolidated balance sheet, subtotal attributable to owners of parent before non-controlling interests
+  mandiri-cash-series:
+    title: Mandiri 2025 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/0/English+-++ANNUAL+REPORT+BMRI+2025.pdf/758cb43b-f140-8f83-99df-4a0e2286ab28?t=1794811031554#page=39
+    where: Consolidated operating, investing, and financing cash flows
+  mandiri-group-deposits-fy25:
+    title: Mandiri 2025 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=25
+    where: Consolidated demand, savings and time deposits. Excludes temporary syirkah funds.
+  mandiri-group-loans-fy25:
+    title: Mandiri 2025 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=23
+    where: Consolidated gross loans and sharia financing on the balance sheet
+  mandiri-group-loans-sep26:
+    title: Mandiri 2026-09 interim/monthly financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=5
+    where: Consolidated gross loans and sharia financing on the balance sheet
+  mandiri-car-audited:
+    title: Mandiri 2025 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=504
+    where: Audited consolidated capital adequacy ratio
+  mandiri-km1-interim:
+    title: Mandiri 2026-09 capital and risk exposure
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Publikasi+Eksposur+Risiko+dan+Permodalan+September+2026.pdf/e01c2aba-9cd0-242c-5449-f7b7d902d184?t=1793350607469#page=4
+    where: Consolidated KM1, September 2026, June 2026, December 2025, and September 2025 columns
+  mandiri-ratios-annual:
+    title: Mandiri 2025 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/0/English+-++ANNUAL+REPORT+BMRI+2025.pdf/758cb43b-f140-8f83-99df-4a0e2286ab28?t=1794811031554#page=39
+    where: Bank-only NIM and gross NPL for FY2021–FY2025
+  mandiri-market-p43:
+    title: Mandiri 2025 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/0/English+-++ANNUAL+REPORT+BMRI+2025.pdf/758cb43b-f140-8f83-99df-4a0e2286ab28?t=1794811031554#page=43
+    where: Year-end closing prices from the fourth-quarter stock trading table
+  mandiri-market-p44:
+    title: Mandiri 2025 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/0/English+-++ANNUAL+REPORT+BMRI+2025.pdf/758cb43b-f140-8f83-99df-4a0e2286ab28?t=1794811031554#page=44
+    where: Year-end closing prices from the fourth-quarter stock trading table
+  mandiri-basic-eps-2021:
+    title: Mandiri 2025 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/0/English+-++ANNUAL+REPORT+BMRI+2025.pdf/758cb43b-f140-8f83-99df-4a0e2286ab28?t=1794811031554#page=38
+    where: Basic EPS on the April 2023 split basis
+  mandiri-basic-eps-2022:
+    title: Mandiri 2023 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Keuangan+PT+Bank+Mandiri+%28Persero%29+Tbk+31+December+2023-Audited+%282%29.pdf/13b099a0-a79a-1169-b209-1c2671c5eb67?t=1706868022935#page=25
+    where: Basic EPS on the April 2023 split basis
+  mandiri-basic-eps-2023:
+    title: Mandiri 2023 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Keuangan+PT+Bank+Mandiri+%28Persero%29+Tbk+31+December+2023-Audited+%282%29.pdf/13b099a0-a79a-1169-b209-1c2671c5eb67?t=1706868022935#page=25
+    where: Basic EPS on the April 2023 split basis
+  mandiri-basic-eps-2024:
+    title: Mandiri 2024 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Keuangan+Konsolidasian+Bank+Mandiri+-+Audit+31+Desember+2024+%282%29.pdf/03f92121-801c-b88b-7be7-4d9f2cb6a1df?t=1738833744515#page=26
+    where: Basic EPS on the April 2023 split basis
+  mandiri-basic-eps-2025:
+    title: Mandiri 2025 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=32
+    where: Basic EPS on the April 2023 split basis
+  mandiri-issued-and-treasury-fy25:
+    title: Mandiri 2025 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=373
+    where: Total issued shares and treasury shares
+  mandiri-dividend-history:
+    title: Mandiri 2025 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/0/English+-++ANNUAL+REPORT+BMRI+2025.pdf/758cb43b-f140-8f83-99df-4a0e2286ab28?t=1794811031554#page=366
+    where: Annual dividend history, payment dates and per-share totals
+  mandiri-fy25-dividend:
+    title: Mandiri 2025 fiscal cash dividend
+    url: https://www.bankmandiri.co.id/documents/38268824/0/Ringkasan%2BRisalah%2BRUPST%2B2026%2B%281%29.pdf/5ee462d6-0fbd-a30c-742a-4ac84fd3b4ef?t=1777550594595
+    where: AGMS resolution with the final and interim amounts, record and payment dates
+  bps:
+    title: BPS national CPI
+    url: https://www.bps.go.id/en/pressrelease/2026/01/05/2527/inflasi-year-on-year--y-on-y--pada-desember-2025-sebesar-2-92-persen.html
+    where: December 2025 year-on-year release
+  bps-dec-early:
+    title: Statistics Indonesia historical national inflation
+    url: https://web-api.bps.go.id/download.php?f=lj9gE%2BdnYAXWggNoksgV8ytvV3lOUVRQSmp3Tm9Pd0VCdW9UQ2hqL1ViZnBWNTl2SWJUdlIyam5ja0xqZ0IyM29nWWtNTC9TU2VnZDZqYmdPVm5LTkplZEgxaGN0NFdVbHppYytzdjgweTFrRVg1b2RnZDlTV3A5QXp3QlBGbytxUGtoVTNmZmJnOHp5dklRUTh4Sm9VU3drcXVRSU03VWFBeDY1YUF0dFp3MGhZeUU5QmFJc3RLaFRrQStKSElCaWs4M3N4L2NodmFmWTRzWkF5UjdKVHc2bzBrNWZtRTJSSktJc0h3SHlVZVJXMysyZ2JMWFgzRG0vSWpaNHB0R2pDbWJyVUJ6bnJDN1EyRTRjVG5qb0dlNnM0VVluc1k5NXhJcFk2c0hRSDBsZUtSOXpiT29XcTlHa1NJPQ%3D%3D
+    where: National monthly inflation 1996–2006 table, cumulative row
+  bps-dec-series:
+    title: Statistics Indonesia national CPI
+    url: https://www.bps.go.id/id/statistics-table/1/OTE0IzE%3D/tingkat-inflasi-harga-
+    where: December row, calendar-year headline inflation
+  mandiri-market-2010:
+    title: Mandiri FY2011 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2011+Annual+Report+-+English.pdf/7d1bde3d-f8e1-7fcd-1910-30077502bc33?t=1531880579776#page=8
+    where: Fourth-quarter closing share price on the original share basis
+  mandiri-market-2011:
+    title: Mandiri FY2011 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2011+Annual+Report+-+English.pdf/7d1bde3d-f8e1-7fcd-1910-30077502bc33?t=1531880579776#page=8
+    where: Fourth-quarter closing share price on the original share basis
+  mandiri-market-2012:
+    title: Mandiri FY2012 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2012+Annual+Report+-+English.pdf/0fe8c899-31c8-0c15-031e-e56dbfb3d8ac?t=1531880593479#page=16
+    where: Fourth-quarter closing share price on the original share basis
+  mandiri-market-2013:
+    title: Mandiri FY2013 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2013+Annual+Report+-+English.pdf/5266d770-6fd5-3387-4aeb-3bc1245e2f81?t=1531880596426#page=21
+    where: Fourth-quarter closing share price on the original share basis
+  mandiri-market-2014:
+    title: Mandiri FY2014 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2014+Annual+Report+-+English.pdf/6addbd78-aba9-3ea5-d322-08c891849862?t=1532057413211#page=125
+    where: Fourth-quarter closing share price on the original share basis
+  mandiri-div-fy2003:
+    title: Mandiri FY2005 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280#page=108
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2004:
+    title: Mandiri FY2005 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280#page=108
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2005:
+    title: Mandiri FY2006 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2006.pdf/b73f576c-7b2a-bb71-fc62-56aca0a9f9b0?t=1532058475873#page=103
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2006:
+    title: Mandiri FY2007 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2007.pdf/c5beb582-78fe-252c-5ff1-b08e5758d593?t=1532058476439#page=100
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2007:
+    title: Mandiri FY2008 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2008.pdf/47567f86-7cde-08f0-c2fa-33f0675acc0d?t=1532058477243#page=103
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2008:
+    title: Mandiri FY2009 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2009.pdf/042d9e3b-bca4-3e3c-8dc8-2f81c4aa47a6?t=1532058478095#page=117
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2009:
+    title: Mandiri FY2010 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2010.pdf/55b73a7c-67f5-de62-8613-14d95dee83f9?t=1532058478697#page=138
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2010:
+    title: Mandiri FY2011 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2011.pdf/7e3a8b37-3377-228d-f3ca-f012141faf43?t=1532058479509#page=145
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2011:
+    title: Mandiri FY2012 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2012.pdf/08b83ec9-2fb6-3c03-8ae6-427ea753156c?t=1532058480312#page=146
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2012:
+    title: Mandiri FY2013 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2013.pdf/00efe659-74de-f2cc-83d5-39db30a63434?t=1532058481127#page=145
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2013:
+    title: Mandiri FY2014 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2014.pdf/b891fe19-e8dd-25b3-334c-158a834c2c91?t=1532058482450#page=149
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2014:
+    title: Mandiri FY2015 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2015.pdf/042f08a4-2ede-48eb-f78f-993092c09ec6?t=1532058483336#page=172
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2015:
+    title: Mandiri FY2016 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2016.pdf/5e9e58e9-3001-7e02-00fc-97412479e923?t=1532058484759#page=183
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2016:
+    title: Mandiri FY2017 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2017.pdf/c5992930-11b1-e67f-11f9-470a0a377509?t=1532058486259#page=188
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2017:
+    title: Mandiri FY2018 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2018.pdf/c0babd5e-2bfe-7c77-0f3a-94a003d16c3e?t=1550455591286#page=190
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2018:
+    title: Mandiri FY2019 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2019.pdf/196b928e-a735-5ea1-0a7a-1f33887a5afa?t=1582533829290#page=199
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-div-fy2019:
+    title: Mandiri FY2020 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/0/LF+English+December+%281%29.pdf/3427a91f-667a-b9e0-14a4-38711e0345b7?t=1643361695509#page=239
+    where: Cash dividend allocation and payment for the stated fiscal year
+  mandiri-early-dividend-timing:
+    title: Mandiri FY2005 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2005+Annual+Report+-+English.pdf/46849c9e-cb53-1c0a-4b33-e09da1bb19e2?t=1531880557174
+    where: 2004 interim dividend and 2005 final dividend
+  mandiri-basic-eps-2003:
+    title: Mandiri FY2004 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357#page=10
+    where: Basic EPS as shown in the audited statement, adjusted for the subsequent 2017 and 2023 splits
+  mandiri-basic-eps-2004:
+    title: Mandiri FY2004 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357#page=10
+    where: Basic EPS as shown in the audited statement, adjusted for the subsequent 2017 and 2023 splits
+  mandiri-basic-eps-2005:
+    title: Mandiri FY2005 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280#page=10
+    where: Basic EPS as shown in the audited statement, adjusted for the subsequent 2017 and 2023 splits
+  mandiri-basic-eps-2006:
+    title: Mandiri FY2006 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2006.pdf/b73f576c-7b2a-bb71-fc62-56aca0a9f9b0?t=1532058475873#page=11
+    where: Basic EPS as shown in the audited statement, adjusted for the subsequent 2017 and 2023 splits
+  mandiri-basic-eps-2007:
+    title: Mandiri FY2007 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2007.pdf/c5beb582-78fe-252c-5ff1-b08e5758d593?t=1532058476439#page=10
+    where: Basic EPS as shown in the audited statement, adjusted for the subsequent 2017 and 2023 splits
+  mandiri-basic-eps-2008:
+    title: Mandiri FY2008 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2008.pdf/47567f86-7cde-08f0-c2fa-33f0675acc0d?t=1532058477243#page=10
+    where: Basic EPS as shown in the audited statement, adjusted for the subsequent 2017 and 2023 splits
+  mandiri-basic-eps-2009:
+    title: Mandiri FY2009 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2009.pdf/042d9e3b-bca4-3e3c-8dc8-2f81c4aa47a6?t=1532058478095#page=9
+    where: Basic EPS as shown in the audited statement, adjusted for the subsequent 2017 and 2023 splits
+  mandiri-basic-eps-2010:
+    title: Mandiri FY2010 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2010.pdf/55b73a7c-67f5-de62-8613-14d95dee83f9?t=1532058478697#page=12
+    where: Basic EPS as shown in the audited statement, adjusted for the subsequent 2017 and 2023 splits
+  mandiri-oct26-bank-income:
+    title: Mandiri October 2026 individual income statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/IR+Oktober+2026+-+Format+New+SE+OJK+v7+-+sent+IR.pdf/5b5c5dc9-05db-9421-5174-0fdf13bf59ec?t=1793959231175#page=2
+    where: PDF p. 2, running-period net income
+observations:
+- key: Third-party funds
+  period: '2024'
+  basis: consolidated
+  unit: IDR billion
+  value: 1446234.957
+  source: mandiri-group-deposits-fy25
+  subject: BMRI
+- key: CASA ratio
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 79.43161651844929
+  source: mandiri-group-deposits-fy25
+  subject: BMRI
+- key: Gross loans and financing
+  period: '2024'
+  basis: consolidated
+  unit: IDR billion
+  value: 1623216.612
+  source: mandiri-group-loans-fy25
+  subject: BMRI
+- key: Third-party funds
+  period: '2025'
+  basis: consolidated
+  unit: IDR billion
+  value: 1816897.208
+  source: mandiri-group-deposits-fy25
+  subject: BMRI
+- key: CASA ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 70.89143812477035
+  source: mandiri-group-deposits-fy25
+  subject: BMRI
+- key: Gross loans and financing
+  period: '2025'
+  basis: consolidated
+  unit: IDR billion
+  value: 1849967.956
+  source: mandiri-group-loans-fy25
+  subject: BMRI
+- key: Gross loans and financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR billion
+  value: 1645272.499
+  source: mandiri-group-loans-sep26
+  subject: BMRI
+- key: Capital adequacy ratio
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 20.82
+  source: mandiri-car-audited
+  subject: BMRI
+- key: Capital adequacy ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 20.43
+  source: mandiri-car-audited
+  subject: BMRI
+- key: Capital adequacy ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 20.43
+  source: mandiri-km1-interim
+  subject: BMRI
+- key: Capital adequacy ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 18.73
+  source: mandiri-km1-interim
+  subject: BMRI
+- key: Liquidity coverage ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 140.19
+  source: mandiri-km1-interim
+  subject: BMRI
+- key: Liquidity coverage ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 127.4
+  source: mandiri-km1-interim
+  subject: BMRI
+- key: Net stable funding ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 111.09
+  source: mandiri-km1-interim
+  subject: BMRI
+- key: Net stable funding ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 108.39
+  source: mandiri-km1-interim
+  subject: BMRI
+- key: Net interest margin
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 4.73
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Gross NPL
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 2.81
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Net interest margin
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 5.16
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Gross NPL
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 1.88
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Net interest margin
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 5.25
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Gross NPL
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 1.02
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Net interest margin
+  period: '2024'
+  basis: bank only
+  unit: '%'
+  value: 4.93
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Gross NPL
+  period: '2024'
+  basis: bank only
+  unit: '%'
+  value: 0.97
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Net interest margin
+  period: '2025'
+  basis: bank only
+  unit: '%'
+  value: 4.59
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Gross NPL
+  period: '2025'
+  basis: bank only
+  unit: '%'
+  value: 0.96
+  source: mandiri-ratios-annual
+  subject: BMRI
+- key: Return on assets (before tax)
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 2.93
+  source: mandiri-2026-published-ratios
+  subject: BMRI
+- key: Return on assets (before tax)
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 2.99
+  source: mandiri-2026-published-ratios
+  subject: BMRI
+- key: Return on equity
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 21.24
+  source: mandiri-2026-published-ratios
+  subject: BMRI
+- key: Return on equity
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 23.62
+  source: mandiri-2026-published-ratios
+  subject: BMRI
+- key: Net interest margin
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 4.59
+  source: mandiri-2026-published-ratios
+  subject: BMRI
+- key: Net interest margin
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 4.21
+  source: mandiri-2026-published-ratios
+  subject: BMRI
+- key: Gross NPL
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 1.03
+  source: mandiri-2026-published-ratios
+  subject: BMRI
+- key: Gross NPL
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 0.98
+  source: mandiri-2026-published-ratios
+  subject: BMRI
+- key: Year-end close
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 5100.0
+  source: mandiri-market-p43
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 5700.0
+  source: mandiri-market-p43
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 6050.0
+  source: mandiri-market-p43
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 4962.5
+  source: mandiri-market-p43
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 3512.5
+  source: mandiri-market-p43
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 3162.5
+  source: mandiri-market-p43
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 3837.5
+  source: mandiri-market-p43
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 3687.5
+  source: mandiri-market-p44
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 4000.0
+  source: mandiri-market-p44
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 2893.75
+  source: mandiri-market-p44
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 2312.5
+  source: mandiri-market-p44
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2021'
+  basis: consolidated
+  unit: IDR/share
+  value: 300.53
+  source: mandiri-basic-eps-2021
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2022'
+  basis: consolidated
+  unit: IDR/share
+  value: 441.26
+  source: mandiri-basic-eps-2022
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2023'
+  basis: consolidated
+  unit: IDR/share
+  value: 589.93
+  source: mandiri-basic-eps-2023
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2024'
+  basis: consolidated
+  unit: IDR/share
+  value: 597.67
+  source: mandiri-basic-eps-2024
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2025'
+  basis: consolidated
+  unit: IDR/share
+  value: 603.23
+  source: mandiri-basic-eps-2025
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Closing common shares ex treasury
+  period: '2024'
+  basis: consolidated
+  unit: shares
+  value: 93333333332
+  source: mandiri-issued-and-treasury-fy25
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Closing common shares ex treasury
+  period: '2025'
+  basis: consolidated
+  unit: shares
+  value: 93249083332
+  source: mandiri-issued-and-treasury-fy25
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 110
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 110
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 110
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 180.32
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 180.32
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 180.32
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 264.67
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 264.67
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 264.67
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 353.96
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 353.96
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 353.96
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 466.184343305
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 466.184343305
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 466.184343305
+  source: mandiri-dividend-history
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 476.956938949
+  source: mandiri-fy25-dividend
+  subject: BMRI
+  share_basis: april-2023-split
+- key: CPI growth
+  period: '2025'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.92
+  source: bps
+  subject: BMRI
+- key: CPI growth
+  period: '1999'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.01
+  source: bps-dec-early
+  subject: BMRI
+- key: CPI growth
+  period: '2000'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 9.35
+  source: bps-dec-early
+  subject: BMRI
+- key: CPI growth
+  period: '2001'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 12.55
+  source: bps-dec-early
+  subject: BMRI
+- key: CPI growth
+  period: '2002'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 10.03
+  source: bps-dec-early
+  subject: BMRI
+- key: CPI growth
+  period: '2003'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 5.06
+  source: bps-dec-early
+  subject: BMRI
+- key: CPI growth
+  period: '2004'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.4
+  source: bps-dec-early
+  subject: BMRI
+- key: CPI growth
+  period: '2005'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 17.11
+  source: bps-dec-early
+  subject: BMRI
+- key: CPI growth
+  period: '2006'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.6
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2007'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.59
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2008'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 11.06
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2009'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.78
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2010'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.96
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2011'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.79
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2012'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 4.3
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2013'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 8.38
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2014'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 8.36
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2015'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.35
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2016'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.02
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2017'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.61
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2018'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.13
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2019'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.72
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2020'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.68
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2021'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.87
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2022'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 5.51
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2023'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.61
+  source: bps-dec-series
+  subject: BMRI
+- key: CPI growth
+  period: '2024'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.57
+  source: bps-dec-series
+  subject: BMRI
+- key: Year-end close
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 1625.0
+  source: mandiri-market-2010
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 1687.5
+  source: mandiri-market-2011
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 2025.0
+  source: mandiri-market-2012
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 1962.5
+  source: mandiri-market-2013
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Year-end close
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 2525.0
+  source: mandiri-market-2014
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2003'
+  basis: market
+  unit: IDR/share
+  value: 28.75
+  source: mandiri-div-fy2003
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2004'
+  basis: market
+  unit: IDR/share
+  value: 32.624
+  source: mandiri-div-fy2004
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2005'
+  basis: market
+  unit: IDR/share
+  value: 3.71325
+  source: mandiri-div-fy2005
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2006'
+  basis: market
+  unit: IDR/share
+  value: 3.71325
+  source: mandiri-div-fy2005
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2006'
+  basis: market
+  unit: IDR/share
+  value: 3.71325
+  source: mandiri-div-fy2005
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2006'
+  basis: market
+  unit: IDR/share
+  value: 17.505
+  source: mandiri-div-fy2006
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2007'
+  basis: market
+  unit: IDR/share
+  value: 17.505
+  source: mandiri-div-fy2006
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2007'
+  basis: market
+  unit: IDR/share
+  value: 17.505
+  source: mandiri-div-fy2006
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2007'
+  basis: market
+  unit: IDR/share
+  value: 46.7775
+  source: mandiri-div-fy2007
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2008'
+  basis: market
+  unit: IDR/share
+  value: 46.7775
+  source: mandiri-div-fy2007
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2008'
+  basis: market
+  unit: IDR/share
+  value: 46.7775
+  source: mandiri-div-fy2007
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2008'
+  basis: market
+  unit: IDR/share
+  value: 22.22396
+  source: mandiri-div-fy2008
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2009'
+  basis: market
+  unit: IDR/share
+  value: 22.22396
+  source: mandiri-div-fy2008
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2009'
+  basis: market
+  unit: IDR/share
+  value: 22.22396
+  source: mandiri-div-fy2008
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2009'
+  basis: market
+  unit: IDR/share
+  value: 29.843185
+  source: mandiri-div-fy2009
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 29.843185
+  source: mandiri-div-fy2009
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 29.843185
+  source: mandiri-div-fy2009
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 30.14971
+  source: mandiri-div-fy2010
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 30.14971
+  source: mandiri-div-fy2010
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 30.14971
+  source: mandiri-div-fy2010
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 26.2415225
+  source: mandiri-div-fy2011
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 26.2415225
+  source: mandiri-div-fy2011
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 26.2415225
+  source: mandiri-div-fy2011
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 49.8344975
+  source: mandiri-div-fy2012
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 49.8344975
+  source: mandiri-div-fy2012
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 49.8344975
+  source: mandiri-div-fy2012
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 58.5120625
+  source: mandiri-div-fy2013
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 58.5120625
+  source: mandiri-div-fy2013
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 58.5120625
+  source: mandiri-div-fy2013
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 53.22823
+  source: mandiri-div-fy2014
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 53.22823
+  source: mandiri-div-fy2014
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 53.22823
+  source: mandiri-div-fy2014
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 65.362395
+  source: mandiri-div-fy2015
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 65.362395
+  source: mandiri-div-fy2015
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 65.362395
+  source: mandiri-div-fy2015
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 66.5673675
+  source: mandiri-div-fy2016
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 66.5673675
+  source: mandiri-div-fy2016
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 66.5673675
+  source: mandiri-div-fy2016
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 99.512758
+  source: mandiri-div-fy2017
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 99.512758
+  source: mandiri-div-fy2017
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 99.512758
+  source: mandiri-div-fy2017
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 120.608136
+  source: mandiri-div-fy2018
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 120.608136
+  source: mandiri-div-fy2018
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 120.608136
+  source: mandiri-div-fy2018
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Fiscal dividends
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 176.670856
+  source: mandiri-div-fy2019
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 176.670856
+  source: mandiri-div-fy2019
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 176.670856
+  source: mandiri-div-fy2019
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2004'
+  basis: market
+  unit: IDR/share
+  value: 43.75
+  source: mandiri-early-dividend-timing
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2004'
+  basis: market
+  unit: IDR/share
+  value: 43.75
+  source: mandiri-early-dividend-timing
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Cash dividends paid
+  period: '2005'
+  basis: market
+  unit: IDR/share
+  value: 17.624
+  source: mandiri-early-dividend-timing
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Dividends earned
+  period: '2005'
+  basis: market
+  unit: IDR/share
+  value: 17.624
+  source: mandiri-early-dividend-timing
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2003'
+  basis: consolidated
+  unit: IDR/share
+  value: 57.325
+  source: mandiri-basic-eps-2003
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2004'
+  basis: consolidated
+  unit: IDR/share
+  value: 65.5375
+  source: mandiri-basic-eps-2004
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2005'
+  basis: consolidated
+  unit: IDR/share
+  value: 7.475
+  source: mandiri-basic-eps-2005
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2006'
+  basis: consolidated
+  unit: IDR/share
+  value: 29.77
+  source: mandiri-basic-eps-2006
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2007'
+  basis: consolidated
+  unit: IDR/share
+  value: 52.445
+  source: mandiri-basic-eps-2007
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2008'
+  basis: consolidated
+  unit: IDR/share
+  value: 63.6275
+  source: mandiri-basic-eps-2008
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2009'
+  basis: consolidated
+  unit: IDR/share
+  value: 85.43
+  source: mandiri-basic-eps-2009
+  subject: BMRI
+  share_basis: april-2023-split
+- key: Basic EPS on 2025 share basis
+  period: '2010'
+  basis: consolidated
+  unit: IDR/share
+  value: 109.845
+  source: mandiri-basic-eps-2010
+  subject: BMRI
+  share_basis: april-2023-split
+rules:
+  income-statement:
+    status: reviewed
+    finding: Consolidated group profit includes non-controlling interests. The parent-attributable amount is reported
+      separately and used for EPS and ROE.
+    sources:
+    - mandiri-year-2025
+    - mandiri-2026-sep
+  balance-sheet:
+    status: reviewed
+    finding: Use common equity attributable to the parent for ROE and book value per share.
+    sources:
+    - mandiri-parent-equity-2025
+sections:
+- title: Filing scope and historical evidence
+  status: reviewed
+  finding: As-filed group results reflect BSI deconsolidation in 2026. Historical coverage follows the reviewed
+    source archive.
+  sources:
+  - mandiri-2026-sep
+  - mandiri-early-highlights
+history_notes:
+  '2025': The group deposit and CASA measures use demand, savings and time deposits on the consolidated statement,
+    excluding temporary syirkah funds.
+  2026-10: October individual publication. The matching October 2025 statement has not been reviewed.
+statement_inputs:
+- period: '1999'
+  basis: consolidated
+  audit: audited
+  unit: billions
+  source: mandiri-early-highlights
+  values:
+    total_assets: 248358
+    net_earnings: -61033
+- period: '2000'
+  basis: consolidated
+  audit: audited
+  unit: billions
+  source: mandiri-early-highlights
+  values:
+    total_assets: 253355
+    net_earnings: 1181
+- period: '2001'
+  basis: consolidated
+  audit: audited
+  unit: billions
+  source: mandiri-early-highlights
+  values:
+    total_assets: 262291
+    net_earnings: 2746
+- period: '2002'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-income-2002
+  values:
+    net_earnings: 3586217
+    net_income_available_to_common_shareholders: 3585589
+- period: '2003'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-income-2003
+  values:
+    net_earnings: 4586066
+    net_income_available_to_common_shareholders: 4586089
+- period: '2004'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-income-2004
+  values:
+    net_earnings: 5255701
+    net_income_available_to_common_shareholders: 5255631
+- period: '2005'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-income-2005
+  values:
+    net_earnings: 604207
+    net_income_available_to_common_shareholders: 603369
+- period: '2006'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-income-2006
+  values:
+    net_earnings: 2422472
+    net_income_available_to_common_shareholders: 2421405
+- period: '2007'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-income-2007
+  values:
+    net_earnings: 4347491
+    net_income_available_to_common_shareholders: 4346224
+- period: '2008'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-income-2008
+  values:
+    net_earnings: 5315316
+    net_income_available_to_common_shareholders: 5312821
+- period: '2009'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-income-2009
+  values:
+    net_earnings: 7198488
+    net_income_available_to_common_shareholders: 7155464
+- period: '2010'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-income-2010
+  values:
+    net_earnings: 9369226
+    net_income_available_to_common_shareholders: 9218298
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2013
+  values:
+    net_income_available_to_common_shareholders: 18203753
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2014
+  values:
+    net_income_available_to_common_shareholders: 19871873
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 20334968
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2016
+  values:
+    net_income_available_to_common_shareholders: 13806565
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2017
+  values:
+    net_income_available_to_common_shareholders: 20639683
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2018
+  values:
+    net_income_available_to_common_shareholders: 25015021
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2019
+  values:
+    net_income_available_to_common_shareholders: 27482133
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2020
+  values:
+    net_income_available_to_common_shareholders: 17119253
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2021
+  values:
+    net_income_available_to_common_shareholders: 28028155
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-income-2022
+  values:
+    net_income_available_to_common_shareholders: 41170637
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-equity-2021
+  values:
+    common_shareholders_equity: 204686612
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-equity-2022
+  values:
+    common_shareholders_equity: 229678786
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-equity-2023
+  values:
+    common_shareholders_equity: 260852784
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-equity-2024
+  values:
+    common_shareholders_equity: 283796429
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-parent-equity-2025
+  values:
+    common_shareholders_equity: 293750669
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-cash-series
+  values:
+    net_cash_from_operating_activities: 129892493
+    net_cash_from_investing_activities: -132477052
+    net_cash_from_financing_activities: -3435459
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-cash-series
+  values:
+    net_cash_from_operating_activities: 99975305
+    net_cash_from_investing_activities: -41889931
+    net_cash_from_financing_activities: 13329320
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-cash-series
+  values:
+    net_cash_from_operating_activities: -69803958
+    net_cash_from_investing_activities: 17884187
+    net_cash_from_financing_activities: 21778486
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-cash-series
+  values:
+    net_cash_from_operating_activities: -79558278
+    net_cash_from_investing_activities: 17730695
+    net_cash_from_financing_activities: 57849151
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: mandiri-cash-series
+  values:
+    net_cash_from_operating_activities: 206540138
+    net_cash_from_investing_activities: 787688
+    net_cash_from_financing_activities: -74629896
+- period: 2026-10
+  basis: unconsolidated
+  audit: unaudited
+  unit: millions
+  source: mandiri-oct26-bank-income
+  values:
+    net_earnings: 46523800
+year_stories:
+  '1999':
+    title: Early financial highlights
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-1999
+  '2000':
+    title: Early financial highlights
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2000
+  '2001':
+    title: Early financial highlights
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2001
+  '2002':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2002
+  '2003':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2003
+  '2004':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2004
+  '2005':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2005
+  '2006':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2006
+  '2007':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2007
+  '2008':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2008
+  '2009':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2009
+  '2010':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2010
+  '2011':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2011
+  '2012':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2012
+  '2013':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2013
+  '2014':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2014
+  '2015':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2015
+  '2016':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2016
+  '2017':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2017
+  '2018':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2018
+  '2019':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2019
+  '2020':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2020
+  '2021':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2021
+  '2022':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2022
+  '2023':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2023
+  '2024':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2024
+  '2025':
+    title: Audited financial statements
+    bank: The annual comparison uses the consolidated financial disclosures and the available reviewed historical
+      figures.
+    impact: Annual accounting ratios and capital disclosures identify their reporting basis. Share prices and dividends
+      are adjusted for subsequent stock splits where verified.
+    sources:
+    - mandiri-year-2025
+  '2026':
+    title: September group earnings and prudential ratios
+    bank: Bank Syariah Indonesia was deconsolidated from February 2026. The filed group comparison spans this change
+      in scope.
+    impact: September profit and EPS use the consolidated filing. Published profitability and credit ratios identify
+      the bank-only scope.
+    sources:
+    - mandiri-2026-sep
+    - mandiri-2026-published-ratios

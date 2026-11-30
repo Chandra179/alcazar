@@ -118,7 +118,6 @@ export function ComparePage() {
     const chartMeasures = [
       { match: "CET1 ratio", label: "CET1 Ratio" },
       { match: "CET1 available after minimum capital", label: "CET1 Headroom" },
-      { match: "Gross Stage 3 loan share", label: "Stage 3 NPL" },
     ]
     return chartMeasures
       .map((item) => {
@@ -509,6 +508,9 @@ export function ComparePage() {
                           <span className="ml-1.5 text-[10px] text-muted-foreground">
                             ({cell.period})
                           </span>
+                        ) : null}
+                        {cell.display !== "—" && cell.scope ? (
+                          <div className="text-[10px] text-muted-foreground">{cell.scope}</div>
                         ) : null}
                       </td>
                     ))}

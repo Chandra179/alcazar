@@ -31,13 +31,13 @@ func addAnnualObservations(report *AnalysisReport) {
 		earnings := row.Facts["net_income_available_to_common_shareholders"]
 		if n, ok := parseCanonicalNumber(earnings.NormalizedValue); row.Values["earnings-per-share"].Status == "missing_inputs" &&
 			ok && earnings.Unit == "millions" && earnings.Currency == "IDR" && earnings.AuditedStatus == "audited" &&
-			shares.Value != nil && *shares.Value > 0 && shares.ShareBasis == analysisShareBasis {
+			shares.Value != nil && *shares.Value > 0 && shares.ShareBasis == report.shareBasis() {
 			row.Values["earnings-per-share"] = derived("earnings-per-share", period, "currency per share", n*1e6 / *shares.Value,
 				map[string]any{"parent_earnings": earnings, "split_adjusted_weighted_average_shares": shares})
 		}
 		if _, matched := matchingAnnualEPS(report, row); !matched {
 			adjusted := find("Basic EPS on 2025 share basis", "consolidated", "IDR/share")
-			if adjusted.Value != nil && adjusted.ShareBasis == analysisShareBasis {
+			if adjusted.Value != nil && adjusted.ShareBasis == report.shareBasis() {
 				row.Values["earnings-per-share"] = derived("earnings-per-share", period, "currency per share", *adjusted.Value,
 					map[string]any{"reported_eps_on_split_adjusted_basis": adjusted})
 			}
@@ -101,7 +101,7 @@ const bbcaListingYear = "2000"
 
 func (r *AnalysisReport) marketShareObservation(key, period string) analysisObservation {
 	item := r.findObservation(key, r.companyTicker(), period, "market", "IDR/share")
-	if item.ShareBasis != analysisShareBasis {
+	if item.ShareBasis != r.shareBasis() {
 		return analysisObservation{}
 	}
 	return item
@@ -114,7 +114,7 @@ func shareholderReturn(open, close, dividends float64) float64 {
 func matchingAnnualEPS(report *AnalysisReport, row analysisPeriod) (Metric, bool) {
 	exact := row.Values["earnings-per-share"]
 	shares := report.findObservation("Split-adjusted weighted average shares", report.companyTicker(), row.Period, "consolidated", "shares")
-	if exact.Value == nil || shares.ShareBasis != analysisShareBasis || shares.Value == nil || *shares.Value <= 0 {
+	if exact.Value == nil || shares.ShareBasis != report.shareBasis() || shares.Value == nil || *shares.Value <= 0 {
 		return exact, false
 	}
 	if input, ok := exact.Inputs["split_adjusted_weighted_average_shares"].(analysisObservation); ok {
@@ -157,7 +157,7 @@ func annualMarketMetrics(report *AnalysisReport, row analysisPeriod, prior strin
 	eps := report.findObservation("Basic EPS on 2025 share basis", report.companyTicker(), period, "consolidated", "IDR/share")
 	var epsValue float64
 	var epsInput any
-	if eps.Value != nil && eps.ShareBasis == analysisShareBasis {
+	if eps.Value != nil && eps.ShareBasis == report.shareBasis() {
 		epsValue, epsInput = *eps.Value, eps
 	}
 	if exact, ok := matchingAnnualEPS(report, row); ok {
@@ -181,7 +181,7 @@ func annualMarketMetrics(report *AnalysisReport, row analysisPeriod, prior strin
 	equity := row.Facts["common_shareholders_equity"]
 	equityValue, equityOK := parseCanonicalNumber(equity.NormalizedValue)
 	scale, scaleOK := unitScale(equity.Unit)
-	if equityOK && scaleOK && equityValue > 0 && shares.Value != nil && *shares.Value > 0 && shares.ShareBasis == analysisShareBasis {
+	if equityOK && scaleOK && equityValue > 0 && shares.Value != nil && *shares.Value > 0 && shares.ShareBasis == report.shareBasis() {
 		bvps := equityValue * scale / *shares.Value
 		results["price-to-book-ratio"] = derived("price-to-book-ratio", period, "×", *close.Value/bvps,
 			map[string]any{"close": close, "common_equity": equity, "shares": shares, "book_value_per_share": bvps})

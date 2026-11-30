@@ -122,7 +122,7 @@ entries:
     type: formula
     description: Gross customer loans as a percentage of total customer deposits on the same balance-sheet date.
     formula: (gross_loans / customer_deposits) * 100
-    applies_when: Match bank-only or consolidated scope and state whether sharia financing/deposits are included.
+    applies_when: Match bank-only or consolidated scope and state whether sharia financing/deposits are included. Identify a calculation from accounting balances as such and show the separately published regulatory ratio where available, since its eligible loan and deposit perimeter can differ.
     depends_on: [bank-deposit-franchise-resilience, bank-rate-liquidity-and-contingent-risk]
     source: "BCA audited financial statements and OJK bank disclosures; calculation defined for this catalog."
 

@@ -47,6 +47,7 @@ func run(args []string) error {
 	evidencePath := flags.String("evidence", filepath.Join("data", "bbca", "analysis", "evidence.yaml"), "analysis evidence file")
 	bankEvidencePath := flags.String("bank-evidence", "", "optional bank-specific reviewed evidence path")
 	bankScenarioPath := flags.String("bank-scenarios", "", "optional bank stress and valuation assumptions YAML")
+	profilePath := flags.String("profile", "", "optional company profile YAML")
 	if err := flags.Parse(args[1:]); err != nil {
 		return err
 	}
@@ -56,7 +57,7 @@ func run(args []string) error {
 
 	ctx := context.Background()
 	if command == "analysis" {
-		return runAnalysis(ctx, *dbPath, *catalogPath, *evidencePath, *bankCatalogPath, *bankEvidencePath, *bankScenarioPath, *analysisFormat, *view)
+		return runAnalysis(ctx, *dbPath, *catalogPath, *evidencePath, *bankCatalogPath, *bankEvidencePath, *bankScenarioPath, *profilePath, *analysisFormat, *view)
 	}
 	db, err := store.NewSQLite(ctx, *dbPath)
 	if err != nil {
@@ -102,7 +103,7 @@ func run(args []string) error {
 	}
 }
 
-func runAnalysis(ctx context.Context, dbPath, catalogPath, evidencePath, bankCatalogPath, bankEvidencePath, bankScenarioPath, format, view string) error {
+func runAnalysis(ctx context.Context, dbPath, catalogPath, evidencePath, bankCatalogPath, bankEvidencePath, bankScenarioPath, profilePath, format, view string) error {
 	switch format {
 	case "markdown", "html", "json", "facts-hash":
 	default:
@@ -129,7 +130,7 @@ func runAnalysis(ctx context.Context, dbPath, catalogPath, evidencePath, bankCat
 		_, err = fmt.Fprintln(os.Stdout, hash)
 		return err
 	}
-	report, err := financials.BuildAnalysisWithBankScenarios(ctx, db, catalogPath, evidencePath, bankCatalogPath, bankEvidencePath, bankScenarioPath)
+	report, err := financials.BuildAnalysisWithProfile(ctx, db, catalogPath, evidencePath, bankCatalogPath, bankEvidencePath, bankScenarioPath, profilePath)
 	if err != nil {
 		return err
 	}

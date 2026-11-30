@@ -70,17 +70,19 @@ func YearlyChartSections(sections []Section) []Section {
 				Body: template.HTML(renderProfitROEComboSVG(series, unit)),
 				Note: skippedNote,
 			},
-			{
-				Tag:      "Multi-Decade Compounding",
-				Title:    fmt.Sprintf("Indexed growth on logarithmic scale (%s = 100)", series[0].Label),
-				Subtitle: "Log scale compares early compounding pace equally alongside recent years.",
-				Legend: []ChartLegend{
-					{Label: "Cumulative total return (incl. dividends)", Color: "#0f766e", Kind: "line"},
-					{Label: "Group profit index", Color: "#334155", Kind: "line"},
-				},
-				Body: template.HTML(renderIndexedLogSVG(series)),
-			},
 		},
+	}
+	if matched := latestMatchedReturnSeries(series); len(matched) > 1 {
+		page1.Charts = append(page1.Charts, ChartBlock{
+			Tag:      "Multi-Decade Compounding",
+			Title:    fmt.Sprintf("Indexed growth on logarithmic scale (%s = 100)", matched[0].Label),
+			Subtitle: "Compounds the latest uninterrupted series of verified annual returns.",
+			Legend: []ChartLegend{
+				{Label: "Cumulative total return (incl. dividends)", Color: "#0f766e", Kind: "line"},
+				{Label: "Group profit index", Color: "#334155", Kind: "line"},
+			},
+			Body: template.HTML(renderIndexedLogSVG(matched)),
+		})
 	}
 
 	page2 := Section{
@@ -113,6 +115,17 @@ func YearlyChartSections(sections []Section) []Section {
 	}
 
 	return []Section{page1, page2}
+}
+
+func latestMatchedReturnSeries(series []annualPoint) []annualPoint {
+	start := len(series) - 1
+	for start > 0 && series[start].TotalReturn != nil && series[start].Year == series[start-1].Year+1 {
+		start--
+	}
+	for start < len(series) && (series[start].Profit == nil || *series[start].Profit <= 0) {
+		start++
+	}
+	return series[start:]
 }
 
 func returnStartLabel(series []annualPoint) string {

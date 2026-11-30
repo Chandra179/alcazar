@@ -31,10 +31,16 @@ def render_pdf(html_path: Path, output_path: Path) -> None:
             "--disable-gpu",
             "--no-sandbox",
             "--no-pdf-header-footer",
+            f"--user-data-dir={Path(directory, 'chrome-profile').resolve()}",
             f"--print-to-pdf={draft.resolve()}",
             html_path.resolve().as_uri(),
         ]
-        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+        try:
+            subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+        except subprocess.CalledProcessError as error:
+            raise SystemExit(f"Chrome PDF export failed ({error.returncode})\n{error.stderr.strip()}") from error
+        if not draft.is_file() or not draft.stat().st_size:
+            raise SystemExit("Chrome exited without producing a PDF.")
         os.replace(draft, output_path)
 
 

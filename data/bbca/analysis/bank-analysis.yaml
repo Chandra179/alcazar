@@ -1,6 +1,10 @@
-catalog_hash: 41876326179521f10d9010f2ce42a53ef0642d732abe58a8949e4d21a7509d42
-facts_hash: 7a871d482bc0f2ee4e0b05b4dcbc2843f9cd229e8eec43393f25d305d48a7cec
+catalog_hash: e9a4670578c6ef6995833b547b1b6d6de1693e7aa5307012347a66c248ff6162
+facts_hash: 29f0562762e59f152a50d22c1f91363b88d5f5b2b8b41359a61a10a3ebe85007
 sources:
+  bank-2026-09-published-ratios:
+    title: BCA September 2026 published financial ratios
+    url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-financial-report-september-2026.pdf#page=5
+    where: PDF p. 5, bank-only regulatory loan-to-deposit ratio
   fy2018-loans:
     title: BCA audited financial statements FY2018
     url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=64
@@ -396,6 +400,15 @@ sources:
     url: https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=12
     where: PDF p. 12, CASA to total funding.
 observations:
+- key: Published loan-to-deposit ratio
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  basis: unconsolidated
+  unit: '%'
+  value: 79.82
+  source: bank-2026-09-published-ratios
+  subject: BBCA
 - key: Gross loans and financing
   period: '2017'
   period_type: balance

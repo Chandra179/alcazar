@@ -151,22 +151,27 @@ export function extractAnnualSeries(report: AnalysisReport): AnnualPoint[] {
     points.push(point)
   }
 
-  // Index profit & cumulative total return from the first year with positive profit & ROE
-  const baseIndex = points.findIndex((p) => p.profit !== null && p.profit > 0 && p.roe !== null)
-  if (baseIndex >= 0) {
-    const baseProfit = points[baseIndex].profit!
-    let cumulativeReturn = 100
-    for (let i = baseIndex; i < points.length; i++) {
-      const p = points[i]
-      if (p.profit !== null && p.profit > 0) {
-        p.profitIndex = Number(((p.profit / baseProfit) * 100).toFixed(2))
+  const baseProfit = points.find((p) => p.profit !== null && p.profit > 0 && p.roe !== null)?.profit
+  if (baseProfit) {
+    for (const point of points) {
+      if (point.profit !== null && point.profit > 0) {
+        point.profitIndex = Number(((point.profit / baseProfit) * 100).toFixed(2))
       }
-      if (i === baseIndex) {
-        p.returnIndex = 100
-      } else if (p.totalReturn !== null) {
-        cumulativeReturn = cumulativeReturn * (1 + p.totalReturn / 100)
-        p.returnIndex = Number(cumulativeReturn.toFixed(2))
-      }
+    }
+  }
+
+  // Index the latest uninterrupted span. A missing return changes the opening value of every later year.
+  let returnBase = points.length - 1
+  while (returnBase > 0 && points[returnBase].totalReturn !== null &&
+    points[returnBase].year === points[returnBase - 1].year + 1) {
+    returnBase--
+  }
+  if (returnBase >= 0 && returnBase < points.length - 1) {
+    let cumulative = 100
+    points[returnBase].returnIndex = cumulative
+    for (const point of points.slice(returnBase + 1)) {
+      cumulative *= 1 + point.totalReturn! / 100
+      point.returnIndex = Number(cumulative.toFixed(2))
     }
   }
 

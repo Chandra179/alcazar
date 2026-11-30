@@ -1,6 +1,10 @@
 catalog_hash: 254205888b94923034e81ab201aef30b2b900ffa90063165af8280f7b8927b42
-facts_hash: 7a871d482bc0f2ee4e0b05b4dcbc2843f9cd229e8eec43393f25d305d48a7cec
+facts_hash: 29f0562762e59f152a50d22c1f91363b88d5f5b2b8b41359a61a10a3ebe85007
 sources:
+  bbca-2026-09-published-ratios:
+    title: BCA September 2026 published financial ratios
+    url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-financial-report-september-2026.pdf#page=5
+    where: PDF p. 5, bank-only financial ratios for September 2026 and September 2025
   bank-opening-p139:
     title: BCA FY2025 audited bank-only appendix
     url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=139
@@ -321,8 +325,8 @@ sources:
     where: National monthly inflation 1996–2006 table, cumulative row
   lar9m26:
     title: BCA September 2026 analyst presentation
-    url: https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=17
-    where: Slide 17, consolidated loan-at-risk and coverage series
+    url: https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=18
+    where: PDF p. 18, consolidated loan-at-risk and coverage series
   bca_life_audited_2025-p1:
     title: BCA_Life_audited_2025
     url: https://www.bcalife.co.id/storage/financials/laporan-keuangan-bca-life-tahun-2025-1777555983.pdf#page=1
@@ -632,6 +636,76 @@ sources:
     url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2024/20240215-buku-bca-ar-2023-eng-website.pdf
     where: Financial Highlights, 2020-2023 CAR
 observations:
+- key: Return on assets (after tax)
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 3.81
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
+- key: Return on assets (after tax)
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 3.97
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
+- key: Return on assets (before tax)
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 4.65
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
+- key: Return on assets (before tax)
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 4.87
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
+- key: Return on equity
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 23.9
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
+- key: Return on equity
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 24.08
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
+- key: Net interest margin
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 5.41
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
+- key: Net interest margin
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 5.76
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
+- key: Gross NPL
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 1.79
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
+- key: Gross NPL
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 2.1
+  source: bbca-2026-09-published-ratios
+  subject: BBCA
 - key: Net interest and sharia income
   period: '2024'
   basis: consolidated
@@ -4843,6 +4917,7 @@ statement_inputs:
   values:
     income_before_tax: 6066603
     income_tax_expense: 1823794
+    net_earnings: 4242809
 - period: '2010'
   basis: consolidated
   audit: audited

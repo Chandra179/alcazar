@@ -66,6 +66,7 @@ export interface Pillar3Row {
     display: string
     numeric: number | null
     period: string
+    scope: string
   }[]
 }
 
@@ -142,6 +143,8 @@ const SCORECARD_SPEC: {
   rows: {
     label: string
     prefix: string
+    interimPrefix?: string
+    interimLabel?: string
     unit: "T" | "%" | "×"
     dir: Directionality
     annualOnly?: boolean
@@ -150,8 +153,8 @@ const SCORECARD_SPEC: {
   {
     title: "Scale & Funding",
     rows: [
-      { label: "Group profit", prefix: "Group profit", unit: "T", dir: "high" },
-      { label: "Loans (group)", prefix: "Loans (group)", unit: "T", dir: "neutral" },
+      { label: "Group profit", prefix: "Group profit", interimPrefix: "Group · January–September profit", unit: "T", dir: "high" },
+      { label: "Loans (group)", prefix: "Loans (group)", interimPrefix: "Loans · group", unit: "T", dir: "neutral" },
       { label: "Customer deposits (group)", prefix: "Customer deposits (group)", unit: "T", dir: "neutral" },
       { label: "CASA mix", prefix: "Low-cost deposit mix (CASA)", unit: "%", dir: "high" },
     ],
@@ -159,16 +162,17 @@ const SCORECARD_SPEC: {
   {
     title: "Profitability",
     rows: [
-      { label: "Return on equity (ROE)", prefix: "Return on equity", unit: "%", dir: "high" },
-      { label: "Return on assets (ROA)", prefix: "Return on assets", unit: "%", dir: "high" },
-      { label: "Net interest margin (NIM)", prefix: "Net interest margin", unit: "%", dir: "high" },
+      { label: "Return on equity (ROE)", prefix: "Return on equity", interimLabel: "ROE (bank only)", unit: "%", dir: "high" },
+      { label: "Return on assets (ROA)", prefix: "Return on assets", interimPrefix: "Return on assets (before tax)",
+        interimLabel: "ROA (before tax, bank only)", unit: "%", dir: "high" },
+      { label: "Net interest margin (NIM)", prefix: "Net interest margin", interimLabel: "NIM (bank only)", unit: "%", dir: "high" },
     ],
   },
   {
     title: "Asset Quality & Capital",
     rows: [
-      { label: "Gross NPL (bank only)", prefix: "Gross non-performing loans", unit: "%", dir: "low" },
-      { label: "Capital adequacy (CAR)", prefix: "Capital adequacy ratio", unit: "%", dir: "high" },
+      { label: "Gross NPL (bank only)", prefix: "Gross non-performing loans", interimPrefix: "Gross NPL", unit: "%", dir: "low" },
+      { label: "Capital adequacy (CAR)", prefix: "Capital adequacy ratio", interimPrefix: "Capital adequacy · group", unit: "%", dir: "high" },
     ],
   },
   {
@@ -198,9 +202,10 @@ export function buildScorecardGroups(
     const rows: ScorecardRow[] = grp.rows
       .filter((r) => !(mode === "interim" && r.annualOnly))
       .map((spec) => {
+        const prefix = mode === "interim" ? (spec.interimPrefix ?? spec.prefix) : spec.prefix
         const raw = entries.map((e) => {
           const sec = getSectionsByKind(e.report, mode)[0]
-          const display = extractRowValue(sec, spec.prefix)
+          const display = extractRowValue(sec, prefix)
           const numeric = parseMetricNumber(display)
           return { id: e.id, display, numeric }
         })
@@ -212,8 +217,8 @@ export function buildScorecardGroups(
         }
         const anchorNum = raw[0]?.numeric ?? null
         return {
-          label: spec.label,
-          measurePrefix: spec.prefix,
+          label: mode === "interim" ? (spec.interimLabel ?? spec.label) : spec.label,
+          measurePrefix: prefix,
           unit: spec.unit,
           dir: spec.dir,
           values: raw.map((r, idx) => ({
@@ -252,13 +257,15 @@ export function buildAlignedAnnualSeries(
   const baseById = new Map<string, number>()
   if (metric === "profitIndex" || metric === "returnIndex") {
     const sourceKey = metric === "profitIndex" ? "profit" : "returnIndex"
+    const baseline = years.find((year) => entries.every((entry) => {
+      const value = seriesById.get(entry.id)?.find((point) => point.year === year)?.[sourceKey]
+      return value != null && value > 0
+    }))
     for (const e of entries) {
-      const pts = seriesById.get(e.id) ?? []
-      const firstInWindow = years
-        .map((y) => pts.find((p) => p.year === y)?.[sourceKey] ?? null)
-        .find((v): v is number => v !== null && v > 0)
-      if (firstInWindow) baseById.set(e.id, firstInWindow)
+      const value = seriesById.get(e.id)?.find((point) => point.year === baseline)?.[sourceKey]
+      if (value != null) baseById.set(e.id, value)
     }
+    if (baseline !== undefined) years = years.filter((year) => year >= baseline)
   }
 
   return years.map((year) => {
@@ -288,10 +295,12 @@ const PILLAR3_MEASURES = [
   "Common Equity Tier 1 (CET1)",
   "Risk-weighted assets",
   "CET1 ratio",
+  "Total capital ratio (CAR)",
   "CET1 available after minimum capital",
   "Bank-specific CET1 buffer requirements",
   "Cost-to-income ratio",
   "Loan-to-deposit ratio",
+  "Published regulatory loan-to-deposit ratio",
   "Credit cost ratio (YTD)",
   "NPL coverage proxy",
   "Deposit cost ratio (YTD)",
@@ -303,27 +312,17 @@ const PILLAR3_MEASURES = [
 function extractLatestPillar3Cell(
   report: AnalysisReport,
   measure: string,
-): { display: string; numeric: number | null; period: string } {
+): { display: string; numeric: number | null; period: string; scope: string } {
   const section = getSectionById(report, "yearly-bank-risk")
-  const table = section?.tables?.[0]
-  if (!table) return { display: "—", numeric: null, period: "—" }
-
-  const row = table.rows.find((r) => r[0]?.text.trim() === measure)
-  if (!row) return { display: "—", numeric: null, period: "—" }
-
-  // Find latest non-empty, non-dash numeric/value column (skip col 0 measure & Scope column)
-  for (let col = table.headers.length - 1; col >= 1; col--) {
-    if (table.headers[col]?.toLowerCase() === "scope") continue
-    const txt = row[col]?.text.trim()
-    if (txt && txt !== "—") {
-      return {
-        display: txt,
-        numeric: parseMetricNumber(txt),
-        period: table.headers[col] || "—",
-      }
-    }
+  for (const table of section?.tables ?? []) {
+    const row = table.rows.find((r) => r[0]?.text.trim() === measure)
+    const current = table.current_column
+    if (!row || current == null || current < 1) continue
+    const scope = row[table.headers.findIndex((header) => header.toLowerCase() === "scope")]?.text ?? ""
+    const display = row[current]?.text.trim() ?? "—"
+    return { display, numeric: parseMetricNumber(display), period: table.headers[current] || "—", scope }
   }
-  return { display: "—", numeric: null, period: "—" }
+  return { display: "—", numeric: null, period: "—", scope: "" }
 }
 
 export function buildPillar3Comparison(entries: CompareCompanyEntry[]): Pillar3Row[] {

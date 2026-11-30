@@ -57,7 +57,17 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Liquidity coverage · group | 310.93% | **267.66%** | -43.27 pp |
 | Stable funding · group | 159.85% | **156.70%** | -3.15 pp |
 
-**Sources.**  [September 2026 group results](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=8) · [BCA October 2026 publication](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-eng.pdf#page=1) · [Capital and risk disclosure](https://www.bca.co.id/-/media/Files/laporan-exposure/20261027-capital-and-risk-exposure-publication-report-30-september-2026-pdf.pdf#page=2) · [September credit-risk presentation](https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=17)
+### Published profitability and credit ratios (bank only)
+
+| Measure | Sep 2025 | **Sep 2026** | Change |
+| --- | ---: | ---: | ---: |
+| Return on assets (after tax) | 3.97% | **3.81%** | -0.16 pp |
+| Return on assets (before tax) | 4.87% | **4.65%** | -0.22 pp |
+| Return on equity | 24.08% | **23.90%** | -0.18 pp |
+| Net interest margin | 5.76% | **5.41%** | -0.35 pp |
+| Gross NPL | 2.10% | **1.79%** | -0.31 pp |
+
+**Sources.**  [September 2026 group results](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=8) · [BCA October 2026 publication](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-eng.pdf#page=1) · [Capital and risk disclosure](https://www.bca.co.id/-/media/Files/laporan-exposure/20261027-capital-and-risk-exposure-publication-report-30-september-2026-pdf.pdf#page=2) · [September credit-risk presentation](https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=18)
 
 ---
 
@@ -86,19 +96,21 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Bank-specific CET1 buffer requirements | 5.00% | — | **5.00%** | Group |
 | Maximum EVE reduction / Tier 1 capital | 7.07% | 5.24% | **—** | Group |
 | Maximum NII reduction / projected income | 6.18% | 2.51% | **—** | Group |
+| Total capital ratio (CAR) | 30.36% | — | **28.12%** | Group |
 
 ### Bank efficiency, credit & Pillar 3 ratios
 
 | Measure | FY 2025 | Jun 2026 | **Sep 2026** | Scope |
 | --- | ---: | ---: | ---: | --- |
 | Cost-to-income ratio | 32.80% | 31.79% | **32.00%** | Group |
-| Loan-to-deposit ratio | 79.56% | 80.81% | **81.84%** | Bank only |
+| Loan-to-deposit ratio | 79.56% | 80.81% | **81.84%** | Bank only (accounting balances) |
 | Credit cost ratio (YTD) | 0.51% | 0.25% | **0.36%** | Bank only |
 | NPL coverage proxy | 186.35% | 167.66% | **169.86%** | Bank only |
 | Deposit cost ratio (YTD) | 0.86% | 0.43% | **0.64%** | Group |
 | Basel III leverage ratio | 15.74% | 14.48% | **15.33%** | Group |
 | Liquidity coverage ratio (LCR) | 310.93% | 279.63% | **267.66%** | Group |
 | Net stable funding ratio (NSFR) | 159.85% | 155.11% | **156.70%** | Group |
+| Published regulatory loan-to-deposit ratio | — | — | **79.82%** | Bank only |
 
 ### Issuer-reported CASA at September 2026
 
@@ -164,9 +176,11 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Measure | 2024 | **2025** | Change |
 | --- | ---: | ---: | ---: |
 | **Business growth** |  |  |  |
+| Total assets (group) | 1,449.30T | **1,586.83T** | +9.5% |
 | Loans (group) | 921.88T | **992.90T** | +7.7% |
 | Customer deposits (group) | 1,133.61T | **1,249.04T** | +10.2% |
 | Low-cost deposit mix (CASA) (group) | 81.50% | **83.70%** | +2.20 pp |
+| Total equity (group) | 262.84T | **281.69T** | +7.2% |
 | **Earnings** |  |  |  |
 | Group profit | 54.85T | **57.56T** | +4.9% |
 | Earnings per share | 445 Rp | **467 Rp** | +22 Rp |
@@ -209,9 +223,11 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Measure | 2023 | **2024** | Change |
 | --- | ---: | ---: | ---: |
 | **Business growth** |  |  |  |
+| Total assets (group) | 1,408.11T | **1,449.30T** | +2.9% |
 | Loans (group) | 810.39T | **921.88T** | +13.8% |
 | Customer deposits (group) | 1,101.67T | **1,133.61T** | +2.9% |
 | Low-cost deposit mix (CASA) (group) | 80.30% | **81.50%** | +1.20 pp |
+| Total equity (group) | 242.54T | **262.84T** | +8.4% |
 | **Earnings** |  |  |  |
 | Group profit | 48.66T | **54.85T** | +12.7% |
 | Earnings per share | 395 Rp | **445 Rp** | +50 Rp |
@@ -231,10 +247,10 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | **Shareholder outcome** |  |  |  |
 | Share-price change | +9.94% | **+2.93%** | -7.02 pp |
 | Return including cash dividends | +12.43% | **+5.88%** | -6.55 pp |
-| Price / earnings | 23.82× | **21.75×** | -2.07× |
+| Price / earnings | 23.80× | **21.75×** | -2.05× |
 | Price / book value | 4.78× | **4.54×** | -0.24× |
 | Dividend yield | 2.26% | **2.87%** | +0.61 pp |
-| Dividend payout | 68.43% | **67.44%** | -0.99 pp |
+| Dividend payout | 68.35% | **67.44%** | -0.91 pp |
 | Return after inflation | +9.57% | **+4.24%** | -5.33 pp |
 
 **Sources.**  [2024 annual report](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2025/20250306-BCA-AR-2024-ENG.pdf#page=20) · [Share-price records](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=17) · [Audited statements](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9) · [Dividend history](https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden)
@@ -254,12 +270,14 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Measure | 2022 | **2023** | Change |
 | --- | ---: | ---: | ---: |
 | **Business growth** |  |  |  |
+| Total assets (group) | 1,314.73T | **1,408.11T** | +7.1% |
 | Loans (group) | 711.26T | **810.39T** | +13.9% |
 | Customer deposits (group) | 1,039.72T | **1,101.67T** | +6.0% |
 | Low-cost deposit mix (CASA) (group) | 81.60% | **80.30%** | -1.30 pp |
+| Total equity (group) | 221.18T | **242.54T** | +9.7% |
 | **Earnings** |  |  |  |
 | Group profit | 40.76T | **48.66T** | +19.4% |
-| Earnings per share | 330 Rp | **395 Rp** | +64 Rp |
+| Earnings per share | 330 Rp | **395 Rp** | +65 Rp |
 | Return on assets | 3.21% | **3.57%** | +0.37 pp |
 | Return on equity | 19.23% | **20.99%** | +1.77 pp |
 | Net interest margin (bank only) | 5.30% | **5.50%** | +0.20 pp |
@@ -269,15 +287,16 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Gross non-performing loans (bank only) | 1.80% | **1.90%** | +0.10 pp |
 | Loans at risk (bank only) | 10.40% | **6.90%** | -3.50 pp |
 | **Capital and liquidity** |  |  |  |
+| Capital adequacy ratio (bank only) | 25.80% | **29.40%** | +3.60 pp |
 | 30-day liquidity coverage (bank only) | 393.50% | **357.80%** | -35.70 pp |
 | Stable funding ratio (group) | 171.10% | **168.60%** | -2.50 pp |
 | **Shareholder outcome** |  |  |  |
 | Share-price change | +17.12% | **+9.94%** | -7.18 pp |
 | Return including cash dividends | +19.25% | **+12.43%** | -6.82 pp |
-| Price / earnings | 25.87× | **23.82×** | -2.05× |
+| Price / earnings | 25.91× | **23.80×** | -2.11× |
 | Price / book value | 4.77× | **4.78×** | +0.02× |
 | Dividend yield | 1.81% | **2.26%** | +0.45 pp |
-| Dividend payout | 62.04% | **68.43%** | +6.39 pp |
+| Dividend payout | 62.12% | **68.35%** | +6.23 pp |
 | Return after inflation | +13.02% | **+9.57%** | -3.45 pp |
 
 **Sources.**  [2023 annual report](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2024/20240215-buku-bca-ar-2023-eng-website.pdf#page=18) · [Share-price records](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=17) · [Audited statements](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9) · [Dividend history](https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden)
@@ -297,12 +316,14 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Measure | 2021 | **2022** | Change |
 | --- | ---: | ---: | ---: |
 | **Business growth** |  |  |  |
+| Total assets (group) | 1,228.34T | **1,314.73T** | +7.0% |
 | Loans (group) | 636.99T | **711.26T** | +11.7% |
 | Customer deposits (group) | 975.95T | **1,039.72T** | +6.5% |
 | Low-cost deposit mix (CASA) (group) | 78.60% | **81.60%** | +3.00 pp |
+| Total equity (group) | 202.85T | **221.18T** | +9.0% |
 | **Earnings** |  |  |  |
 | Group profit | 31.44T | **40.76T** | +29.6% |
-| Earnings per share | 255 Rp | **330 Rp** | +76 Rp |
+| Earnings per share | 255 Rp | **330 Rp** | +75 Rp |
 | Return on assets | 2.73% | **3.21%** | +0.48 pp |
 | Return on equity | 16.23% | **19.23%** | +3.00 pp |
 | Net interest margin (bank only) | 5.10% | **5.30%** | +0.20 pp |
@@ -312,15 +333,16 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Gross non-performing loans (bank only) | 2.20% | **1.80%** | -0.40 pp |
 | Loans at risk (bank only) | 15.20% | **10.40%** | -4.80 pp |
 | **Capital and liquidity** |  |  |  |
+| Capital adequacy ratio (bank only) | 25.70% | **25.80%** | +0.10 pp |
 | 30-day liquidity coverage (bank only) | 396.30% | **393.50%** | -2.80 pp |
 | Stable funding ratio (group) | 180.70% | **171.10%** | -9.60 pp |
 | **Shareholder outcome** |  |  |  |
 | Share-price change | +7.83% | **+17.12%** | +9.29 pp |
 | Return including cash dividends | +9.47% | **+19.25%** | +9.77 pp |
-| Price / earnings | 28.64× | **25.87×** | -2.76× |
+| Price / earnings | 28.63× | **25.91×** | -2.72× |
 | Price / book value | 4.44× | **4.77×** | +0.33× |
 | Dividend yield | 1.53% | **1.81%** | +0.29 pp |
-| Dividend payout | 56.89% | **62.04%** | +5.15 pp |
+| Dividend payout | 56.86% | **62.12%** | +5.26 pp |
 | Return after inflation | +7.46% | **+13.02%** | +5.55 pp |
 
 **Sources.**  [2022 annual report](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20230216-bca-ar-2022-inggris.pdf#page=18) · [Share-price records](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=17) · [Audited statements](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9) · [Dividend history](https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden)
@@ -340,30 +362,33 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Measure | 2020 | **2021** | Change |
 | --- | ---: | ---: | ---: |
 | **Business growth** |  |  |  |
+| Total assets (group) | 1,075.57T | **1,228.34T** | +14.2% |
 | Loans (group) | — | **636.99T** | level only |
 | Customer deposits (group) | — | **975.95T** | level only |
-| Low-cost deposit mix (CASA) (group) | — | **78.60%** | level only |
+| Low-cost deposit mix (CASA) (group) | 77.00% | **78.60%** | +1.60 pp |
+| Total equity (group) | 184.71T | **202.85T** | +9.8% |
 | **Earnings** |  |  |  |
 | Group profit | 27.15T | **31.44T** | +15.8% |
 | Earnings per share | 220 Rp | **255 Rp** | +35 Rp |
 | Return on assets | 2.72% | **2.73%** | +0.01 pp |
 | Return on equity | 15.13% | **16.23%** | +1.10 pp |
-| Net interest margin (bank only) | — | **5.10%** | level only |
+| Net interest margin (bank only) | 5.70% | **5.10%** | -0.60 pp |
 | Operating cash flow | 50.98T | **126.19T** | +147.5% |
 | Capital spending / earnings (10-year) | 12.62% | **12.04%** | -0.58 pp |
 | **Credit risk** |  |  |  |
-| Gross non-performing loans (bank only) | — | **2.20%** | level only |
+| Gross non-performing loans (bank only) | 1.80% | **2.20%** | +0.40 pp |
 | Loans at risk (bank only) | — | **15.20%** | level only |
 | **Capital and liquidity** |  |  |  |
+| Capital adequacy ratio (bank only) | 25.80% | **25.70%** | -0.10 pp |
 | 30-day liquidity coverage (bank only) | — | **396.30%** | level only |
 | Stable funding ratio (group) | — | **180.70%** | level only |
 | **Shareholder outcome** |  |  |  |
 | Share-price change | +1.27% | **+7.83%** | +6.56 pp |
 | Return including cash dividends | +2.33% | **+9.47%** | +7.15 pp |
-| Price / earnings | 30.76× | **28.64×** | -2.12× |
+| Price / earnings | 30.76× | **28.63×** | -2.13× |
 | Price / book value | 4.52× | **4.44×** | -0.08× |
 | Dividend yield | 1.04% | **1.53%** | +0.48 pp |
-| Dividend payout | 48.16% | **56.89%** | +8.72 pp |
+| Dividend payout | 48.16% | **56.86%** | +8.70 pp |
 | Return after inflation | +0.64% | **+7.46%** | +6.83 pp |
 
 **Sources.**  [2021 annual report](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2022/20220217-buku-ar-bca-2021-EN.pdf#page=20) · [Share-price records](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/2026/20260212-BCA-AR-2025-EN.pdf#page=17) · [Audited statements](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=9) · [Dividend history](https://www.bca.co.id/en/tentang-bca/Hubungan-Investor/Informasi-Saham/Riwayat-Deviden)
@@ -382,13 +407,22 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2019 | **2020** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 918.99T | **1,075.57T** | +17.0% |
+| Low-cost deposit mix (CASA) (group) | 75.90% | **77.00%** | +1.10 pp |
+| Total equity (group) | 174.14T | **184.71T** | +6.1% |
 | **Earnings** |  |  |  |
 | Group profit | 28.57T | **27.15T** | -5.0% |
 | Earnings per share | 232 Rp | **220 Rp** | -12 Rp |
 | Return on assets | 3.28% | **2.72%** | -0.55 pp |
 | Return on equity | 17.54% | **15.13%** | -2.41 pp |
+| Net interest margin (bank only) | 6.20% | **5.70%** | -0.50 pp |
 | Operating cash flow | 51.94T | **50.98T** | -1.9% |
 | Capital spending / earnings (10-year) | 13.29% | **12.62%** | -0.67 pp |
+| **Credit risk** |  |  |  |
+| Gross non-performing loans (bank only) | 1.30% | **1.80%** | +0.50 pp |
+| **Capital and liquidity** |  |  |  |
+| Capital adequacy ratio (bank only) | 23.80% | **25.80%** | +2.00 pp |
 | **Shareholder outcome** |  |  |  |
 | Share-price change | +28.56% | **+1.27%** | -27.29 pp |
 | Return including cash dividends | +29.92% | **+2.33%** | -27.60 pp |
@@ -414,13 +448,22 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2018 | **2019** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 824.79T | **918.99T** | +11.4% |
+| Low-cost deposit mix (CASA) (group) | 76.70% | **75.90%** | -0.80 pp |
+| Total equity (group) | 151.75T | **174.14T** | +14.8% |
 | **Earnings** |  |  |  |
 | Group profit | 25.85T | **28.57T** | +10.5% |
 | Earnings per share | 210 Rp | **232 Rp** | +22 Rp |
 | Return on assets | 3.28% | **3.28%** | -0.01 pp |
 | Return on equity | 18.27% | **17.54%** | -0.73 pp |
+| Net interest margin (bank only) | 6.10% | **6.20%** | +0.10 pp |
 | Operating cash flow | 4.91T | **51.94T** | +957.3% |
 | Capital spending / earnings (10-year) | 14.02% | **13.29%** | -0.73 pp |
+| **Credit risk** |  |  |  |
+| Gross non-performing loans (bank only) | 1.40% | **1.30%** | -0.10 pp |
+| **Capital and liquidity** |  |  |  |
+| Capital adequacy ratio (bank only) | 23.40% | **23.80%** | +0.40 pp |
 | **Shareholder outcome** |  |  |  |
 | Share-price change | +18.72% | **+28.56%** | +9.84 pp |
 | Return including cash dividends | +19.91% | **+29.92%** | +10.01 pp |
@@ -446,13 +489,22 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2017 | **2018** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 750.32T | **824.79T** | +9.9% |
+| Low-cost deposit mix (CASA) (group) | 76.30% | **76.70%** | +0.40 pp |
+| Total equity (group) | 131.40T | **151.75T** | +15.5% |
 | **Earnings** |  |  |  |
 | Group profit | 23.32T | **25.85T** | +10.9% |
 | Earnings per share | 189 Rp | **210 Rp** | +21 Rp |
 | Return on assets | 3.27% | **3.28%** | +0.01 pp |
 | Return on equity | 19.13% | **18.27%** | -0.85 pp |
+| Net interest margin (bank only) | 6.20% | **6.10%** | -0.10 pp |
 | Operating cash flow | 9.66T | **4.91T** | -49.1% |
 | Capital spending / earnings (10-year) | 15.11% | **14.02%** | -1.09 pp |
+| **Credit risk** |  |  |  |
+| Gross non-performing loans (bank only) | 1.50% | **1.40%** | -0.10 pp |
+| **Capital and liquidity** |  |  |  |
+| Capital adequacy ratio (bank only) | 23.10% | **23.40%** | +0.30 pp |
 | **Shareholder outcome** |  |  |  |
 | Share-price change | +41.29% | **+18.72%** | -22.57 pp |
 | Return including cash dividends | +42.65% | **+19.91%** | -22.74 pp |
@@ -478,13 +530,22 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2016 | **2017** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 676.74T | **750.32T** | +10.9% |
+| Low-cost deposit mix (CASA) (group) | 77.00% | **76.30%** | -0.70 pp |
+| Total equity (group) | 112.72T | **131.40T** | +16.6% |
 | **Earnings** |  |  |  |
 | Group profit | 20.63T | **23.32T** | +13.0% |
 | Earnings per share | 167 Rp | **189 Rp** | +22 Rp |
 | Return on assets | 3.25% | **3.27%** | +0.02 pp |
 | Return on equity | 20.42% | **19.13%** | -1.29 pp |
+| Net interest margin (bank only) | 6.80% | **6.20%** | -0.60 pp |
 | Operating cash flow | 43.47T | **9.66T** | -77.8% |
 | Capital spending / earnings (10-year) | 16.43% | **15.11%** | -1.32 pp |
+| **Credit risk** |  |  |  |
+| Gross non-performing loans (bank only) | 1.30% | **1.50%** | +0.20 pp |
+| **Capital and liquidity** |  |  |  |
+| Capital adequacy ratio (bank only) | 21.90% | **23.10%** | +1.20 pp |
 | **Shareholder outcome** |  |  |  |
 | Share-price change | +16.54% | **+41.29%** | +24.75 pp |
 | Return including cash dividends | +17.86% | **+42.65%** | +24.79 pp |
@@ -510,13 +571,22 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2015 | **2016** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 594.37T | **676.74T** | +13.9% |
+| Low-cost deposit mix (CASA) (group) | — | **77.00%** | level only |
+| Total equity (group) | 89.62T | **112.72T** | +25.8% |
 | **Earnings** |  |  |  |
 | Group profit | 18.04T | **20.63T** | +14.4% |
 | Earnings per share | 146 Rp | **167 Rp** | +21 Rp |
 | Return on assets | 3.14% | **3.25%** | +0.10 pp |
 | Return on equity | 21.86% | **20.42%** | -1.44 pp |
+| Net interest margin (bank only) | — | **6.80%** | level only |
 | Operating cash flow | 29.46T | **43.47T** | +47.6% |
 | Capital spending / earnings (10-year) | 16.97% | **16.43%** | -0.54 pp |
+| **Credit risk** |  |  |  |
+| Gross non-performing loans (bank only) | — | **1.30%** | level only |
+| **Capital and liquidity** |  |  |  |
+| Capital adequacy ratio (bank only) | — | **21.90%** | level only |
 | **Shareholder outcome** |  |  |  |
 | Share-price change | +1.33% | **+16.54%** | +15.21 pp |
 | Return including cash dividends | +2.50% | **+17.86%** | +15.36 pp |
@@ -542,6 +612,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2014 | **2015** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 553.16T | **594.37T** | +7.5% |
+| Total equity (group) | 75.73T | **89.62T** | +18.4% |
 | **Earnings** |  |  |  |
 | Group profit | 16.51T | **18.04T** | +9.2% |
 | Earnings per share | 134 Rp | **146 Rp** | +12 Rp |
@@ -574,6 +647,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2013 | **2014** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 496.30T | **553.16T** | +11.5% |
+| Total equity (group) | 63.97T | **75.73T** | +18.4% |
 | **Earnings** |  |  |  |
 | Group profit | 14.26T | **16.51T** | +15.8% |
 | Earnings per share | 116 Rp | **134 Rp** | +18 Rp |
@@ -606,6 +682,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2012 | **2013** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 442.99T | **496.30T** | +12.0% |
+| Total equity (group) | 51.90T | **63.97T** | +23.3% |
 | **Earnings** |  |  |  |
 | Group profit | 11.72T | **14.26T** | +21.7% |
 | Earnings per share | 96 Rp | **116 Rp** | +20 Rp |
@@ -637,6 +716,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2011 | **2012** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 381.91T | **442.99T** | +16.0% |
+| Total equity (group) | 42.03T | **51.90T** | +23.5% |
 | **Earnings** |  |  |  |
 | Group profit | 10.82T | **11.72T** | +8.3% |
 | Earnings per share | 89 Rp | **96 Rp** | +7 Rp |
@@ -668,6 +750,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2010 | **2011** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 324.42T | **381.91T** | +17.7% |
+| Total equity (group) | 34.11T | **42.03T** | +23.2% |
 | **Earnings** |  |  |  |
 | Group profit | 8.48T | **10.82T** | +27.6% |
 | Earnings per share | 70 Rp | **89 Rp** | +19 Rp |
@@ -699,6 +784,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2009 | **2010** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 282.39T | **324.42T** | +14.9% |
+| Total equity (group) | 27.86T | **34.11T** | +22.4% |
 | **Earnings** |  |  |  |
 | Group profit | 6.81T | **8.48T** | +24.6% |
 | Earnings per share | 56 Rp | **70 Rp** | +14 Rp |
@@ -730,6 +818,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2008 | **2009** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 245.57T | **282.39T** | +15.0% |
+| Total equity (group) | 23.28T | **27.86T** | +19.7% |
 | **Earnings** |  |  |  |
 | Group profit | 5.78T | **6.81T** | +17.9% |
 | Earnings per share | 47 Rp | **56 Rp** | +9 Rp |
@@ -761,6 +852,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2007 | **2008** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 218.01T | **245.57T** | +12.6% |
+| Total equity (group) | 20.44T | **23.28T** | +13.9% |
 | **Earnings** |  |  |  |
 | Group profit | 4.49T | **5.78T** | +28.7% |
 | Earnings per share | 37 Rp | **47 Rp** | +11 Rp |
@@ -792,6 +886,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2006 | **2007** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 176.80T | **218.01T** | +23.3% |
+| Total equity (group) | 18.07T | **20.44T** | +13.1% |
 | **Earnings** |  |  |  |
 | Group profit | 4.24T | **4.49T** | +5.8% |
 | Earnings per share | 35 Rp | **37 Rp** | +2 Rp |
@@ -822,6 +919,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2005 | **2006** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 150.18T | **176.80T** | +17.7% |
+| Total equity (group) | 15.85T | **18.07T** | +14.0% |
 | **Earnings** |  |  |  |
 | Group profit | 3.60T | **4.24T** | +17.9% |
 | Earnings per share | 29 Rp | **35 Rp** | +5 Rp |
@@ -852,6 +952,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2004 | **2005** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 149.17T | **150.18T** | +0.7% |
+| Total equity (group) | 13.93T | **15.85T** | +13.8% |
 | **Earnings** |  |  |  |
 | Group profit | 3.20T | **3.60T** | +12.6% |
 | Earnings per share | 26 Rp | **29 Rp** | +3 Rp |
@@ -882,6 +985,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2003 | **2004** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 133.26T | **149.17T** | +11.9% |
+| Total equity (group) | 12.63T | **13.93T** | +10.3% |
 | **Earnings** |  |  |  |
 | Group profit | 2.39T | **3.20T** | +33.7% |
 | Earnings per share | 20 Rp | **26 Rp** | +6 Rp |
@@ -912,6 +1018,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2002 | **2003** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 117.30T | **133.26T** | +13.6% |
+| Total equity (group) | 11.51T | **12.63T** | +9.7% |
 | **Earnings** |  |  |  |
 | Group profit | 2.54T | **2.39T** | -5.9% |
 | Earnings per share | 21 Rp | **20 Rp** | -2 Rp |
@@ -942,6 +1051,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2001 | **2002** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 103.21T | **117.30T** | +13.7% |
+| Total equity (group) | 9.77T | **11.51T** | +17.7% |
 | **Earnings** |  |  |  |
 | Group profit | 3.12T | **2.54T** | -18.5% |
 | Earnings per share | 26 Rp | **21 Rp** | -5 Rp |
@@ -972,6 +1084,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 2000 | **2001** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 96.19T | **103.21T** | +7.3% |
+| Total equity (group) | 7.00T | **9.77T** | +39.5% |
 | **Earnings** |  |  |  |
 | Group profit | 1.80T | **3.12T** | +73.1% |
 | Earnings per share | 15 Rp | **26 Rp** | +11 Rp |
@@ -1002,6 +1117,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 1999 | **2000** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 96.45T | **96.19T** | -0.3% |
+| Total equity (group) | 5.12T | **7.00T** | +36.8% |
 | **Earnings** |  |  |  |
 | Group profit | 0.64T | **1.80T** | +181.1% |
 | Earnings per share | 8 Rp | **15 Rp** | +7 Rp |
@@ -1030,6 +1148,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | 1998 | **1999** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | 67.93T | **96.45T** | +42.0% |
+| Total equity (group) | -25.52T | **5.12T** | negative to positive |
 | **Earnings** |  |  |  |
 | Group profit | -28.40T | **0.64T** | negative to positive |
 | Earnings per share | -355 Rp | **8 Rp** | +363 Rp |
@@ -1052,6 +1173,9 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 | Measure | — | **1998** | Change |
 | --- | ---: | ---: | ---: |
+| **Business growth** |  |  |  |
+| Total assets (group) | — | **67.93T** | level only |
+| Total equity (group) | — | **-25.52T** | level only |
 | **Earnings** |  |  |  |
 | Group profit | — | **-28.40T** | level only |
 | Earnings per share | — | **-355 Rp** | level only |

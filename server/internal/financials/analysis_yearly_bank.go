@@ -18,11 +18,15 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 		{bankStage2Rule, "Gross Stage 2 loan share"},
 		{bankStage3Rule, "Gross Stage 3 loan share"},
 	} {
+		basis, scope := "unconsolidated", "Bank only"
+		if metricAt(measure.id, "2026-09", basis) == "—" && metricAt(measure.id, "2026-09", "consolidated") != "—" {
+			basis, scope = "consolidated", "Group (conventional staged loans)"
+		}
 		row := textCells(measure.label,
-			metricAt(measure.id, "2025", "unconsolidated"),
-			metricAt(measure.id, "2026-06", "unconsolidated"),
-			metricAt(measure.id, "2026-09", "unconsolidated"),
-			"Bank only")
+			metricAt(measure.id, "2025", basis),
+			metricAt(measure.id, "2026-06", basis),
+			metricAt(measure.id, "2026-09", basis),
+			scope)
 		compare.Rows = append(compare.Rows, row)
 	}
 	observationValue := func(key, period, basis, unit string, scale float64) string {
@@ -47,11 +51,21 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 		{"CET1 buffer requirements", "Bank-specific CET1 buffer requirements", "%"},
 		{"Maximum EVE reduction relative to Tier 1", "Maximum EVE reduction / Tier 1 capital", "%"},
 		{"Maximum NII reduction relative to projected income", "Maximum NII reduction / projected income", "%"},
+		{"Capital adequacy ratio (KM1)", "Total capital ratio (CAR)", "%"},
 	} {
+		annual := observationValue(measure.key, "2025", "consolidated", measure.unit, 1e-6)
+		june := observationValue(measure.key, "2026-06", "consolidated", measure.unit, 1e-6)
+		september := observationValue(measure.key, "2026-09", "consolidated", measure.unit, 1e-6)
+		if measure.key == "Capital adequacy ratio (KM1)" {
+			if annual == "—" {
+				annual = displayYearlyValue(r.yearlyObservation(measure.key, "2025-12", "consolidated", "%", "percent", 1), "percent")
+			}
+			if september == "—" {
+				september = displayYearlyValue(r.yearlyObservation(measure.key, "2026-09", "consolidated", "%", "percent", 1), "percent")
+			}
+		}
 		compare.Rows = append(compare.Rows, textCells(measure.label,
-			observationValue(measure.key, "2025", "consolidated", measure.unit, 1e-6),
-			observationValue(measure.key, "2026-06", "consolidated", measure.unit, 1e-6),
-			observationValue(measure.key, "2026-09", "consolidated", measure.unit, 1e-6), "Group"))
+			annual, june, september, "Group"))
 	}
 
 	ratios := reportTable{
@@ -64,7 +78,7 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 		id, label, annualPeriod, scope, basis string
 	}{
 		{bankCIRRule, "Cost-to-income ratio", "2025", "Group", "consolidated"},
-		{bankLDRRule, "Loan-to-deposit ratio", "2025", "Bank only", "unconsolidated"},
+		{bankLDRRule, "Loan-to-deposit ratio", "2025", "Bank only (accounting balances)", "unconsolidated"},
 		{bankCreditCostRule, "Credit cost ratio (YTD)", "2025", "Bank only", "unconsolidated"},
 		{bankNPLCoverageRule, "NPL coverage proxy", "2025", "Bank only", "unconsolidated"},
 		{bankDepositCostRule, "Deposit cost ratio (YTD)", "2025", "Group", "consolidated"},
@@ -72,6 +86,13 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 		{bankLCRRule, "Liquidity coverage ratio (LCR)", "2025", "Group", "consolidated"},
 		{bankNSFRRule, "Net stable funding ratio (NSFR)", "2025", "Group", "consolidated"},
 	} {
+		if item.id == bankCreditCostRule && metricAt(item.id, "2026-09", item.basis) == "—" &&
+			metricAt(item.id, "2026-09", "consolidated") != "—" {
+			item.basis, item.scope = "consolidated", "Group"
+		}
+		if item.id == bankDepositCostRule && r.companyTicker() == "BMRI" {
+			item.scope = "Group (conventional deposit proxy)"
+		}
 		vAnnual := metricAt(item.id, item.annualPeriod, item.basis)
 		vJun := metricAt(item.id, "2026-06", item.basis)
 		vSep := metricAt(item.id, "2026-09", item.basis)
@@ -79,6 +100,11 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 			continue
 		}
 		ratios.Rows = append(ratios.Rows, textCells(item.label, vAnnual, vJun, vSep, item.scope))
+	}
+	if published := observationValue("Published loan-to-deposit ratio", "2026-09", "unconsolidated", "%", 1); published != "—" {
+		ratios.Rows = append(ratios.Rows, textCells("Published regulatory loan-to-deposit ratio",
+			observationValue("Published loan-to-deposit ratio", "2025", "unconsolidated", "%", 1),
+			observationValue("Published loan-to-deposit ratio", "2026-06", "unconsolidated", "%", 1), published, "Bank only"))
 	}
 
 	peers := reportTable{Title: "Issuer-reported CASA at September 2026", Headers: []string{"Bank", "Share", "Reported scope"},
@@ -90,7 +116,7 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 		peers.Rows = append(peers.Rows, []reportCell{{Text: item.Subject, Links: r.sourceLinks(item.Source)},
 			{Text: fmt.Sprintf("%.1f%%", *item.Value)}, {Text: item.Basis}})
 	}
-	return reportSection{
+	section := reportSection{
 		ID: "yearly-bank-risk", Kind: "analysis", Title: "Bank risk and funding",
 		Paragraphs: []reportCell{
 			{Label: "Credit", Text: "Stage 2 indicates a significant increase in credit risk. Stage 3 measures credit-impaired loans under the accounting policy. Read both alongside the separately defined prudential NPL series."},
@@ -102,6 +128,21 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 		},
 		Tables: []reportTable{compare, ratios, peers},
 	}
+	if r.companyTicker() != "BBCA" {
+		section.Paragraphs = []reportCell{
+			{Label: "Credit", Text: "Staging ratios cover the disclosed loan balances. Read impairment stages alongside separately defined prudential NPLs."},
+			{Label: "Capital", Text: "Capital and liquidity ratios on a group basis come from the consolidated KM1 disclosure."},
+			{Label: "Funding", Text: "The calculated loan-to-deposit ratio uses accounting balances. Reported CASA comparisons retain each issuer’s definition."},
+		}
+		if r.BankScenarios != nil {
+			var keys []string
+			for _, input := range r.BankScenarios.Inputs {
+				keys = append(keys, input.Source)
+			}
+			section.Paragraphs = append(section.Paragraphs, reportCell{Label: "Sources", Links: r.sourceLinks(keys...)})
+		}
+	}
+	return section
 }
 
 func (r *AnalysisReport) yearlyBankScenarios() reportSection {

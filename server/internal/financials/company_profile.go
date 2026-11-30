@@ -12,28 +12,32 @@ import (
 // CompanyProfile describes the analyzed issuer so the pipeline and UI can
 // generalize across banks and industries without hardcoded ticker constants.
 type CompanyProfile struct {
-	Ticker         string   `yaml:"ticker" json:"ticker"`
-	Name           string   `yaml:"name,omitempty" json:"name,omitempty"`
-	ShortName      string   `yaml:"short_name,omitempty" json:"short_name,omitempty"`
-	Industry       string   `yaml:"industry,omitempty" json:"industry,omitempty"`
-	Currency       string   `yaml:"currency,omitempty" json:"currency,omitempty"`
-	CurrencySymbol string   `yaml:"currency_symbol,omitempty" json:"currency_symbol,omitempty"`
-	ListingYear    string   `yaml:"listing_year,omitempty" json:"listing_year,omitempty"`
-	CPIKey         string   `yaml:"cpi_key,omitempty" json:"cpi_key,omitempty"`
-	Peers          []string `yaml:"peers,omitempty" json:"peers,omitempty"`
+	Ticker          string   `yaml:"ticker" json:"ticker"`
+	Name            string   `yaml:"name,omitempty" json:"name,omitempty"`
+	ShortName       string   `yaml:"short_name,omitempty" json:"short_name,omitempty"`
+	Industry        string   `yaml:"industry,omitempty" json:"industry,omitempty"`
+	Currency        string   `yaml:"currency,omitempty" json:"currency,omitempty"`
+	CurrencySymbol  string   `yaml:"currency_symbol,omitempty" json:"currency_symbol,omitempty"`
+	ListingYear     string   `yaml:"listing_year,omitempty" json:"listing_year,omitempty"`
+	FirstFiscalYear int      `yaml:"first_fiscal_year,omitempty" json:"-"`
+	ShareBasis      string   `yaml:"share_basis,omitempty" json:"-"`
+	CPIKey          string   `yaml:"cpi_key,omitempty" json:"cpi_key,omitempty"`
+	Peers           []string `yaml:"peers,omitempty" json:"peers,omitempty"`
 }
 
 func defaultBBCAProfile() CompanyProfile {
 	return CompanyProfile{
-		Ticker:         "BBCA",
-		Name:           "PT Bank Central Asia Tbk",
-		ShortName:      "BCA",
-		Industry:       "bank",
-		Currency:       "IDR",
-		CurrencySymbol: "Rp",
-		ListingYear:    "2000",
-		CPIKey:         "Indonesia CPI",
-		Peers:          []string{"BBCA", "BBRI", "BMRI"},
+		Ticker:          "BBCA",
+		Name:            "PT Bank Central Asia Tbk",
+		ShortName:       "BCA",
+		Industry:        "bank",
+		Currency:        "IDR",
+		CurrencySymbol:  "Rp",
+		ListingYear:     "2000",
+		FirstFiscalYear: 1998,
+		ShareBasis:      analysisShareBasis,
+		CPIKey:          "Indonesia CPI",
+		Peers:           []string{"BBCA", "BBRI", "BMRI"},
 	}
 }
 
@@ -108,4 +112,11 @@ func (r *AnalysisReport) cpiKey() string {
 		return p.CPIKey
 	}
 	return "Indonesia CPI"
+}
+
+func (r *AnalysisReport) shareBasis() string {
+	if basis := r.profile().ShareBasis; basis != "" {
+		return basis
+	}
+	return analysisShareBasis
 }
