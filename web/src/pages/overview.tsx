@@ -28,7 +28,7 @@ function KpiTooltip({ text, children }: { text: string; children: React.ReactNod
       <TooltipTrigger asChild>
         <span
           tabIndex={0}
-          className="cursor-help border-b border-dotted border-muted-foreground/60 pb-0.5 focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          className="inline-block cursor-help border-b-2 border-dotted border-foreground/50 pb-0.5 focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
           {children}
         </span>
