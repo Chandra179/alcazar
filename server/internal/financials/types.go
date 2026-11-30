@@ -4,9 +4,7 @@ type CatalogEntry struct {
 	ID             string   `yaml:"id" json:"id"`
 	Type           string   `yaml:"type" json:"type"`
 	Description    string   `yaml:"description" json:"description"`
-	Name           string   `yaml:"name,omitempty" json:"name,omitempty"`
 	Formula        string   `yaml:"formula" json:"formula,omitempty"`
-	FormulaLatex   string   `yaml:"formula_latex,omitempty" json:"formula_latex,omitempty"`
 	AppliesWhen    string   `yaml:"applies_when" json:"applies_when,omitempty"`
 	DependsOn      []string `yaml:"depends_on" json:"depends_on,omitempty"`
 	Source         string   `yaml:"source" json:"source,omitempty"`

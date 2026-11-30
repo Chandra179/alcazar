@@ -8,8 +8,6 @@ glossary:
     id: A unique, readable rule name prefixed with bank-.
     type: The entry type; use formula, concept, or heuristic.
     description: The bank-specific question or calculation.
-    name: Optional concise display name for formula cards.
-    formula_latex: KaTeX display equation for a formula entry.
     formula: A formula entry's calculation; its implementation is registered in code.
     applies_when: Scope, periods, interpretation limits, and input requirements.
     depends_on: Shared or overlay rule IDs needed to interpret this rule.
@@ -18,10 +16,8 @@ glossary:
 entries:
   - id: bank-credit-cost-ratio
     type: formula
-    name: Credit cost ratio
     description: Loan impairment expense as a share of average gross loans for the same reporting period.
     formula: (loan_impairment_expense / average_gross_loans) * 100
-    formula_latex: '\frac{\text{loan impairment expense}}{\text{average gross loans}} \times 100'
     applies_when: |-
       - Match the loan-only impairment charge, average gross loan balance, period, units, and reporting scope.
       - Average the opening and closing loan balances. For interim periods, use a matching period-to-date expense and label the result as interim; do not annualize it silently.
@@ -32,10 +28,8 @@ entries:
 
   - id: bank-npl-coverage-ratio
     type: formula
-    name: Non-performing loan coverage ratio
     description: The reported loan-loss allowance divided by gross non-performing loans at the same date.
     formula: (loan_loss_allowance / gross_nonperforming_loans) * 100
-    formula_latex: '\frac{\text{loan loss allowance}}{\text{gross non-performing loans}} \times 100'
     applies_when: |-
       Use an allowance and gross NPL amount with the same date, currency, and bank-only or consolidated scope. Do not substitute loan-at-risk coverage for NPL coverage. If the accounting allowance and prudential NPL definitions do not establish an identical loan perimeter, label the result a proxy and state the classification difference. Read the NPL classification, collateral, write-off policy, and allowance methodology before interpreting the ratio; higher coverage is not proof that expected losses are fully reserved.
     depends_on: [borrower-repayment-capacity]
@@ -43,10 +37,8 @@ entries:
 
   - id: bank-deposit-cost-ratio
     type: formula
-    name: Customer deposit cost ratio
     description: Interest expense on customer deposits divided by average customer deposits for the same period.
     formula: (interest_expense_on_customer_deposits / average_customer_deposits) * 100
-    formula_latex: '\frac{\substack{\text{interest expense on customer} \\ \text{deposits}}}{\text{average customer deposits}} \times 100'
     applies_when: |-
       - Match customer-deposit interest expense with opening and closing customer deposits for the same scope and period. For interim periods, use period-to-date expense without silent annualization and label the result as interim.
       - State whether sharia deposits and other bank funding are included. A deposit-cost measure that excludes them must not be compared with an all-in funding cost.
@@ -96,100 +88,80 @@ entries:
 
   - id: bank-stage-2-loan-share
     type: formula
-    name: Gross Stage 2 loan share
     description: Gross Stage 2 loans as a share of gross loans in the same staging table.
     formula: (gross_stage_2_loans / gross_staged_loans) * 100
-    formula_latex: '\frac{\text{gross Stage 2 loans}}{\text{gross staged loans}} \times 100'
     applies_when: Match reporting date, scope, currency and balance basis. Interpret the share with Stage 1 to Stage 2 transfers, cures, new lending and write-offs. Stage 2 measures increased credit risk under the issuer’s accounting policy.
     depends_on: [bank-underwriting-and-concentration]
     source: "Issuer loan staging disclosures and IFRS Foundation, IFRS 9 expected credit loss model."
 
   - id: bank-stage-3-loan-share
     type: formula
-    name: Gross Stage 3 loan share
     description: Gross Stage 3 loans as a share of gross loans in the same staging table.
     formula: (gross_stage_3_loans / gross_staged_loans) * 100
-    formula_latex: '\frac{\text{gross Stage 3 loans}}{\text{gross staged loans}} \times 100'
     applies_when: Match reporting date, scope, currency and balance basis. Compare with prudential NPL, retaining both definitions and reconciling differences where disclosed.
     depends_on: [bank-underwriting-and-concentration]
     source: "Issuer loan staging disclosures and Basel Committee, Prudential treatment of problem assets."
 
   - id: bank-net-interest-margin
     type: formula
-    name: Net interest margin (NIM)
     description: Net interest income (including sharia margin where consolidated) as a percentage of average earning assets for the same period.
     formula: (net_interest_income / average_earning_assets) * 100
-    formula_latex: '\frac{\text{net interest income}}{\text{average earning assets}} \times 100'
     applies_when: Match scope, currency, and earning-asset definition; label interim period-to-date figures separately from annualized or full-year figures.
     depends_on: [bank-deposit-cost-ratio, bank-through-cycle-earnings-and-value]
     source: "BCA audited financial statements and OJK bank disclosures; calculation defined for this catalog."
 
   - id: bank-cost-to-income-ratio
     type: formula
-    name: Cost-to-income ratio (CIR)
     description: Operating expenses as a percentage of total operating income (net interest income plus non-interest operating income).
     formula: (operating_expenses / operating_income) * 100
-    formula_latex: '\frac{\text{operating expenses}}{\text{operating income}} \times 100'
     applies_when: Match consolidated or bank-only scope and verify whether credit provisions are excluded from operating expenses.
     depends_on: [bank-through-cycle-earnings-and-value]
     source: "BCA audited financial statements and OJK bank disclosures; calculation defined for this catalog."
 
   - id: bank-loan-to-deposit-ratio
     type: formula
-    name: Accounting loan-to-deposit ratio (LDR)
     description: Gross customer loans as a percentage of total customer deposits on the same balance-sheet date.
     formula: (gross_loans / customer_deposits) * 100
-    formula_latex: '\frac{\text{gross loans}}{\text{customer deposits}} \times 100'
     applies_when: Match bank-only or consolidated scope and state whether sharia financing/deposits are included. Identify a calculation from accounting balances as such and show the separately published regulatory ratio where available, since its eligible loan and deposit perimeter can differ.
     depends_on: [bank-deposit-franchise-resilience, bank-rate-liquidity-and-contingent-risk]
     source: "BCA audited financial statements and OJK bank disclosures; calculation defined for this catalog."
 
   - id: bank-casa-ratio
     type: formula
-    name: Current and savings account ratio (CASA)
     description: Current and savings account (CASA) deposits as a percentage of total customer deposits at the same date.
     formula: (casa_deposits / customer_deposits) * 100
-    formula_latex: '\frac{\text{CASA deposits}}{\text{customer deposits}} \times 100'
     applies_when: Retain each issuer's funding denominator (customer deposits vs total funding) when comparing peers.
     depends_on: [bank-deposit-franchise-resilience]
     source: "BCA financial reports and peer bank disclosures; calculation defined for this catalog."
 
   - id: bank-net-write-off-ratio
     type: formula
-    name: Net loan write-off ratio
     description: Net loan write-offs (gross write-offs less recoveries) as a percentage of average gross loans for the period.
     formula: (net_loan_write_offs / average_gross_loans) * 100
-    formula_latex: '\frac{\text{net loan write-offs}}{\text{average gross loans}} \times 100'
     applies_when: Compare alongside credit-cost ratio and allowance releases to distinguish accounting provisioning from realized loan losses.
     depends_on: [bank-credit-cost-ratio, bank-underwriting-and-concentration]
     source: "BCA Note 12 loan-loss allowance roll-forward and IFRS 9 disclosures; calculation defined for this catalog."
 
   - id: bank-leverage-ratio
     type: formula
-    name: Basel III leverage ratio
     description: Basel III Tier 1 capital divided by the regulatory total exposure measure (on- and off-balance-sheet exposures).
     formula: (tier_1_capital / basel_iii_exposure_measure) * 100
-    formula_latex: '\frac{\text{tier 1 capital}}{\text{Basel III exposure measure}} \times 100'
     applies_when: Use consolidated Pillar 3 Capital and Risk Exposure disclosures and compare against the OJK minimum requirement.
     depends_on: [bank-capital-loss-resilience]
     source: "BCA Capital and Risk Exposure (Pillar 3) reports and Basel III Leverage Framework."
 
   - id: bank-lcr-ratio
     type: formula
-    name: Liquidity coverage ratio (LCR)
     description: Liquidity Coverage Ratio — High-Quality Liquid Assets (HQLA) divided by stressed 30-day net cash outflows.
     formula: (high_quality_liquid_assets / net_cash_outflows_30d) * 100
-    formula_latex: '\frac{\text{high quality liquid assets}}{\text{30-day net cash outflows}} \times 100'
     applies_when: Use consolidated Pillar 3 liquidity disclosures and compare against the 100% regulatory minimum.
     depends_on: [bank-rate-liquidity-and-contingent-risk]
     source: "BCA Capital and Risk Exposure (Pillar 3) reports and Basel III LCR standard."
 
   - id: bank-nsfr-ratio
     type: formula
-    name: Net stable funding ratio (NSFR)
     description: Net Stable Funding Ratio — Available Stable Funding (ASF) divided by Required Stable Funding (RSF).
     formula: (available_stable_funding / required_stable_funding) * 100
-    formula_latex: '\frac{\text{available stable funding}}{\text{required stable funding}} \times 100'
     applies_when: Use consolidated Pillar 3 liquidity disclosures and compare against the 100% regulatory minimum.
     depends_on: [bank-deposit-franchise-resilience, bank-rate-liquidity-and-contingent-risk]
     source: "BCA Capital and Risk Exposure (Pillar 3) reports and Basel III NSFR standard."
