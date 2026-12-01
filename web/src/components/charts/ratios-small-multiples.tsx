@@ -2,14 +2,12 @@ import {
   CartesianGrid,
   Line,
   LineChart,
-  ReferenceLine,
   ResponsiveContainer,
   Tooltip,
   XAxis,
   YAxis,
 } from "recharts"
 
-import { computeMedian } from "@/lib/report-data"
 import type { AnnualPoint } from "@/types/analysis"
 
 interface RatioPanelConfig {
@@ -30,18 +28,15 @@ const PANELS: RatioPanelConfig[] = [
 
 interface RatiosSmallMultiplesProps {
   data: AnnualPoint[]
-  showMedian: boolean
 }
 
-export function RatiosSmallMultiples({ data, showMedian }: RatiosSmallMultiplesProps) {
+export function RatiosSmallMultiples({ data }: RatiosSmallMultiplesProps) {
   const activePanels = PANELS.filter((panel) => data.some((d) => d[panel.key] !== null))
   if (activePanels.length === 0) return null
 
   return (
     <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
       {activePanels.map((panel) => {
-        const values = data.map((d) => d[panel.key] as number | null)
-        const median = computeMedian(values)
         const latest = [...data].reverse().find((d) => d[panel.key] !== null)
         const latestVal = latest ? (latest[panel.key] as number) : null
 
@@ -54,10 +49,7 @@ export function RatiosSmallMultiples({ data, showMedian }: RatiosSmallMultiplesP
               </span>
             </div>
             <p className="text-xs text-muted-foreground">
-              {median !== null
-                ? `Median: ${median.toFixed(panel.decimals)}${panel.unit}`
-                : "No median"}
-              {latest ? ` · Latest (${latest.label})` : ""}
+              {latest ? `Latest annual result (${latest.label})` : ""}
             </p>
             <div className="h-[150px] w-full">
               <ResponsiveContainer width="100%" height="100%">
@@ -90,14 +82,6 @@ export function RatiosSmallMultiples({ data, showMedian }: RatiosSmallMultiplesP
                         : ["—", panel.title]
                     }
                   />
-                  {showMedian && median !== null ? (
-                    <ReferenceLine
-                      y={median}
-                      stroke="#94a3b8"
-                      strokeDasharray="4 4"
-                      strokeWidth={1.25}
-                    />
-                  ) : null}
                   <Line
                     type="monotone"
                     dataKey={panel.key}

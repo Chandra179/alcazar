@@ -4,6 +4,7 @@ import { useState } from "react"
 import { AnnualReturnsChart } from "@/components/charts/annual-returns-chart"
 import { RatiosSmallMultiples } from "@/components/charts/ratios-small-multiples"
 import { Button } from "@/components/ui/button"
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import {
   Table,
   TableBody,
@@ -12,31 +13,121 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table"
-import { computeMedian } from "@/lib/report-data"
-import type { AnnualPoint } from "@/types/analysis"
+import type { AnalysisRule, AnnualPoint } from "@/types/analysis"
 
 interface RatiosSectionProps {
   series: AnnualPoint[]
+  rules?: AnalysisRule[]
 }
 
 const METRICS: {
   key: keyof AnnualPoint
   label: string
+  ruleId?: string
+  meaning: string
+  formula: string
   unit: string
   decimals: number
 }[] = [
-  { key: "roe", label: "Return on equity (ROE)", unit: "%", decimals: 2 },
-  { key: "roa", label: "Return on assets (ROA)", unit: "%", decimals: 2 },
-  { key: "nim", label: "Net interest margin (NIM)", unit: "%", decimals: 2 },
-  { key: "pe", label: "Price / earnings (P/E)", unit: "×", decimals: 1 },
-  { key: "pbv", label: "Price / book value (P/BV)", unit: "×", decimals: 2 },
-  { key: "divYield", label: "Dividend yield", unit: "%", decimals: 2 },
-  { key: "totalReturn", label: "Annual total return", unit: "%", decimals: 2 },
+  {
+    key: "roe",
+    label: "Return on equity (ROE)",
+    ruleId: "return-on-equity",
+    meaning: "Net profit available to common shareholders compared with average common equity.",
+    formula: "(net_income_available_to_common_shareholders / average_common_shareholders_equity) * 100",
+    unit: "%",
+    decimals: 2,
+  },
+  {
+    key: "roa",
+    label: "Return on assets (ROA)",
+    ruleId: "return-on-assets",
+    meaning: "Net profit compared with average total assets.",
+    formula: "(net_earnings / average_total_assets) * 100",
+    unit: "%",
+    decimals: 2,
+  },
+  {
+    key: "nim",
+    label: "Net interest margin (NIM)",
+    ruleId: "bank-net-interest-margin",
+    meaning: "Net interest income compared with average earning assets.",
+    formula: "(net_interest_income / average_earning_assets) * 100",
+    unit: "%",
+    decimals: 2,
+  },
+  {
+    key: "pe",
+    label: "Price / earnings (P/E)",
+    ruleId: "price-earnings-ratio",
+    meaning: "Share price compared with annual earnings per share.",
+    formula: "share_price / earnings_per_share",
+    unit: "×",
+    decimals: 1,
+  },
+  {
+    key: "pbv",
+    label: "Price / book value (P/BV)",
+    ruleId: "price-to-book-ratio",
+    meaning: "Share price compared with book value per common share.",
+    formula: "market_price_per_share / book_value_per_common_share",
+    unit: "×",
+    decimals: 2,
+  },
+  {
+    key: "divYield",
+    label: "Dividend yield",
+    ruleId: "dividend-yield",
+    meaning: "Annual cash dividends per share as a percentage of the share price.",
+    formula: "(annual_dividends_per_share / share_price) * 100",
+    unit: "%",
+    decimals: 2,
+  },
+  {
+    key: "totalReturn",
+    label: "Annual total return",
+    meaning: "Share-price change plus cash dividends during the year, before tax and trading fees.",
+    formula: "((current_share_price - prior_share_price + cash_dividends_per_share) / prior_share_price) * 100",
+    unit: "%",
+    decimals: 2,
+  },
 ]
 
-export function RatiosSection({ series }: RatiosSectionProps) {
+function RatioTerm({
+  text,
+  meaning,
+  formula,
+}: {
+  text: string
+  meaning: string
+  formula: string
+}) {
+  return (
+    <Tooltip>
+      <TooltipTrigger asChild>
+        <span
+          tabIndex={0}
+          className="cursor-help underline decoration-dotted decoration-muted-foreground/60 underline-offset-4 focus-visible:outline-none"
+        >
+          {text}
+        </span>
+      </TooltipTrigger>
+      <TooltipContent className="max-w-sm">
+        <div className="space-y-1.5">
+          <p>{meaning}</p>
+          <p className="text-xs">
+            <span className="font-medium">Formula: </span>
+            <code className="break-words">{formula}</code>
+          </p>
+        </div>
+      </TooltipContent>
+    </Tooltip>
+  )
+}
+
+export function RatiosSection({ series, rules = [] }: RatiosSectionProps) {
   const [view, setView] = useState<"table" | "charts">("table")
-  const [showMedian, setShowMedian] = useState(true)
+  const rulesById = new Map(rules.map((item) => [item.rule.id, item.rule]))
 
   const rows = METRICS.map((m) => {
     const vals = series
@@ -44,10 +135,15 @@ export function RatiosSection({ series }: RatiosSectionProps) {
       .filter((x): x is { label: string; v: number } => x.v !== null)
     if (vals.length === 0) return null
     const latest = vals[vals.length - 1]
-    const median = computeMedian(vals.map((x) => x.v))
-    const min = Math.min(...vals.map((x) => x.v))
-    const max = Math.max(...vals.map((x) => x.v))
-    return { ...m, latest, median, min, max }
+    const previous = vals[vals.length - 2] ?? null
+    const rule = m.ruleId ? rulesById.get(m.ruleId) : undefined
+    return {
+      ...m,
+      latest,
+      previous,
+      meaning: rule?.description ?? m.meaning,
+      formula: rule?.formula ?? m.formula,
+    }
   }).filter((r): r is NonNullable<typeof r> => r !== null)
 
   if (rows.length === 0) return null
@@ -60,16 +156,6 @@ export function RatiosSection({ series }: RatiosSectionProps) {
         <h2 className="text-xl font-semibold tracking-tight">Ratios &amp; Valuation</h2>
 
         <div className="flex items-center gap-1.5">
-          {view === "charts" ? (
-            <Button
-              type="button"
-              size="xs"
-              variant={showMedian ? "secondary" : "ghost"}
-              onClick={() => setShowMedian((prev) => !prev)}
-            >
-              Median {showMedian ? "On" : "Off"}
-            </Button>
-          ) : null}
           <Button
             type="button"
             size="xs"
@@ -95,20 +181,22 @@ export function RatiosSection({ series }: RatiosSectionProps) {
 
       {view === "table" ? (
         <div className="min-w-0">
+          <p className="mb-3 max-w-3xl text-sm text-muted-foreground">
+            Compare the latest annual result with the previous year. Use Charts to see the longer history.
+          </p>
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">
                 <TableHead className="pr-4">Ratio</TableHead>
-                <TableHead className="text-right">Latest</TableHead>
-                <TableHead className="text-right">Median</TableHead>
-                <TableHead className="text-right">Range</TableHead>
+                <TableHead className="text-right">Latest annual result</TableHead>
+                <TableHead className="text-right">Previous year</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
               {rows.map((r) => (
                 <TableRow key={r.key}>
                   <TableCell className="pr-4 font-medium whitespace-nowrap">
-                    {r.label}
+                    <RatioTerm text={r.label} meaning={r.meaning} formula={r.formula} />
                   </TableCell>
                   <TableCell className="text-right font-mono font-semibold tabular-nums whitespace-nowrap">
                     {r.latest.v.toFixed(r.decimals)}
@@ -118,11 +206,15 @@ export function RatiosSection({ series }: RatiosSectionProps) {
                     </span>
                   </TableCell>
                   <TableCell className="text-right font-mono text-muted-foreground tabular-nums whitespace-nowrap">
-                    {r.median !== null ? `${r.median.toFixed(r.decimals)}${r.unit}` : "—"}
-                  </TableCell>
-                  <TableCell className="text-right font-mono text-muted-foreground tabular-nums whitespace-nowrap">
-                    {r.min.toFixed(r.decimals)}–{r.max.toFixed(r.decimals)}
-                    {r.unit}
+                    {r.previous ? (
+                      <>
+                        {r.previous.v.toFixed(r.decimals)}
+                        {r.unit}
+                        <span className="ml-1.5 text-xs font-normal">
+                          ({r.previous.label})
+                        </span>
+                      </>
+                    ) : "—"}
                   </TableCell>
                 </TableRow>
               ))}
@@ -131,7 +223,7 @@ export function RatiosSection({ series }: RatiosSectionProps) {
         </div>
       ) : (
         <div className="space-y-6">
-          <RatiosSmallMultiples data={series} showMedian={showMedian} />
+          <RatiosSmallMultiples data={series} />
           {hasReturns ? (
             <div className="min-w-0 space-y-2 pt-2">
               <h3 className="text-sm font-medium">Annual Total Return (%)</h3>

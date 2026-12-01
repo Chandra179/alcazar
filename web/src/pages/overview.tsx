@@ -363,7 +363,10 @@ export function OverviewPage() {
       </section>
 
       {/* 2. RATIOS */}
-      <RatiosSection series={basePoint ? allSeries.filter((p) => p.year >= basePoint.year) : allSeries} />
+      <RatiosSection
+        series={basePoint ? allSeries.filter((p) => p.year >= basePoint.year) : allSeries}
+        rules={report.rules ?? []}
+      />
 
       {/* 3. RISK & STRESS */}
       <RiskStressSection
