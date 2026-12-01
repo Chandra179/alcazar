@@ -23374,8 +23374,53 @@
         "role": "Reviewed input or disclosure"
       },
       {
-        "path": "annual_reports/BNGA_AR_2018.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+        "path": "annual_reports/BNGA_AR_2018_part1.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=1",
+        "period": "2018",
+        "approved": 0,
+        "pending": 0,
+        "corroborated": 0,
+        "role": "No matched evidence"
+      },
+      {
+        "path": "annual_reports/BNGA_AR_2018_part2.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=126",
+        "period": "2018",
+        "approved": 0,
+        "pending": 0,
+        "corroborated": 0,
+        "role": "No matched evidence"
+      },
+      {
+        "path": "annual_reports/BNGA_AR_2018_part3.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=251",
+        "period": "2018",
+        "approved": 0,
+        "pending": 0,
+        "corroborated": 0,
+        "role": "No matched evidence"
+      },
+      {
+        "path": "annual_reports/BNGA_AR_2018_part4.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=376",
+        "period": "2018",
+        "approved": 0,
+        "pending": 0,
+        "corroborated": 0,
+        "role": "No matched evidence"
+      },
+      {
+        "path": "annual_reports/BNGA_AR_2018_part5.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=501",
+        "period": "2018",
+        "approved": 0,
+        "pending": 0,
+        "corroborated": 0,
+        "role": "No matched evidence"
+      },
+      {
+        "path": "annual_reports/BNGA_AR_2018_part6.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
         "period": "2018",
         "approved": 0,
         "pending": 9,
@@ -23391,6 +23436,33 @@
         ],
         "corroborated": 0,
         "role": "Candidates need source review"
+      },
+      {
+        "path": "annual_reports/BNGA_AR_2018_part7.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=751",
+        "period": "2018",
+        "approved": 0,
+        "pending": 0,
+        "corroborated": 0,
+        "role": "No matched evidence"
+      },
+      {
+        "path": "annual_reports/BNGA_AR_2018_part8.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=876",
+        "period": "2018",
+        "approved": 0,
+        "pending": 0,
+        "corroborated": 0,
+        "role": "No matched evidence"
+      },
+      {
+        "path": "annual_reports/BNGA_AR_2018_part9.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=1001",
+        "period": "2018",
+        "approved": 0,
+        "pending": 0,
+        "corroborated": 0,
+        "role": "No matched evidence"
       },
       {
         "path": "audited_statements/BNGA_audited_2018.pdf",
@@ -25664,12 +25736,12 @@
                 "page": 652
               },
               {
-                "id": "8703bd90ad350609d0c4c471725c645b9db5290430cb8f3d6a3245bb8ff298ad",
-                "document": "annual_reports/BNGA_AR_2018.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
-                "locator": "page:706/balance/row:43/column:3",
+                "id": "2dcd08f08873c03a4d3d952d87459cdc1f152083fb7d3063ceb4db3d4f014920",
+                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+                "locator": "page:81/balance/row:43/column:3",
                 "status": "pending",
-                "page": 706
+                "page": 81
               }
             ]
           }
@@ -25705,12 +25777,12 @@
                 "page": 653
               },
               {
-                "id": "83862fd075c477580d7f5c9429576d0df3ac77c9c69af9ed7440e70dcbcf1eca",
-                "document": "annual_reports/BNGA_AR_2018.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
-                "locator": "page:707/balance/row:54/column:3",
+                "id": "6c334c1b861ea912ce1ab928000fb3d4e6db2083019ac73d74e8f3281d824b69",
+                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+                "locator": "page:82/balance/row:54/column:3",
                 "status": "pending",
-                "page": 707
+                "page": 82
               }
             ]
           }
@@ -25746,12 +25818,12 @@
                 "page": 654
               },
               {
-                "id": "c6e1ab30e010316b1120fd4d827d01179ed6c40346993a19ccc618118208ce1f",
-                "document": "annual_reports/BNGA_AR_2018.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
-                "locator": "page:708/balance/row:37/column:3",
+                "id": "ee95ae0ffead909518a95c6d9836a4fbb7ca74fd3f017358d232b1941fe867c2",
+                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+                "locator": "page:83/balance/row:37/column:3",
                 "status": "pending",
-                "page": 708
+                "page": 83
               }
             ]
           }
@@ -25902,12 +25974,12 @@
                 "page": 652
               },
               {
-                "id": "47c4e059ee59f4189625b6e8e510e90730bbfd9f32e1dce545aeb39ba11658f6",
-                "document": "annual_reports/BNGA_AR_2018.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
-                "locator": "page:706/balance/row:43/column:2",
+                "id": "352157aa0483a0cfc02cb2c36fba6681f1be384963ef2c7a70b11edb35c585a2",
+                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+                "locator": "page:81/balance/row:43/column:2",
                 "status": "pending",
-                "page": 706
+                "page": 81
               },
               {
                 "id": "6a408cc7b324d8ce486518432973fbf79620a72d5ef32efd24fc0538d9bcd952",
@@ -25943,12 +26015,12 @@
                 "page": 653
               },
               {
-                "id": "1f8ee08a9e94d4b1f8165c95f320301fd71ad0c2a8716289ffc3c0c1d0d90b24",
-                "document": "annual_reports/BNGA_AR_2018.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
-                "locator": "page:707/balance/row:54/column:2",
+                "id": "d9da12e4e05339e5dafd7d2f793ddd73d3bcd7e59c7a971b4bb79f85cf7a0e76",
+                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+                "locator": "page:82/balance/row:54/column:2",
                 "status": "pending",
-                "page": 707
+                "page": 82
               },
               {
                 "id": "e2409bffae1347b8c5f9eecbf77a7b2c51f1fa0d588e08335eafdf4533f71fa0",
@@ -25984,12 +26056,12 @@
                 "page": 654
               },
               {
-                "id": "96c7b0ad5a09fe2f16456a0c4b557c0f93cfe266ac191f00f5c81c8a22765166",
-                "document": "annual_reports/BNGA_AR_2018.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
-                "locator": "page:708/balance/row:37/column:2",
+                "id": "1e1faaf6b3f85e7f926e5ad65b69557c819943cafebb1187d143d3c5eb987e7f",
+                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+                "locator": "page:83/balance/row:37/column:2",
                 "status": "pending",
-                "page": 708
+                "page": 83
               },
               {
                 "id": "0094d3a28cb2747fadc52c9b6f5d88d69ebd73b35e9bc8406b476a6c14efa0d3",
@@ -26140,12 +26212,12 @@
             "value": "266781498000000",
             "sources": [
               {
-                "id": "b2142732067dd718a7eb1d76db19d8455f92e08f8db426dc42c40c88e089aca2",
-                "document": "annual_reports/BNGA_AR_2018.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
-                "locator": "page:706/balance/row:43/column:1",
+                "id": "f1139fd4456ed187f07891a3d02a3a20819661deca9150bf71a296afdb2122a4",
+                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+                "locator": "page:81/balance/row:43/column:1",
                 "status": "pending",
-                "page": 706
+                "page": 81
               },
               {
                 "id": "131c636dd325fcc1ee1f473c3e909c1a3d5e90f118aced807854b7a67e1a41a1",
@@ -26181,12 +26253,12 @@
             "value": "227200919000000",
             "sources": [
               {
-                "id": "6a936a8f52ccf56b12845fbc3e7d7145b97e04206ef5a53da1260d99e70c077b",
-                "document": "annual_reports/BNGA_AR_2018.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
-                "locator": "page:707/balance/row:54/column:1",
+                "id": "a9dd471de0f9aeceb10987faa3f7ca8d3d94f73d06d5eea92b518cf8c37419ba",
+                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+                "locator": "page:82/balance/row:54/column:1",
                 "status": "pending",
-                "page": 707
+                "page": 82
               },
               {
                 "id": "5d042f76333487c1dbd6b3ad66e4e973369b6cb93132d4a452a47f7222c83888",
@@ -26222,12 +26294,12 @@
             "value": "39580579000000",
             "sources": [
               {
-                "id": "f1dfdb7fee56ae1d29ff077904400219cf6118a511dd16c6ea676b1c7c87ff2e",
-                "document": "annual_reports/BNGA_AR_2018.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
-                "locator": "page:708/balance/row:37/column:1",
+                "id": "f51bf27c3ab9210246cc9f4f3d29b3cbc9fc38f56b5903a1bedbcd1060a3b226",
+                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+                "locator": "page:83/balance/row:37/column:1",
                 "status": "pending",
-                "page": 708
+                "page": 83
               },
               {
                 "id": "3b0ff2ad88dd2cea2dabba5e41a58dabcd289804804462f2518bf477aa68d7ce",
