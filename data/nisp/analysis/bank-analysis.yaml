@@ -1,0 +1,997 @@
+catalog_hash: b6d0eea5f07a30e44e11b71f6449bfbf1bb958397ad090c2b2c09ff994c3b494
+facts_hash: ad39a284d81361f1b2645b6963fbee78f57c2444c1d4b517bb433ad2e72de34f
+sources:
+  sep-km1:
+    title: NISP laporan publikasi eksposur risiko dan permodalan 30 september 2026 pdf
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2026/laporan-eksposur-risiko-september-2026.pdf?rev=9f701a9d4f3042358a66953e667ece13#page=2
+    where: Consolidated KM1 reporting columns, including September and June 2026 and December 2025
+  consolidated-irrbb-2024:
+    title: NISP informasi kuantitatif eksposur risiko 31 desember 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2025/informasi-kuantitatif-eksposur-risilko-31-desember-2025.pdf?rev=32ef868fb70541659de8fe6e2a47445f#page=36
+    where: Consolidated IRRBB maximum EVE and NII shock ratios
+  consolidated-irrbb-2025:
+    title: NISP informasi kuantitatif eksposur risiko 31 desember 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2025/informasi-kuantitatif-eksposur-risilko-31-desember-2025.pdf?rev=32ef868fb70541659de8fe6e2a47445f#page=36
+    where: Consolidated IRRBB maximum EVE and NII shock ratios
+  consolidated-irrbb-2026-06:
+    title: NISP laporan publikasi eksposur risiko 30 juni 2026
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2026/laporan-eksposur-risiko-juni-2026.pdf?rev=244fe85c9ea54da09650a8991ac18eea#page=15
+    where: Consolidated IRRBB maximum EVE and NII shock ratios
+  sep-stages:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=138
+    where: Gross loan balances by Stage 1, 2 and 3, Note 12g
+  sep-deposits:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=4
+    where: Consolidated customer deposit demand, savings and time balances, including the restated opening balances
+  sep-equity:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=5
+    where: Consolidated equity attributable to owners of the parent and issued ordinary shares
+  sep-bank-balance:
+    title: NISP published 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2026/2026-Q3-laporan-publikasi-triwulan.pdf?rev=-1#page=1
+    where: Individual accounting loans, impairment allowance, demand, savings and time deposits
+  sep-bank-npl:
+    title: NISP published 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2026/2026-Q3-laporan-publikasi-triwulan.pdf?rev=-1#page=7
+    where: Published individual gross NPL applied to individual gross loans as a coverage proxy
+  sep-operating:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=6
+    where: Net interest and sharia, net insurance and investment, and other operating income, and other operating expenses
+      before impairment
+  sep-loan-impairment:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=140
+    where: Net change in loan loss allowance on exposures, Note 12 cross-referenced to Note 38
+  sep-deposit-interest:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=175
+    where: Interest and sharia expense on time, current and savings customer accounts, Note 33
+  bank-bca-sep26-funding:
+    title: BCA 9M26 investor presentation
+    url: https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=12
+    where: PDF p. 12, CASA to total funding.
+  bank-peer-mandiri:
+    title: Bank Mandiri 3Q26 results
+    url: https://www.bankmandiri.co.id/documents/38265486/0/3Q26%2BAnalyst%2BMeeting%2B-%2BLong%2BForm%2B%2811%29.pdf/f49c0191-00d0-81cd-ce60-29373a0af1f9?t=1793175245796
+    where: Key profitability ratios, CASA on consolidated basis excluding BSI.
+  bank-peer-bri:
+    title: BRI 3Q26 results
+    url: https://www.bri.co.id/web/guest/id/news-detail/2739
+    where: Issuer-reported September 2026 CASA ratio.
+  sep-presented-casa:
+    title: NISP presentation 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Presentasi-Kerja/2026/id/presentasi-kinerja-Q3-2026-tidak-diaudit.pdf?rev=7b70e8f174994367985529e5214bb886#page=10
+    where: Investor presentation, reported current and savings deposits as a share of third party funds
+  june-stages:
+    title: NISP consolidated 2026-06
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-ii-2026-tidak-diaudit.pdf?rev=-1#page=116
+    where: Consolidated loan staging note
+  june-accounts:
+    title: NISP consolidated 2026-06
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-ii-2026-tidak-diaudit.pdf?rev=-1#page=4
+    where: Consolidated demand, saving and time deposits
+  june-flow-6:
+    title: NISP consolidated 2026-06
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-ii-2026-tidak-diaudit.pdf?rev=-1#page=6
+    where: Group operating income and other operating expenses on the income statement
+  june-flow-118:
+    title: NISP consolidated 2026-06
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-ii-2026-tidak-diaudit.pdf?rev=-1#page=118
+    where: Net change in loan allowance due to changes in loans, cross referenced to Note 34
+  june-flow-147:
+    title: NISP consolidated 2026-06
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-ii-2026-tidak-diaudit.pdf?rev=-1#page=147
+    where: Note 30, interest and sharia expenses on customer deposits
+  bank-balances-2026-06:
+    title: NISP published 2026-06
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2026/2026-Q2-laporan-publikasi-triwulan.pdf?rev=-1#page=1
+    where: Individual loans, allowance, and demand, saving and time deposits
+  bank-ratios-2026-06:
+    title: NISP published 2026-06
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2026/2026-Q2-laporan-publikasi-triwulan.pdf?rev=-1#page=7
+    where: Individual gross NPL and regulatory loan to deposit ratios
+  bank-balances-2025:
+    title: NISP published 2025-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2025/2025-Q4-laporan-publikasi-triwulan.pdf?rev=f8b5a8e2af62480aa074af99a922c4db#page=1
+    where: Individual loans, allowance, and demand, saving and time deposits
+  bank-ratios-2025:
+    title: NISP published 2025-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2025/2025-Q4-laporan-publikasi-triwulan.pdf?rev=f8b5a8e2af62480aa074af99a922c4db#page=7
+    where: Individual gross NPL and regulatory loan to deposit ratios
+observations:
+- key: Maximum EVE reduction relative to Tier 1
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 4.97
+  source: consolidated-irrbb-2024
+  subject: NISP
+  period_type: balance
+  period_end: '2024-12-31'
+- key: Maximum NII reduction relative to projected income
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 18.81
+  source: consolidated-irrbb-2024
+  subject: NISP
+  period_type: balance
+  period_end: '2024-12-31'
+- key: Maximum EVE reduction relative to Tier 1
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 8.43
+  source: consolidated-irrbb-2025
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Maximum NII reduction relative to projected income
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 24.42
+  source: consolidated-irrbb-2025
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Maximum EVE reduction relative to Tier 1
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 5.03
+  source: consolidated-irrbb-2026-06
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Maximum NII reduction relative to projected income
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 12.5
+  source: consolidated-irrbb-2026-06
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Common Equity Tier 1 capital
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 43261262
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Tier 1 capital
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 43261262
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Risk-weighted assets
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 184856201
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: CET1 ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 23.4
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Capital adequacy ratio (KM1)
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 24.53
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: CET1 available after minimum capital
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 15.53
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: CET1 buffer requirements
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 3.5
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Basel III exposure measure
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 330213727
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: High-quality liquid assets
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 111766537
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Total net cash outflows (30d)
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 46401516
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Available stable funding
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 203099843
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Required stable funding
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 139713141
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Common Equity Tier 1 capital
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 43396515
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Tier 1 capital
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 43396515
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Risk-weighted assets
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 197811108
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: CET1 ratio
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 21.94
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Capital adequacy ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 23.09
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: CET1 available after minimum capital
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 14.09
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: CET1 buffer requirements
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 3.5
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Basel III exposure measure
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 356483850
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: High-quality liquid assets
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 101286231
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Total net cash outflows (30d)
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 43424297
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Available stable funding
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 207488993
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Required stable funding
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 152477667
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Common Equity Tier 1 capital
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 45434731
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Tier 1 capital
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 45434731
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Risk-weighted assets
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 201704147
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: CET1 ratio
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 22.53
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Capital adequacy ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 23.65
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: CET1 available after minimum capital
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 14.65
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: CET1 buffer requirements
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 3.5
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Basel III exposure measure
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 379411229
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: High-quality liquid assets
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 96527507
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Total net cash outflows (30d)
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 38200656
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Available stable funding
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 214726420
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Required stable funding
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 155440065
+  source: sep-km1
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross Stage 2 loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 10234611
+  source: sep-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross Stage 3 loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 5282294
+  source: sep-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross staged loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 173342730
+  source: sep-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross loans and financing
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 173342730
+  source: sep-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross Stage 2 loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 10254852
+  source: sep-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross Stage 3 loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 5922642
+  source: sep-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross staged loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 190761950
+  source: sep-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans and financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 190761950
+  source: sep-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Customer deposits
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 243361516
+  source: sep-deposits
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Customer deposits
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 244175505
+  source: sep-deposits
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Common equity attributable to parent
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 46468147
+  source: sep-equity
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Closing common shares ex treasury
+  period: 2026-09
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: sep-equity
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans including group financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 190761950
+  source: sep-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans and financing
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 190232797
+  source: sep-bank-balance
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Customer deposits
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 244630104
+  source: sep-bank-balance
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Loan loss allowance
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 7856552
+  source: sep-bank-balance
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross non-performing loan amount
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 3899772.3385
+  source: sep-bank-npl
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Published loan-to-deposit ratio
+  period: 2026-09
+  basis: unconsolidated
+  unit: '%'
+  value: 77.4
+  source: sep-bank-npl
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Operating income
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 10340691
+  source: sep-operating
+  subject: NISP
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Operating expenses
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 4736283
+  source: sep-operating
+  subject: NISP
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Loan impairment expense on loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 734987
+  source: sep-loan-impairment
+  subject: NISP
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Interest expense on customer deposits
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 4324237
+  source: sep-deposit-interest
+  subject: NISP
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Reported CASA share
+  subject: BBCA
+  basis: group CASA to total funding
+  value: 85.6
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-bca-sep26-funding
+- key: Reported CASA share
+  subject: BMRI
+  basis: consolidated excluding BSI
+  value: 70.6
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-peer-mandiri
+- key: Reported CASA share
+  subject: BBRI
+  basis: issuer-reported scope
+  value: 70.0
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-peer-bri
+- key: Reported CASA share
+  period: 2026-09
+  basis: issuer reported DPK
+  unit: '%'
+  value: 55.1
+  source: sep-presented-casa
+  subject: NISP
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross Stage 2 loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 10899673
+  source: june-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross Stage 3 loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 5444838
+  source: june-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross staged loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 185303508
+  source: june-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross loans and financing
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 185303508
+  source: june-stages
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Customer deposits
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 239937965
+  source: june-accounts
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Operating income
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 6889933
+  source: june-flow-6
+  subject: NISP
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Operating expenses
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 3115337
+  source: june-flow-6
+  subject: NISP
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Loan impairment expense on loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 684670
+  source: june-flow-118
+  subject: NISP
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Interest expense on customer deposits
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 3119795
+  source: june-flow-147
+  subject: NISP
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Gross loans and financing
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 184766858
+  source: bank-balances-2026-06
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Customer deposits
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 240188575
+  source: bank-balances-2026-06
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Loan loss allowance
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 7813657
+  source: bank-balances-2026-06
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross non-performing loan amount
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 3436663.5587999998
+  source: bank-ratios-2026-06
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Published loan-to-deposit ratio
+  period: 2026-06
+  basis: unconsolidated
+  unit: '%'
+  value: 76.19
+  source: bank-ratios-2026-06
+  subject: NISP
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross loans and financing
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 172907903
+  source: bank-balances-2025
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Customer deposits
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 243740417
+  source: bank-balances-2025
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Loan loss allowance
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 7500942
+  source: bank-balances-2025
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross non-performing loan amount
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 3354413.3182
+  source: bank-ratios-2025
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Published loan-to-deposit ratio
+  period: '2025'
+  basis: unconsolidated
+  unit: '%'
+  value: 70.32
+  source: bank-ratios-2025
+  subject: NISP
+  period_type: balance
+  period_end: '2025-12-31'
+rules:
+  bank-credit-cost-ratio:
+    status: reviewed
+    finding: Uses the charge on loans from the consolidated allowance note over average group loans. Interim ratios are
+      year to date.
+    sources:
+    - sep-loan-impairment
+    - sep-stages
+  bank-npl-coverage-ratio:
+    status: reviewed
+    finding: Divides the individual loan allowance by estimated individual NPLs. The estimate applies the published ratio
+      to gross accounting loans.
+    sources:
+    - sep-bank-balance
+    - sep-bank-npl
+  bank-deposit-cost-ratio:
+    status: reviewed
+    finding: Uses the interest and sharia expense on current, saving and time deposits over average customer deposits.
+    sources:
+    - sep-deposit-interest
+    - sep-deposits
+  bank-deposit-franchise-resilience:
+    status: unreviewed
+    finding: See the issuer disclosures for applicability and scope. Only sourced inputs enter the ratios.
+    sources:
+    - sep-km1
+  bank-underwriting-and-concentration:
+    status: unreviewed
+    finding: See the issuer disclosures for applicability and scope. Only sourced inputs enter the ratios.
+    sources:
+    - sep-km1
+  bank-capital-loss-resilience:
+    status: unreviewed
+    finding: See the issuer disclosures for applicability and scope. Only sourced inputs enter the ratios.
+    sources:
+    - sep-km1
+  bank-rate-liquidity-and-contingent-risk:
+    status: unreviewed
+    finding: See the issuer disclosures for applicability and scope. Only sourced inputs enter the ratios.
+    sources:
+    - sep-km1
+  bank-through-cycle-earnings-and-value:
+    status: unreviewed
+    finding: See the issuer disclosures for applicability and scope. Only sourced inputs enter the ratios.
+    sources:
+    - sep-km1
+  bank-stage-2-loan-share:
+    status: reviewed
+    finding: Divides gross Stage 2 balances by the reported gross staged loan balance.
+    sources:
+    - sep-stages
+    - june-stages
+  bank-stage-3-loan-share:
+    status: reviewed
+    finding: Divides gross Stage 3 balances by the reported gross staged loan balance.
+    sources:
+    - sep-stages
+    - june-stages
+  bank-net-interest-margin:
+    status: unreviewed
+    finding: See the issuer disclosures for applicability and scope. Only sourced inputs enter the ratios.
+    sources:
+    - sep-km1
+  bank-cost-to-income-ratio:
+    status: reviewed
+    finding: Uses consolidated other operating expenses before impairment over net interest, sharia, insurance and other
+      operating income.
+    sources:
+    - sep-operating
+  bank-loan-to-deposit-ratio:
+    status: reviewed
+    finding: Uses individual accounting balances for gross loans and customer deposits. Published regulatory LDR is shown
+      separately.
+    sources:
+    - sep-bank-balance
+    - sep-bank-npl
+  bank-casa-ratio:
+    status: unreviewed
+    finding: See the issuer disclosures for applicability and scope. Only sourced inputs enter the ratios.
+    sources:
+    - sep-km1
+  bank-net-write-off-ratio:
+    status: unreviewed
+    finding: See the issuer disclosures for applicability and scope. Only sourced inputs enter the ratios.
+    sources:
+    - sep-km1
+  bank-leverage-ratio:
+    status: reviewed
+    finding: Uses the matching consolidated Tier 1 capital and total exposure from KM1.
+    sources:
+    - sep-km1
+  bank-lcr-ratio:
+    status: reviewed
+    finding: Uses consolidated high quality liquid assets and 30-day cash outflow from KM1.
+    sources:
+    - sep-km1
+  bank-nsfr-ratio:
+    status: reviewed
+    finding: Uses available and required stable funding on the consolidated KM1 disclosure.
+    sources:
+    - sep-km1

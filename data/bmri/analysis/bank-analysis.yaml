@@ -110,7 +110,633 @@ sources:
     title: Mandiri 2026-09 corporate presentation
     url: https://www.bankmandiri.co.id/documents/38265486/0/3Q26+Analyst+Meeting+-+Long+Form+%2817%29.pdf/bdfbc6c6-facc-f3f6-e569-964d47581032?t=1795592856317#page=22
     where: Issuer ratios, including CASA on a comparison basis excluding BSI
+  mandiri-group-loans-03:
+    title: Mandiri 2026-03 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/pt+bank+mandiri_billingual_31+maret+2026_released.pdf/3c4abc64-2407-86bd-fc84-3a8401043848?t=1776922345171#page=8
+    where: Consolidated balance sheet, gross loans and sharia financing
+  mandiri-group-deposits-03:
+    title: Mandiri 2026-03 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/pt+bank+mandiri_billingual_31+maret+2026_released.pdf/3c4abc64-2407-86bd-fc84-3a8401043848?t=1776922345171#page=10
+    where: Consolidated demand, savings and time deposits, excluding temporary syirkah funds
+  mandiri-gross-staged-loans-03:
+    title: Mandiri 2026-03 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/pt+bank+mandiri_billingual_31+maret+2026_released.pdf/3c4abc64-2407-86bd-fc84-3a8401043848?t=1776922345171#page=204
+    where: Note 12A, gross loan staging ending balance, stages 1 to 3, excluding the separate sharia column
+  mandiri-bank-loans-03:
+    title: Mandiri 2026-03 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/pt+bank+mandiri_billingual_31+maret+2026_released.pdf/3c4abc64-2407-86bd-fc84-3a8401043848?t=1776922345171#page=508
+    where: Bank-only balance sheet appendix, accounting loans before impairment and loan loss allowance
+  mandiri-bank-deposits-03:
+    title: Mandiri 2026-03 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/pt+bank+mandiri_billingual_31+maret+2026_released.pdf/3c4abc64-2407-86bd-fc84-3a8401043848?t=1776922345171#page=509
+    where: Bank-only balance sheet appendix, customer demand, savings and time deposits
+  mandiri-bank-published-ratios-03:
+    title: Mandiri 2026-03 published financial report
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Mandiri_Lap+Keu+Q1+2026_English_Preview.pdf/b8a13beb-2914-61fc-6791-78b08a95f679?t=1776910800512#page=1
+    where: Bank-only regulatory loan-to-deposit ratio and gross NPL ratio used to estimate gross NPL amount
+  mandiri-deposit-interest-03:
+    title: Mandiri 2026-03 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/pt+bank+mandiri_billingual_31+maret+2026_released.pdf/3c4abc64-2407-86bd-fc84-3a8401043848?t=1776922345171#page=373
+    where: Note 42, demand, savings and time deposit interest before sharia distributions
+  mandiri-loan-impairment-03:
+    title: Mandiri 2026-03 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/pt+bank+mandiri_billingual_31+maret+2026_released.pdf/3c4abc64-2407-86bd-fc84-3a8401043848?t=1776922345171#page=375
+    where: Note 46, period impairment charge on loans and sharia financing
+  mandiri-operating-income-03:
+    title: Mandiri 2026-03 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/pt+bank+mandiri_billingual_31+maret+2026_released.pdf/3c4abc64-2407-86bd-fc84-3a8401043848?t=1776922345171#page=15
+    where: Consolidated interest, sharia, insurance and other operating income. Includes the net securities gain
+      on PDF page 16
+  mandiri-operating-expenses-03:
+    title: Mandiri 2026-03 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/pt+bank+mandiri_billingual_31+maret+2026_released.pdf/3c4abc64-2407-86bd-fc84-3a8401043848?t=1776922345171#page=16
+    where: Consolidated other operating expenses, excluding impairment charges
+  mandiri-group-loans-06:
+    title: Mandiri 2026-06 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/bank+mandiri_consol_interim_30+june+2026_released.pdf/0c8071d7-ceeb-7162-7a66-21f208792e2f?t=1784869267239#page=7
+    where: Consolidated balance sheet, gross loans and sharia financing
+  mandiri-group-deposits-06:
+    title: Mandiri 2026-06 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/bank+mandiri_consol_interim_30+june+2026_released.pdf/0c8071d7-ceeb-7162-7a66-21f208792e2f?t=1784869267239#page=9
+    where: Consolidated demand, savings and time deposits, excluding temporary syirkah funds
+  mandiri-gross-staged-loans-06:
+    title: Mandiri 2026-06 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/bank+mandiri_consol_interim_30+june+2026_released.pdf/0c8071d7-ceeb-7162-7a66-21f208792e2f?t=1784869267239#page=229
+    where: Note 12A, gross loan staging ending balance, stages 1 to 3, excluding the separate sharia column
+  mandiri-bank-loans-06:
+    title: Mandiri 2026-06 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/bank+mandiri_consol_interim_30+june+2026_released.pdf/0c8071d7-ceeb-7162-7a66-21f208792e2f?t=1784869267239#page=591
+    where: Bank-only balance sheet appendix, accounting loans before impairment and loan loss allowance
+  mandiri-bank-deposits-06:
+    title: Mandiri 2026-06 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/bank+mandiri_consol_interim_30+june+2026_released.pdf/0c8071d7-ceeb-7162-7a66-21f208792e2f?t=1784869267239#page=592
+    where: Bank-only balance sheet appendix, customer demand, savings and time deposits
+  mandiri-bank-published-ratios-06:
+    title: Mandiri 2026-06 published financial report
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Publikasi+Q2+30+Juni+2026_English.pdf/4c9a3979-9342-0cef-7d42-1fa639b43bdc?t=1784869256811#page=1
+    where: Bank-only regulatory loan-to-deposit ratio and gross NPL ratio used to estimate gross NPL amount
+  mandiri-deposit-interest-06:
+    title: Mandiri 2026-06 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/bank+mandiri_consol_interim_30+june+2026_released.pdf/0c8071d7-ceeb-7162-7a66-21f208792e2f?t=1784869267239#page=429
+    where: Note 42, demand, savings and time deposit interest before sharia distributions
+  mandiri-loan-impairment-06:
+    title: Mandiri 2026-06 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/bank+mandiri_consol_interim_30+june+2026_released.pdf/0c8071d7-ceeb-7162-7a66-21f208792e2f?t=1784869267239#page=431
+    where: Note 46, period impairment charge on loans and sharia financing
+  mandiri-operating-income-06:
+    title: Mandiri 2026-06 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/bank+mandiri_consol_interim_30+june+2026_released.pdf/0c8071d7-ceeb-7162-7a66-21f208792e2f?t=1784869267239#page=14
+    where: Consolidated interest, sharia, insurance and other operating income. Includes the net securities gain
+      on PDF page 15
+  mandiri-operating-expenses-06:
+    title: Mandiri 2026-06 interim consolidated financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/bank+mandiri_consol_interim_30+june+2026_released.pdf/0c8071d7-ceeb-7162-7a66-21f208792e2f?t=1784869267239#page=15
+    where: Consolidated other operating expenses, excluding impairment charges
+  mandiri-fy25-risk-p385:
+    title: Mandiri 2025 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=385
+    where: Note 42, demand, savings and time deposit interest before sharia distributions
+  mandiri-fy25-risk-p388:
+    title: Mandiri 2025 audited financial statement
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=388
+    where: Note 46, annual impairment charge on loans and sharia financing
+  mandiri-irrbb-fy25:
+    title: Mandiri 2025 annual report
+    url: https://www.bankmandiri.co.id/documents/38265486/0/English+-++ANNUAL+REPORT+BMRI+2025.pdf/758cb43b-f140-8f83-99df-4a0e2286ab28?t=1794811031554#page=844
+    where: Table 7.3B, consolidated December 2024 and 2025 maximum adverse EVE and NII shocks relative to the disclosed denominators
 observations:
+- key: Maximum EVE reduction relative to Tier 1
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 1.40
+  source: mandiri-irrbb-fy25
+  subject: BMRI
+  period_type: balance
+  period_end: '2024-12-31'
+- key: Maximum NII reduction relative to projected income
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 4.69
+  source: mandiri-irrbb-fy25
+  subject: BMRI
+  period_type: balance
+  period_end: '2024-12-31'
+- key: Maximum EVE reduction relative to Tier 1
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 5.55
+  source: mandiri-irrbb-fy25
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Maximum NII reduction relative to projected income
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 3.10
+  source: mandiri-irrbb-fy25
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross loans and financing
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 1568084875
+  source: mandiri-group-loans-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Customer deposits
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 1730302503
+  source: mandiri-group-deposits-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Gross Stage 2 loans
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 77682312
+  source: mandiri-gross-staged-loans-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Gross Stage 3 loans
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 23698438
+  source: mandiri-gross-staged-loans-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Gross staged loans
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 1559695895
+  source: mandiri-gross-staged-loans-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Gross loans and financing
+  period: 2026-03
+  basis: unconsolidated
+  unit: IDR million
+  value: 1530160860
+  source: mandiri-bank-loans-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Customer deposits
+  period: 2026-03
+  basis: unconsolidated
+  unit: IDR million
+  value: 1675220398
+  source: mandiri-bank-deposits-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Loan loss allowance
+  period: 2026-03
+  basis: unconsolidated
+  unit: IDR million
+  value: 36761338
+  source: mandiri-bank-loans-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Gross non-performing loan amount
+  period: 2026-03
+  basis: unconsolidated
+  unit: IDR million
+  value: 14995576.428
+  source: mandiri-bank-published-ratios-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Published loan-to-deposit ratio
+  period: 2026-03
+  basis: unconsolidated
+  unit: '%'
+  value: 90.9
+  source: mandiri-bank-published-ratios-03
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Interest expense on conventional deposit categories
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 8396235
+  source: mandiri-deposit-interest-03
+  subject: BMRI
+  period_type: interim
+  period_end: '2026-03-31'
+  period_start: '2026-01-01'
+- key: Loan impairment expense on loans
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 2109728
+  source: mandiri-loan-impairment-03
+  subject: BMRI
+  period_type: interim
+  period_end: '2026-03-31'
+  period_start: '2026-01-01'
+- key: Operating income
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 36604308
+  source: mandiri-operating-income-03
+  subject: BMRI
+  period_type: interim
+  period_end: '2026-03-31'
+  period_start: '2026-01-01'
+- key: Operating expenses
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 13991603
+  source: mandiri-operating-expenses-03
+  subject: BMRI
+  period_type: interim
+  period_end: '2026-03-31'
+  period_start: '2026-01-01'
+- key: Gross loans and financing
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 1630495652
+  source: mandiri-group-loans-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Customer deposits
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 1763167223
+  source: mandiri-group-deposits-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross Stage 2 loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 78622337
+  source: mandiri-gross-staged-loans-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross Stage 3 loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 24578926
+  source: mandiri-gross-staged-loans-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross staged loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 1621271846
+  source: mandiri-gross-staged-loans-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross loans and financing
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 1591678057
+  source: mandiri-bank-loans-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Customer deposits
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 1710032217
+  source: mandiri-bank-deposits-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Loan loss allowance
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 37644384
+  source: mandiri-bank-loans-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross non-performing loan amount
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 15598444.9586
+  source: mandiri-bank-published-ratios-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Published loan-to-deposit ratio
+  period: 2026-06
+  basis: unconsolidated
+  unit: '%'
+  value: 92.73
+  source: mandiri-bank-published-ratios-06
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Interest expense on conventional deposit categories
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 17260767
+  source: mandiri-deposit-interest-06
+  subject: BMRI
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Loan impairment expense on loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 4489319
+  source: mandiri-loan-impairment-06
+  subject: BMRI
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Operating income
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 71110407
+  source: mandiri-operating-income-06
+  subject: BMRI
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Operating expenses
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 26926978
+  source: mandiri-operating-expenses-06
+  subject: BMRI
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Interest expense on conventional deposit categories
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 35355323
+  source: mandiri-fy25-risk-p385
+  subject: BMRI
+  period_type: annual
+  period_end: '2025-12-31'
+  period_start: '2025-01-01'
+- key: Loan impairment expense on loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 8271814
+  source: mandiri-fy25-risk-p388
+  subject: BMRI
+  period_type: annual
+  period_end: '2025-12-31'
+  period_start: '2025-01-01'
+- key: Common Equity Tier 1 capital
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 290419354
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Tier 1 capital
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 290419354
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Risk-weighted assets
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 1536739293
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: CET1 ratio
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 18.9
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Capital adequacy ratio (KM1)
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 20.07
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: CET1 available after minimum capital
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 10.28
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Basel III exposure measure
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 2658443513
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: High-quality liquid assets
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 458624271
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Total net cash outflows (30d)
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 343030013
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Available stable funding
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 1722037635
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Required stable funding
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 1564138758
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: CET1 buffer requirements
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 5
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Common Equity Tier 1 capital
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 268816700
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Tier 1 capital
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 268816700
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Risk-weighted assets
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 1428784036
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: CET1 ratio
+  period: 2026-03
+  basis: consolidated
+  unit: '%'
+  value: 18.81
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Capital adequacy ratio (KM1)
+  period: 2026-03
+  basis: consolidated
+  unit: '%'
+  value: 19.96
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: CET1 available after minimum capital
+  period: 2026-03
+  basis: consolidated
+  unit: '%'
+  value: 10.18
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Basel III exposure measure
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 2528976430
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: High-quality liquid assets
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 433187288
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Total net cash outflows (30d)
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 326493687
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Available stable funding
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 1578715872
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: Required stable funding
+  period: 2026-03
+  basis: consolidated
+  unit: IDR million
+  value: 1463798739
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
+- key: CET1 buffer requirements
+  period: 2026-03
+  basis: consolidated
+  unit: '%'
+  value: 5
+  source: mandiri-km1
+  subject: BMRI
+  period_type: balance
+  period_end: '2026-03-31'
 - key: Common Equity Tier 1 capital
   period: '2025'
   basis: consolidated

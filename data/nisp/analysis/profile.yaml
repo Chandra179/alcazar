@@ -1,0 +1,16 @@
+ticker: NISP
+name: PT Bank OCBC NISP Tbk
+short_name: OCBC Indonesia
+industry: bank
+currency: IDR
+currency_symbol: Rp
+listing_year: '1994'
+first_fiscal_year: 2011
+share_basis: may-2018-bonus-shares
+cpi_key: Indonesia CPI
+peers:
+- NISP
+- BBCA
+- BMRI
+- BBRI
+- BNGA

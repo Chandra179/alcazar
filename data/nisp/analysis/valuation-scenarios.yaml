@@ -1,0 +1,59 @@
+period: 2026-09
+cases:
+- name: Downside
+  normalized_roe: 0.09
+  earnings_growth: 0.04
+  rwa_growth: 0.08
+  terminal_growth: 0.03
+  cost_of_equity: 0.13
+  payout: 0.2
+  cet1_target: 0.19
+  one_year_stress:
+    affected_loan_share: 0.1
+    incremental_loss_severity: 0.25
+    policy_rate_increase: 0.02
+    deposit_beta: 0.5
+    deposit_repricing_share: 0.5
+    deposit_runoff_share: 0.1
+    replacement_funding_spread: 0.02
+    rwa_increase: 0.1
+    cet1_adjustment_idr_million: 0
+    tax_rate: 0.22
+- name: Base
+  normalized_roe: 0.115
+  earnings_growth: 0.07
+  rwa_growth: 0.075
+  terminal_growth: 0.04
+  cost_of_equity: 0.115
+  payout: 0.35
+  cet1_target: 0.19
+  one_year_stress:
+    affected_loan_share: 0.05
+    incremental_loss_severity: 0.15
+    policy_rate_increase: 0.01
+    deposit_beta: 0.4
+    deposit_repricing_share: 0.45
+    deposit_runoff_share: 0.05
+    replacement_funding_spread: 0.015
+    rwa_increase: 0.05
+    cet1_adjustment_idr_million: 0
+    tax_rate: 0.22
+- name: Favorable
+  normalized_roe: 0.135
+  earnings_growth: 0.1
+  rwa_growth: 0.085
+  terminal_growth: 0.045
+  cost_of_equity: 0.105
+  payout: 0.45
+  cet1_target: 0.19
+  one_year_stress:
+    affected_loan_share: 0.02
+    incremental_loss_severity: 0.1
+    policy_rate_increase: 0.0
+    deposit_beta: 0.3
+    deposit_repricing_share: 0.4
+    deposit_runoff_share: 0.0
+    replacement_funding_spread: 0.0
+    rwa_increase: 0.0
+    cet1_adjustment_idr_million: 0
+    tax_rate: 0.22

@@ -617,7 +617,7 @@ func (r *AnalysisReport) interimRiskTable() reportTable {
 		priorPeriod, currentPeriod := "2025-12", "2026-09"
 		ticker := r.companyTicker()
 		prior, current := r.findObservation(measure.key, ticker, priorPeriod, "consolidated", measure.unit), r.findObservation(measure.key, ticker, currentPeriod, "consolidated", measure.unit)
-		if measure.key == "Gross loans and financing" {
+		if measure.key == "Gross loans and financing" && prior.Value == nil {
 			priorPeriod, currentPeriod = "2025", "2026-09"
 			prior, current = r.findObservation(measure.key, ticker, priorPeriod, "consolidated", measure.unit), r.findObservation(measure.key, ticker, currentPeriod, "consolidated", measure.unit)
 		}

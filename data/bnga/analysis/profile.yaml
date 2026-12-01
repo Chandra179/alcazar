@@ -1,0 +1,16 @@
+ticker: BNGA
+name: PT Bank CIMB Niaga Tbk
+short_name: CIMB Niaga
+industry: bank
+currency: IDR
+currency_symbol: Rp
+listing_year: '1989'
+first_fiscal_year: 2007
+share_basis: ordinary-share-basis
+cpi_key: Indonesia CPI
+peers:
+- BNGA
+- BBCA
+- BMRI
+- BBRI
+- NISP

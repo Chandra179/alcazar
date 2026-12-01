@@ -1,0 +1,16 @@
+# BBRI / Bank Rakyat Indonesia financial reports
+
+The manifest records 75 issuer documents. Annual reports cover FY2008–FY2025, and separately published audited consolidated statements cover FY2006–FY2025. The archive includes 2025 and 2026 interim statements and presentations. The December 2025 regulatory publication includes the capital adequacy tables. The consolidated FY2025 KM1 and leverage disclosures also appear in the FY2025 annual report, starting on PDF page 350. The main sources are the [annual report library](https://www.ir-bri.com/ar.html), [financial report library](https://www.ir-bri.com/financials.html), and [corporate presentations](https://www.ir-bri.com/slides.html).
+
+The analysis covers FY2010–FY2025 and 2026 interim figures through September. It uses the September 2026 filing's December 2025 comparator for interim loans and the annual report's presentation for annual results. Staging shares use the conventional staging table. The loan loss coverage proxy applies the published bank-only NPL ratio to bank-only accounting loans. Historical EPS before the November 2017 share split is divided by five where the source reports it on the old share basis.
+
+September 2026 consolidated leverage exposure, high-quality liquid assets and net cash outflows, and available and required stable funding remain unverified. The [issuer’s regulatory report page](https://bri.co.id/en/report) did not open in this environment. The September investor presentation reports **bank-only** LCR of 144.4% and NSFR of 121.4% on PDF page 21. Consolidated December 2025 ratios use the KM1 figures. The latest consolidated capital and RWA inputs come from the published quarterly capital tables. The three valuation cases use the September consolidated opening balances and illustrative assumptions from the scenario file. Earlier market returns, parent equity, deposit mix, and consolidated capital have gaps where inputs are still under review.
+
+## Regenerate the report
+
+```sh
+go run ./server/cmd/bbca import --data data/bbri --db data/bbri/analysis/analysis.db --skip-ocr
+go run ./server/cmd/bbca approve --db data/bbri/analysis/analysis.db --file data/bbri/analysis/reviewed-facts.csv
+make bbca-analysis COMPANY=bbri ANALYSIS_FORMAT=json > /tmp/bbri-analysis.json
+python3 scripts/verify_bank_report.py bbri
+```

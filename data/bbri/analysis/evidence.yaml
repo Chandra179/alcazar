@@ -1,0 +1,2248 @@
+catalog_hash: 6e8f76c0dec511fe11fc6d6b4266efb560221e013b024e6cf8be317cb5252019
+facts_hash: 1113e2466980ce24c5972b91d2b0f24b0481327f14491411446c6d6225f8652f
+partial_rule_assessments: true
+sources:
+  financial-position-2015:
+    title: BBRI AR 2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=26
+    where: Consolidated financial highlights, financial position
+  group-income-2015:
+    title: BBRI AR 2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=26
+    where: Consolidated financial highlights, group income
+  parent-income-2015:
+    title: BBRI AR 2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=27
+    where: Consolidated financial highlights, profit attributable to owners and earnings per share
+  financial-position-2020:
+    title: BBRI AR 2020
+    url: https://ir-bri.com/misc/AR/AR2020-BBRI.pdf#page=26
+    where: Consolidated financial highlights, financial position
+  group-and-parent-income-2020:
+    title: BBRI AR 2020
+    url: https://ir-bri.com/misc/AR/AR2020-BBRI.pdf#page=27
+    where: Consolidated financial highlights, group and parent profit and EPS
+  financial-position-2025:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=26
+    where: Consolidated financial highlights, financial position
+  group-income-2025:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=28
+    where: Consolidated financial highlights, group income
+  parent-income-2025:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=29
+    where: Consolidated financial highlights, profit attributable to owners and earnings per share
+  parent-equity-history:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=27
+    where: Consolidated equity attributable to owners
+  parent-income-detail-2025:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=28
+    where: Net income attributable to owners. EPS is on the following PDF page.
+  latest-close:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=35
+    where: Fourth-quarter exchange closing prices, as published
+  shares-year-end:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=281
+    where: December 2025 shareholder register, excluding treasury shares
+  issuer-dividend:
+    title: dividend.html
+    url: https://www.ir-bri.com/dividend.html
+    where: 'BRI cash distributions: fiscal period, regular-market cum date and actual payment date'
+  year-end-close-2018:
+    title: BBRI AR 2021
+    url: https://ir-bri.com/misc/AR/Final-AR-BRI-2021-English-Version-R.pdf#page=39
+    where: Published fourth-quarter closing price on the split-adjusted basis
+  year-end-close-2019:
+    title: BBRI AR 2021
+    url: https://ir-bri.com/misc/AR/Final-AR-BRI-2021-English-Version-R.pdf#page=39
+    where: Published fourth-quarter closing price on the split-adjusted basis
+  year-end-close-2020:
+    title: BBRI AR 2021
+    url: https://ir-bri.com/misc/AR/Final-AR-BRI-2021-English-Version-R.pdf#page=39
+    where: Published fourth-quarter closing price on the split-adjusted basis
+  year-end-close-2021:
+    title: BBRI AR 2022
+    url: https://ir-bri.com/misc/AR/AR2022-EN.pdf#page=39
+    where: Published fourth-quarter closing price on the split-adjusted basis
+  year-end-close-2022:
+    title: BBRI AR 2022
+    url: https://ir-bri.com/misc/AR/AR2022-EN.pdf#page=39
+    where: Published fourth-quarter closing price on the split-adjusted basis
+  year-end-close-2023:
+    title: BBRI AR 2023
+    url: https://ir-bri.com/misc/AR/AR-2023-EN.pdf#page=36
+    where: Published fourth-quarter closing price on the split-adjusted basis
+  bank-ratios-2025:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=31
+    where: Published individual bank regulatory ratios
+  bank-ratios-2024:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=31
+    where: Published individual bank regulatory ratios
+  bank-ratios-2023:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=31
+    where: Published individual bank regulatory ratios
+  bank-ratios-2022:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=31
+    where: Published individual bank regulatory ratios
+  bank-ratios-2021:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=31
+    where: Published individual bank regulatory ratios
+  bank-ratios-2016:
+    title: BBRI AR 2020
+    url: https://ir-bri.com/misc/AR/AR2020-BBRI.pdf#page=28
+    where: Published individual bank regulatory ratios
+  bank-ratios-2017:
+    title: BBRI AR 2020
+    url: https://ir-bri.com/misc/AR/AR2020-BBRI.pdf#page=28
+    where: Published individual bank regulatory ratios
+  bank-ratios-2018:
+    title: BBRI AR 2020
+    url: https://ir-bri.com/misc/AR/AR2020-BBRI.pdf#page=28
+    where: Published individual bank regulatory ratios
+  bank-ratios-2019:
+    title: BBRI AR 2020
+    url: https://ir-bri.com/misc/AR/AR2020-BBRI.pdf#page=28
+    where: Published individual bank regulatory ratios
+  bank-ratios-2020:
+    title: BBRI AR 2020
+    url: https://ir-bri.com/misc/AR/AR2020-BBRI.pdf#page=28
+    where: Published individual bank regulatory ratios
+  bank-ratios-2026-09:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=11
+    where: Published individual bank regulatory ratios
+  bank-ratios-2025-09:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=11
+    where: Published individual bank regulatory ratios
+  interim-group-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=12
+    where: Consolidated net income for the nine months ended September
+  interim-parent-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=416
+    where: Net income attributable to the parent and denominator of basic earnings per share
+  interim-group-2025-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=12
+    where: Consolidated net income for the nine months ended September
+  interim-parent-2025-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=416
+    where: Net income attributable to the parent and denominator of basic earnings per share
+  interim-loans:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=7
+    where: Consolidated conventional and sharia gross loans on the September filing basis
+  sep-capital:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=10
+    where: Published consolidated regulatory capital, RWA, total capital ratio, and buffer components. CET1 capital is
+      on the previous page. Available CET1 equals the CET1 ratio less the minimum capital requirement based on the risk
+      profile.
+  fy25-km1:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=351
+    where: Consolidated KM1, December and September 2025, and December 2024. December available CET1 before buffers equals
+      CET1 less the 9.70% minimum on page 9 of the regulatory statement.
+  audited-gross-loans-2016:
+    title: BBRI audited 2018
+    url: https://ir-bri.com/misc/QR/2018/BRI_Eng_3th_31_Des_2018_Released.pdf#page=6
+    where: Audited consolidated loans and sharia receivables before impairment
+  audited-parent-equity-2016:
+    title: BBRI audited 2018
+    url: https://ir-bri.com/misc/QR/2018/BRI_Eng_3th_31_Des_2018_Released.pdf#page=9
+    where: Consolidated equity attributable to the owners of the parent
+  audited-gross-loans-2017:
+    title: BBRI audited 2018
+    url: https://ir-bri.com/misc/QR/2018/BRI_Eng_3th_31_Des_2018_Released.pdf#page=6
+    where: Audited consolidated loans and sharia receivables before impairment
+  audited-parent-equity-2017:
+    title: BBRI audited 2018
+    url: https://ir-bri.com/misc/QR/2018/BRI_Eng_3th_31_Des_2018_Released.pdf#page=9
+    where: Consolidated equity attributable to the owners of the parent
+  audited-gross-loans-2018:
+    title: BBRI audited 2018
+    url: https://ir-bri.com/misc/QR/2018/BRI_Eng_3th_31_Des_2018_Released.pdf#page=6
+    where: Audited consolidated loans and sharia receivables before impairment
+  audited-parent-equity-2018:
+    title: BBRI audited 2018
+    url: https://ir-bri.com/misc/QR/2018/BRI_Eng_3th_31_Des_2018_Released.pdf#page=9
+    where: Consolidated equity attributable to the owners of the parent
+  audited-gross-loans-2019:
+    title: BBRI audited 2019
+    url: https://ir-bri.com/misc/QR/2019/BRI-31-Desember-2019-released-EN.pdf#page=6
+    where: Audited consolidated loans and sharia receivables before impairment
+  audited-parent-equity-2019:
+    title: BBRI audited 2019
+    url: https://ir-bri.com/misc/QR/2019/BRI-31-Desember-2019-released-EN.pdf#page=9
+    where: Consolidated equity attributable to the owners of the parent
+  audited-gross-loans-2020:
+    title: BBRI audited 2020
+    url: https://ir-bri.com/misc/QR/2020/FY-2020.pdf#page=6
+    where: Audited consolidated loans and sharia receivables before impairment
+  audited-parent-equity-2020:
+    title: BBRI audited 2020
+    url: https://ir-bri.com/misc/QR/2020/FY-2020.pdf#page=9
+    where: Consolidated equity attributable to the owners of the parent
+  bank-ratios-2011:
+    title: BBRI AR 2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=27
+    where: Published individual bank regulatory ratios
+  bank-ratios-2012:
+    title: BBRI AR 2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=27
+    where: Published individual bank regulatory ratios
+  bank-ratios-2013:
+    title: BBRI AR 2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=27
+    where: Published individual bank regulatory ratios
+  bank-ratios-2014:
+    title: BBRI AR 2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=27
+    where: Published individual bank regulatory ratios
+  bank-ratios-2015:
+    title: BBRI AR 2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=27
+    where: Published individual bank regulatory ratios
+  reported-bank-liquidity:
+    title: BBRI presentation 2026-09
+    url: https://www.ir-bri.com/misc/PS/2026/Q3-2026-FU-Presentation.pdf#page=21
+    where: Issuer presentation of individual-bank September 2026 LCR and NSFR
+  bank-ratios-2010:
+    title: BBRI AR 2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=27
+    where: Published individual bank regulatory ratios
+  quarter-group-2026-03:
+    title: BBRI consolidated 2026-03
+    url: https://ir-bri.com/misc/QR/2026/Q1-2026.pdf#page=9
+    where: Consolidated year-to-date group income
+  quarter-parent-2026-03:
+    title: BBRI consolidated 2026-03
+    url: https://ir-bri.com/misc/QR/2026/Q1-2026.pdf#page=406
+    where: Year-to-date earnings attributable to owners and weighted average ordinary shares
+  quarter-group-2025-03:
+    title: BBRI consolidated 2026-03
+    url: https://ir-bri.com/misc/QR/2026/Q1-2026.pdf#page=9
+    where: Consolidated year-to-date group income
+  quarter-parent-2025-03:
+    title: BBRI consolidated 2026-03
+    url: https://ir-bri.com/misc/QR/2026/Q1-2026.pdf#page=407
+    where: Year-to-date earnings attributable to owners and weighted average ordinary shares
+  quarter-group-2026-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=19
+    where: Consolidated year-to-date group income
+  quarter-parent-2026-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=422
+    where: Year-to-date earnings attributable to owners and weighted average ordinary shares
+  quarter-group-2025-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=19
+    where: Consolidated year-to-date group income
+  quarter-parent-2025-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=423
+    where: Year-to-date earnings attributable to owners and weighted average ordinary shares
+  june-regulatory-capital:
+    title: BBRI published 2026-06
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q2-2026-Eng.pdf#page=10
+    where: Consolidated RWA and capital ratios. Available CET1 is CET1 ratio minus the total 9.70% minimum.
+  bps:
+    title: BPS national CPI
+    url: https://www.bps.go.id/en/pressrelease/2026/01/05/2527/inflasi-year-on-year--y-on-y--pada-desember-2025-sebesar-2-92-persen.html
+    where: December 2025 year-on-year release
+  bps-dec-series:
+    title: Statistics Indonesia national CPI
+    url: https://www.bps.go.id/id/statistics-table/1/OTE0IzE%3D/tingkat-inflasi-harga-
+    where: December row, calendar-year headline inflation
+observations:
+- key: Basic EPS on 2025 share basis
+  period: '2011'
+  basis: consolidated
+  unit: IDR/share
+  value: 125.782
+  source: parent-income-2015
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2011'
+  basis: consolidated
+  unit: IDR billion
+  value: 294515.0
+  source: financial-position-2015
+  subject: BBRI
+- key: Third-party funds
+  period: '2011'
+  basis: consolidated
+  unit: IDR billion
+  value: 384265.0
+  source: financial-position-2015
+  subject: BBRI
+- key: CASA ratio
+  period: '2011'
+  basis: consolidated
+  unit: '%'
+  value: 60.091863687819604
+  source: financial-position-2015
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2012'
+  basis: consolidated
+  unit: IDR/share
+  value: 151.452
+  source: parent-income-2015
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2012'
+  basis: consolidated
+  unit: IDR billion
+  value: 362007.0
+  source: financial-position-2015
+  subject: BBRI
+- key: Third-party funds
+  period: '2012'
+  basis: consolidated
+  unit: IDR billion
+  value: 450166.0
+  source: financial-position-2015
+  subject: BBRI
+- key: CASA ratio
+  period: '2012'
+  basis: consolidated
+  unit: '%'
+  value: 58.74277488748595
+  source: financial-position-2015
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2013'
+  basis: consolidated
+  unit: IDR/share
+  value: 173.044
+  source: parent-income-2015
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2013'
+  basis: consolidated
+  unit: IDR billion
+  value: 448345.0
+  source: financial-position-2015
+  subject: BBRI
+- key: Third-party funds
+  period: '2013'
+  basis: consolidated
+  unit: IDR billion
+  value: 504282.0
+  source: financial-position-2015
+  subject: BBRI
+- key: CASA ratio
+  period: '2013'
+  basis: consolidated
+  unit: '%'
+  value: 57.97034199118747
+  source: financial-position-2015
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2014'
+  basis: consolidated
+  unit: IDR/share
+  value: 196.318
+  source: parent-income-2015
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2014'
+  basis: consolidated
+  unit: IDR billion
+  value: 510697.0
+  source: financial-position-2015
+  subject: BBRI
+- key: Third-party funds
+  period: '2014'
+  basis: consolidated
+  unit: IDR billion
+  value: 622322.0
+  source: financial-position-2015
+  subject: BBRI
+- key: CASA ratio
+  period: '2014'
+  basis: consolidated
+  unit: '%'
+  value: 52.45628468863386
+  source: financial-position-2015
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2015'
+  basis: consolidated
+  unit: IDR/share
+  value: 206.086
+  source: parent-income-2015
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2015'
+  basis: consolidated
+  unit: IDR billion
+  value: 581095.0
+  source: financial-position-2015
+  subject: BBRI
+- key: Third-party funds
+  period: '2015'
+  basis: consolidated
+  unit: IDR billion
+  value: 668995.0
+  source: financial-position-2015
+  subject: BBRI
+- key: CASA ratio
+  period: '2015'
+  basis: consolidated
+  unit: '%'
+  value: 57.823750551199936
+  source: financial-position-2015
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2016'
+  basis: consolidated
+  unit: IDR/share
+  value: 214.04
+  source: group-and-parent-income-2020
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Third-party funds
+  period: '2016'
+  basis: consolidated
+  unit: IDR billion
+  value: 737863.408
+  source: financial-position-2020
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2017'
+  basis: consolidated
+  unit: IDR/share
+  value: 236.93
+  source: group-and-parent-income-2020
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Third-party funds
+  period: '2017'
+  basis: consolidated
+  unit: IDR billion
+  value: 821884.395
+  source: financial-position-2020
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2018'
+  basis: consolidated
+  unit: IDR/share
+  value: 264.66
+  source: group-and-parent-income-2020
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Third-party funds
+  period: '2018'
+  basis: consolidated
+  unit: IDR billion
+  value: 923309.86
+  source: financial-position-2020
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2019'
+  basis: consolidated
+  unit: IDR/share
+  value: 281.31
+  source: group-and-parent-income-2020
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Third-party funds
+  period: '2019'
+  basis: consolidated
+  unit: IDR billion
+  value: 996377.825
+  source: financial-position-2020
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2020'
+  basis: consolidated
+  unit: IDR/share
+  value: 151.28
+  source: group-and-parent-income-2020
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Third-party funds
+  period: '2020'
+  basis: consolidated
+  unit: IDR billion
+  value: 1087555.173
+  source: financial-position-2020
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2025'
+  basis: consolidated
+  unit: IDR/share
+  value: 376
+  source: parent-income-2025
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2025'
+  basis: consolidated
+  unit: IDR billion
+  value: 1521485.857
+  source: financial-position-2025
+  subject: BBRI
+- key: Third-party funds
+  period: '2025'
+  basis: consolidated
+  unit: IDR billion
+  value: 1466843.839
+  source: financial-position-2025
+  subject: BBRI
+- key: CASA ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 70.61348348479514
+  source: financial-position-2025
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2024'
+  basis: consolidated
+  unit: IDR/share
+  value: 398
+  source: parent-income-2025
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2024'
+  basis: consolidated
+  unit: IDR billion
+  value: 1354640.779
+  source: financial-position-2025
+  subject: BBRI
+- key: Third-party funds
+  period: '2024'
+  basis: consolidated
+  unit: IDR billion
+  value: 1365450.104
+  source: financial-position-2025
+  subject: BBRI
+- key: CASA ratio
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 67.30244366366097
+  source: financial-position-2025
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2023'
+  basis: consolidated
+  unit: IDR/share
+  value: 398
+  source: parent-income-2025
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2023'
+  basis: consolidated
+  unit: IDR billion
+  value: 1266429.247
+  source: financial-position-2025
+  subject: BBRI
+- key: Third-party funds
+  period: '2023'
+  basis: consolidated
+  unit: IDR billion
+  value: 1358328.761
+  source: financial-position-2025
+  subject: BBRI
+- key: CASA ratio
+  period: '2023'
+  basis: consolidated
+  unit: '%'
+  value: 64.34892252126876
+  source: financial-position-2025
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2022'
+  basis: consolidated
+  unit: IDR/share
+  value: 338
+  source: parent-income-2025
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2022'
+  basis: consolidated
+  unit: IDR billion
+  value: 1139077.065
+  source: financial-position-2025
+  subject: BBRI
+- key: Third-party funds
+  period: '2022'
+  basis: consolidated
+  unit: IDR billion
+  value: 1307884.013
+  source: financial-position-2025
+  subject: BBRI
+- key: CASA ratio
+  period: '2022'
+  basis: consolidated
+  unit: '%'
+  value: 66.70343098688828
+  source: financial-position-2025
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2021'
+  basis: consolidated
+  unit: IDR/share
+  value: 238
+  source: parent-income-2025
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2021'
+  basis: consolidated
+  unit: IDR billion
+  value: 1042867.453
+  source: financial-position-2025
+  subject: BBRI
+- key: Third-party funds
+  period: '2021'
+  basis: consolidated
+  unit: IDR billion
+  value: 1138743.215
+  source: financial-position-2025
+  subject: BBRI
+- key: CASA ratio
+  period: '2021'
+  basis: consolidated
+  unit: '%'
+  value: 63.075408620546646
+  source: financial-position-2025
+  subject: BBRI
+- key: Year-end close
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 4080
+  source: latest-close
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 3660
+  source: latest-close
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2025'
+  basis: consolidated
+  unit: shares
+  value: 150600399404
+  source: shares-year-end
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 3660
+  source: year-end-close-2018
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 4400
+  source: year-end-close-2019
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 4170
+  source: year-end-close-2020
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 4110
+  source: year-end-close-2021
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 4940
+  source: year-end-close-2022
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 5725
+  source: year-end-close-2023
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 346.0
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2026'
+  basis: market
+  unit: IDR/share
+  value: 346.0
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2026'
+  basis: market
+  unit: IDR/share
+  value: 209.0
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 345.4
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 343.4
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 343.4
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 370.0
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 319.0
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 319.0
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 372.22
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 288.22
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 288.22
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 174.25
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 174.25
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 174.25
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 96.49
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 96.49
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 96.49
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 164.1
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 164.1
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 164.1
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 128.95
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 128.95
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 128.95
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 104.14
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 104.14
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 104.14
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 83.63
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 83.63
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 83.63
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 60.81
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 60.81
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 60.81
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 57.52
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 57.52
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 57.52
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 50.21
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 50.21
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 50.21
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 43.95
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 43.95
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 43.95
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 23.86
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 23.86
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 23.86
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 13.67
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 13.67
+  source: issuer-dividend
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Net interest margin
+  period: '2025'
+  basis: bank only
+  unit: '%'
+  value: 6.54
+  source: bank-ratios-2025
+  subject: BBRI
+- key: Gross NPL
+  period: '2025'
+  basis: bank only
+  unit: '%'
+  value: 3.29
+  source: bank-ratios-2025
+  subject: BBRI
+- key: Net interest margin
+  period: '2024'
+  basis: bank only
+  unit: '%'
+  value: 6.75
+  source: bank-ratios-2024
+  subject: BBRI
+- key: Gross NPL
+  period: '2024'
+  basis: bank only
+  unit: '%'
+  value: 2.94
+  source: bank-ratios-2024
+  subject: BBRI
+- key: Net interest margin
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 6.84
+  source: bank-ratios-2023
+  subject: BBRI
+- key: Gross NPL
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 3.12
+  source: bank-ratios-2023
+  subject: BBRI
+- key: Net interest margin
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 6.8
+  source: bank-ratios-2022
+  subject: BBRI
+- key: Gross NPL
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 2.82
+  source: bank-ratios-2022
+  subject: BBRI
+- key: Net interest margin
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 6.89
+  source: bank-ratios-2021
+  subject: BBRI
+- key: Gross NPL
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 3.08
+  source: bank-ratios-2021
+  subject: BBRI
+- key: Net interest margin
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 8.0
+  source: bank-ratios-2016
+  subject: BBRI
+- key: Gross NPL
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 2.03
+  source: bank-ratios-2016
+  subject: BBRI
+- key: Net interest margin
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 7.93
+  source: bank-ratios-2017
+  subject: BBRI
+- key: Gross NPL
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 2.1
+  source: bank-ratios-2017
+  subject: BBRI
+- key: Net interest margin
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 7.45
+  source: bank-ratios-2018
+  subject: BBRI
+- key: Gross NPL
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 2.14
+  source: bank-ratios-2018
+  subject: BBRI
+- key: Net interest margin
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 6.98
+  source: bank-ratios-2019
+  subject: BBRI
+- key: Gross NPL
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 2.62
+  source: bank-ratios-2019
+  subject: BBRI
+- key: Net interest margin
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 6.0
+  source: bank-ratios-2020
+  subject: BBRI
+- key: Gross NPL
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 2.94
+  source: bank-ratios-2020
+  subject: BBRI
+- key: Return on assets (before tax)
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 3.22
+  source: bank-ratios-2026-09
+  subject: BBRI
+- key: Return on equity
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 22.11
+  source: bank-ratios-2026-09
+  subject: BBRI
+- key: Net interest margin
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 6.16
+  source: bank-ratios-2026-09
+  subject: BBRI
+- key: Gross NPL
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 3.07
+  source: bank-ratios-2026-09
+  subject: BBRI
+- key: Return on assets (before tax)
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 3.2
+  source: bank-ratios-2025-09
+  subject: BBRI
+- key: Return on equity
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 20.44
+  source: bank-ratios-2025-09
+  subject: BBRI
+- key: Net interest margin
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 6.53
+  source: bank-ratios-2025-09
+  subject: BBRI
+- key: Gross NPL
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 3.29
+  source: bank-ratios-2025-09
+  subject: BBRI
+- key: Gross loans and financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR billion
+  value: 1643216.24
+  source: interim-loans
+  subject: BBRI
+- key: Gross loans and financing
+  period: 2025-12
+  basis: consolidated
+  unit: IDR billion
+  value: 1517079.7
+  source: interim-loans
+  subject: BBRI
+- key: Capital adequacy ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 23.52
+  source: fy25-km1
+  subject: BBRI
+- key: Capital adequacy ratio (KM1)
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 25.42
+  source: sep-capital
+  subject: BBRI
+- key: Capital adequacy ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 22.99
+  source: sep-capital
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 23.52
+  source: fy25-km1
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 26.63
+  source: fy25-km1
+  subject: BBRI
+- key: Gross loans and financing
+  period: '2016'
+  basis: consolidated
+  unit: IDR billion
+  value: 661219.918
+  source: audited-gross-loans-2016
+  subject: BBRI
+- key: Gross loans and financing
+  period: '2017'
+  basis: consolidated
+  unit: IDR billion
+  value: 736847.537
+  source: audited-gross-loans-2017
+  subject: BBRI
+- key: Gross loans and financing
+  period: '2018'
+  basis: consolidated
+  unit: IDR billion
+  value: 840188.558
+  source: audited-gross-loans-2018
+  subject: BBRI
+- key: Gross loans and financing
+  period: '2019'
+  basis: consolidated
+  unit: IDR billion
+  value: 903197.39
+  source: audited-gross-loans-2019
+  subject: BBRI
+- key: Gross loans and financing
+  period: '2020'
+  basis: consolidated
+  unit: IDR billion
+  value: 938373.88
+  source: audited-gross-loans-2020
+  subject: BBRI
+- key: Net interest margin
+  period: '2011'
+  basis: bank only
+  unit: '%'
+  value: 9.58
+  source: bank-ratios-2011
+  subject: BBRI
+- key: Gross NPL
+  period: '2011'
+  basis: bank only
+  unit: '%'
+  value: 2.3
+  source: bank-ratios-2011
+  subject: BBRI
+- key: Net interest margin
+  period: '2012'
+  basis: bank only
+  unit: '%'
+  value: 8.42
+  source: bank-ratios-2012
+  subject: BBRI
+- key: Gross NPL
+  period: '2012'
+  basis: bank only
+  unit: '%'
+  value: 1.78
+  source: bank-ratios-2012
+  subject: BBRI
+- key: Net interest margin
+  period: '2013'
+  basis: bank only
+  unit: '%'
+  value: 8.55
+  source: bank-ratios-2013
+  subject: BBRI
+- key: Gross NPL
+  period: '2013'
+  basis: bank only
+  unit: '%'
+  value: 1.55
+  source: bank-ratios-2013
+  subject: BBRI
+- key: Net interest margin
+  period: '2014'
+  basis: bank only
+  unit: '%'
+  value: 8.51
+  source: bank-ratios-2014
+  subject: BBRI
+- key: Gross NPL
+  period: '2014'
+  basis: bank only
+  unit: '%'
+  value: 1.69
+  source: bank-ratios-2014
+  subject: BBRI
+- key: Net interest margin
+  period: '2015'
+  basis: bank only
+  unit: '%'
+  value: 8.13
+  source: bank-ratios-2015
+  subject: BBRI
+- key: Gross NPL
+  period: '2015'
+  basis: bank only
+  unit: '%'
+  value: 2.02
+  source: bank-ratios-2015
+  subject: BBRI
+- key: Reported bank-only liquidity coverage ratio
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 144.4
+  source: reported-bank-liquidity
+  subject: BBRI
+- key: Reported bank-only net stable funding ratio
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 121.4
+  source: reported-bank-liquidity
+  subject: BBRI
+- key: Basic EPS on 2025 share basis
+  period: '2010'
+  basis: consolidated
+  unit: IDR/share
+  value: 95.672
+  source: parent-income-2015
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Gross loans and financing
+  period: '2010'
+  basis: consolidated
+  unit: IDR billion
+  value: 252489.0
+  source: financial-position-2015
+  subject: BBRI
+- key: Third-party funds
+  period: '2010'
+  basis: consolidated
+  unit: IDR billion
+  value: 333652.0
+  source: financial-position-2015
+  subject: BBRI
+- key: CASA ratio
+  period: '2010'
+  basis: consolidated
+  unit: '%'
+  value: 60.9479337753108
+  source: financial-position-2015
+  subject: BBRI
+- key: Net interest margin
+  period: '2010'
+  basis: bank only
+  unit: '%'
+  value: 10.77
+  source: bank-ratios-2010
+  subject: BBRI
+- key: Gross NPL
+  period: '2010'
+  basis: bank only
+  unit: '%'
+  value: 2.78
+  source: bank-ratios-2010
+  subject: BBRI
+- key: Capital adequacy ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 21.49
+  source: june-regulatory-capital
+  subject: BBRI
+- key: CPI growth
+  period: '2025'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.92
+  source: bps
+  subject: BBRI
+- key: CPI growth
+  period: '2006'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.6
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2007'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.59
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2008'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 11.06
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2009'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.78
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2010'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.96
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2011'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.79
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2012'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 4.3
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2013'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 8.38
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2014'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 8.36
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2015'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.35
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2016'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.02
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2017'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.61
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2018'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.13
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2019'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.72
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2020'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.68
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2021'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.87
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2022'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 5.51
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2023'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.61
+  source: bps-dec-series
+  subject: BBRI
+- key: CPI growth
+  period: '2024'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.57
+  source: bps-dec-series
+  subject: BBRI
+statement_inputs:
+- period: '2011'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 469899000
+    shareholders_equity: 49820000
+- period: '2011'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 15088000
+- period: '2011'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 15083000
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 551337000
+    shareholders_equity: 64882000
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 18687000
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 18681000
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 626101000
+    shareholders_equity: 79574000
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 21354000
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 21344000
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 801984000
+    shareholders_equity: 97706000
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 24227000
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 24215000
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 878426000
+    shareholders_equity: 113127000
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 25411000
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 25398000
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 1004801673
+    shareholders_equity: 147534097
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-and-parent-income-2020
+  values:
+    net_earnings: 26285251
+    net_income_available_to_common_shareholders: 26234256
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 1127447489
+    shareholders_equity: 168007778
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-and-parent-income-2020
+  values:
+    net_earnings: 29045049
+    net_income_available_to_common_shareholders: 28997141
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 1296898292
+    shareholders_equity: 185275331
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-and-parent-income-2020
+  values:
+    net_earnings: 32418486
+    net_income_available_to_common_shareholders: 32351133
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 1416758840
+    shareholders_equity: 208784336
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-and-parent-income-2020
+  values:
+    net_earnings: 34413825
+    net_income_available_to_common_shareholders: 34372609
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 1511804628
+    shareholders_equity: 199911376
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-and-parent-income-2020
+  values:
+    net_earnings: 18660393
+    net_income_available_to_common_shareholders: 18654753
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 2135371105
+    shareholders_equity: 330941434
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 57132365
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-detail-2025
+  values:
+    net_income_available_to_common_shareholders: 56652384
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-history
+  values:
+    common_shareholders_equity: 324033858
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 1992186906
+    shareholders_equity: 323315016
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 60306346
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-detail-2025
+  values:
+    net_income_available_to_common_shareholders: 59944649
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-history
+  values:
+    common_shareholders_equity: 317028351
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 1965414954
+    shareholders_equity: 316858895
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 60425048
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-detail-2025
+  values:
+    net_income_available_to_common_shareholders: 60099863
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-history
+  values:
+    common_shareholders_equity: 311465937
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 1865639010
+    shareholders_equity: 303395317
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 51408207
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-detail-2025
+  values:
+    net_income_available_to_common_shareholders: 51170312
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-history
+  values:
+    common_shareholders_equity: 299294011
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 1678097734
+    shareholders_equity: 291786804
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 30755766
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-detail-2025
+  values:
+    net_income_available_to_common_shareholders: 31066592
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-history
+  values:
+    common_shareholders_equity: 288734983
+- period: 2026-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-group-2026-09
+  values:
+    net_earnings: 48158345
+- period: 2026-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-parent-2026-09
+  values:
+    net_income_available_to_common_shareholders: 47688997
+    weighted_average_common_shares_outstanding: 150640624654
+- period: 2025-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-group-2025-09
+  values:
+    net_earnings: 41232236
+- period: 2025-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-parent-2025-09
+  values:
+    net_income_available_to_common_shareholders: 40778810
+    weighted_average_common_shares_outstanding: 150615778304
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2016
+  values:
+    common_shareholders_equity: 146905250
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2017
+  values:
+    common_shareholders_equity: 167191833
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2018
+  values:
+    common_shareholders_equity: 182967543
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2019
+  values:
+    common_shareholders_equity: 206323433
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2020
+  values:
+    common_shareholders_equity: 197377567
+- period: '2010'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 404286000
+    shareholders_equity: 36673000
+- period: '2010'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 11472000
+- period: '2010'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 11472000
+- period: 2026-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-group-2026-03
+  values:
+    net_earnings: 15633849
+- period: 2026-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-parent-2026-03
+  values:
+    net_income_available_to_common_shareholders: 15492710
+    weighted_average_common_shares_outstanding: 150575562640
+- period: 2025-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-group-2025-03
+  values:
+    net_earnings: 13742109
+- period: 2025-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-parent-2025-03
+  values:
+    net_income_available_to_common_shareholders: 13621549
+    weighted_average_common_shares_outstanding: 150654834161
+- period: 2026-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-group-2026-06
+  values:
+    net_earnings: 31182586
+- period: 2026-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-parent-2026-06
+  values:
+    net_income_available_to_common_shareholders: 30865402
+    weighted_average_common_shares_outstanding: 150622621224
+- period: 2025-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-group-2025-06
+  values:
+    net_earnings: 26533147
+- period: 2025-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-parent-2025-06
+  values:
+    net_income_available_to_common_shareholders: 26276701
+    weighted_average_common_shares_outstanding: 150629568850
+rules: {}
+history_notes:
+  2026-09: The published quarterly capital table supports the September group capital ratios. The consolidated leverage
+    exposure, LCR and NSFR inputs are pending the matching Pillar 3 disclosure.
+  '2025': Annual consolidated business highlights and the September interim have different consolidation presentations.
+    The September filing comparative is used for interim loan growth.
+year_stories:
+  '2011':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2012':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2013':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2014':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2015':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2016':
+    title: Annual results
+    bank: The annual highlights report consolidated earnings and assets.
+    impact: The reported figures are the baseline for the historical comparison.
+    sources:
+    - financial-position-2020
+    - group-and-parent-income-2020
+  '2017':
+    title: Annual results
+    bank: The annual highlights report consolidated earnings and assets.
+    impact: The reported figures are the baseline for the historical comparison.
+    sources:
+    - financial-position-2020
+    - group-and-parent-income-2020
+  '2018':
+    title: Annual results
+    bank: The annual highlights report consolidated earnings and assets.
+    impact: The reported figures are the baseline for the historical comparison.
+    sources:
+    - financial-position-2020
+    - group-and-parent-income-2020
+  '2019':
+    title: Annual results
+    bank: The annual highlights report consolidated earnings and assets.
+    impact: The reported figures are the baseline for the historical comparison.
+    sources:
+    - financial-position-2020
+    - group-and-parent-income-2020
+  '2020':
+    title: Annual results
+    bank: The annual highlights report consolidated earnings and assets.
+    impact: The reported figures are the baseline for the historical comparison.
+    sources:
+    - financial-position-2020
+    - group-and-parent-income-2020
+  '2025':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2024':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2023':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2022':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2021':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2010':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2026':
+    title: September interim
+    bank: The September statement reports nine months of consolidated results.
+    impact: The interim comparisons use matched September dates where the issuer provides them.
+    sources:
+    - interim-group-2026-09
+    - interim-parent-2026-09

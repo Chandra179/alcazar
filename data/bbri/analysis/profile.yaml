@@ -1,0 +1,16 @@
+ticker: BBRI
+name: PT Bank Rakyat Indonesia (Persero) Tbk
+short_name: BRI
+industry: bank
+currency: IDR
+currency_symbol: Rp
+listing_year: '2003'
+first_fiscal_year: 2010
+share_basis: november-2017-split-share-basis
+cpi_key: Indonesia CPI
+peers:
+- BBRI
+- BBCA
+- BMRI
+- BNGA
+- NISP

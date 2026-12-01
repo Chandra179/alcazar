@@ -1,0 +1,1071 @@
+catalog_hash: b6d0eea5f07a30e44e11b71f6449bfbf1bb958397ad090c2b2c09ff994c3b494
+facts_hash: 5df432fe2ece62f01cedb839b16cd07a2dfc1a5bf62be696e212b5b4df2c8202
+sources:
+  km1-september:
+    title: BNGA risiko-permodalan-sep-2026
+    url: https://investor.cimbniaga.co.id/misc/QD/Risiko-Permodalan-Sep-2026.pdf#page=1
+    where: Consolidated KM1, September and June 2026, December and September 2025
+  stages-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=117
+    where: Consolidated conventional loan staging table. Stage 3 includes both collective and individual assessment.
+      Sharia is reported on a separate basis.
+  deposits-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=4
+    where: Consolidated customer deposits
+  gross-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=3
+    where: Consolidated loans and financing before allowances
+  stages-2025:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=117
+    where: Consolidated conventional loan staging table. Stage 3 includes both collective and individual assessment.
+      Sharia is reported on a separate basis.
+  deposits-2025:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=4
+    where: Consolidated customer deposits
+  gross-2025:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=3
+    where: Consolidated loans and financing before allowances
+  parent-equity-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=5
+    where: Equity attributable to the owners of the parent
+  closing-shares-september:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=171
+    where: September 2026 shareholder register, excluding treasury shares
+  scenario-loans-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=3
+    where: Consolidated gross loans including sharia and subsidiary financing
+  individual-2026-09:
+    title: BNGA published 2026-09
+    url: https://investor.cimbniaga.co.id/misc/QR/2026/Published-Sep-2026-EN.pdf#page=1
+    where: Individual balance-sheet loans and sharia, allowance, and deposits
+  individual-ratio-2026-09:
+    title: BNGA published 2026-09
+    url: https://investor.cimbniaga.co.id/misc/QR/2026/Published-Sep-2026-EN.pdf#page=7
+    where: Gross NPL applied to accounting loans and published individual regulatory LDR
+  individual-2025:
+    title: BNGA published 2026-09
+    url: https://investor.cimbniaga.co.id/misc/QR/2026/Published-Sep-2026-EN.pdf#page=1
+    where: Individual balance-sheet loans and sharia, allowance, and deposits
+  individual-ratio-2025:
+    title: BNGA published 2025-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2025/Published-Dec-2025-EN.pdf#page=7
+    where: Gross NPL applied to accounting loans and published individual regulatory LDR
+  operating-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=6
+    where: Net interest and sharia income, other operating income and operating expenses before impairment
+  loan-charge-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=118
+    where: Allowance movement, consolidated charge to profit or loss on loans
+  deposit-interest-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=176
+    where: Interest and sharia on time and certificates, demand and savings deposits
+  presentation-casa:
+    title: BNGA presentation 2026-09
+    url: https://investor.cimbniaga.co.id/misc/AP/2026/BNGA-3Q26-Results-Final.pdf#page=13
+    where: Investor presentation CASA ratio for September 2026
+  stages-2026-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=118
+    where: Consolidated conventional loan staging table. Stage 3 includes collective and individual assessment.
+  group-deposits-2026-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=6
+    where: Consolidated customer deposits
+  group-loans-2026-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=123
+    where: Consolidated gross loans include consumer financing from Note 13 and loans in Note 12 in the same report.
+  operating-2026-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=8
+    where: Net interest and sharia income plus other operating income, and operating expenses before impairment
+  loan-charge-2026-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=119
+    where: Allowance movement, consolidated charge to profit or loss on loans
+  deposit-interest-2026-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=176
+    where: Interest and sharia on time and certificates, demand and savings deposits
+  june-individual-2026-06:
+    title: BNGA published 2026-06
+    url: https://investor.cimbniaga.co.id/misc/QR/2026/Published-Jun-2026-EN.pdf#page=1
+    where: Individual loans and financing, loan allowance, and customer deposits
+  june-individual-ratios:
+    title: BNGA published 2026-06
+    url: https://investor.cimbniaga.co.id/misc/QR/2026/Published-Jun-2026-EN.pdf#page=7
+    where: Publishes the regulatory loan-to-deposit ratio and gross NPL percentage used for the coverage proxy
+  bank-bca-sep26-funding:
+    title: BCA 9M26 investor presentation
+    url: https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=12
+    where: PDF p. 12, CASA to total funding.
+  bank-peer-mandiri:
+    title: Bank Mandiri 3Q26 results
+    url: https://www.bankmandiri.co.id/documents/38265486/0/3Q26%2BAnalyst%2BMeeting%2B-%2BLong%2BForm%2B%2811%29.pdf/f49c0191-00d0-81cd-ce60-29373a0af1f9?t=1793175245796
+    where: Key profitability ratios, CASA on consolidated basis excluding BSI.
+  bank-peer-bni:
+    title: BNI 3Q26 corporate presentation
+    url: https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/2026/BBNI-Corporate-Presentation-3Q26.pdf#page=18
+    where: PDF p. 18, consolidated CASA ratio.
+  bank-peer-bri:
+    title: BRI 3Q26 results
+    url: https://www.bri.co.id/web/guest/id/news-detail/2739
+    where: Issuer-reported September 2026 CASA ratio.
+observations:
+- key: Common Equity Tier 1 capital
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 55235888
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Tier 1 capital
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 55235888
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Risk-weighted assets
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 244278130
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Basel III exposure measure
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 382571671
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: High-quality liquid assets
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 96739291
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Total net cash outflows (30d)
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 50879575
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Available stable funding
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 247273958
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Required stable funding
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 216929049
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: CET1 ratio
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 22.61
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Capital adequacy ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 23.75
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: CET1 available after minimum capital
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 12.27
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: CET1 buffer requirements
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 3.5
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Common Equity Tier 1 capital
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 53924990
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Tier 1 capital
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 53924990
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Risk-weighted assets
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 240952852
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Basel III exposure measure
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 371098377
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: High-quality liquid assets
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 99800466
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Total net cash outflows (30d)
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 52800253
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Available stable funding
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 248424867
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Required stable funding
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 221494467
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: CET1 ratio
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 22.38
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Capital adequacy ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 23.52
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: CET1 available after minimum capital
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 12.26
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: CET1 buffer requirements
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 3.5
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Common Equity Tier 1 capital
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 55655101
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Tier 1 capital
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 55655101
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Risk-weighted assets
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 234556941
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Basel III exposure measure
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 369529457
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: High-quality liquid assets
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 116509990
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Total net cash outflows (30d)
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 57168323
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Available stable funding
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 237260993
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Required stable funding
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 209639047
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: CET1 ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 23.73
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Capital adequacy ratio (KM1)
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 24.83
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: CET1 available after minimum capital
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 12.29
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: CET1 buffer requirements
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 3.5
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Common Equity Tier 1 capital
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 53992636
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Tier 1 capital
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 53992636
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Risk-weighted assets
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 228556626
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Basel III exposure measure
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 361358414
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: High-quality liquid assets
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 101872881
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Total net cash outflows (30d)
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 49121156
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Available stable funding
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 239193615
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Required stable funding
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 208419157
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: CET1 ratio
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 23.62
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Capital adequacy ratio (KM1)
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 24.73
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: CET1 available after minimum capital
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 12.29
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: CET1 buffer requirements
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 3.5
+  source: km1-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Gross Stage 2 loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 10103835
+  source: stages-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross Stage 3 loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 3190114
+  source: stages-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross staged loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 183292223
+  source: stages-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Customer deposits
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 273733491
+  source: deposits-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans and financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 243514466
+  source: gross-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross Stage 2 loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 11668765
+  source: stages-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross Stage 3 loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 5579837
+  source: stages-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross staged loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 172279128
+  source: stages-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Customer deposits
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 270522780
+  source: deposits-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross loans and financing
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 238308825
+  source: gross-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Common equity attributable to parent
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 57371056
+  source: parent-equity-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Closing common shares ex treasury
+  period: 2026-09
+  basis: consolidated
+  unit: shares
+  value: 25141869843
+  source: closing-shares-september
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans including group financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 243514466
+  source: scenario-loans-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans and financing
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 232278404
+  source: individual-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Customer deposits
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 275273974
+  source: individual-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Loan loss allowance
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 3984831
+  source: individual-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross non-performing loan amount
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 4204239.1124
+  source: individual-ratio-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Published loan-to-deposit ratio
+  period: 2026-09
+  basis: unconsolidated
+  unit: '%'
+  value: 87.69
+  source: individual-ratio-2026-09
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans and financing
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 227250834
+  source: individual-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Customer deposits
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 271487177
+  source: individual-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Loan loss allowance
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 8053555
+  source: individual-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross non-performing loan amount
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 4113240.0954
+  source: individual-ratio-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Published loan-to-deposit ratio
+  period: '2025'
+  basis: unconsolidated
+  unit: '%'
+  value: 86.81
+  source: individual-ratio-2025
+  subject: BNGA
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Operating income
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 12858216
+  source: operating-2026-09
+  subject: BNGA
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Operating expenses
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 6725645
+  source: operating-2026-09
+  subject: BNGA
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Loan impairment expense on loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 1367905
+  source: loan-charge-2026-09
+  subject: BNGA
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Interest expense on customer deposits
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 6739874
+  source: deposit-interest-2026-09
+  subject: BNGA
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Reported CASA share
+  period: 2026-09
+  basis: issuer reported DPK
+  unit: '%'
+  value: 72.0
+  source: presentation-casa
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross Stage 2 loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 11328477
+  source: stages-2026-06
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross Stage 3 loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 4668011
+  source: stages-2026-06
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross staged loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 183279749
+  source: stages-2026-06
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Customer deposits
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 269338213
+  source: group-deposits-2026-06
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross loans and financing
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 247200632
+  source: group-loans-2026-06
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Operating income
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 8707704
+  source: operating-2026-06
+  subject: BNGA
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Operating expenses
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 4661425
+  source: operating-2026-06
+  subject: BNGA
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Loan impairment expense on loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 316670
+  source: loan-charge-2026-06
+  subject: BNGA
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Interest expense on customer deposits
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 4377281
+  source: deposit-interest-2026-06
+  subject: BNGA
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Gross loans and financing
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 235927720
+  source: june-individual-2026-06
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Customer deposits
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 270494273
+  source: june-individual-2026-06
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Loan loss allowance
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 4248263
+  source: june-individual-2026-06
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross non-performing loan amount
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 4317477.276000001
+  source: june-individual-ratios
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Published loan-to-deposit ratio
+  period: 2026-06
+  basis: unconsolidated
+  unit: '%'
+  value: 90.45
+  source: june-individual-ratios
+  subject: BNGA
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Reported CASA share
+  subject: BBCA
+  basis: group CASA to total funding
+  value: 85.6
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-bca-sep26-funding
+- key: Reported CASA share
+  subject: BMRI
+  basis: consolidated excluding BSI
+  value: 70.6
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-peer-mandiri
+- key: Reported CASA share
+  subject: BBNI
+  basis: consolidated
+  value: 65.2
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-peer-bni
+- key: Reported CASA share
+  subject: BBRI
+  basis: issuer-reported scope
+  value: 70.0
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-peer-bri
+rules:
+  bank-credit-cost-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-npl-coverage-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-deposit-cost-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-deposit-franchise-resilience:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-underwriting-and-concentration:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-capital-loss-resilience:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-rate-liquidity-and-contingent-risk:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-through-cycle-earnings-and-value:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-stage-2-loan-share:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-stage-3-loan-share:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-net-interest-margin:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-cost-to-income-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-loan-to-deposit-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-casa-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-net-write-off-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-leverage-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-lcr-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september
+  bank-nsfr-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - km1-september

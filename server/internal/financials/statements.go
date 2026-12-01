@@ -8,7 +8,7 @@ import (
 	"time"
 )
 
-const statementParserVersion = "statements-v6"
+const statementParserVersion = "statements-v8"
 
 // Unchanged rows retain the IDs used by published review decisions.
 const statementCandidateVersion = "statements-v4"
@@ -17,6 +17,9 @@ var (
 	publishedOrdinal = regexp.MustCompile(`^\d+\.\s*`)
 	publicationDate  = regexp.MustCompile(`(?i)^[a-z]+\s+\d{1,2},\s+(?:19|20)\d{2}$`)
 	auditorHeader    = regexp.MustCompile(`(?i)independent auditor[s’']*(?:s)? report|report of independent auditors|laporan auditor independen`)
+	nispHeading      = regexp.MustCompile(`(?i)\bpt\.?\s+bank\s+ocbc\s+nisp\b`)
+	bbriHeading      = regexp.MustCompile(`(?i)\bpt\.?\s+bank\s+rakyat\s+indonesia\b`)
+	bngaHeading      = regexp.MustCompile(`(?i)\bpt\.?\s+bank\s+cimb\s+niaga\b`)
 	cellGap          = regexp.MustCompile(`[ \t]{2,}|\t`)
 	statementAmount  = regexp.MustCompile(`^(?:[-–—]|-?\d+(?:[.,]\d+)*\)?|\(\d+(?:[.,]\d+)*\))$`)
 	yearCell         = regexp.MustCompile(`\b((?:19|20)\d{2})\b`)
@@ -124,7 +127,7 @@ func statementPageLayout(header, lower string) (string, statementLayout) {
 	case bmriStatementHeading.MatchString(header):
 		layout = bmriStatementLayout{}
 		issuerTitle = bmriStatementTitle(lower)
-	case bbcaStatementHeading.MatchString(header):
+	case bbcaStatementHeading.MatchString(header), nispHeading.MatchString(header), bbriHeading.MatchString(header), bngaHeading.MatchString(header):
 		layout = bbcaStatementLayout{}
 	}
 	kind := statementKind(header, lower, issuerTitle)

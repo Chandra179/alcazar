@@ -1,0 +1,2209 @@
+catalog_hash: 6e8f76c0dec511fe11fc6d6b4266efb560221e013b024e6cf8be317cb5252019
+facts_hash: 5df432fe2ece62f01cedb839b16cd07a2dfc1a5bf62be696e212b5b4df2c8202
+partial_rule_assessments: true
+sources:
+  financial-position-2015:
+    title: BNGA AR 2015
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2015.pdf#page=26
+    where: Consolidated financial highlights, financial position
+  group-income-2015:
+    title: BNGA AR 2015
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2015.pdf#page=26
+    where: Consolidated financial highlights, group income
+  parent-income-2015:
+    title: BNGA AR 2015
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2015.pdf#page=26
+    where: Consolidated financial highlights, profit attributable to owners and earnings per share
+  financial-position-2020:
+    title: BNGA AR 2020
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2020-EN.pdf#page=19
+    where: Consolidated financial highlights, financial position
+  group-income-2020:
+    title: BNGA AR 2020
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2020-EN.pdf#page=20
+    where: Consolidated financial highlights, group income
+  parent-income-2020:
+    title: BNGA AR 2020
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2020-EN.pdf#page=21
+    where: Consolidated financial highlights, profit attributable to owners and earnings per share
+  financial-position-2025:
+    title: BNGA AR 2025
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2025-EN.pdf#page=18
+    where: Consolidated financial highlights, financial position
+  group-income-2025:
+    title: BNGA AR 2025
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2025-EN.pdf#page=18
+    where: Consolidated financial highlights, group income
+  parent-income-2025:
+    title: BNGA AR 2025
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2025-EN.pdf#page=18
+    where: Consolidated financial highlights, profit attributable to owners and earnings per share
+  recent-prices:
+    title: BNGA AR 2025
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2025-EN.pdf#page=24
+    where: Five-year stock closing price table
+  audited-parent-equity:
+    title: BNGA audited 2025
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=13
+    where: Consolidated equity attributable to owners
+  shares-2025:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=172
+    where: December 2025 shareholder register, excluding treasury shares
+  closing-2019-2020:
+    title: BNGA AR 2020
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2020-EN.pdf#page=27
+    where: Fourth quarter stock closing price
+  issuer-dividends:
+    title: dividend.html
+    url: https://investor.cimbniaga.co.id/dividend.html
+    where: Issuer cash dividend history by payment date and regular-market ex date
+  bank-ratios-2025:
+    title: BNGA published 2025-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2025/Published-Dec-2025-EN.pdf#page=7
+    where: Published individual bank regulatory ratios
+  bank-ratios-2024:
+    title: BNGA published 2025-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2025/Published-Dec-2025-EN.pdf#page=7
+    where: Published individual bank regulatory ratios
+  bank-ratios-2026-09:
+    title: BNGA published 2026-09
+    url: https://investor.cimbniaga.co.id/misc/QR/2026/Published-Sep-2026-EN.pdf#page=7
+    where: Published individual bank regulatory ratios
+  bank-ratios-2025-09:
+    title: BNGA published 2026-09
+    url: https://investor.cimbniaga.co.id/misc/QR/2026/Published-Sep-2026-EN.pdf#page=7
+    where: Published individual bank regulatory ratios
+  interim-group-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=6
+    where: Consolidated net income for the nine months ended September
+  interim-parent-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=7
+    where: Net income attributable to the parent and denominator of basic earnings per share
+  interim-eps-note-2026-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=189
+    where: Basic earnings per share note. Shares are published in thousands.
+  interim-group-2025-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=6
+    where: Consolidated net income for the nine months ended September
+  interim-parent-2025-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=7
+    where: Net income attributable to the parent and denominator of basic earnings per share
+  interim-eps-note-2025-09:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=189
+    where: Basic earnings per share note. Shares are published in thousands.
+  interim-loans:
+    title: BNGA consolidated 2026-09
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=3
+    where: Consolidated gross loans plus consumer financing before impairment
+  km1-september:
+    title: BNGA risiko-permodalan-sep-2026
+    url: https://investor.cimbniaga.co.id/misc/QD/Risiko-Permodalan-Sep-2026.pdf#page=1
+    where: Consolidated KM1, September and June 2026, December and September 2025
+  parent-equity-2012:
+    title: BNGA audited 2013
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2013/Laporan-Keuangan-Konsolidasian-Dec13.pdf#page=8
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2013:
+    title: BNGA audited 2013
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2013/Laporan-Keuangan-Konsolidasian-Dec13.pdf#page=8
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2014:
+    title: BNGA audited 2014
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2014/Laporan-Keuangan-Konsolidasian-Dec14.pdf#page=8
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2015:
+    title: BNGA audited 2015
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2015/Laporan-Keuangan-Konsolidasian-Dec15.pdf#page=8
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2016:
+    title: BNGA audited 2016
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2016/Laporan-Keuangan-Konsolidasian-Dec16.pdf#page=8
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2017:
+    title: BNGA audited 2017
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2017/Laporan-Keuangan-Konsolidasian-Dec17.pdf#page=8
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2018:
+    title: BNGA audited 2018
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2018/Consolidated-Financial-Statement-Dec18.pdf#page=8
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2019:
+    title: BNGA audited 2019
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2019/Laporan-Keuangan-Konsolidasian-Des-19.pdf#page=8
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2020:
+    title: BNGA audited 2020
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2020/Laporan-Keuangan-Konsolidasian-Dec-2020.pdf#page=8
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2021:
+    title: BNGA audited 2021
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2021/FY-2021.pdf#page=7
+    where: Consolidated equity less non-controlling interests
+  parent-equity-2022:
+    title: BNGA audited 2022
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2022/FY-2022.pdf#page=15
+    where: Consolidated equity less non-controlling interests
+  bank-ratios-2011:
+    title: BNGA published 2011-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2011/Laporan-Keuangan-Publikasi-Des11-ID.pdf#page=1
+    where: Published individual bank regulatory ratios
+  bank-ratios-2012:
+    title: BNGA published 2012-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2012/Quarterly-financial-statement-4Q12.pdf#page=12
+    where: Published individual bank regulatory ratios
+  bank-ratios-2013:
+    title: BNGA published 2014-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2014/QuarterlyFinancialStatement4Q14.pdf#page=10
+    where: Published individual bank regulatory ratios
+  bank-ratios-2014:
+    title: BNGA published 2014-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2014/QuarterlyFinancialStatement4Q14.pdf#page=10
+    where: Published individual bank regulatory ratios
+  bank-ratios-2015:
+    title: BNGA published 2015-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2015/QuarterlyFinancialStatement4Q15.pdf#page=11
+    where: Published individual bank regulatory ratios
+  bank-ratios-2016:
+    title: BNGA published 2016-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2016/QuarterlyFinancialStatement4Q16.pdf#page=11
+    where: Published individual bank regulatory ratios
+  bank-ratios-2017:
+    title: BNGA published 2017-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2017/QuarterlyFinancialStatement4Q17.pdf#page=9
+    where: Published individual bank regulatory ratios
+  bank-ratios-2018:
+    title: BNGA published 2018-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2018/Quarterly-Financial-Report-Dec-18-ENG.pdf#page=9
+    where: Published individual bank regulatory ratios
+  bank-ratios-2019:
+    title: BNGA published 2020-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2020/Published-Dec-20.pdf#page=9
+    where: Published individual bank regulatory ratios
+  bank-ratios-2020:
+    title: BNGA published 2020-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2020/Published-Dec-20.pdf#page=9
+    where: Published individual bank regulatory ratios
+  bank-ratios-2021:
+    title: BNGA published 2021-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2021/Published-Dec-2021.pdf#page=8
+    where: Published individual bank regulatory ratios
+  bank-ratios-2022:
+    title: BNGA published 2022-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2022/Publication-Report-Dec-2022-EN.pdf#page=8
+    where: Published individual bank regulatory ratios
+  bank-ratios-2023:
+    title: BNGA published 2023-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2023/Published-Dec-2023.pdf#page=8
+    where: Published individual bank regulatory ratios
+  early-consolidated-history:
+    title: BNGA AR 2010
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2010.pdf#page=22
+    where: Consolidated historical highlights including pre-tax profit, tax, minority interest and basic EPS
+  quarter-group-2026-03:
+    title: BNGA consolidated 2026-03
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q1-2026.pdf#page=6
+    where: Consolidated year-to-date group income
+  quarter-parent-2026-03:
+    title: BNGA consolidated 2026-03
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q1-2026.pdf#page=189
+    where: Year-to-date earnings attributable to owners and weighted average ordinary shares
+  quarter-group-2025-03:
+    title: BNGA consolidated 2026-03
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q1-2026.pdf#page=6
+    where: Consolidated year-to-date group income
+  quarter-parent-2025-03:
+    title: BNGA consolidated 2026-03
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q1-2026.pdf#page=189
+    where: Year-to-date earnings attributable to owners and weighted average ordinary shares
+  quarter-group-2026-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=8
+    where: Consolidated year-to-date group income
+  quarter-parent-2026-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=196
+    where: Year-to-date earnings attributable to owners and weighted average ordinary shares
+  quarter-group-2025-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=8
+    where: Consolidated year-to-date group income
+  quarter-parent-2025-06:
+    title: BNGA consolidated 2026-06
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q2-2026.pdf#page=196
+    where: Year-to-date earnings attributable to owners and weighted average ordinary shares
+  bps:
+    title: BPS national CPI
+    url: https://www.bps.go.id/en/pressrelease/2026/01/05/2527/inflasi-year-on-year--y-on-y--pada-desember-2025-sebesar-2-92-persen.html
+    where: December 2025 year-on-year release
+  bps-dec-series:
+    title: Statistics Indonesia national CPI
+    url: https://www.bps.go.id/id/statistics-table/1/OTE0IzE%3D/tingkat-inflasi-harga-
+    where: December row, calendar-year headline inflation
+observations:
+- key: Basic EPS on 2025 share basis
+  period: '2011'
+  basis: consolidated
+  unit: IDR/share
+  value: 126.77
+  source: parent-income-2015
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2011'
+  basis: consolidated
+  unit: IDR billion
+  value: 125701.743
+  source: financial-position-2015
+  subject: BNGA
+- key: Third-party funds
+  period: '2011'
+  basis: consolidated
+  unit: IDR billion
+  value: 131814.304
+  source: financial-position-2015
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2012'
+  basis: consolidated
+  unit: IDR/share
+  value: 168.44
+  source: parent-income-2015
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2012'
+  basis: consolidated
+  unit: IDR billion
+  value: 145399.129
+  source: financial-position-2015
+  subject: BNGA
+- key: Third-party funds
+  period: '2012'
+  basis: consolidated
+  unit: IDR billion
+  value: 151015.119
+  source: financial-position-2015
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2013'
+  basis: consolidated
+  unit: IDR/share
+  value: 170.4
+  source: parent-income-2015
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2013'
+  basis: consolidated
+  unit: IDR billion
+  value: 156984.105
+  source: financial-position-2015
+  subject: BNGA
+- key: Third-party funds
+  period: '2013'
+  basis: consolidated
+  unit: IDR billion
+  value: 163737.362
+  source: financial-position-2015
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2014'
+  basis: consolidated
+  unit: IDR/share
+  value: 83.74
+  source: parent-income-2015
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2014'
+  basis: consolidated
+  unit: IDR billion
+  value: 176383.449
+  source: financial-position-2015
+  subject: BNGA
+- key: Third-party funds
+  period: '2014'
+  basis: consolidated
+  unit: IDR billion
+  value: 174723.234
+  source: financial-position-2015
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2015'
+  basis: consolidated
+  unit: IDR/share
+  value: 34.07
+  source: parent-income-2015
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2015'
+  basis: consolidated
+  unit: IDR billion
+  value: 177356.829
+  source: financial-position-2015
+  subject: BNGA
+- key: Third-party funds
+  period: '2015'
+  basis: consolidated
+  unit: IDR billion
+  value: 178533.077
+  source: financial-position-2015
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2020'
+  basis: consolidated
+  unit: IDR/share
+  value: 80.72
+  source: parent-income-2020
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2020'
+  basis: consolidated
+  unit: IDR billion
+  value: 174754.593
+  source: financial-position-2020
+  subject: BNGA
+- key: Third-party funds
+  period: '2020'
+  basis: consolidated
+  unit: IDR billion
+  value: 207529.424
+  source: financial-position-2020
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2019'
+  basis: consolidated
+  unit: IDR/share
+  value: 156.92
+  source: parent-income-2020
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2019'
+  basis: consolidated
+  unit: IDR billion
+  value: 194237.351
+  source: financial-position-2020
+  subject: BNGA
+- key: Third-party funds
+  period: '2019'
+  basis: consolidated
+  unit: IDR billion
+  value: 195600.3
+  source: financial-position-2020
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2018'
+  basis: consolidated
+  unit: IDR/share
+  value: 139.67
+  source: parent-income-2020
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2018'
+  basis: consolidated
+  unit: IDR billion
+  value: 188462.431
+  source: financial-position-2020
+  subject: BNGA
+- key: Third-party funds
+  period: '2018'
+  basis: consolidated
+  unit: IDR billion
+  value: 190750.218
+  source: financial-position-2020
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2017'
+  basis: consolidated
+  unit: IDR/share
+  value: 118.5
+  source: parent-income-2020
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2017'
+  basis: consolidated
+  unit: IDR billion
+  value: 185115.806
+  source: financial-position-2020
+  subject: BNGA
+- key: Third-party funds
+  period: '2017'
+  basis: consolidated
+  unit: IDR billion
+  value: 189317.196
+  source: financial-position-2020
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2016'
+  basis: consolidated
+  unit: IDR/share
+  value: 74.6
+  source: parent-income-2020
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2016'
+  basis: consolidated
+  unit: IDR billion
+  value: 180081.612
+  source: financial-position-2020
+  subject: BNGA
+- key: Third-party funds
+  period: '2016'
+  basis: consolidated
+  unit: IDR billion
+  value: 180571.134
+  source: financial-position-2020
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2025'
+  basis: consolidated
+  unit: IDR/share
+  value: 273.53
+  source: parent-income-2025
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2025'
+  basis: consolidated
+  unit: IDR billion
+  value: 238308.825
+  source: financial-position-2025
+  subject: BNGA
+- key: Third-party funds
+  period: '2025'
+  basis: consolidated
+  unit: IDR billion
+  value: 270522.78
+  source: financial-position-2025
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2024'
+  basis: consolidated
+  unit: IDR/share
+  value: 271.59
+  source: parent-income-2025
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2024'
+  basis: consolidated
+  unit: IDR billion
+  value: 228002.995
+  source: financial-position-2025
+  subject: BNGA
+- key: Third-party funds
+  period: '2024'
+  basis: consolidated
+  unit: IDR billion
+  value: 260639.027
+  source: financial-position-2025
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2023'
+  basis: consolidated
+  unit: IDR/share
+  value: 259.45
+  source: parent-income-2025
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2023'
+  basis: consolidated
+  unit: IDR billion
+  value: 213369.87
+  source: financial-position-2025
+  subject: BNGA
+- key: Third-party funds
+  period: '2023'
+  basis: consolidated
+  unit: IDR billion
+  value: 235861.67
+  source: financial-position-2025
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2022'
+  basis: consolidated
+  unit: IDR/share
+  value: 202.21
+  source: parent-income-2025
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2022'
+  basis: consolidated
+  unit: IDR billion
+  value: 196611.014
+  source: financial-position-2025
+  subject: BNGA
+- key: Third-party funds
+  period: '2022'
+  basis: consolidated
+  unit: IDR billion
+  value: 227188.557
+  source: financial-position-2025
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2021'
+  basis: consolidated
+  unit: IDR/share
+  value: 169.06
+  source: parent-income-2025
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2021'
+  basis: consolidated
+  unit: IDR billion
+  value: 181613.42
+  source: financial-position-2025
+  subject: BNGA
+- key: Third-party funds
+  period: '2021'
+  basis: consolidated
+  unit: IDR billion
+  value: 241348.51
+  source: financial-position-2025
+  subject: BNGA
+- key: CASA ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 70.03495934797063
+  source: financial-position-2025
+  subject: BNGA
+- key: Year-end close
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 1790
+  source: recent-prices
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: CASA ratio
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 66.0174368284455
+  source: financial-position-2025
+  subject: BNGA
+- key: Year-end close
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 1730
+  source: recent-prices
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: CASA ratio
+  period: '2023'
+  basis: consolidated
+  unit: '%'
+  value: 63.86481830642512
+  source: financial-position-2025
+  subject: BNGA
+- key: Year-end close
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 1695
+  source: recent-prices
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: CASA ratio
+  period: '2022'
+  basis: consolidated
+  unit: '%'
+  value: 63.57078626983841
+  source: financial-position-2025
+  subject: BNGA
+- key: Year-end close
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 1185
+  source: recent-prices
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: CASA ratio
+  period: '2021'
+  basis: consolidated
+  unit: '%'
+  value: 61.33969461837573
+  source: financial-position-2025
+  subject: BNGA
+- key: Year-end close
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 965
+  source: recent-prices
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2025'
+  basis: consolidated
+  unit: shares
+  value: 25140519043
+  source: shares-2025
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 965
+  source: closing-2019-2020
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2019'
+  basis: consolidated
+  unit: shares
+  value: 25131606843
+  source: closing-2019-2020
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 995
+  source: closing-2019-2020
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2020'
+  basis: consolidated
+  unit: shares
+  value: 25131606843
+  source: closing-2019-2020
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 23.89
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 23.89
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 23.89
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 27.93
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 27.93
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 27.93
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 55.39
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 55.39
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 55.39
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 44.06
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 44.06
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 44.06
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 94.07
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 94.07
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 94.07
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 115.16
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 115.16
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 115.16
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 122.67
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 122.67
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 122.67
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 155.73
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 155.73
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 155.73
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 161.77
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2026'
+  basis: market
+  unit: IDR/share
+  value: 161.77
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2026'
+  basis: market
+  unit: IDR/share
+  value: 161.77
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Net interest margin
+  period: '2025'
+  basis: bank only
+  unit: '%'
+  value: 3.97
+  source: bank-ratios-2025
+  subject: BNGA
+- key: Gross NPL
+  period: '2025'
+  basis: bank only
+  unit: '%'
+  value: 1.81
+  source: bank-ratios-2025
+  subject: BNGA
+- key: Net interest margin
+  period: '2024'
+  basis: bank only
+  unit: '%'
+  value: 4.09
+  source: bank-ratios-2024
+  subject: BNGA
+- key: Gross NPL
+  period: '2024'
+  basis: bank only
+  unit: '%'
+  value: 1.76
+  source: bank-ratios-2024
+  subject: BNGA
+- key: Return on assets (before tax)
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 2.06
+  source: bank-ratios-2026-09
+  subject: BNGA
+- key: Return on equity
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 10.93
+  source: bank-ratios-2026-09
+  subject: BNGA
+- key: Net interest margin
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 3.82
+  source: bank-ratios-2026-09
+  subject: BNGA
+- key: Gross NPL
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 1.81
+  source: bank-ratios-2026-09
+  subject: BNGA
+- key: Return on assets (before tax)
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 2.5
+  source: bank-ratios-2025-09
+  subject: BNGA
+- key: Return on equity
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 13.54
+  source: bank-ratios-2025-09
+  subject: BNGA
+- key: Net interest margin
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 4
+  source: bank-ratios-2025-09
+  subject: BNGA
+- key: Gross NPL
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 1.98
+  source: bank-ratios-2025-09
+  subject: BNGA
+- key: Gross loans and financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR billion
+  value: 243514.466
+  source: interim-loans
+  subject: BNGA
+- key: Gross loans and financing
+  period: 2025-12
+  basis: consolidated
+  unit: IDR billion
+  value: 238308.825
+  source: interim-loans
+  subject: BNGA
+- key: Capital adequacy ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 23.75
+  source: km1-september
+  subject: BNGA
+- key: Liquidity coverage ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 190.13
+  source: km1-september
+  subject: BNGA
+- key: Net stable funding ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 113.99
+  source: km1-september
+  subject: BNGA
+- key: Capital adequacy ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 23.52
+  source: km1-september
+  subject: BNGA
+- key: Liquidity coverage ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 189.02
+  source: km1-september
+  subject: BNGA
+- key: Net stable funding ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 112.16
+  source: km1-september
+  subject: BNGA
+- key: Capital adequacy ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 24.83
+  source: km1-september
+  subject: BNGA
+- key: Liquidity coverage ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 203.8
+  source: km1-september
+  subject: BNGA
+- key: Net stable funding ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 113.18
+  source: km1-september
+  subject: BNGA
+- key: Capital adequacy ratio (KM1)
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 24.73
+  source: km1-september
+  subject: BNGA
+- key: Liquidity coverage ratio (KM1)
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 207.39
+  source: km1-september
+  subject: BNGA
+- key: Net stable funding ratio (KM1)
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 114.77
+  source: km1-september
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 24.83
+  source: km1-september
+  subject: BNGA
+- key: Net interest margin
+  period: '2011'
+  basis: bank only
+  unit: '%'
+  value: 5.63
+  source: bank-ratios-2011
+  subject: BNGA
+- key: Gross NPL
+  period: '2011'
+  basis: bank only
+  unit: '%'
+  value: 2.64
+  source: bank-ratios-2011
+  subject: BNGA
+- key: Net interest margin
+  period: '2012'
+  basis: bank only
+  unit: '%'
+  value: 5.87
+  source: bank-ratios-2012
+  subject: BNGA
+- key: Gross NPL
+  period: '2012'
+  basis: bank only
+  unit: '%'
+  value: 2.29
+  source: bank-ratios-2012
+  subject: BNGA
+- key: Net interest margin
+  period: '2013'
+  basis: bank only
+  unit: '%'
+  value: 5.34
+  source: bank-ratios-2013
+  subject: BNGA
+- key: Gross NPL
+  period: '2013'
+  basis: bank only
+  unit: '%'
+  value: 2.23
+  source: bank-ratios-2013
+  subject: BNGA
+- key: Net interest margin
+  period: '2014'
+  basis: bank only
+  unit: '%'
+  value: 5.36
+  source: bank-ratios-2014
+  subject: BNGA
+- key: Gross NPL
+  period: '2014'
+  basis: bank only
+  unit: '%'
+  value: 3.9
+  source: bank-ratios-2014
+  subject: BNGA
+- key: Net interest margin
+  period: '2015'
+  basis: bank only
+  unit: '%'
+  value: 5.21
+  source: bank-ratios-2015
+  subject: BNGA
+- key: Gross NPL
+  period: '2015'
+  basis: bank only
+  unit: '%'
+  value: 3.74
+  source: bank-ratios-2015
+  subject: BNGA
+- key: Net interest margin
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 5.64
+  source: bank-ratios-2016
+  subject: BNGA
+- key: Gross NPL
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 3.89
+  source: bank-ratios-2016
+  subject: BNGA
+- key: Net interest margin
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 5.6
+  source: bank-ratios-2017
+  subject: BNGA
+- key: Gross NPL
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 3.75
+  source: bank-ratios-2017
+  subject: BNGA
+- key: Net interest margin
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 5.12
+  source: bank-ratios-2018
+  subject: BNGA
+- key: Gross NPL
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 3.11
+  source: bank-ratios-2018
+  subject: BNGA
+- key: Net interest margin
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 5.31
+  source: bank-ratios-2019
+  subject: BNGA
+- key: Gross NPL
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 2.79
+  source: bank-ratios-2019
+  subject: BNGA
+- key: Net interest margin
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 4.88
+  source: bank-ratios-2020
+  subject: BNGA
+- key: Gross NPL
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 3.62
+  source: bank-ratios-2020
+  subject: BNGA
+- key: Net interest margin
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 4.86
+  source: bank-ratios-2021
+  subject: BNGA
+- key: Gross NPL
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 3.46
+  source: bank-ratios-2021
+  subject: BNGA
+- key: Net interest margin
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 4.69
+  source: bank-ratios-2022
+  subject: BNGA
+- key: Gross NPL
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 2.8
+  source: bank-ratios-2022
+  subject: BNGA
+- key: Net interest margin
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 4.4
+  source: bank-ratios-2023
+  subject: BNGA
+- key: Gross NPL
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 1.96
+  source: bank-ratios-2023
+  subject: BNGA
+- key: Gross loans and financing
+  period: '2007'
+  basis: consolidated
+  unit: IDR billion
+  value: 60361.25
+  source: early-consolidated-history
+  subject: BNGA
+- key: Third-party funds
+  period: '2007'
+  basis: consolidated
+  unit: IDR billion
+  value: 75504.694
+  source: early-consolidated-history
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2007'
+  basis: consolidated
+  unit: IDR/share
+  value: 64.72
+  source: early-consolidated-history
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2008'
+  basis: consolidated
+  unit: IDR billion
+  value: 74405.569
+  source: early-consolidated-history
+  subject: BNGA
+- key: Third-party funds
+  period: '2008'
+  basis: consolidated
+  unit: IDR billion
+  value: 84051.174
+  source: early-consolidated-history
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2008'
+  basis: consolidated
+  unit: IDR/share
+  value: 28.14
+  source: early-consolidated-history
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2009'
+  basis: consolidated
+  unit: IDR billion
+  value: 82833.022
+  source: early-consolidated-history
+  subject: BNGA
+- key: Third-party funds
+  period: '2009'
+  basis: consolidated
+  unit: IDR billion
+  value: 86248.005
+  source: early-consolidated-history
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2009'
+  basis: consolidated
+  unit: IDR/share
+  value: 65.52
+  source: early-consolidated-history
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Gross loans and financing
+  period: '2010'
+  basis: consolidated
+  unit: IDR billion
+  value: 103621.924
+  source: early-consolidated-history
+  subject: BNGA
+- key: Third-party funds
+  period: '2010'
+  basis: consolidated
+  unit: IDR billion
+  value: 117833.233
+  source: early-consolidated-history
+  subject: BNGA
+- key: Basic EPS on 2025 share basis
+  period: '2010'
+  basis: consolidated
+  unit: IDR/share
+  value: 106.46
+  source: early-consolidated-history
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: CPI growth
+  period: '2025'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.92
+  source: bps
+  subject: BNGA
+- key: CPI growth
+  period: '2006'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.6
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2007'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.59
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2008'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 11.06
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2009'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.78
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2010'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 6.96
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2011'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.79
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2012'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 4.3
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2013'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 8.38
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2014'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 8.36
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2015'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.35
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2016'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.02
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2017'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.61
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2018'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.13
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2019'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.72
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2020'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.68
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2021'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.87
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2022'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 5.51
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2023'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.61
+  source: bps-dec-series
+  subject: BNGA
+- key: CPI growth
+  period: '2024'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.57
+  source: bps-dec-series
+  subject: BNGA
+statement_inputs:
+- period: '2011'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 166801130
+    shareholders_equity: 18302607
+- period: '2011'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 3176960
+- period: '2011'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 3174145
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 197412481
+    shareholders_equity: 22567773
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 4249861
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 4233111
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 218866409
+    shareholders_equity: 25792028
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 4296151
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 4282417
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 233162423
+    shareholders_equity: 28446960
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 2105289
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 2103880
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2015
+  values:
+    total_assets: 238849252
+    shareholders_equity: 28678599
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2015
+  values:
+    net_earnings: 856135
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2015
+  values:
+    net_income_available_to_common_shareholders: 856081
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 280943605
+    shareholders_equity: 41038939
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2020
+  values:
+    net_earnings: 2011254
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2020
+  values:
+    net_income_available_to_common_shareholders: 2012401
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 274467227
+    shareholders_equity: 43278891
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2020
+  values:
+    net_earnings: 3912185
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2020
+  values:
+    net_income_available_to_common_shareholders: 3914404
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 266781498
+    shareholders_equity: 39579574
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2020
+  values:
+    net_earnings: 3482428
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2020
+  values:
+    net_income_available_to_common_shareholders: 3482304
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 266305445
+    shareholders_equity: 36950115
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2020
+  values:
+    net_earnings: 2977738
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2020
+  values:
+    net_income_available_to_common_shareholders: 2977675
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2020
+  values:
+    total_assets: 241571728
+    shareholders_equity: 34206804
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2020
+  values:
+    net_earnings: 1874879
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2020
+  values:
+    net_income_available_to_common_shareholders: 1874849
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 372698893
+    shareholders_equity: 58157183
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 6935385
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2025
+  values:
+    net_income_available_to_common_shareholders: 6876537
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 360220510
+    shareholders_equity: 53196327
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 6898934
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2025
+  values:
+    net_income_available_to_common_shareholders: 6825773
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 334369233
+    shareholders_equity: 49337371
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 6551401
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2025
+  values:
+    net_income_available_to_common_shareholders: 6474195
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 306754299
+    shareholders_equity: 45276263
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 5096771
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2025
+  values:
+    net_income_available_to_common_shareholders: 5041781
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-position-2025
+  values:
+    total_assets: 310786960
+    shareholders_equity: 43388358
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-income-2025
+  values:
+    net_earnings: 4212861
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-income-2025
+  values:
+    net_income_available_to_common_shareholders: 4214597
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity
+  values:
+    common_shareholders_equity: 57939857
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity
+  values:
+    common_shareholders_equity: 52999187
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity
+  values:
+    common_shareholders_equity: 49192544
+- period: 2026-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-group-2026-09
+  values:
+    net_earnings: 4506482
+- period: 2026-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-eps-note-2026-09
+  values:
+    net_income_available_to_common_shareholders: 4491646
+    weighted_average_common_shares_outstanding: 25141923000
+- period: 2025-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-group-2025-09
+  values:
+    net_earnings: 5333982
+- period: 2025-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-eps-note-2025-09
+  values:
+    net_income_available_to_common_shareholders: 5268586
+    weighted_average_common_shares_outstanding: 25140019000
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2012
+  values:
+    common_shareholders_equity: 22483634
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2013
+  values:
+    common_shareholders_equity: 25697369
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2014
+  values:
+    common_shareholders_equity: 28446226
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2015
+  values:
+    common_shareholders_equity: 28677811
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2016
+  values:
+    common_shareholders_equity: 34205986
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2017
+  values:
+    common_shareholders_equity: 36949234
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2018
+  values:
+    common_shareholders_equity: 39578569
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2019
+  values:
+    common_shareholders_equity: 43263616
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2020
+  values:
+    common_shareholders_equity: 41024827
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2021
+  values:
+    common_shareholders_equity: 43377122
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2022
+  values:
+    common_shareholders_equity: 45191890
+- period: '2007'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: early-consolidated-history
+  values:
+    total_assets: 93797189
+    common_shareholders_equity: 9081875
+    net_earnings: 1510527
+    net_income_available_to_common_shareholders: 1508386
+- period: '2008'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: early-consolidated-history
+  values:
+    total_assets: 103197574
+    common_shareholders_equity: 9302467
+    net_earnings: 683072
+    net_income_available_to_common_shareholders: 678189
+- period: '2009'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: early-consolidated-history
+  values:
+    total_assets: 107104274
+    common_shareholders_equity: 11210407
+    net_earnings: 1575328
+    net_income_available_to_common_shareholders: 1568130
+- period: '2010'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: early-consolidated-history
+  values:
+    total_assets: 143652852
+    common_shareholders_equity: 13767417
+    net_earnings: 2562553
+    net_income_available_to_common_shareholders: 2548153
+- period: 2026-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-group-2026-03
+  values:
+    net_earnings: 1772684
+- period: 2026-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-parent-2026-03
+  values:
+    net_income_available_to_common_shareholders: 1764956
+    weighted_average_common_shares_outstanding: 25141972000
+- period: 2025-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-group-2025-03
+  values:
+    net_earnings: 1843686
+- period: 2025-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-parent-2025-03
+  values:
+    net_income_available_to_common_shareholders: 1804933
+    weighted_average_common_shares_outstanding: 25139122000
+- period: 2026-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-group-2026-06
+  values:
+    net_earnings: 3435481
+- period: 2026-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-parent-2026-06
+  values:
+    net_income_available_to_common_shareholders: 3436108
+    weighted_average_common_shares_outstanding: 25141950000
+- period: 2025-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-group-2025-06
+  values:
+    net_earnings: 3512918
+- period: 2025-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: quarter-parent-2025-06
+  values:
+    net_income_available_to_common_shareholders: 3454867
+    weighted_average_common_shares_outstanding: 25139795000
+rules: {}
+history_notes:
+  '2019': The annual history reflects the comparative restatement in the 2020 report.
+  '2016': The annual history uses the restated comparative published in the 2020 highlights.
+year_stories:
+  '2011':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2012':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2013':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2014':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2015':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2015
+    - group-income-2015
+  '2020':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2020
+    - group-income-2020
+  '2019':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2020
+    - group-income-2020
+  '2018':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2020
+    - group-income-2020
+  '2017':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2020
+    - group-income-2020
+  '2016':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2020
+    - group-income-2020
+  '2025':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2024':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2023':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2022':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2021':
+    title: Annual results
+    bank: The annual report records the consolidated financial position and profit.
+    impact: The financial highlights provide the historical baseline for comparing growth and earnings.
+    sources:
+    - financial-position-2025
+    - group-income-2025
+  '2007':
+    title: Historical results
+    bank: The 2010 report records the historical consolidated financial highlights.
+    impact: The share count changed during the merger period. The available audited highlights are linked by year.
+    sources:
+    - early-consolidated-history
+  '2008':
+    title: Historical results
+    bank: The 2010 report records the historical consolidated financial highlights.
+    impact: The share count changed during the merger period. The available audited highlights are linked by year.
+    sources:
+    - early-consolidated-history
+  '2009':
+    title: Historical results
+    bank: The 2010 report records the historical consolidated financial highlights.
+    impact: The share count changed during the merger period. The available audited highlights are linked by year.
+    sources:
+    - early-consolidated-history
+  '2010':
+    title: Historical results
+    bank: The 2010 report records the historical consolidated financial highlights.
+    impact: The share count changed during the merger period. The available audited highlights are linked by year.
+    sources:
+    - early-consolidated-history
+  '2026':
+    title: September interim
+    bank: The September statement reports nine months of consolidated results.
+    impact: The interim comparisons use matched September dates where the issuer provides them.
+    sources:
+    - interim-group-2026-09
+    - interim-parent-2026-09

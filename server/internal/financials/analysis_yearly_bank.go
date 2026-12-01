@@ -20,7 +20,11 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 	} {
 		basis, scope := "unconsolidated", "Bank only"
 		if metricAt(measure.id, "2026-09", basis) == "—" && metricAt(measure.id, "2026-09", "consolidated") != "—" {
-			basis, scope = "consolidated", "Group (conventional staged loans)"
+			basis, scope = "consolidated", "Group"
+			switch r.companyTicker() {
+			case "BMRI", "BNGA", "BBRI":
+				scope = "Group (conventional staged loans)"
+			}
 		}
 		row := textCells(measure.label,
 			metricAt(measure.id, "2025", basis),

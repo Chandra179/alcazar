@@ -1,0 +1,2154 @@
+catalog_hash: 6e8f76c0dec511fe11fc6d6b4266efb560221e013b024e6cf8be317cb5252019
+facts_hash: ad39a284d81361f1b2645b6963fbee78f57c2444c1d4b517bb433ad2e72de34f
+partial_rule_assessments: true
+sources:
+  financial-highlights-2016:
+    title: NISP AR 2016
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=10
+    where: Historical consolidated balances, net income by ownership and reported basic EPS
+  financial-ratios-2016:
+    title: NISP AR 2016
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11
+    where: Financial ratios table, gross NPL and NIM
+  year-end-regulatory-ratios-2014:
+    title: NISP published 2015-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2015/Laporan-Publikasi-Triwulan-IV---2015-Audited.pdf?rev=-1#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  year-end-regulatory-ratios-2015:
+    title: NISP published 2015-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2015/Laporan-Publikasi-Triwulan-IV---2015-Audited.pdf?rev=-1#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  year-end-regulatory-ratios-2016:
+    title: NISP published 2016-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2016/Laporan-Publikasi-Triwulan-IV--2016-Audited.pdf?rev=-1#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  financial-highlights-2021:
+    title: NISP AR 2021
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2021/2021_annual-report_sustainability_report.pdf?rev=2505a1819b66484fbba5c8321030604c#page=7
+    where: Historical consolidated balances, net income by ownership and reported basic EPS
+  financial-ratios-2021:
+    title: NISP AR 2021
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2021/2021_annual-report_sustainability_report.pdf?rev=2505a1819b66484fbba5c8321030604c#page=8
+    where: Financial ratios table, gross NPL and NIM
+  year-end-regulatory-ratios-2017:
+    title: NISP published 2017-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2017/Laporan-Publikasi-Triwulan-IV--2017-Audited.pdf?rev=-1#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  year-end-regulatory-ratios-2018:
+    title: NISP published 2018-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2018/Laporan-Publikasi-Triwulan-IV--2018-Audited.pdf?rev=-1#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  parent-equity-2019:
+    title: NISP audited 2019
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2019/Triwulan-IV---2019-diaudit/FS-Bank-OCBC-NISP-31-Dec-2019.pdf?rev=-1#page=7
+    where: Total equity less non-controlling interests on the consolidated statement
+  year-end-regulatory-ratios-2019:
+    title: NISP published 2019-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2019/Laporan-Publikasi-Triwulan-Iv--2019-Audited.pdf?rev=-1#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  parent-equity-2020:
+    title: NISP audited 2020
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2020/Triwulan-IV---2020-diaudit/FS-PT-Bank-OCBC-NISP-Tbk-31-Desember-2020.pdf?rev=12fc3f603f7f4df2a66ff6751896b726#page=7
+    where: Total equity less non-controlling interests on the consolidated statement
+  year-end-regulatory-ratios-2020:
+    title: NISP published 2020-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2020/2020-Q4-Laporan-Publikasi-Triwulan.pdf?rev=b2177730a26844f0baf3f1051c0ca96e#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  financial-highlights-2025:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=8
+    where: Historical consolidated balances, net income by ownership and reported basic EPS
+  financial-ratios-2025:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=9
+    where: Financial ratios table, gross NPL and NIM
+  parent-equity-2021:
+    title: NISP audited 2021
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2021/laporan-keuangan-triwulan-iv-2021-diaudit.pdf?rev=43c432624c54407aa308ae5cd7909190#page=7
+    where: Total equity less non-controlling interests on the consolidated statement
+  year-end-regulatory-ratios-2021:
+    title: NISP published 2021-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2021/2021-laporan-publikasi-triwulanan.pdf?rev=95e66de07a8a4ab4b4d50da7091efdc2#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  parent-equity-2022:
+    title: NISP audited 2022
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2022/laporan-keuangan-triwulan-iv-2022-diaudit.pdf?rev=fa3be75cef2a4a049fa90a4f68d227fb#page=13
+    where: Total equity less non-controlling interests on the consolidated statement
+  year-end-regulatory-ratios-2022:
+    title: NISP published 2022-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2022/2022-Q4-laporan-publikasi-triwulanan.pdf?rev=-1#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  parent-equity-2023:
+    title: NISP audited 2023
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2023/laporan-keuangan-triwulan-iv-2023-diaudit.pdf?rev=14b573ffffbd447b9898721b7e2e0077#page=14
+    where: Total equity less non-controlling interests on the consolidated statement
+  year-end-regulatory-ratios-2023:
+    title: NISP published 2023-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2023/2023-Q4-laporan-publikasi-triwulan.pdf?rev=17f31711b8f244e2a6402b7fb39ea330#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  parent-equity-2024:
+    title: NISP audited 2024
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2024/laporan-keuangan-triwulan-iv-2024-diaudit.pdf?rev=7d47cdc7f5344518a37e8a2ef24d16dd#page=15
+    where: Total equity less non-controlling interests on the consolidated statement
+  year-end-regulatory-ratios-2024:
+    title: NISP published 2024-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2024/2024-Q4-laporan-publikasi-triwulan.pdf?rev=-1#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  parent-equity-2025:
+    title: NISP audited 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=14
+    where: Total equity less non-controlling interests on the consolidated statement
+  year-end-regulatory-ratios-2025:
+    title: NISP published 2025-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2025/2025-Q4-laporan-publikasi-triwulan.pdf?rev=f8b5a8e2af62480aa074af99a922c4db#page=7
+    where: Published bank-only NIM and gross NPL ratios
+  year-end-close-2011:
+    title: NISP AR 2016
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=43
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2012:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=65
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2013:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=65
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2015:
+    title: NISP AR 2016
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=13
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2016:
+    title: NISP AR 2016
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=13
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2017:
+    title: NISP AR 2017
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2017/IR_OCBCNISP_2017_ENversion_9Mar18_Full-Version.pdf?rev=-1#page=11
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2018:
+    title: NISP AR 2019
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2019/2019_Financial-Annual-Report.pdf?rev=-1#page=13
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2019:
+    title: NISP AR 2020
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2020/2020_annual-report_sustainability_report.pdf?rev=402efcafb3604642958619de25d980e4#page=11
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2020:
+    title: NISP AR 2021
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2021/2021_annual-report_sustainability_report.pdf?rev=2505a1819b66484fbba5c8321030604c#page=10
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2021:
+    title: NISP AR 2021
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2021/2021_annual-report_sustainability_report.pdf?rev=2505a1819b66484fbba5c8321030604c#page=10
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2022:
+    title: NISP AR 2023
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2023/2023_annual-report-ocbc-indonesia.pdf?rev=cc2a15e941a545e4bb40d8e4ee2e9481#page=13
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2023:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=11
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2024:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=11
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  year-end-close-2025:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=11
+    where: Fourth quarter closing trade. The 2018 one-for-one share dividend is reflected in the adjusted unit.
+  historical-shares:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=65
+    where: Year-end outstanding share counts before and after the May 2018 bonus issue
+  latest-share-count:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=11
+    where: Outstanding ordinary shares at year end and unchanged shares since the 2018 issuance
+  cash-dividends:
+    title: NISP dividends
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-deviden/informasi-dividen_id.pdf?rev=5a2df4f401f54a1388ccc29d32808e81#page=1
+    where: Issuer historical distribution table by fiscal year
+  calendar-dividends-2024-2025:
+    title: NISP AR 2025
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=107
+    where: AGMS cash distribution amount and payment dates in April 2024 and April 2025
+  calendar-dividends-2022-2023:
+    title: NISP AR 2023
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2023/2023_annual-report-ocbc-indonesia.pdf?rev=cc2a15e941a545e4bb40d8e4ee2e9481#page=110
+    where: Cash dividends per share and payment dates April 2022 and May 2023
+  bps:
+    title: BPS national CPI
+    url: https://www.bps.go.id/en/pressrelease/2026/01/05/2527/inflasi-year-on-year--y-on-y--pada-desember-2025-sebesar-2-92-persen.html
+    where: December 2025 year-on-year release
+  bps-dec-series:
+    title: Statistics Indonesia national CPI
+    url: https://www.bps.go.id/id/statistics-table/1/OTE0IzE%3D/tingkat-inflasi-harga-
+    where: December row, calendar-year headline inflation
+  sep-balance:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=3
+    where: Consolidated balance sheet, September 2026 as filed and restated December 2025
+  sep-income:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=6
+    where: Consolidated income statement and comparative after the common control restatement
+  sep-eps:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=181
+    where: Note 46, parent-attributable income and weighted average ordinary shares used for EPS
+  sep-bank-ratios:
+    title: NISP published 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2026/2026-Q3-laporan-publikasi-triwulan.pdf?rev=-1#page=7
+    where: Published financial ratios of the bank for September 2026 and September 2025
+  sep-gross-loans:
+    title: NISP consolidated 2026-09
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=138
+    where: Gross loans by impairment stage, including accrued interest
+  sep-km1:
+    title: NISP laporan publikasi eksposur risiko dan permodalan 30 september 2026 pdf
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2026/laporan-eksposur-risiko-september-2026.pdf?rev=9f701a9d4f3042358a66953e667ece13#page=2
+    where: Consolidated KM1 reporting columns, including September and June 2026 and December 2025
+  consolidated-car-2019:
+    title: NISP laporan publikasi eksposur risiko key metrics 31 des 2020
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2020/Informasi-Kuantitatif-Exposure-Risiko-Desember-2020/laporan-publikasi-exposure-risiko-key-metrics-31-Dec-20.pdf?rev=efd521f00646449b95a261babb017aa2#page=2
+    where: Consolidated year-end total capital ratio from the published key metrics
+  consolidated-car-2020:
+    title: NISP laporan publikasi eksposur risiko key metrics 31 des 2020
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2020/Informasi-Kuantitatif-Exposure-Risiko-Desember-2020/laporan-publikasi-exposure-risiko-key-metrics-31-Dec-20.pdf?rev=efd521f00646449b95a261babb017aa2#page=2
+    where: Consolidated year-end total capital ratio from the published key metrics
+  consolidated-car-2021:
+    title: NISP laporan publikasi eksposure risiko key metrics 31 desember 2021
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2021/laporan-km_Q4-2021.pdf?rev=97521aa4c6524553925512f6be4231f0#page=1
+    where: Consolidated year-end total capital ratio from the published key metrics
+  consolidated-car-2022:
+    title: NISP laporan publikasi eksposur risiko key metrics 31 desember 2022
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2022/laporan-km-q4-2022.pdf?rev=9433eb46cca5493ca917c8dda2d92a81#page=1
+    where: Consolidated year-end total capital ratio from the published key metrics
+  consolidated-car-2023:
+    title: NISP laporan publikasi eksposur risiko key metrics 31 desember 2023
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2023/laporan-km-q4-2023.pdf?rev=4dc2ea7af00b4b24a2dba5a8fe79dd84#page=1
+    where: Consolidated year-end total capital ratio from the published key metrics
+  consolidated-car-2024:
+    title: NISP laporan publikasi eksposur risiko key metrics 31 desember 2024
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2024/laporan-km-q4-2024.pdf?rev=eec9b7c266d04d12bf7511ffa5e535ec#page=1
+    where: Consolidated year-end total capital ratio from the published key metrics
+  interim-income-03:
+    title: NISP consolidated 2026-03
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-i-2026-tidak-diaudit.pdf?rev=1e8118ad75b248229714b6fa19387659#page=6
+    where: Consolidated income statement including matched prior year comparative
+  interim-parent-03:
+    title: NISP consolidated 2026-03
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-i-2026-tidak-diaudit.pdf?rev=1e8118ad75b248229714b6fa19387659#page=7
+    where: Parent earnings and published EPS. The ordinary share count was unchanged for the matched periods.
+  interim-income-06:
+    title: NISP consolidated 2026-06
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-ii-2026-tidak-diaudit.pdf?rev=-1#page=6
+    where: Consolidated income statement including matched prior year comparative
+  interim-parent-06:
+    title: NISP consolidated 2026-06
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-ii-2026-tidak-diaudit.pdf?rev=-1#page=7
+    where: Parent earnings and published EPS. The ordinary share count was unchanged for the matched periods.
+  bank-monthly-2025:
+    title: NISP monthly 2025-10
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Bulanan/2025/202510-laporan-keuangan-bulanan_id.pdf?rev=-1#page=2
+    where: Individual October publication, net income for the year to date
+  bank-monthly-2026:
+    title: NISP monthly 2026-10
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Bulanan/2026/202610-laporan-keuangan-bulanan_id.pdf?rev=b420f2cc042e45218e23409e8e50a38e#page=2
+    where: Individual October publication, net income for the year to date
+observations:
+- key: Gross loans and financing
+  period: '2012'
+  basis: consolidated
+  unit: IDR billion
+  value: 52896.715
+  source: financial-highlights-2016
+  subject: NISP
+- key: Third-party funds
+  period: '2012'
+  basis: consolidated
+  unit: IDR billion
+  value: 60760.68
+  source: financial-highlights-2016
+  subject: NISP
+- key: CASA ratio
+  period: '2012'
+  basis: consolidated
+  unit: '%'
+  value: 49.64397370141348
+  source: financial-highlights-2016
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2012'
+  basis: consolidated
+  unit: IDR/share
+  value: 58.185
+  source: financial-highlights-2016
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Gross loans and financing
+  period: '2013'
+  basis: consolidated
+  unit: IDR billion
+  value: 63967.113
+  source: financial-highlights-2016
+  subject: NISP
+- key: Third-party funds
+  period: '2013'
+  basis: consolidated
+  unit: IDR billion
+  value: 68936.691
+  source: financial-highlights-2016
+  subject: NISP
+- key: CASA ratio
+  period: '2013'
+  basis: consolidated
+  unit: '%'
+  value: 38.91959508181209
+  source: financial-highlights-2016
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2013'
+  basis: consolidated
+  unit: IDR/share
+  value: 64.445
+  source: financial-highlights-2016
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Gross loans and financing
+  period: '2014'
+  basis: consolidated
+  unit: IDR billion
+  value: 68363.239
+  source: financial-highlights-2016
+  subject: NISP
+- key: Third-party funds
+  period: '2014'
+  basis: consolidated
+  unit: IDR billion
+  value: 72805.057
+  source: financial-highlights-2016
+  subject: NISP
+- key: CASA ratio
+  period: '2014'
+  basis: consolidated
+  unit: '%'
+  value: 34.7162821395772
+  source: financial-highlights-2016
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2014'
+  basis: consolidated
+  unit: IDR/share
+  value: 58.06
+  source: financial-highlights-2016
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2014'
+  basis: bank only
+  unit: '%'
+  value: 4.15
+  source: year-end-regulatory-ratios-2014
+  subject: NISP
+- key: Gross NPL
+  period: '2014'
+  basis: bank only
+  unit: '%'
+  value: 1.34
+  source: year-end-regulatory-ratios-2014
+  subject: NISP
+- key: Gross loans and financing
+  period: '2015'
+  basis: consolidated
+  unit: IDR billion
+  value: 85879.019
+  source: financial-highlights-2016
+  subject: NISP
+- key: Third-party funds
+  period: '2015'
+  basis: consolidated
+  unit: IDR billion
+  value: 87280.244
+  source: financial-highlights-2016
+  subject: NISP
+- key: CASA ratio
+  period: '2015'
+  basis: consolidated
+  unit: '%'
+  value: 41.42095088551769
+  source: financial-highlights-2016
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2015'
+  basis: consolidated
+  unit: IDR/share
+  value: 65.41
+  source: financial-highlights-2016
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2015'
+  basis: bank only
+  unit: '%'
+  value: 4.07
+  source: year-end-regulatory-ratios-2015
+  subject: NISP
+- key: Gross NPL
+  period: '2015'
+  basis: bank only
+  unit: '%'
+  value: 1.3
+  source: year-end-regulatory-ratios-2015
+  subject: NISP
+- key: Gross loans and financing
+  period: '2016'
+  basis: consolidated
+  unit: IDR billion
+  value: 93362.639
+  source: financial-highlights-2016
+  subject: NISP
+- key: Third-party funds
+  period: '2016'
+  basis: consolidated
+  unit: IDR billion
+  value: 103559.959
+  source: financial-highlights-2016
+  subject: NISP
+- key: CASA ratio
+  period: '2016'
+  basis: consolidated
+  unit: '%'
+  value: 39.39878829036616
+  source: financial-highlights-2016
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2016'
+  basis: consolidated
+  unit: IDR/share
+  value: 78.005
+  source: financial-highlights-2016
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 4.62
+  source: year-end-regulatory-ratios-2016
+  subject: NISP
+- key: Gross NPL
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 1.88
+  source: year-end-regulatory-ratios-2016
+  subject: NISP
+- key: Gross loans and financing
+  period: '2017'
+  basis: consolidated
+  unit: IDR billion
+  value: 106349.408
+  source: financial-highlights-2021
+  subject: NISP
+- key: Third-party funds
+  period: '2017'
+  basis: consolidated
+  unit: IDR billion
+  value: 113440.672
+  source: financial-highlights-2021
+  subject: NISP
+- key: CASA ratio
+  period: '2017'
+  basis: consolidated
+  unit: '%'
+  value: 38.53899067170547
+  source: financial-highlights-2021
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2017'
+  basis: consolidated
+  unit: IDR/share
+  value: 94.83
+  source: financial-highlights-2021
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 4.47
+  source: year-end-regulatory-ratios-2017
+  subject: NISP
+- key: Gross NPL
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 1.79
+  source: year-end-regulatory-ratios-2017
+  subject: NISP
+- key: Gross loans and financing
+  period: '2018'
+  basis: consolidated
+  unit: IDR billion
+  value: 117834.798
+  source: financial-highlights-2021
+  subject: NISP
+- key: Third-party funds
+  period: '2018'
+  basis: consolidated
+  unit: IDR billion
+  value: 125560.448
+  source: financial-highlights-2021
+  subject: NISP
+- key: CASA ratio
+  period: '2018'
+  basis: consolidated
+  unit: '%'
+  value: 36.52894182091482
+  source: financial-highlights-2021
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2018'
+  basis: consolidated
+  unit: IDR/share
+  value: 114.97
+  source: financial-highlights-2021
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 4.15
+  source: year-end-regulatory-ratios-2018
+  subject: NISP
+- key: Gross NPL
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 1.73
+  source: year-end-regulatory-ratios-2018
+  subject: NISP
+- key: Gross loans and financing
+  period: '2019'
+  basis: consolidated
+  unit: IDR billion
+  value: 119046.393
+  source: financial-highlights-2021
+  subject: NISP
+- key: Third-party funds
+  period: '2019'
+  basis: consolidated
+  unit: IDR billion
+  value: 126121.499
+  source: financial-highlights-2021
+  subject: NISP
+- key: CASA ratio
+  period: '2019'
+  basis: consolidated
+  unit: '%'
+  value: 40.35628453797556
+  source: financial-highlights-2021
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2019'
+  basis: consolidated
+  unit: IDR/share
+  value: 128.1
+  source: financial-highlights-2021
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 3.95
+  source: year-end-regulatory-ratios-2019
+  subject: NISP
+- key: Gross NPL
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 1.72
+  source: year-end-regulatory-ratios-2019
+  subject: NISP
+- key: Gross loans and financing
+  period: '2020'
+  basis: consolidated
+  unit: IDR billion
+  value: 114903.28
+  source: financial-highlights-2021
+  subject: NISP
+- key: Third-party funds
+  period: '2020'
+  basis: consolidated
+  unit: IDR billion
+  value: 159036.404
+  source: financial-highlights-2021
+  subject: NISP
+- key: CASA ratio
+  period: '2020'
+  basis: consolidated
+  unit: '%'
+  value: 42.19176321416322
+  source: financial-highlights-2021
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2020'
+  basis: consolidated
+  unit: IDR/share
+  value: 91.59
+  source: financial-highlights-2021
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 3.79
+  source: year-end-regulatory-ratios-2020
+  subject: NISP
+- key: Gross NPL
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 1.93
+  source: year-end-regulatory-ratios-2020
+  subject: NISP
+- key: Gross loans and financing
+  period: '2021'
+  basis: consolidated
+  unit: IDR billion
+  value: 120775.015
+  source: financial-highlights-2025
+  subject: NISP
+- key: Third-party funds
+  period: '2021'
+  basis: consolidated
+  unit: IDR billion
+  value: 168050.732
+  source: financial-highlights-2025
+  subject: NISP
+- key: CASA ratio
+  period: '2021'
+  basis: consolidated
+  unit: '%'
+  value: 50.648813597551005
+  source: financial-highlights-2025
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2021'
+  basis: consolidated
+  unit: IDR/share
+  value: 109.81
+  source: financial-highlights-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 3.82
+  source: year-end-regulatory-ratios-2021
+  subject: NISP
+- key: Gross NPL
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 2.36
+  source: year-end-regulatory-ratios-2021
+  subject: NISP
+- key: Gross loans and financing
+  period: '2022'
+  basis: consolidated
+  unit: IDR billion
+  value: 137621.383
+  source: financial-highlights-2025
+  subject: NISP
+- key: Third-party funds
+  period: '2022'
+  basis: consolidated
+  unit: IDR billion
+  value: 176084.993
+  source: financial-highlights-2025
+  subject: NISP
+- key: CASA ratio
+  period: '2022'
+  basis: consolidated
+  unit: '%'
+  value: 54.60381680567179
+  source: financial-highlights-2025
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2022'
+  basis: consolidated
+  unit: IDR/share
+  value: 144.99
+  source: financial-highlights-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 4.04
+  source: year-end-regulatory-ratios-2022
+  subject: NISP
+- key: Gross NPL
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 2.42
+  source: year-end-regulatory-ratios-2022
+  subject: NISP
+- key: Gross loans and financing
+  period: '2023'
+  basis: consolidated
+  unit: IDR billion
+  value: 154093.917
+  source: financial-highlights-2025
+  subject: NISP
+- key: Third-party funds
+  period: '2023'
+  basis: consolidated
+  unit: IDR billion
+  value: 181755.225
+  source: financial-highlights-2025
+  subject: NISP
+- key: CASA ratio
+  period: '2023'
+  basis: consolidated
+  unit: '%'
+  value: 55.77357569775504
+  source: financial-highlights-2025
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2023'
+  basis: consolidated
+  unit: IDR/share
+  value: 178.3
+  source: financial-highlights-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 4.36
+  source: year-end-regulatory-ratios-2023
+  subject: NISP
+- key: Gross NPL
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 1.64
+  source: year-end-regulatory-ratios-2023
+  subject: NISP
+- key: Gross loans and financing
+  period: '2024'
+  basis: consolidated
+  unit: IDR billion
+  value: 170460.517
+  source: financial-highlights-2025
+  subject: NISP
+- key: Third-party funds
+  period: '2024'
+  basis: consolidated
+  unit: IDR billion
+  value: 205932.219
+  source: financial-highlights-2025
+  subject: NISP
+- key: CASA ratio
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 55.33570490006714
+  source: financial-highlights-2025
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2024'
+  basis: consolidated
+  unit: IDR/share
+  value: 212.1
+  source: financial-highlights-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2024'
+  basis: bank only
+  unit: '%'
+  value: 4.47
+  source: year-end-regulatory-ratios-2024
+  subject: NISP
+- key: Gross NPL
+  period: '2024'
+  basis: bank only
+  unit: '%'
+  value: 1.55
+  source: year-end-regulatory-ratios-2024
+  subject: NISP
+- key: Gross loans and financing
+  period: '2025'
+  basis: consolidated
+  unit: IDR billion
+  value: 173374.6
+  source: financial-highlights-2025
+  subject: NISP
+- key: Third-party funds
+  period: '2025'
+  basis: consolidated
+  unit: IDR billion
+  value: 243511.822
+  source: financial-highlights-2025
+  subject: NISP
+- key: CASA ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 57.96108535543708
+  source: financial-highlights-2025
+  subject: NISP
+- key: Basic EPS on 2025 share basis
+  period: '2025'
+  basis: consolidated
+  unit: IDR/share
+  value: 220.41
+  source: financial-highlights-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Net interest margin
+  period: '2025'
+  basis: bank only
+  unit: '%'
+  value: 3.94
+  source: year-end-regulatory-ratios-2025
+  subject: NISP
+- key: Gross NPL
+  period: '2025'
+  basis: bank only
+  unit: '%'
+  value: 1.94
+  source: year-end-regulatory-ratios-2025
+  subject: NISP
+- key: Year-end close
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 508.5
+  source: year-end-close-2011
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 760.0
+  source: year-end-close-2012
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 615.0
+  source: year-end-close-2013
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 637.5
+  source: year-end-close-2015
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 1035.0
+  source: year-end-close-2016
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 937.5
+  source: year-end-close-2017
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 855
+  source: year-end-close-2018
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 845
+  source: year-end-close-2019
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 820
+  source: year-end-close-2020
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 670
+  source: year-end-close-2021
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 745
+  source: year-end-close-2022
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 1180
+  source: year-end-close-2023
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 1315
+  source: year-end-close-2024
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Year-end close
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 1370
+  source: year-end-close-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2011'
+  basis: consolidated
+  unit: shares
+  value: 14083885330
+  source: historical-shares
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2012'
+  basis: consolidated
+  unit: shares
+  value: 17097836790
+  source: historical-shares
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2013'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: historical-shares
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2014'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: historical-shares
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2015'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: historical-shares
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2016'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: historical-shares
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2017'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: historical-shares
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2018'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: historical-shares
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2019'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: latest-share-count
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2020'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: latest-share-count
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2021'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: latest-share-count
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2022'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: latest-share-count
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2023'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: latest-share-count
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2024'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: latest-share-count
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Closing common shares ex treasury
+  period: '2025'
+  basis: consolidated
+  unit: shares
+  value: 22945296972
+  source: latest-share-count
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2019'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2020'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 22
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 58
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 72
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 106
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Fiscal dividends
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 45
+  source: cash-dividends
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 22
+  source: calendar-dividends-2022-2023
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 22
+  source: calendar-dividends-2022-2023
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 58
+  source: calendar-dividends-2022-2023
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 58
+  source: calendar-dividends-2022-2023
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 72
+  source: calendar-dividends-2024-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 72
+  source: calendar-dividends-2024-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Cash dividends paid
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 106
+  source: calendar-dividends-2024-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: Dividends earned
+  period: '2025'
+  basis: market
+  unit: IDR/share
+  value: 106
+  source: calendar-dividends-2024-2025
+  subject: NISP
+  share_basis: may-2018-bonus-shares
+- key: CPI growth
+  period: '2025'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.92
+  source: bps
+  subject: NISP
+- key: CPI growth
+  period: '2012'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 4.3
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2013'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 8.38
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2014'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 8.36
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2015'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.35
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2016'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.02
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2017'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.61
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2018'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 3.13
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2019'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.72
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2020'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.68
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2021'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.87
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2022'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 5.51
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2023'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 2.61
+  source: bps-dec-series
+  subject: NISP
+- key: CPI growth
+  period: '2024'
+  basis: Indonesia CPI
+  unit: '%'
+  value: 1.57
+  source: bps-dec-series
+  subject: NISP
+- key: Return on assets (before tax)
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 2.09
+  source: sep-bank-ratios
+  subject: NISP
+- key: Return on equity
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 12.36
+  source: sep-bank-ratios
+  subject: NISP
+- key: Net interest margin
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 3.83
+  source: sep-bank-ratios
+  subject: NISP
+- key: Gross NPL
+  period: 2026-09
+  basis: bank only
+  unit: '%'
+  value: 2.05
+  source: sep-bank-ratios
+  subject: NISP
+- key: Return on assets (before tax)
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 2.23
+  source: sep-bank-ratios
+  subject: NISP
+- key: Return on equity
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 12.64
+  source: sep-bank-ratios
+  subject: NISP
+- key: Net interest margin
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 3.94
+  source: sep-bank-ratios
+  subject: NISP
+- key: Gross NPL
+  period: 2025-09
+  basis: bank only
+  unit: '%'
+  value: 2.0
+  source: sep-bank-ratios
+  subject: NISP
+- key: Gross loans and financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR billion
+  value: 190761.95
+  source: sep-gross-loans
+  subject: NISP
+- key: Gross loans and financing
+  period: 2025-12
+  basis: consolidated
+  unit: IDR billion
+  value: 173342.73
+  source: sep-gross-loans
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 24.53
+  source: sep-km1
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2019'
+  basis: consolidated
+  unit: '%'
+  value: 19.17
+  source: consolidated-car-2019
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2020'
+  basis: consolidated
+  unit: '%'
+  value: 22.04
+  source: consolidated-car-2020
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2021'
+  basis: consolidated
+  unit: '%'
+  value: 23.05
+  source: consolidated-car-2021
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2022'
+  basis: consolidated
+  unit: '%'
+  value: 21.53
+  source: consolidated-car-2022
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2023'
+  basis: consolidated
+  unit: '%'
+  value: 23.69
+  source: consolidated-car-2023
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 23.6
+  source: consolidated-car-2024
+  subject: NISP
+- key: Capital adequacy ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 24.53
+  source: sep-km1
+  subject: NISP
+- key: Liquidity coverage ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 240.87
+  source: sep-km1
+  subject: NISP
+- key: Net stable funding ratio (KM1)
+  period: 2025-12
+  basis: consolidated
+  unit: '%'
+  value: 145.37
+  source: sep-km1
+  subject: NISP
+- key: Capital adequacy ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 23.09
+  source: sep-km1
+  subject: NISP
+- key: Liquidity coverage ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 233.25
+  source: sep-km1
+  subject: NISP
+- key: Net stable funding ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 136.08
+  source: sep-km1
+  subject: NISP
+- key: Capital adequacy ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 23.65
+  source: sep-km1
+  subject: NISP
+- key: Liquidity coverage ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 252.69
+  source: sep-km1
+  subject: NISP
+- key: Net stable funding ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 138.14
+  source: sep-km1
+  subject: NISP
+statement_inputs:
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    total_assets: 79141737
+    shareholders_equity: 8951476
+    net_earnings: 915456
+    net_income_available_to_common_shareholders: 915456
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    common_shareholders_equity: 8951476
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    total_assets: 97510106
+    shareholders_equity: 13539845
+    net_earnings: 1142721
+    net_income_available_to_common_shareholders: 1142721
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    common_shareholders_equity: 13539845
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    total_assets: 103111114
+    shareholders_equity: 14943366
+    net_earnings: 1332182
+    net_income_available_to_common_shareholders: 1332182
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    common_shareholders_equity: 14943366
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    total_assets: 120480402
+    shareholders_equity: 16411347
+    net_earnings: 1500835
+    net_income_available_to_common_shareholders: 1500835
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    common_shareholders_equity: 16411347
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    total_assets: 138196341
+    shareholders_equity: 19506576
+    net_earnings: 1789900
+    net_income_available_to_common_shareholders: 1789900
+- period: '2016'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2016
+  values:
+    common_shareholders_equity: 19506576
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2021
+  values:
+    total_assets: 153773957
+    shareholders_equity: 21784354
+    net_earnings: 2175824
+    net_income_available_to_common_shareholders: 2175824
+- period: '2017'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2021
+  values:
+    common_shareholders_equity: 21784354
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2021
+  values:
+    total_assets: 173582894
+    shareholders_equity: 24428254
+    net_earnings: 2638064
+    net_income_available_to_common_shareholders: 2638064
+- period: '2018'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2021
+  values:
+    common_shareholders_equity: 24428254
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2021
+  values:
+    total_assets: 180706987
+    shareholders_equity: 27664803
+    net_earnings: 2939243
+    net_income_available_to_common_shareholders: 2939241
+- period: '2019'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2019
+  values:
+    common_shareholders_equity: 27664701
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2021
+  values:
+    total_assets: 206297200
+    shareholders_equity: 29829316
+    net_earnings: 2101671
+    net_income_available_to_common_shareholders: 2101670
+- period: '2020'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2020
+  values:
+    common_shareholders_equity: 29829213
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2025
+  values:
+    total_assets: 214395608
+    shareholders_equity: 32327571
+    net_earnings: 2519619
+    net_income_available_to_common_shareholders: 2519574
+- period: '2021'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2021
+  values:
+    common_shareholders_equity: 32327373
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2025
+  values:
+    total_assets: 238498560
+    shareholders_equity: 34211035
+    net_earnings: 3326930
+    net_income_available_to_common_shareholders: 3326917
+- period: '2022'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2022
+  values:
+    common_shareholders_equity: 34210774
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2025
+  values:
+    total_assets: 249757139
+    shareholders_equity: 37320268
+    net_earnings: 4091043
+    net_income_available_to_common_shareholders: 4091028
+- period: '2023'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2023
+  values:
+    common_shareholders_equity: 37319892
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2025
+  values:
+    total_assets: 281008237
+    shareholders_equity: 40691379
+    net_earnings: 4866750
+    net_income_available_to_common_shareholders: 4866750
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2024
+  values:
+    common_shareholders_equity: 40691003
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: financial-highlights-2025
+  values:
+    total_assets: 308140182
+    shareholders_equity: 43856597
+    net_earnings: 5057347
+    net_income_available_to_common_shareholders: 5057473
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: parent-equity-2025
+  values:
+    common_shareholders_equity: 43856347
+- period: 2026-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: sep-income
+  values:
+    net_earnings: 4224302
+- period: 2026-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: sep-eps
+  values:
+    net_income_available_to_common_shareholders: 4032846
+    weighted_average_common_shares_outstanding: 22945296972
+- period: 2025-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: sep-income
+  values:
+    net_earnings: 3942592
+- period: 2025-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: sep-eps
+  values:
+    net_income_available_to_common_shareholders: 3824573
+    weighted_average_common_shares_outstanding: 22945296972
+- period: 2026-09
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: sep-balance
+  values:
+    total_assets: 350459464
+- period: 2026-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-income-03
+  values:
+    net_earnings: 1359961
+- period: 2026-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-parent-03
+  values:
+    net_income_available_to_common_shareholders: 1359946
+    weighted_average_common_shares_outstanding: 22945296972
+- period: 2025-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-income-03
+  values:
+    net_earnings: 1291042
+- period: 2025-03
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-parent-03
+  values:
+    net_income_available_to_common_shareholders: 1291021
+    weighted_average_common_shares_outstanding: 22945296972
+- period: 2026-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-income-06
+  values:
+    net_earnings: 2730119
+- period: 2026-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-parent-06
+  values:
+    net_income_available_to_common_shareholders: 2730097
+    weighted_average_common_shares_outstanding: 22945296972
+- period: 2025-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-income-06
+  values:
+    net_earnings: 2566129
+- period: 2025-06
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: interim-parent-06
+  values:
+    net_income_available_to_common_shareholders: 2566115
+    weighted_average_common_shares_outstanding: 22945296972
+- period: 2025-10
+  basis: unconsolidated
+  audit: unaudited
+  unit: millions
+  source: bank-monthly-2025
+  values:
+    net_earnings: 4282016
+- period: 2026-10
+  basis: unconsolidated
+  audit: unaudited
+  unit: millions
+  source: bank-monthly-2026
+  values:
+    net_earnings: 4476796
+rules: {}
+history_notes:
+  '2011': Issuer share histories provide the year-end price and share count. The consolidated financial statements have
+    yet to be located.
+  '2025': Annual figures use the December 2025 audited report. The September 2026 filing restates 2025 for the common
+    control acquisition of PTOS and GELI.
+  2026-09: The September comparison uses the restated prior period published in the same filing.
+year_stories:
+  '2026':
+    title: September interim
+    bank: OCBC reported nine-month results on the restated consolidation basis.
+    impact: The comparison reflects the common control acquisitions of PTOS and GELI.
+    sources:
+    - sep-income
+    - sep-eps
+  '2011':
+    title: Share history
+    bank: The issuer records the post-merger share count and year-end price.
+    impact: The financial statements for this period have yet to be located.
+    sources:
+    - historical-shares
+  '2012':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2016
+  '2013':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2016
+  '2014':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2016
+  '2015':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2016
+  '2016':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2016
+  '2017':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2021
+  '2018':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2021
+  '2019':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2021
+  '2020':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2021
+  '2021':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2025
+  '2022':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2025
+  '2023':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2025
+  '2024':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2025
+  '2025':
+    title: Annual results
+    bank: The annual statement shows the consolidated financial position and results.
+    impact: The table compares audited business performance and the available shareholder return inputs.
+    sources:
+    - financial-highlights-2025

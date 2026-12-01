@@ -7,7 +7,7 @@ PT Bank Mandiri (Persero) Tbk (BMRI) source archive from Bank Mandiri Investor R
 - `annual_reports/` — 27 English annual-report PDFs covering **FY1999–FY2025** (every year since Bank Mandiri's 1999 merger).
 - `audited_statements/` — 24 audited consolidated financial statement PDFs for **FY2002–FY2025** (English/bilingual where available).
 - `2026_interim/` — unaudited consolidated interim statements and published financial reports for Q1 (`2026-03`), Q2 (`2026-06`), and Q3 (`2026-09`), plus the October 2026 (`2026-10`) monthly published financial report.
-- `financial_data_archives/` — Q1 2026 & Q2 2026 Capital Disclosures (Pillar 3) and Q3 2026 Consolidated Leverage Ratio disclosure.
+- `financial_data_archives/` — Q1, Q2, and Q3 2026 capital and risk disclosures (Pillar 3), including the quarterly consolidated KM1 figures and the separate Q3 leverage disclosure.
 - `presentations/` — FY2025 and 3Q26 Analyst / Corporate Presentations.
 - `manifest.csv` — 64 local filenames, reporting periods, document types, and direct `bankmandiri.co.id` source URLs.
 - `analysis/` — reviewed statement decisions, source-linked evidence, scenario assumptions, issuer profile and generated report JSON.
@@ -16,10 +16,11 @@ PT Bank Mandiri (Persero) Tbk (BMRI) source archive from Bank Mandiri Investor R
 ## Coverage and gaps
 
 - The FY1999 and FY2000 annual reports are image scans. The history uses the consolidated comparatives in the FY2002 annual report when a statement input could not be verified from the scans.
-- FY2025 group profit includes non-controlling interests. EPS, ROE and book value per share use parent-attributable figures. Group deposits and CASA use the audited demand, savings and time deposit rows, excluding temporary syirkah funds.
-- The September 2026 as-filed group comparison spans the February 2026 deconsolidation of Bank Syariah Indonesia. The October monthly profit is bank only.
-- The deposit-cost proxy uses conventional deposit interest categories from Note 42 over average customer deposits. The issuer does not split those expense categories by customer versus bank counterparty. The September credit-cost ratio uses the loan and sharia impairment charge from Note 46 and is year to date.
-- The market series uses the April 2023 share basis and reflects both the 2017 and 2023 splits. Calendar dividends and fiscal dividends use the disclosed dates and amounts. The report leaves historical metrics blank where the inputs or their scope have yet to be verified.
+- Group profit includes non-controlling interests. EPS, ROE and book value per share use parent-attributable figures. The annual series uses as-filed consolidated loans and customer deposits. CASA divides demand and savings balances by customer deposits. Separately disclosed temporary syirkah funds are excluded, including the 2009 and 2010 balances restated in the FY2011 filing. Older disclosures can classify sharia deposits differently.
+- Bank-only gross NPLs come from the audited regulatory notes and annual ratio tables. Consolidated CAR is sourced from FY2008 onward. Bank-only NIM starts in FY2005. The FY2005–FY2007 chart values reconcile to parent bank net interest income over average interest earning assets.
+- The 2026 interim data use the as-filed statements across the February deconsolidation of Bank Syariah Indonesia. That perimeter change affects comparisons with 2025. October monthly profit is bank only and the matching October 2025 report is still missing. Consolidated EVE and NII shocks are available for FY2024 and FY2025. The comparable interim shocks still need source confirmation.
+- The deposit-cost proxy divides conventional deposit interest from Note 42 by average customer deposits. The issuer's interest categories can include bank counterparties. Credit cost divides the Note 46 loan and sharia impairment charge by average gross loans. Interim cost ratios are year to date.
+- Year-end prices and closing shares cover FY2003–FY2025 on the April 2023 share basis, reflecting the 2017 and 2023 splits. Calendar dividends and fiscal dividends use the disclosed dates and amounts. Full-year holding returns begin in 2004, after the 2003 listing.
 
 ## Import and regenerate
 

@@ -1,0 +1,1009 @@
+catalog_hash: b6d0eea5f07a30e44e11b71f6449bfbf1bb958397ad090c2b2c09ff994c3b494
+facts_hash: 1113e2466980ce24c5972b91d2b0f24b0481327f14491411446c6d6225f8652f
+sources:
+  sep-capital:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=10
+    where: Published consolidated regulatory capital, RWA, total capital ratio, and buffer components. CET1 capital is
+      on the previous page. Available CET1 equals the CET1 ratio less the minimum capital requirement based on the risk
+      profile.
+  fy25-km1:
+    title: BBRI AR 2025
+    url: https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=351
+    where: Consolidated KM1, December and September 2025, and December 2024. December available CET1 before buffers equals
+      CET1 less the 9.70% minimum on page 9 of the regulatory statement.
+  core-capital-2025:
+    title: BBRI published 2025-12
+    url: https://www.ir-bri.com/misc/QR/2025/BRI-Lapkeu-Q4-2025-Eng.pdf#page=8
+    where: Consolidated common equity Tier 1 and Tier 1 capital
+  core-capital-2025-09:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=9
+    where: Consolidated common equity Tier 1 and Tier 1 capital
+  core-capital-2026-09:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=9
+    where: Consolidated common equity Tier 1 and Tier 1 capital
+  stages-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=186
+    where: Consolidated conventional gross loan staging. Sharia has its own note.
+  gross-loans-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=7
+    where: Group conventional and sharia gross loans
+  deposits-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=8
+    where: Group customer deposits
+  stages-2025:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=186
+    where: Consolidated conventional gross loan staging. Sharia has its own note.
+  gross-loans-2025:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=7
+    where: Group conventional and sharia gross loans
+  deposits-2025:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=8
+    where: Group customer deposits
+  parent-equity-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=10
+    where: Equity attributable to the owners of the parent
+  scenario-loans-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=7
+    where: Consolidated outright and sharia gross loans
+  sep-shares:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=280
+    where: September 2026 issued shares less treasury shares
+  bank-balance-2026-09:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=2
+    where: Individual gross loans, allowance and deposits
+  bank-npl-2026-09:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=11
+    where: Published individual NPL percentage applied to accounting gross loans
+  bank-balance-2025:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=2
+    where: Individual gross loans, allowance and deposits
+  bank-npl-2025:
+    title: BBRI published 2025-12
+    url: https://www.ir-bri.com/misc/QR/2025/BRI-Lapkeu-Q4-2025-Eng.pdf#page=10
+    where: Published individual NPL percentage applied to accounting gross loans
+  operating-income-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=11
+    where: Net interest and sharia, net insurance service and gold sales, and other operating income
+  operating-expenses-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=12
+    where: Other operating expenses before impairment
+  loan-charge-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=300
+    where: Note 34 conventional and sharia impairment expense
+  deposit-interest-2026-09:
+    title: BBRI consolidated 2026-09
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=299
+    where: Conventional rupiah and foreign-currency time, demand and savings deposit interest
+  bri-casa-sep:
+    title: BBRI presentation 2026-09
+    url: https://www.ir-bri.com/misc/PS/2026/Q3-2026-FU-Presentation.pdf#page=21
+    where: Issuer presentation of BRI low-cost funding ratio
+  regulatory-ldr-2025:
+    title: BBRI published 2025-12
+    url: https://www.ir-bri.com/misc/QR/2025/BRI-Lapkeu-Q4-2025-Eng.pdf#page=10
+    where: Individual bank published regulatory loan-to-deposit ratio
+  regulatory-ldr-2026-09:
+    title: BBRI published 2026-09
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q3-2026-Eng.pdf#page=11
+    where: Individual bank published regulatory loan-to-deposit ratio
+  stages-2026-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=192
+    where: Consolidated conventional loan staging table
+  group-deposits-2026-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=15
+    where: Consolidated customer deposits
+  group-loans-2026-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=192
+    where: Consolidated gross conventional loans plus sharia loans on page 197
+  operating-income-2026-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=18
+    where: Net interest and sharia income, net insurance, gold and other operating income
+  operating-expenses-2026-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=19
+    where: Consolidated operating expenses before impairment
+  loan-charge-2026-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=307
+    where: Consolidated impairment expense on loans and sharia loans
+  deposit-interest-2026-06:
+    title: BBRI consolidated 2026-06
+    url: https://ir-bri.com/misc/QR/2026/Q2-2026.pdf#page=306
+    where: Conventional customer deposit interest, including rupiah and foreign-currency accounts
+  june-core-capital:
+    title: BBRI published 2026-06
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q2-2026-Eng.pdf#page=9
+    where: Consolidated common equity Tier 1 and Tier 1 capital
+  june-regulatory-capital:
+    title: BBRI published 2026-06
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q2-2026-Eng.pdf#page=10
+    where: Consolidated RWA and capital ratios. Available CET1 is CET1 ratio minus the total 9.70% minimum.
+  june-individual-2026-06:
+    title: BBRI published 2026-06
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q2-2026-Eng.pdf#page=2
+    where: Individual loans and financing, loan allowance, and customer deposits
+  june-individual-ratios:
+    title: BBRI published 2026-06
+    url: https://ir-bri.com/misc/QR/2026/BRI-Lapkeu-Q2-2026-Eng.pdf#page=11
+    where: Publishes the regulatory loan-to-deposit ratio and gross NPL percentage used for the coverage proxy
+  bank-bca-sep26-funding:
+    title: BCA 9M26 investor presentation
+    url: https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=12
+    where: PDF p. 12, CASA to total funding.
+  bank-peer-mandiri:
+    title: Bank Mandiri 3Q26 results
+    url: https://www.bankmandiri.co.id/documents/38265486/0/3Q26%2BAnalyst%2BMeeting%2B-%2BLong%2BForm%2B%2811%29.pdf/f49c0191-00d0-81cd-ce60-29373a0af1f9?t=1793175245796
+    where: Key profitability ratios, CASA on consolidated basis excluding BSI.
+  bank-peer-bni:
+    title: BNI 3Q26 corporate presentation
+    url: https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/2026/BBNI-Corporate-Presentation-3Q26.pdf#page=18
+    where: PDF p. 18, consolidated CASA ratio.
+observations:
+- key: Common Equity Tier 1 capital
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 301847212
+  source: core-capital-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Tier 1 capital
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 301847212
+  source: core-capital-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Risk-weighted assets
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 1346987452
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: CET1 ratio
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 22.41
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Capital adequacy ratio (KM1)
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 23.52
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: CET1 available after minimum capital
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 12.71
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: CET1 buffer requirements
+  period: '2025'
+  basis: consolidated
+  unit: '%'
+  value: 5.0
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Common Equity Tier 1 capital
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 305359367
+  source: core-capital-2025-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Tier 1 capital
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 305359367
+  source: core-capital-2025-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Risk-weighted assets
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 1256297227
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: CET1 ratio
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 24.31
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Capital adequacy ratio (KM1)
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 25.42
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: CET1 available after minimum capital
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 14.61
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: CET1 buffer requirements
+  period: 2025-09
+  basis: consolidated
+  unit: '%'
+  value: 5.0
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Common Equity Tier 1 capital
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 315195802
+  source: core-capital-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Tier 1 capital
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 315195802
+  source: core-capital-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Risk-weighted assets
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 1438520566
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: CET1 ratio
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 21.91
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Capital adequacy ratio (KM1)
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 22.99
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: CET1 available after minimum capital
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 12.33
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: CET1 buffer requirements
+  period: 2026-09
+  basis: consolidated
+  unit: '%'
+  value: 5.0
+  source: sep-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Basel III exposure measure
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 2190091323
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: High-quality liquid assets
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 339473424
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Total net cash outflows (30d)
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 247935815
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Available stable funding
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 1355934194
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Required stable funding
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 1149494783
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Basel III exposure measure
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 2140179170
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: High-quality liquid assets
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 367870393
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Total net cash outflows (30d)
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 245939488
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Available stable funding
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 1363031479
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Required stable funding
+  period: 2025-09
+  basis: consolidated
+  unit: IDR million
+  value: 1107115183
+  source: fy25-km1
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-09-30'
+- key: Gross Stage 2 loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 103064600
+  source: stages-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross Stage 3 loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 60205348
+  source: stages-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross staged loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 1583765970
+  source: stages-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans and financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 1643216240
+  source: gross-loans-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Customer deposits
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 1651317438
+  source: deposits-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross Stage 2 loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 90950865
+  source: stages-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross Stage 3 loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 45914134
+  source: stages-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross staged loans
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 1460729418
+  source: stages-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross loans and financing
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 1517079700
+  source: gross-loans-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Customer deposits
+  period: '2025'
+  basis: consolidated
+  unit: IDR million
+  value: 1466843839
+  source: deposits-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Common equity attributable to parent
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 338859579
+  source: parent-equity-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans including group financing
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 1643216240
+  source: scenario-loans-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Closing common shares ex treasury
+  period: 2026-09
+  basis: consolidated
+  unit: shares
+  value: 150674134804
+  source: sep-shares
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans and financing
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 1451833630
+  source: bank-balance-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Loan loss allowance
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 76165370
+  source: bank-balance-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Customer deposits
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 1645785456
+  source: bank-balance-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross non-performing loan amount
+  period: 2026-09
+  basis: unconsolidated
+  unit: IDR million
+  value: 44571292.44099999
+  source: bank-npl-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross loans and financing
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 1342673712
+  source: bank-balance-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Loan loss allowance
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 72903722
+  source: bank-balance-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Customer deposits
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 1460088695
+  source: bank-balance-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Gross non-performing loan amount
+  period: '2025'
+  basis: unconsolidated
+  unit: IDR million
+  value: 44173965.124800004
+  source: bank-npl-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Operating income
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 160189354
+  source: operating-income-2026-09
+  subject: BBRI
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Operating expenses
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 64076588
+  source: operating-expenses-2026-09
+  subject: BBRI
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Loan impairment expense on loans
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 34111898
+  source: loan-charge-2026-09
+  subject: BBRI
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Interest expense on customer deposits
+  period: 2026-09
+  basis: consolidated
+  unit: IDR million
+  value: 29461081
+  source: deposit-interest-2026-09
+  subject: BBRI
+  period_type: interim
+  period_end: '2026-09-30'
+  period_start: '2026-01-01'
+- key: Reported CASA share
+  period: 2026-09
+  basis: issuer reported DPK
+  unit: '%'
+  value: 70.0
+  source: bri-casa-sep
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Published loan-to-deposit ratio
+  period: '2025'
+  basis: unconsolidated
+  unit: '%'
+  value: 91.96
+  source: regulatory-ldr-2025
+  subject: BBRI
+  period_type: balance
+  period_end: '2025-12-31'
+- key: Published loan-to-deposit ratio
+  period: 2026-09
+  basis: unconsolidated
+  unit: '%'
+  value: 88.22
+  source: regulatory-ldr-2026-09
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-09-30'
+- key: Gross Stage 2 loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 112964106
+  source: stages-2026-06
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross Stage 3 loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 48683143
+  source: stages-2026-06
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross staged loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 1580422630
+  source: stages-2026-06
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Customer deposits
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 1580681886
+  source: group-deposits-2026-06
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross loans and financing
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 1641631372
+  source: group-loans-2026-06
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Operating income
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 108097766
+  source: operating-income-2026-06
+  subject: BBRI
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Operating expenses
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 42386513
+  source: operating-expenses-2026-06
+  subject: BBRI
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Loan impairment expense on loans
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 24350872
+  source: loan-charge-2026-06
+  subject: BBRI
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Interest expense on customer deposits
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 17444723
+  source: deposit-interest-2026-06
+  subject: BBRI
+  period_type: interim
+  period_end: '2026-06-30'
+  period_start: '2026-01-01'
+- key: Common Equity Tier 1 capital
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 298949408
+  source: june-core-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Tier 1 capital
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 298949408
+  source: june-core-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Risk-weighted assets
+  period: 2026-06
+  basis: consolidated
+  unit: IDR million
+  value: 1463903095
+  source: june-regulatory-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: CET1 ratio
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 20.42
+  source: june-regulatory-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Capital adequacy ratio (KM1)
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 21.49
+  source: june-regulatory-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: CET1 available after minimum capital
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 10.72
+  source: june-regulatory-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: CET1 buffer requirements
+  period: 2026-06
+  basis: consolidated
+  unit: '%'
+  value: 5.0
+  source: june-regulatory-capital
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross loans and financing
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 1437597532
+  source: june-individual-2026-06
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Customer deposits
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 1574562807
+  source: june-individual-2026-06
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Loan loss allowance
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 75894403
+  source: june-individual-2026-06
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Gross non-performing loan amount
+  period: 2026-06
+  basis: unconsolidated
+  unit: IDR million
+  value: 45284322.258
+  source: june-individual-ratios
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Published loan-to-deposit ratio
+  period: 2026-06
+  basis: unconsolidated
+  unit: '%'
+  value: 91.3
+  source: june-individual-ratios
+  subject: BBRI
+  period_type: balance
+  period_end: '2026-06-30'
+- key: Reported CASA share
+  subject: BBCA
+  basis: group CASA to total funding
+  value: 85.6
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-bca-sep26-funding
+- key: Reported CASA share
+  subject: BMRI
+  basis: consolidated excluding BSI
+  value: 70.6
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-peer-mandiri
+- key: Reported CASA share
+  subject: BBNI
+  basis: consolidated
+  value: 65.2
+  unit: '%'
+  period: 2026-09
+  period_type: balance
+  period_end: '2026-09-30'
+  source: bank-peer-bni
+rules:
+  bank-credit-cost-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-npl-coverage-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-deposit-cost-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-deposit-franchise-resilience:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-underwriting-and-concentration:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-capital-loss-resilience:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-rate-liquidity-and-contingent-risk:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-through-cycle-earnings-and-value:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-stage-2-loan-share:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-stage-3-loan-share:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-net-interest-margin:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-cost-to-income-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-loan-to-deposit-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-casa-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-net-write-off-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-leverage-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-lcr-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
+  bank-nsfr-ratio:
+    status: unreviewed
+    finding: Inputs are scoped and linked to individual issuer disclosures.
+    sources:
+    - sep-capital
