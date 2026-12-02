@@ -1,8 +1,6 @@
-import { BarChart3, ExternalLink, FileText, RotateCcw } from "lucide-react"
+import { ExternalLink, FileText, RotateCcw } from "lucide-react"
 import { useMemo, useState } from "react"
 
-import { CasaPeersChart, type CasaPeerPoint } from "@/components/charts/casa-peers-chart"
-import { ScenarioValuationChart } from "@/components/charts/scenario-valuation-chart"
 import { FinancialTable } from "@/components/financial-table"
 import { Button } from "@/components/ui/button"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
@@ -30,7 +28,7 @@ import {
 } from "@/lib/bank-scenario-sim"
 import { getPlainTermTooltipData } from "@/lib/glossary-terms"
 import { useRulesMap } from "@/lib/rules-context"
-import { getSectionSources, parseMetricNumber } from "@/lib/report-data"
+import { getSectionSources } from "@/lib/report-data"
 import type { BankScenarioCase, BankScenarios, ReportSection } from "@/types/analysis"
 
 interface RiskStressSectionProps {
@@ -111,13 +109,11 @@ function InlinePctInput({
 }
 
 export function RiskStressSection({
-  ticker,
   currencySymbol = "Rp",
   bankRisk,
   scenarioSection,
   scenarios,
 }: RiskStressSectionProps) {
-  const [showCharts, setShowCharts] = useState(false)
 
   const defaultCases = useMemo(() => cloneDefaultCases(scenarios), [scenarios])
   const [override, setOverride] = useState<{
@@ -144,20 +140,6 @@ export function RiskStressSection({
     if (canSimulate) return buildScenarioOutputTables(liveResults, scenarios?.results, currencySymbol)
     return scenarioSection?.tables ?? []
   }, [canSimulate, currencySymbol, liveResults, scenarioSection?.tables, scenarios?.results])
-
-  const casaPeers = useMemo<CasaPeerPoint[]>(() => {
-    const peerTable = bankRisk?.tables?.find((t) =>
-      t.title?.toLowerCase().includes("casa"),
-    )
-    if (!peerTable) return []
-    return peerTable.rows
-      .map((row) => ({
-        bank: row[0]?.text || row[0]?.links?.[0]?.text || "Peer",
-        share: parseMetricNumber(row[1]?.text ?? "") ?? 0,
-        scope: row[2]?.text ?? "",
-      }))
-      .filter((item) => item.share > 0)
-  }, [bankRisk])
 
   const sourceLinks = useMemo(() => {
     const seen = new Set<string>()
@@ -248,17 +230,6 @@ export function RiskStressSection({
         </div>
 
         <div className="flex items-center gap-1.5">
-          {casaPeers.length > 0 || liveResults.length ? (
-            <Button
-              type="button"
-              size="xs"
-              variant={showCharts ? "secondary" : "ghost"}
-              onClick={() => setShowCharts((prev) => !prev)}
-            >
-              <BarChart3 className="size-3.5" />
-              Charts
-            </Button>
-          ) : null}
           {sourceLinks.length > 0 ? (
             <Sheet>
               <SheetTrigger asChild>
@@ -294,23 +265,6 @@ export function RiskStressSection({
           ) : null}
         </div>
       </div>
-
-      {showCharts ? (
-        <div className="grid gap-6 border-b pb-6 lg:grid-cols-2">
-          {liveResults.length ? (
-            <div className="min-w-0 space-y-2">
-              <h3 className="text-sm font-medium">Per-Share Valuation by Scenario</h3>
-              <ScenarioValuationChart results={liveResults} currencySymbol={currencySymbol} />
-            </div>
-          ) : null}
-          {casaPeers.length > 0 ? (
-            <div className="min-w-0 space-y-2">
-              <h3 className="text-sm font-medium">Peer CASA Funding Share (%)</h3>
-              <CasaPeersChart data={casaPeers} primaryTicker={ticker} />
-            </div>
-          ) : null}
-        </div>
-      ) : null}
 
       <div className="space-y-9">
         {canSimulate ? (

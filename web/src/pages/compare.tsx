@@ -114,24 +114,66 @@ export function ComparePage() {
 
   const pillar3Rows = useMemo(() => buildPillar3Comparison(entries), [entries])
 
-  const capitalChartData = useMemo(() => {
-    const chartMeasures = [
-      { match: "CET1 ratio", label: "CET1 Ratio" },
-      { match: "CET1 available after minimum capital", label: "CET1 Headroom" },
-    ]
-    return chartMeasures
-      .map((item) => {
-        const row = pillar3Rows.find((r) => r.measure === item.match)
-        if (!row) return null
-        const point: { label: string; [companyId: string]: number | string | null } = {
-          label: item.label,
-        }
-        row.cells.forEach((c) => {
-          point[c.id] = c.numeric
+  const { capitalChartData, assetQualityChartData, efficiencyChartData } = useMemo(() => {
+    const buildChartData = (items: { match: string; label: string }[]) =>
+      items
+        .map((item) => {
+          const row = pillar3Rows.find((r) => r.measure === item.match)
+          if (!row) return null
+          const point: { label: string; [companyId: string]: number | string | null } = {
+            label: item.label,
+          }
+          row.cells.forEach((c) => {
+            point[c.id] = c.numeric
+          })
+          return point
         })
-        return point
-      })
-      .filter((x): x is { label: string; [companyId: string]: number | string | null } => x !== null)
+        .filter((x): x is { label: string; [companyId: string]: number | string | null } => x !== null)
+
+    return {
+      capitalChartData: buildChartData([
+        { match: "CET1 ratio", label: "CET1 Ratio" },
+        { match: "Total capital ratio (CAR)", label: "Total CAR" },
+        { match: "CET1 available after minimum capital", label: "CET1 Headroom" },
+      ]),
+      assetQualityChartData: buildChartData([
+        { match: "Gross Stage 2 loan share", label: "Stage 2" },
+        { match: "Gross Stage 3 loan share", label: "Stage 3 (NPL)" },
+      ]),
+      efficiencyChartData: buildChartData([
+        { match: "Cost-to-income ratio", label: "Cost / Income" },
+        { match: "Loan-to-deposit ratio", label: "LDR" },
+      ]),
+    }
+  }, [pillar3Rows])
+
+  const pillar3Groups = useMemo(() => {
+    const capitalSet = new Set([
+      "Common Equity Tier 1 (CET1)",
+      "Risk-weighted assets",
+      "CET1 ratio",
+      "Total capital ratio (CAR)",
+      "CET1 available after minimum capital",
+      "Bank-specific CET1 buffer requirements",
+    ])
+    const assetSet = new Set([
+      "Gross Stage 2 loan share",
+      "Gross Stage 3 loan share",
+    ])
+    return [
+      {
+        title: "Capital Adequacy",
+        rows: pillar3Rows.filter((r) => capitalSet.has(r.measure)),
+      },
+      {
+        title: "Asset Quality",
+        rows: pillar3Rows.filter((r) => assetSet.has(r.measure)),
+      },
+      {
+        title: "Efficiency & Liquidity",
+        rows: pillar3Rows.filter((r) => !capitalSet.has(r.measure) && !assetSet.has(r.measure)),
+      },
+    ].filter((g) => g.rows.length > 0)
   }, [pillar3Rows])
 
   const scenarioCards = useMemo(
@@ -302,13 +344,18 @@ export function ComparePage() {
           </span>
         </div>
 
-        <div className="overflow-x-auto rounded-lg border">
-          <table className="w-full border-collapse text-left text-xs">
-            <thead className="border-b bg-muted/40 text-[11px] uppercase tracking-wider text-muted-foreground">
+        <div className="overflow-x-auto">
+          <table className="w-full table-fixed border-collapse text-left text-xs">
+            <thead className="border-b text-[11px] uppercase tracking-wider text-muted-foreground">
               <tr>
-                <th className="px-4 py-2.5 font-medium">Measure</th>
+                <th className="w-[40%] py-2.5 pl-0 pr-4 font-medium">Measure</th>
                 {entries.map((entry, idx) => (
-                  <th key={entry.id} className="px-4 py-2.5 text-right font-medium">
+                  <th
+                    key={entry.id}
+                    className={`py-2.5 text-right font-medium ${
+                      idx === entries.length - 1 ? "pl-4 pr-0" : "px-4"
+                    }`}
+                  >
                     <div className="inline-flex items-center gap-1.5">
                       <span
                         className="size-2 rounded-full"
@@ -336,18 +383,20 @@ export function ComparePage() {
                   <tr className="bg-muted/20">
                     <td
                       colSpan={entries.length + 1}
-                      className="px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground"
+                      className="py-1.5 pl-0 pr-4 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground"
                     >
                       {group.title}
                     </td>
                   </tr>
                   {group.rows.map((row) => (
                     <tr key={row.label} className="transition-colors hover:bg-accent/30">
-                      <td className="px-4 py-2 font-medium">{row.label}</td>
-                      {row.values.map((cell) => (
+                      <td className="py-2 pl-0 pr-4 font-medium">{row.label}</td>
+                      {row.values.map((cell, idx) => (
                         <td
                           key={cell.id}
-                          className="px-4 py-2 text-right font-mono tabular-nums"
+                          className={`py-2 text-right font-mono tabular-nums ${
+                            idx === row.values.length - 1 ? "pl-4 pr-0" : "px-4"
+                          }`}
                         >
                           <span
                             className={
@@ -471,7 +520,7 @@ export function ComparePage() {
       </section>
 
       {/* Section 3: Pillar 3 & Risk Benchmarks */}
-      <section id="cmp-risk" className="scroll-mt-6 space-y-3">
+      <section id="cmp-risk" className="scroll-mt-6 space-y-5">
         <div>
           <h2 className="text-lg font-semibold tracking-tight">Pillar 3 &amp; Risk Benchmarks</h2>
           <p className="text-xs text-muted-foreground">
@@ -479,46 +528,89 @@ export function ComparePage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-5">
-          <div className="rounded-lg border p-4 lg:col-span-2">
-            <h3 className="mb-2 text-sm font-semibold">Capital &amp; NPL Snapshot</h3>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+          <div>
+            <h3 className="mb-2 text-sm font-semibold">Capital &amp; Buffers</h3>
             <CompareGroupedBarChart data={capitalChartData} entries={entries} unit="%" />
           </div>
-
-          <div className="overflow-x-auto rounded-lg border lg:col-span-3">
-            <table className="w-full border-collapse text-left text-xs">
-              <thead className="border-b bg-muted/40 text-[11px] uppercase tracking-wider text-muted-foreground">
-                <tr>
-                  <th className="px-3 py-2.5 font-medium">Pillar 3 / Risk Measure</th>
-                  {entries.map((entry) => (
-                    <th key={entry.id} className="px-3 py-2.5 text-right font-mono font-semibold text-foreground">
-                      {entry.ticker}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody className="divide-y">
-                {pillar3Rows.map((row) => (
-                  <tr key={row.measure} className="hover:bg-accent/30">
-                    <td className="px-3 py-2 font-medium">{row.measure}</td>
-                    {row.cells.map((cell) => (
-                      <td key={cell.id} className="px-3 py-2 text-right font-mono tabular-nums">
-                        <span>{cell.display}</span>
-                        {cell.display !== "—" ? (
-                          <span className="ml-1.5 text-[10px] text-muted-foreground">
-                            ({cell.period})
-                          </span>
-                        ) : null}
-                        {cell.display !== "—" && cell.scope ? (
-                          <div className="text-[10px] text-muted-foreground">{cell.scope}</div>
-                        ) : null}
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div>
+            <h3 className="mb-2 text-sm font-semibold">Asset Quality</h3>
+            <CompareGroupedBarChart data={assetQualityChartData} entries={entries} unit="%" />
           </div>
+          <div>
+            <h3 className="mb-2 text-sm font-semibold">Efficiency &amp; Liquidity</h3>
+            <CompareGroupedBarChart data={efficiencyChartData} entries={entries} unit="%" />
+          </div>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full table-fixed border-collapse text-left text-xs">
+            <thead className="border-b text-[11px] uppercase tracking-wider text-muted-foreground">
+              <tr>
+                <th className="w-[40%] py-2.5 pl-0 pr-4 font-medium">Pillar 3 / Risk Measure</th>
+                {entries.map((entry, idx) => {
+                  const period = pillar3Rows
+                    .flatMap((r) => r.cells)
+                    .find((c) => c.id === entry.id && c.period)?.period
+                  return (
+                    <th
+                      key={entry.id}
+                      className={`py-2.5 text-right font-medium ${
+                        idx === entries.length - 1 ? "pl-4 pr-0" : "px-4"
+                      }`}
+                    >
+                      <div className="inline-flex items-center gap-1.5">
+                        <span
+                          className="size-2 rounded-full"
+                          style={{ backgroundColor: entry.color }}
+                        />
+                        <span className="font-mono font-semibold text-foreground">
+                          {entry.ticker}
+                        </span>
+                      </div>
+                      {period ? (
+                        <div className="mt-0.5 font-mono text-[10px] font-normal normal-case text-muted-foreground">
+                          {period}
+                        </div>
+                      ) : null}
+                    </th>
+                  )
+                })}
+              </tr>
+            </thead>
+            <tbody className="divide-y">
+              {pillar3Groups.map((group) => (
+                <Fragment key={group.title}>
+                  <tr className="bg-muted/20">
+                    <td
+                      colSpan={entries.length + 1}
+                      className="py-1.5 pl-0 pr-4 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground"
+                    >
+                      {group.title}
+                    </td>
+                  </tr>
+                  {group.rows.map((row) => (
+                    <tr key={row.measure} className="transition-colors hover:bg-accent/30">
+                      <td className="py-2 pl-0 pr-4 font-medium">{row.measure}</td>
+                      {row.cells.map((cell, idx) => (
+                        <td
+                          key={cell.id}
+                          className={`py-2 text-right font-mono tabular-nums ${
+                            idx === row.cells.length - 1 ? "pl-4 pr-0" : "px-4"
+                          }`}
+                        >
+                          <span>{cell.display}</span>
+                          {cell.display !== "—" && cell.scope ? (
+                            <div className="text-[10px] text-muted-foreground">{cell.scope}</div>
+                          ) : null}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </Fragment>
+              ))}
+            </tbody>
+          </table>
         </div>
       </section>
 
