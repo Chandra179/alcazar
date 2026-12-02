@@ -14,7 +14,7 @@
       "BMRI"
     ]
   },
-  "catalog_hash": "6e8f76c0dec511fe11fc6d6b4266efb560221e013b024e6cf8be317cb5252019",
+  "catalog_hash": "d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5",
   "bank_scenarios": {
     "period": "2026-09",
     "inputs": [
@@ -321,7 +321,7 @@
   },
   "bank_catalog_hash": "b6d0eea5f07a30e44e11b71f6449bfbf1bb958397ad090c2b2c09ff994c3b494",
   "facts_hash": "29f0562762e59f152a50d22c1f91363b88d5f5b2b8b41359a61a10a3ebe85007",
-  "reviewed_catalog_hash": "6e8f76c0dec511fe11fc6d6b4266efb560221e013b024e6cf8be317cb5252019",
+  "reviewed_catalog_hash": "d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5",
   "history": [
     {
       "period": "1998",
@@ -34401,7 +34401,7 @@
       "rule": {
         "id": "operating-profit",
         "type": "formula",
-        "description": "Profit from operations after subtracting operating expenses such as SG\u0026A, research and development, and depreciation from gross profit, before financing and income-tax items.",
+        "description": "Profit from operations after subtracting operating expenses such as SG&A, research and development, and depreciation from gross profit, before financing and income-tax items.",
         "name": "Operating profit",
         "formula": "gross_profit - operating_expenses",
         "formula_latex": "\\text{gross profit} - \\text{operating expenses}",
@@ -34424,10 +34424,10 @@
         "id": "sga-to-gross-profit",
         "type": "formula",
         "description": "Selling, general, and administrative expenses as a share of gross profit.",
-        "name": "SG\u0026A as a share of gross profit",
+        "name": "SG&A as a share of gross profit",
         "formula": "(selling_general_and_administrative_expense / gross_profit) * 100",
-        "formula_latex": "\\frac{\\text{SG\\\u0026A expense}}{\\text{gross profit}} \\times 100",
-        "applies_when": "Compare the ratio over time and with similar business models to assess how much gross profit SG\u0026A absorbs; when sales fall, check whether SG\u0026A adjusts, since sticky costs can consume a rising share of gross profit. Use only when gross profit is positive and avoid treating a fixed threshold as universal.",
+        "formula_latex": "\\frac{\\text{SG\\&A expense}}{\\text{gross profit}} \\times 100",
+        "applies_when": "Compare the ratio over time and with similar business models to assess how much gross profit SG&A absorbs; when sales fall, check whether SG&A adjusts, since sticky costs can consume a rising share of gross profit. Use only when gross profit is positive and avoid treating a fixed threshold as universal.",
         "depends_on": [
           "gross-profit"
         ],
@@ -34446,17 +34446,17 @@
         "id": "rd-to-gross-profit",
         "type": "formula",
         "description": "Research and development expense as a share of gross profit.",
-        "name": "R\u0026D as a share of gross profit",
+        "name": "R&D as a share of gross profit",
         "formula": "(research_and_development_expense / gross_profit) * 100",
-        "formula_latex": "\\frac{\\text{R\\\u0026D expense}}{\\text{gross profit}} \\times 100",
-        "applies_when": "Compare the ratio over time and with similar businesses to assess R\u0026D burden; a high ratio is not inherently bad, so consider whether the spending sustains an advantage and earns adequate returns. Use only when gross profit is positive.",
+        "formula_latex": "\\frac{\\text{R\\&D expense}}{\\text{gross profit}} \\times 100",
+        "applies_when": "Compare the ratio over time and with similar businesses to assess R&D burden; a high ratio is not inherently bad, so consider whether the spending sustains an advantage and earns adequate returns. Use only when gross profit is positive.",
         "depends_on": [
           "gross-profit"
         ],
         "source": "Mary Buffett and David Clark, Warren Buffett and the Interpretation of Financial Statements (2008), chapter 13."
       },
       "status": "not_applicable",
-      "finding": "IT and digital investment contribute to transaction capacity, but the consolidated statement lacks a separate comparable R\u0026D and gross-profit pair.",
+      "finding": "IT and digital investment contribute to transaction capacity, but the consolidated statement lacks a separate comparable R&D and gross-profit pair.",
       "sources": [
         "income",
         "ar"
@@ -34815,6 +34815,111 @@
     {
       "number": 14,
       "rule": {
+        "id": "share-price-return",
+        "type": "formula",
+        "description": "Annual percentage change in the split-adjusted share price, excluding cash dividends.",
+        "name": "Annual share-price return",
+        "formula": "((current_share_price - prior_share_price) / prior_share_price) * 100",
+        "formula_latex": "\\frac{\\text{current share price} - \\text{prior share price}}{\\text{prior share price}} \\times 100",
+        "applies_when": "Use split-adjusted year-end prices for consecutive calendar years. This price-only return excludes dividends, taxes, and trading fees.",
+        "source": "Calculation defined for this report using issuer year-end closing prices."
+      },
+      "status": "calculated",
+      "finding": "FY2025 split-adjusted year-end closes of IDR 9,675 and IDR 8,075 imply a 16.54% price decline, excluding dividends.",
+      "sources": [
+        "price"
+      ],
+      "metric": {
+        "entity_id": "share-price-return",
+        "period": "2025",
+        "value": -16.5374677002584,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "opening_close": {
+            "key": "Year-end close",
+            "period": "2024",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 9675,
+            "source": "price",
+            "subject": "BBCA",
+            "share_basis": "october-2021-split"
+          },
+          "ending_close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 8075,
+            "source": "price",
+            "subject": "BBCA",
+            "share_basis": "october-2021-split"
+          }
+        }
+      }
+    },
+    {
+      "number": 15,
+      "rule": {
+        "id": "nominal-shareholder-return",
+        "type": "formula",
+        "description": "Annual share-price change plus cash dividends earned during the holding period, before taxes, trading fees, and dividend reinvestment.",
+        "name": "Annual total shareholder return",
+        "formula": "((current_share_price - prior_share_price + cash_dividends_per_share) / prior_share_price) * 100",
+        "formula_latex": "\\frac{\\text{current share price} - \\text{prior share price} + \\text{cash dividends per share}}{\\text{prior share price}} \\times 100",
+        "applies_when": "Use split-adjusted year-end prices and cash dividends earned during the same calendar holding period. This return assumes dividends are not reinvested and is before taxes and trading fees.",
+        "source": "Calculation defined for this report using issuer year-end closing prices and dividend entitlement dates."
+      },
+      "status": "calculated",
+      "finding": "FY2025 total return is -13.39% using split-adjusted year-end closes of IDR 9,675 and IDR 8,075 plus IDR 305 in cash dividends earned during the period. Dividends are not reinvested; taxes and trading fees are excluded.",
+      "sources": [
+        "price",
+        "dividend-record"
+      ],
+      "metric": {
+        "entity_id": "nominal-shareholder-return",
+        "period": "2025",
+        "value": -13.385012919896644,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "dividends_earned": {
+            "key": "Dividends earned",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 305,
+            "source": "dividend-record",
+            "subject": "BBCA",
+            "share_basis": "october-2021-split"
+          },
+          "ending_close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 8075,
+            "source": "price",
+            "subject": "BBCA",
+            "share_basis": "october-2021-split"
+          },
+          "opening_close": {
+            "key": "Year-end close",
+            "period": "2024",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 9675,
+            "source": "price",
+            "subject": "BBCA",
+            "share_basis": "october-2021-split"
+          }
+        }
+      }
+    },
+    {
+      "number": 16,
+      "rule": {
         "id": "dividend-policy-as-cash-flow-signal",
         "type": "heuristic",
         "description": "A dividend change can signal management's view of cash-flow durability and investment needs, but payout policy can lag business conditions or mislead investors.",
@@ -34835,7 +34940,7 @@
       ]
     },
     {
-      "number": 15,
+      "number": 17,
       "rule": {
         "id": "earnings-yield-on-original-cost",
         "type": "formula",
@@ -34859,7 +34964,7 @@
       ]
     },
     {
-      "number": 16,
+      "number": 18,
       "rule": {
         "id": "effective-tax-rate",
         "type": "formula",
@@ -34912,7 +35017,7 @@
       }
     },
     {
-      "number": 17,
+      "number": 19,
       "rule": {
         "id": "net-receivables-to-sales",
         "type": "formula",
@@ -34936,7 +35041,7 @@
       ]
     },
     {
-      "number": 18,
+      "number": 20,
       "rule": {
         "id": "customer-concentration-risk",
         "type": "concept",
@@ -34959,7 +35064,7 @@
       ]
     },
     {
-      "number": 19,
+      "number": 21,
       "rule": {
         "id": "customer-financing-risk",
         "type": "heuristic",
@@ -34982,7 +35087,7 @@
       ]
     },
     {
-      "number": 20,
+      "number": 22,
       "rule": {
         "id": "working-capital",
         "type": "formula",
@@ -35005,7 +35110,7 @@
       ]
     },
     {
-      "number": 21,
+      "number": 23,
       "rule": {
         "id": "net-current-asset-value",
         "type": "formula",
@@ -35029,7 +35134,7 @@
       ]
     },
     {
-      "number": 22,
+      "number": 24,
       "rule": {
         "id": "current-ratio",
         "type": "formula",
@@ -35051,7 +35156,7 @@
       ]
     },
     {
-      "number": 23,
+      "number": 25,
       "rule": {
         "id": "quick-ratio",
         "type": "formula",
@@ -35075,7 +35180,7 @@
       ]
     },
     {
-      "number": 24,
+      "number": 26,
       "rule": {
         "id": "total-liabilities-to-equity",
         "type": "formula",
@@ -35128,7 +35233,7 @@
       }
     },
     {
-      "number": 25,
+      "number": 27,
       "rule": {
         "id": "return-on-assets",
         "type": "formula",
@@ -35196,7 +35301,7 @@
       }
     },
     {
-      "number": 26,
+      "number": 28,
       "rule": {
         "id": "return-on-equity",
         "type": "formula",
@@ -35265,7 +35370,7 @@
       }
     },
     {
-      "number": 27,
+      "number": 29,
       "rule": {
         "id": "return-on-invested-capital",
         "type": "formula",
@@ -35290,7 +35395,7 @@
       ]
     },
     {
-      "number": 28,
+      "number": 30,
       "rule": {
         "id": "capital-expenditure-to-net-earnings",
         "type": "formula",
@@ -35662,7 +35767,7 @@
       }
     },
     {
-      "number": 29,
+      "number": 31,
       "rule": {
         "id": "owner-earnings",
         "type": "formula",
@@ -35687,7 +35792,7 @@
       ]
     },
     {
-      "number": 30,
+      "number": 32,
       "rule": {
         "id": "net-change-in-cash",
         "type": "formula",
@@ -35750,7 +35855,7 @@
       }
     },
     {
-      "number": 31,
+      "number": 33,
       "rule": {
         "id": "income-statement",
         "type": "concept",
@@ -35765,7 +35870,7 @@
       ]
     },
     {
-      "number": 32,
+      "number": 34,
       "rule": {
         "id": "income-before-tax",
         "type": "concept",
@@ -35781,7 +35886,7 @@
       ]
     },
     {
-      "number": 33,
+      "number": 35,
       "rule": {
         "id": "balance-sheet",
         "type": "concept",
@@ -35797,7 +35902,7 @@
       ]
     },
     {
-      "number": 34,
+      "number": 36,
       "rule": {
         "id": "preferred-stock-priority",
         "type": "concept",
@@ -35815,7 +35920,7 @@
       ]
     },
     {
-      "number": 35,
+      "number": 37,
       "rule": {
         "id": "convertible-security-analysis",
         "type": "heuristic",
@@ -35837,7 +35942,7 @@
       ]
     },
     {
-      "number": 36,
+      "number": 38,
       "rule": {
         "id": "warrant-bearing-senior-security",
         "type": "heuristic",
@@ -35858,7 +35963,7 @@
       ]
     },
     {
-      "number": 37,
+      "number": 39,
       "rule": {
         "id": "current-asset-cycle",
         "type": "concept",
@@ -35878,7 +35983,7 @@
       ]
     },
     {
-      "number": 38,
+      "number": 40,
       "rule": {
         "id": "unrecognized-intangible-value",
         "type": "concept",
@@ -35899,7 +36004,7 @@
       ]
     },
     {
-      "number": 39,
+      "number": 41,
       "rule": {
         "id": "replacement-value-analysis",
         "type": "concept",
@@ -35922,7 +36027,7 @@
       ]
     },
     {
-      "number": 40,
+      "number": 42,
       "rule": {
         "id": "intrinsic-business-value",
         "type": "concept",
@@ -35943,7 +36048,7 @@
       ]
     },
     {
-      "number": 41,
+      "number": 43,
       "rule": {
         "id": "cash-flow-statement",
         "type": "concept",
@@ -35958,7 +36063,7 @@
       ]
     },
     {
-      "number": 42,
+      "number": 44,
       "rule": {
         "id": "primary-filings-for-financial-analysis",
         "type": "heuristic",
@@ -35985,7 +36090,7 @@
       ]
     },
     {
-      "number": 43,
+      "number": 45,
       "rule": {
         "id": "durable-competitive-advantage",
         "type": "concept",
@@ -36005,7 +36110,7 @@
       ]
     },
     {
-      "number": 44,
+      "number": 46,
       "rule": {
         "id": "industry-growth-vs-investor-returns",
         "type": "concept",
@@ -36026,7 +36131,7 @@
       ]
     },
     {
-      "number": 45,
+      "number": 47,
       "rule": {
         "id": "brand-based-product-advantage",
         "type": "concept",
@@ -36045,7 +36150,7 @@
       ]
     },
     {
-      "number": 46,
+      "number": 48,
       "rule": {
         "id": "institutional-vs-people-specific-service",
         "type": "concept",
@@ -36064,7 +36169,7 @@
       ]
     },
     {
-      "number": 47,
+      "number": 49,
       "rule": {
         "id": "low-cost-buyer-seller-model",
         "type": "concept",
@@ -36083,7 +36188,7 @@
       ]
     },
     {
-      "number": 48,
+      "number": 50,
       "rule": {
         "id": "operating-leverage-sensitivity",
         "type": "heuristic",
@@ -36104,7 +36209,7 @@
       ]
     },
     {
-      "number": 49,
+      "number": 51,
       "rule": {
         "id": "business-quality-before-valuation",
         "type": "heuristic",
@@ -36127,7 +36232,7 @@
       ]
     },
     {
-      "number": 50,
+      "number": 52,
       "rule": {
         "id": "circle-of-competence",
         "type": "heuristic",
@@ -36144,7 +36249,7 @@
       ]
     },
     {
-      "number": 51,
+      "number": 53,
       "rule": {
         "id": "investment-vs-speculation",
         "type": "concept",
@@ -36164,7 +36269,7 @@
       ]
     },
     {
-      "number": 52,
+      "number": 54,
       "rule": {
         "id": "security-economic-risk-classification",
         "type": "heuristic",
@@ -36186,7 +36291,7 @@
       ]
     },
     {
-      "number": 53,
+      "number": 55,
       "rule": {
         "id": "analysis-effort-proportionality",
         "type": "heuristic",
@@ -36207,7 +36312,7 @@
       ]
     },
     {
-      "number": 54,
+      "number": 56,
       "rule": {
         "id": "investor-risk-calibration",
         "type": "heuristic",
@@ -36228,7 +36333,7 @@
       ]
     },
     {
-      "number": 55,
+      "number": 57,
       "rule": {
         "id": "defensive-vs-enterprising-investor-policy",
         "type": "heuristic",
@@ -36248,7 +36353,7 @@
       ]
     },
     {
-      "number": 56,
+      "number": 58,
       "rule": {
         "id": "new-issue-valuation-risk",
         "type": "heuristic",
@@ -36269,7 +36374,7 @@
       ]
     },
     {
-      "number": 57,
+      "number": 59,
       "rule": {
         "id": "special-situation-analysis",
         "type": "heuristic",
@@ -36290,7 +36395,7 @@
       ]
     },
     {
-      "number": 58,
+      "number": 60,
       "rule": {
         "id": "distressed-security-recovery-analysis",
         "type": "heuristic",
@@ -36314,7 +36419,7 @@
       ]
     },
     {
-      "number": 59,
+      "number": 61,
       "rule": {
         "id": "maximum-valuation-for-senior-issues",
         "type": "concept",
@@ -36335,7 +36440,7 @@
       ]
     },
     {
-      "number": 60,
+      "number": 62,
       "rule": {
         "id": "historical-strategy-decay",
         "type": "heuristic",
@@ -36355,7 +36460,7 @@
       ]
     },
     {
-      "number": 61,
+      "number": 63,
       "rule": {
         "id": "real-return-after-inflation",
         "type": "formula",
@@ -36432,7 +36537,7 @@
       }
     },
     {
-      "number": 62,
+      "number": 64,
       "rule": {
         "id": "inflation-and-equity-earnings",
         "type": "concept",
@@ -36454,7 +36559,7 @@
       ]
     },
     {
-      "number": 63,
+      "number": 65,
       "rule": {
         "id": "bond-price-and-purchasing-power-risk",
         "type": "concept",
@@ -36473,7 +36578,7 @@
       ]
     },
     {
-      "number": 64,
+      "number": 66,
       "rule": {
         "id": "market-return-components",
         "type": "concept",
@@ -36496,7 +36601,7 @@
       ]
     },
     {
-      "number": 65,
+      "number": 67,
       "rule": {
         "id": "stock-bond-relative-valuation",
         "type": "heuristic",
@@ -36521,7 +36626,7 @@
       ]
     },
     {
-      "number": 66,
+      "number": 68,
       "rule": {
         "id": "survivorship-bias-in-market-history",
         "type": "heuristic",
@@ -36537,7 +36642,7 @@
       ]
     },
     {
-      "number": 67,
+      "number": 69,
       "rule": {
         "id": "market-price-vs-business-economics",
         "type": "concept",
@@ -36558,7 +36663,7 @@
       ]
     },
     {
-      "number": 68,
+      "number": 70,
       "rule": {
         "id": "durable-advantage-compounding",
         "type": "concept",
@@ -36578,7 +36683,7 @@
       ]
     },
     {
-      "number": 69,
+      "number": 71,
       "rule": {
         "id": "look-through-earnings",
         "type": "formula",
@@ -36602,7 +36707,7 @@
       ]
     },
     {
-      "number": 70,
+      "number": 72,
       "rule": {
         "id": "subsidiary-earnings-reconciliation",
         "type": "heuristic",
@@ -36624,12 +36729,12 @@
       ]
     },
     {
-      "number": 71,
+      "number": 73,
       "rule": {
         "id": "financial-consistency-as-durability-evidence",
         "type": "heuristic",
-        "description": "A multi-year pattern of stable or strong margins, manageable debt, consistent earnings, and returns not driven mainly by leverage or shrinking equity can be evidence that a competitive advantage is durable; assess R\u0026D spending in light of the business's need to renew products or defend its position.",
-        "applies_when": "- Review margins, earnings, financial strength, and returns over several years and in the\n  context of the industry and business model.\n- Ask whether stable results fit the business’s underlying economics; a brief record may\n  mislead in cyclical or rapidly changing industries. Treat trends as hypotheses, not facts\n  about the future.\n- Check whether leverage, share-count changes, or repurchases explain reported returns.\n  Assess reinvestment needs, including capital expenditure and R\u0026D, using the related\n  measures rather than one fixed cutoff.\n- Separate operating quality from valuation and treat financial consistency as evidence to\n  investigate, not proof of a durable advantage.",
+        "description": "A multi-year pattern of stable or strong margins, manageable debt, consistent earnings, and returns not driven mainly by leverage or shrinking equity can be evidence that a competitive advantage is durable; assess R&D spending in light of the business's need to renew products or defend its position.",
+        "applies_when": "- Review margins, earnings, financial strength, and returns over several years and in the\n  context of the industry and business model.\n- Ask whether stable results fit the business’s underlying economics; a brief record may\n  mislead in cyclical or rapidly changing industries. Treat trends as hypotheses, not facts\n  about the future.\n- Check whether leverage, share-count changes, or repurchases explain reported returns.\n  Assess reinvestment needs, including capital expenditure and R&D, using the related\n  measures rather than one fixed cutoff.\n- Separate operating quality from valuation and treat financial consistency as evidence to\n  investigate, not proof of a durable advantage.",
         "depends_on": [
           "durable-competitive-advantage",
           "gross-margin",
@@ -36653,7 +36758,7 @@
       ]
     },
     {
-      "number": 72,
+      "number": 74,
       "rule": {
         "id": "inventory-growth-vs-sales",
         "type": "heuristic",
@@ -36673,7 +36778,7 @@
       ]
     },
     {
-      "number": 73,
+      "number": 75,
       "rule": {
         "id": "goodwill-and-acquisition-quality",
         "type": "heuristic",
@@ -36696,7 +36801,7 @@
       ]
     },
     {
-      "number": 74,
+      "number": 76,
       "rule": {
         "id": "long-term-investments-as-capital-allocation",
         "type": "heuristic",
@@ -36718,7 +36823,7 @@
       ]
     },
     {
-      "number": 75,
+      "number": 77,
       "rule": {
         "id": "share-repurchase-value",
         "type": "heuristic",
@@ -36740,7 +36845,7 @@
       ]
     },
     {
-      "number": 76,
+      "number": 78,
       "rule": {
         "id": "stock-based-compensation-cost",
         "type": "concept",
@@ -36762,7 +36867,7 @@
       ]
     },
     {
-      "number": 77,
+      "number": 79,
       "rule": {
         "id": "institutional-imperative",
         "type": "heuristic",
@@ -36782,7 +36887,7 @@
       ]
     },
     {
-      "number": 78,
+      "number": 80,
       "rule": {
         "id": "management-owner-alignment",
         "type": "concept",
@@ -36803,7 +36908,7 @@
       ]
     },
     {
-      "number": 79,
+      "number": 81,
       "rule": {
         "id": "lollapalooza-bias-combination",
         "type": "heuristic",
@@ -36825,7 +36930,7 @@
       ]
     },
     {
-      "number": 80,
+      "number": 82,
       "rule": {
         "id": "debt-maturity-and-refinancing-risk",
         "type": "heuristic",
@@ -36846,7 +36951,7 @@
       ]
     },
     {
-      "number": 81,
+      "number": 83,
       "rule": {
         "id": "lease-obligations-as-fixed-charges",
         "type": "heuristic",
@@ -36866,7 +36971,7 @@
       ]
     },
     {
-      "number": 82,
+      "number": 84,
       "rule": {
         "id": "contractual-guarantee-credit-analysis",
         "type": "heuristic",
@@ -36886,7 +36991,7 @@
       ]
     },
     {
-      "number": 83,
+      "number": 85,
       "rule": {
         "id": "subsidiary-credit-analysis",
         "type": "heuristic",
@@ -36907,7 +37012,7 @@
       ]
     },
     {
-      "number": 84,
+      "number": 86,
       "rule": {
         "id": "credit-covenant-quality-and-remedies",
         "type": "heuristic",
@@ -36928,7 +37033,7 @@
       ]
     },
     {
-      "number": 85,
+      "number": 87,
       "rule": {
         "id": "ongoing-credit-supervision",
         "type": "heuristic",
@@ -36951,7 +37056,7 @@
       ]
     },
     {
-      "number": 86,
+      "number": 88,
       "rule": {
         "id": "regulated-utility-regulatory-risk",
         "type": "heuristic",
@@ -36972,7 +37077,7 @@
       ]
     },
     {
-      "number": 87,
+      "number": 89,
       "rule": {
         "id": "derivative-counterparty-and-contagion-risk",
         "type": "concept",
@@ -36995,7 +37100,7 @@
       ]
     },
     {
-      "number": 88,
+      "number": 90,
       "rule": {
         "id": "liquidity-as-financial-optionality",
         "type": "concept",
@@ -37017,7 +37122,7 @@
       ]
     },
     {
-      "number": 89,
+      "number": 91,
       "rule": {
         "id": "borrower-repayment-capacity",
         "type": "heuristic",
@@ -37038,7 +37143,7 @@
       ]
     },
     {
-      "number": 90,
+      "number": 92,
       "rule": {
         "id": "insurance-underwriting-cycle-discipline",
         "type": "heuristic",
@@ -37057,7 +37162,7 @@
       ]
     },
     {
-      "number": 91,
+      "number": 93,
       "rule": {
         "id": "insurance-float-cost",
         "type": "formula",
@@ -37080,7 +37185,7 @@
       ]
     },
     {
-      "number": 92,
+      "number": 94,
       "rule": {
         "id": "insurance-float-economics",
         "type": "concept",
@@ -37101,7 +37206,7 @@
       ]
     },
     {
-      "number": 93,
+      "number": 95,
       "rule": {
         "id": "normalize-earnings-for-nonrecurring-items",
         "type": "heuristic",
@@ -37124,7 +37229,7 @@
       ]
     },
     {
-      "number": 94,
+      "number": 96,
       "rule": {
         "id": "pre-tax-investment-comparison",
         "type": "heuristic",
@@ -37144,7 +37249,7 @@
       ]
     },
     {
-      "number": 95,
+      "number": 97,
       "rule": {
         "id": "portfolio-diversification",
         "type": "concept",
@@ -37161,7 +37266,7 @@
       ]
     },
     {
-      "number": 96,
+      "number": 98,
       "rule": {
         "id": "low-cost-index-fund-benchmark",
         "type": "heuristic",
@@ -37181,7 +37286,7 @@
       ]
     },
     {
-      "number": 97,
+      "number": 99,
       "rule": {
         "id": "closed-end-fund-discount-to-nav",
         "type": "formula",
@@ -37204,7 +37309,7 @@
       ]
     },
     {
-      "number": 98,
+      "number": 100,
       "rule": {
         "id": "dollar-cost-averaging",
         "type": "heuristic",
@@ -37225,7 +37330,7 @@
       ]
     },
     {
-      "number": 99,
+      "number": 101,
       "rule": {
         "id": "investment-adviser-due-diligence",
         "type": "heuristic",
@@ -37244,7 +37349,7 @@
       ]
     },
     {
-      "number": 100,
+      "number": 102,
       "rule": {
         "id": "capital-gains-tax-deferral",
         "type": "concept",
@@ -37260,7 +37365,7 @@
       ]
     },
     {
-      "number": 101,
+      "number": 103,
       "rule": {
         "id": "intrinsic-value-margin-of-safety",
         "type": "concept",
@@ -37283,7 +37388,7 @@
       ]
     },
     {
-      "number": 102,
+      "number": 104,
       "rule": {
         "id": "dividend-payout-ratio",
         "type": "formula",
@@ -37309,7 +37414,7 @@
       ]
     },
     {
-      "number": 103,
+      "number": 105,
       "rule": {
         "id": "return-on-tangible-common-equity",
         "type": "formula",
@@ -37334,7 +37439,7 @@
       ]
     },
     {
-      "number": 104,
+      "number": 106,
       "rule": {
         "id": "free-cash-flow",
         "type": "formula",
@@ -37362,7 +37467,7 @@
       ]
     },
     {
-      "number": 105,
+      "number": 107,
       "rule": {
         "id": "bank-credit-cost-ratio",
         "type": "formula",
@@ -37437,7 +37542,7 @@
       }
     },
     {
-      "number": 106,
+      "number": 108,
       "rule": {
         "id": "bank-npl-coverage-ratio",
         "type": "formula",
@@ -37497,7 +37602,7 @@
       }
     },
     {
-      "number": 107,
+      "number": 109,
       "rule": {
         "id": "bank-deposit-cost-ratio",
         "type": "formula",
@@ -37570,7 +37675,7 @@
       }
     },
     {
-      "number": 108,
+      "number": 110,
       "rule": {
         "id": "bank-deposit-franchise-resilience",
         "type": "heuristic",
@@ -37594,7 +37699,7 @@
       ]
     },
     {
-      "number": 109,
+      "number": 111,
       "rule": {
         "id": "bank-underwriting-and-concentration",
         "type": "heuristic",
@@ -37618,7 +37723,7 @@
       ]
     },
     {
-      "number": 110,
+      "number": 112,
       "rule": {
         "id": "bank-capital-loss-resilience",
         "type": "heuristic",
@@ -37640,7 +37745,7 @@
       ]
     },
     {
-      "number": 111,
+      "number": 113,
       "rule": {
         "id": "bank-rate-liquidity-and-contingent-risk",
         "type": "heuristic",
@@ -37662,7 +37767,7 @@
       ]
     },
     {
-      "number": 112,
+      "number": 114,
       "rule": {
         "id": "bank-through-cycle-earnings-and-value",
         "type": "heuristic",
@@ -37688,7 +37793,7 @@
       ]
     },
     {
-      "number": 113,
+      "number": 115,
       "rule": {
         "id": "bank-stage-2-loan-share",
         "type": "formula",
@@ -37743,7 +37848,7 @@
       }
     },
     {
-      "number": 114,
+      "number": 116,
       "rule": {
         "id": "bank-stage-3-loan-share",
         "type": "formula",
@@ -37798,7 +37903,7 @@
       }
     },
     {
-      "number": 115,
+      "number": 117,
       "rule": {
         "id": "bank-net-interest-margin",
         "type": "formula",
@@ -37822,7 +37927,7 @@
       ]
     },
     {
-      "number": 116,
+      "number": 118,
       "rule": {
         "id": "bank-cost-to-income-ratio",
         "type": "formula",
@@ -37880,7 +37985,7 @@
       }
     },
     {
-      "number": 117,
+      "number": 119,
       "rule": {
         "id": "bank-loan-to-deposit-ratio",
         "type": "formula",
@@ -37938,7 +38043,7 @@
       }
     },
     {
-      "number": 118,
+      "number": 120,
       "rule": {
         "id": "bank-casa-ratio",
         "type": "formula",
@@ -37963,7 +38068,7 @@
       ]
     },
     {
-      "number": 119,
+      "number": 121,
       "rule": {
         "id": "bank-net-write-off-ratio",
         "type": "formula",
@@ -37987,7 +38092,7 @@
       ]
     },
     {
-      "number": 120,
+      "number": 122,
       "rule": {
         "id": "bank-leverage-ratio",
         "type": "formula",
@@ -38042,7 +38147,7 @@
       }
     },
     {
-      "number": 121,
+      "number": 123,
       "rule": {
         "id": "bank-lcr-ratio",
         "type": "formula",
@@ -38097,7 +38202,7 @@
       }
     },
     {
-      "number": 122,
+      "number": 124,
       "rule": {
         "id": "bank-nsfr-ratio",
         "type": "formula",
@@ -39326,7 +39431,7 @@
     },
     "mandiri": {
       "title": "Bank Mandiri FY2025 annual report",
-      "url": "https://www.bankmandiri.co.id/documents/20143/571784404/%5BFINAL%2B-%2B2904%5D%2BLAPORAN%2BTAHUNAN%2BBMRI%2B2025.pdf/e9d9763e-f4ed-5ee4-9ffc-610b9a8cda01?t=1777513851841\u0026version=1.0",
+      "url": "https://www.bankmandiri.co.id/documents/20143/571784404/%5BFINAL%2B-%2B2904%5D%2BLAPORAN%2BTAHUNAN%2BBMRI%2B2025.pdf/e9d9763e-f4ed-5ee4-9ffc-610b9a8cda01?t=1777513851841&version=1.0",
       "locator": "p. 256, bank-only comparison"
     },
     "oct": {
@@ -49222,6 +49327,35 @@
           "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf",
           "unit": "millions",
           "value": 1294508286
+        }
+      }
+    },
+    "share-price-return": {
+      "entity_id": "share-price-return",
+      "period": "2025",
+      "value": -16.5374677002584,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "opening_close": {
+          "key": "Year-end close",
+          "period": "2024",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 9675,
+          "source": "price",
+          "subject": "BBCA",
+          "share_basis": "october-2021-split"
+        },
+        "ending_close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 8075,
+          "source": "price",
+          "subject": "BBCA",
+          "share_basis": "october-2021-split"
         }
       }
     }
@@ -76782,7 +76916,7 @@
       "charts": [
         {
           "tag": "Scale vs. Profitability",
-          "title": "Group profit (T) \u0026 Return on equity (2000–2025)",
+          "title": "Group profit (T) & Return on equity (2000–2025)",
           "subtitle": "Muted bars show earnings scale; teal line tracks capital efficiency (%).",
           "legend": [
             {
@@ -76825,8 +76959,8 @@
       "period_label": "2000–2025",
       "charts": [
         {
-          "tag": "Profitability \u0026 Valuation Cycles",
-          "title": "Key ratios \u0026 multiples (2000–2025)",
+          "tag": "Profitability & Valuation Cycles",
+          "title": "Key ratios & multiples (2000–2025)",
           "subtitle": "One series per panel with dashed historical median and latest endpoint.",
           "legend": [
             {
@@ -77588,7 +77722,7 @@
           }
         },
         {
-          "title": "Bank efficiency, credit \u0026 Pillar 3 ratios",
+          "title": "Bank efficiency, credit & Pillar 3 ratios",
           "headers": [
             "Measure",
             "FY 2025",
@@ -96789,7 +96923,7 @@
                 "text": "CASA"
               },
               {
-                "text": "Current and savings accounts; a lower-cost source of customer deposits. Ratio: (casa_deposits / customer_deposits) * 100."
+                "text": "The share of customer deposits held in current and savings accounts, which are generally a lower-cost funding source."
               }
             ],
             [
@@ -96797,7 +96931,7 @@
                 "text": "Credit cost"
               },
               {
-                "text": "Loan impairment expense divided by average gross loans, times 100. Use matching period and scope. Interim results are period-to-date and are not annualized."
+                "text": "The share of average gross loans consumed by loan impairment expense during a period. Match the period and scope; interim results are period-to-date and are not annualized."
               }
             ],
             [
@@ -96805,7 +96939,7 @@
                 "text": "NPL coverage"
               },
               {
-                "text": "Loan loss allowance divided by gross non-performing loans, times 100. Label as a proxy if the disclosed loan perimeters differ."
+                "text": "The amount of loan-loss allowance available relative to gross non-performing loans. Label it as a proxy if the disclosed loan perimeters differ."
               }
             ],
             [
@@ -96813,7 +96947,7 @@
                 "text": "Deposit cost"
               },
               {
-                "text": "Customer deposit interest expense divided by average customer deposits, times 100. The BMRI reported proxy uses interest expense on conventional deposit categories."
+                "text": "The interest cost of customer deposits relative to the average deposit base. The BMRI reported proxy uses interest expense on conventional deposit categories."
               }
             ],
             [
@@ -96821,7 +96955,7 @@
                 "text": "Stage 2 / Stage 3 share"
               },
               {
-                "text": "Gross Stage 2 or Stage 3 loans divided by gross staged loans, times 100."
+                "text": "The portion of gross staged loans classified as Stage 2 or Stage 3."
               }
             ],
             [
@@ -96829,7 +96963,7 @@
                 "text": "NIM"
               },
               {
-                "text": "Net interest income divided by average earning assets, times 100. Match scope and earning-asset definition."
+                "text": "The bank's net interest income relative to its earning assets. Match scope and the earning-asset definition."
               }
             ],
             [
@@ -96837,7 +96971,7 @@
                 "text": "Cost-to-income"
               },
               {
-                "text": "Operating expenses divided by operating income, times 100. Check whether credit provisions are included."
+                "text": "An operating-efficiency measure comparing operating expenses with operating income. Check whether credit provisions are included."
               }
             ],
             [
@@ -96845,7 +96979,7 @@
                 "text": "Loan-to-deposit"
               },
               {
-                "text": "Gross loans divided by customer deposits, times 100. Accounting-balance ratio; regulatory eligibility may differ."
+                "text": "Gross loans compared with customer deposits. This accounting-balance measure may differ from the regulatory ratio."
               }
             ],
             [
@@ -96853,7 +96987,7 @@
                 "text": "Net write-off ratio"
               },
               {
-                "text": "Net loan write-offs divided by average gross loans, times 100."
+                "text": "Net loan losses written off during a period relative to the average gross loan portfolio."
               }
             ],
             [
@@ -96861,7 +96995,7 @@
                 "text": "Basel III leverage"
               },
               {
-                "text": "Tier 1 capital divided by the Basel III exposure measure, times 100."
+                "text": "A non-risk-weighted measure of Tier 1 capital strength against the Basel III exposure base."
               }
             ],
             [
@@ -96869,7 +97003,7 @@
                 "text": "LCR"
               },
               {
-                "text": "High-quality liquid assets divided by 30-day net cash outflows, times 100."
+                "text": "The bank's high-quality liquid assets available to cover expected net cash outflows during a 30-day stress period."
               }
             ],
             [
@@ -96877,7 +97011,7 @@
                 "text": "NSFR"
               },
               {
-                "text": "Available stable funding divided by required stable funding, times 100."
+                "text": "The extent to which stable funding sources support the bank's longer-term funding needs."
               }
             ],
             [
@@ -96885,7 +97019,7 @@
                 "text": "NPL / LAR"
               },
               {
-                "text": "Non-performing loans / loans at risk. These use different definitions; compare only matching scope and basis."
+                "text": "Non-performing loans and loans at risk are separate credit-risk measures with different definitions; compare only matching scope and basis."
               }
             ],
             [
@@ -96901,7 +97035,7 @@
                 "text": "LCR / NSFR"
               },
               {
-                "text": "Liquidity coverage over a 30-day stress period / stable funding available against longer-term needs."
+                "text": "The liquidity coverage ratio describes short-term stress liquidity; the net stable funding ratio describes funding stability over a longer horizon."
               }
             ],
             [
@@ -96909,7 +97043,7 @@
                 "text": "ROA / ROE"
               },
               {
-                "text": "ROA: net earnings divided by average total assets, times 100. ROE: net income available to common shareholders divided by average common shareholders’ equity, times 100."
+                "text": "ROA describes earnings generated from assets; ROE describes earnings generated on common shareholders’ equity."
               }
             ],
             [
@@ -96925,7 +97059,7 @@
                 "text": "EPS"
               },
               {
-                "text": "Net income available to common shareholders divided by weighted average common shares outstanding. EPS and share-price figures use the October 2021 split-adjusted share basis."
+                "text": "Earnings attributable to common shareholders for each share, using the weighted-average share count. EPS and share-price figures use the October 2021 split-adjusted share basis."
               }
             ],
             [
@@ -96933,7 +97067,7 @@
                 "text": "P/E / P/B"
               },
               {
-                "text": "P/E: share price divided by earnings per share. P/B: market price per share divided by book value per common share."
+                "text": "The price-to-earnings multiple compares share price with earnings per share; the price-to-book multiple compares market price with book value per common share."
               }
             ],
             [
@@ -96941,7 +97075,7 @@
                 "text": "Share-price return"
               },
               {
-                "text": "(Current split-adjusted share price / prior-year split-adjusted share price - 1) * 100. Dividends excluded."
+                "text": "The percentage gain or loss from a change in the split-adjusted share price over the holding period, excluding dividends."
               }
             ],
             [
@@ -96949,7 +97083,7 @@
                 "text": "Total return"
               },
               {
-                "text": "((Current share price - prior share price + cash dividends per share) / prior share price) * 100, before tax and trading fees."
+                "text": "The investor's gain or loss from share-price changes and cash dividends during the holding period, before taxes and trading fees, with dividends treated as not reinvested."
               }
             ],
             [
@@ -96957,7 +97091,7 @@
                 "text": "Dividend yield / payout"
               },
               {
-                "text": "Yield: annual cash dividends per share / share price * 100. Payout: annual cash dividends per share / earnings per share * 100."
+                "text": "Dividend yield describes cash dividends relative to the share price; payout describes dividends for a fiscal period relative to earnings per share."
               }
             ],
             [
@@ -96965,7 +97099,7 @@
                 "text": "Real return"
               },
               {
-                "text": "(((1 + nominal return) / (1 + inflation rate)) - 1) * 100, using matching-period returns and Indonesian CPI inflation."
+                "text": "The purchasing-power-adjusted investment return after accounting for Indonesian CPI inflation over the same holding period."
               }
             ]
           ],

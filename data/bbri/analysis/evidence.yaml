@@ -1,4 +1,4 @@
-catalog_hash: 6e8f76c0dec511fe11fc6d6b4266efb560221e013b024e6cf8be317cb5252019
+catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 1113e2466980ce24c5972b91d2b0f24b0481327f14491411446c6d6225f8652f
 partial_rule_assessments: true
 sources:
@@ -2120,7 +2120,7 @@ statement_inputs:
   values:
     net_income_available_to_common_shareholders: 26276701
     weighted_average_common_shares_outstanding: 150629568850
-rules: {}
+rules:
 history_notes:
   2026-09: The published quarterly capital table supports the September group capital ratios. The consolidated leverage
     exposure, LCR and NSFR inputs are pending the matching Pillar 3 disclosure.

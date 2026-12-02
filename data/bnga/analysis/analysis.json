@@ -16,7 +16,7 @@
       "NISP"
     ]
   },
-  "catalog_hash": "6e8f76c0dec511fe11fc6d6b4266efb560221e013b024e6cf8be317cb5252019",
+  "catalog_hash": "d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5",
   "bank_scenarios": {
     "period": "2026-09",
     "inputs": [
@@ -323,7 +323,7 @@
   },
   "bank_catalog_hash": "b6d0eea5f07a30e44e11b71f6449bfbf1bb958397ad090c2b2c09ff994c3b494",
   "facts_hash": "5df432fe2ece62f01cedb839b16cd07a2dfc1a5bf62be696e212b5b4df2c8202",
-  "reviewed_catalog_hash": "6e8f76c0dec511fe11fc6d6b4266efb560221e013b024e6cf8be317cb5252019",
+  "reviewed_catalog_hash": "d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5",
   "history": [
     {
       "period": "2007",
@@ -747,6 +747,12 @@
           "period": "2007",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2007",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -1269,6 +1275,12 @@
           "period": "2008",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2008",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -1805,6 +1817,12 @@
           "period": "2009",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2009",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -2356,6 +2374,12 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2010",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
+        },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
           "period": "2010",
@@ -2887,6 +2911,12 @@
           "period": "2011",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2011",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -3455,6 +3485,12 @@
           "period": "2012",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2012",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -4069,6 +4105,12 @@
           "period": "2013",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2013",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -4697,6 +4739,12 @@
           "period": "2014",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2014",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -5339,6 +5387,12 @@
           "period": "2015",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2015",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -5995,6 +6049,12 @@
           "period": "2016",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2016",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -6676,6 +6736,12 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2017",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
+        },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
           "period": "2017",
@@ -7354,6 +7420,12 @@
           "period": "2018",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2018",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -8126,6 +8198,12 @@
           "period": "2019",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2019",
+          "status": "missing_inputs",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -8984,6 +9062,35 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2020",
+          "value": 3.1088082901554515,
+          "unit": "%",
+          "status": "calculated",
+          "inputs": {
+            "ending_close": {
+              "key": "Year-end close",
+              "period": "2020",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 995,
+              "source": "closing-2019-2020",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            },
+            "opening_close": {
+              "key": "Year-end close",
+              "period": "2019",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 965,
+              "source": "closing-2019-2020",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            }
+          }
+        },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
           "period": "2020",
@@ -9792,6 +9899,35 @@
           "period": "2021",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2021",
+          "value": -3.015075376884424,
+          "unit": "%",
+          "status": "calculated",
+          "inputs": {
+            "ending_close": {
+              "key": "Year-end close",
+              "period": "2021",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 965,
+              "source": "recent-prices",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            },
+            "opening_close": {
+              "key": "Year-end close",
+              "period": "2020",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 995,
+              "source": "closing-2019-2020",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            }
+          }
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -10602,6 +10738,35 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2022",
+          "value": 22.79792746113989,
+          "unit": "%",
+          "status": "calculated",
+          "inputs": {
+            "ending_close": {
+              "key": "Year-end close",
+              "period": "2022",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 1185,
+              "source": "recent-prices",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            },
+            "opening_close": {
+              "key": "Year-end close",
+              "period": "2021",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 965,
+              "source": "recent-prices",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            }
+          }
+        },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
           "period": "2022",
@@ -11411,6 +11576,35 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2023",
+          "value": 43.03797468354431,
+          "unit": "%",
+          "status": "calculated",
+          "inputs": {
+            "ending_close": {
+              "key": "Year-end close",
+              "period": "2023",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 1695,
+              "source": "recent-prices",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            },
+            "opening_close": {
+              "key": "Year-end close",
+              "period": "2022",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 1185,
+              "source": "recent-prices",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            }
+          }
+        },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
           "period": "2023",
@@ -12219,6 +12413,35 @@
           "period": "2024",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2024",
+          "value": 2.0648967551622377,
+          "unit": "%",
+          "status": "calculated",
+          "inputs": {
+            "ending_close": {
+              "key": "Year-end close",
+              "period": "2024",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 1730,
+              "source": "recent-prices",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            },
+            "opening_close": {
+              "key": "Year-end close",
+              "period": "2023",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 1695,
+              "source": "recent-prices",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            }
+          }
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -13076,6 +13299,35 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2025",
+          "value": 3.4682080924855585,
+          "unit": "%",
+          "status": "calculated",
+          "inputs": {
+            "ending_close": {
+              "key": "Year-end close",
+              "period": "2025",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 1790,
+              "source": "recent-prices",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            },
+            "opening_close": {
+              "key": "Year-end close",
+              "period": "2024",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 1730,
+              "source": "recent-prices",
+              "subject": "BNGA",
+              "share_basis": "ordinary-share-basis"
+            }
+          }
+        },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
           "period": "2025",
@@ -13319,6 +13571,12 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "nominal-shareholder-return": {
+          "entity_id": "nominal-shareholder-return",
+          "period": "2025-03",
+          "status": "requires_external_data",
+          "reason": "Requires two split-adjusted year-end share prices and cash dividends earned during the holding period."
+        },
         "operating-profit": {
           "entity_id": "operating-profit",
           "period": "2025-03",
@@ -13402,6 +13660,12 @@
           "period": "2025-03",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2025-03",
+          "status": "requires_external_data",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -13645,6 +13909,12 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "nominal-shareholder-return": {
+          "entity_id": "nominal-shareholder-return",
+          "period": "2025-06",
+          "status": "requires_external_data",
+          "reason": "Requires two split-adjusted year-end share prices and cash dividends earned during the holding period."
+        },
         "operating-profit": {
           "entity_id": "operating-profit",
           "period": "2025-06",
@@ -13728,6 +13998,12 @@
           "period": "2025-06",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2025-06",
+          "status": "requires_external_data",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -13971,6 +14247,12 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "nominal-shareholder-return": {
+          "entity_id": "nominal-shareholder-return",
+          "period": "2025-09",
+          "status": "requires_external_data",
+          "reason": "Requires two split-adjusted year-end share prices and cash dividends earned during the holding period."
+        },
         "operating-profit": {
           "entity_id": "operating-profit",
           "period": "2025-09",
@@ -14054,6 +14336,12 @@
           "period": "2025-09",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2025-09",
+          "status": "requires_external_data",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -14354,6 +14642,12 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "nominal-shareholder-return": {
+          "entity_id": "nominal-shareholder-return",
+          "period": "2026-03",
+          "status": "requires_external_data",
+          "reason": "Requires two split-adjusted year-end share prices and cash dividends earned during the holding period."
+        },
         "operating-profit": {
           "entity_id": "operating-profit",
           "period": "2026-03",
@@ -14437,6 +14731,12 @@
           "period": "2026-03",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2026-03",
+          "status": "requires_external_data",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -14737,6 +15037,12 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "nominal-shareholder-return": {
+          "entity_id": "nominal-shareholder-return",
+          "period": "2026-06",
+          "status": "requires_external_data",
+          "reason": "Requires two split-adjusted year-end share prices and cash dividends earned during the holding period."
+        },
         "operating-profit": {
           "entity_id": "operating-profit",
           "period": "2026-06",
@@ -14820,6 +15126,12 @@
           "period": "2026-06",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2026-06",
+          "status": "requires_external_data",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -15120,6 +15432,12 @@
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
         },
+        "nominal-shareholder-return": {
+          "entity_id": "nominal-shareholder-return",
+          "period": "2026-09",
+          "status": "requires_external_data",
+          "reason": "Requires two split-adjusted year-end share prices and cash dividends earned during the holding period."
+        },
         "operating-profit": {
           "entity_id": "operating-profit",
           "period": "2026-09",
@@ -15203,6 +15521,12 @@
           "period": "2026-09",
           "status": "not_applicable",
           "reason": "This catalog formula is for a different business or security type and does not map reliably to a deposit-taking bank."
+        },
+        "share-price-return": {
+          "entity_id": "share-price-return",
+          "period": "2026-09",
+          "status": "requires_external_data",
+          "reason": "Requires two consecutive split-adjusted year-end share prices."
         },
         "total-liabilities-to-equity": {
           "entity_id": "total-liabilities-to-equity",
@@ -15522,6 +15846,50 @@
     {
       "number": 14,
       "rule": {
+        "id": "share-price-return",
+        "type": "formula",
+        "description": "Annual percentage change in the split-adjusted share price, excluding cash dividends.",
+        "name": "Annual share-price return",
+        "formula": "((current_share_price - prior_share_price) / prior_share_price) * 100",
+        "formula_latex": "\\frac{\\text{current share price} - \\text{prior share price}}{\\text{prior share price}} \\times 100",
+        "applies_when": "Use split-adjusted year-end prices for consecutive calendar years. This price-only return excludes dividends, taxes, and trading fees.",
+        "source": "Calculation defined for this report using issuer year-end closing prices."
+      },
+      "status": "missing_inputs",
+      "finding": "An issuer-specific assessment is pending.",
+      "sources": null,
+      "metric": {
+        "entity_id": "share-price-return",
+        "period": "2025",
+        "status": "missing_inputs",
+        "reason": "Requires two consecutive split-adjusted year-end share prices."
+      }
+    },
+    {
+      "number": 15,
+      "rule": {
+        "id": "nominal-shareholder-return",
+        "type": "formula",
+        "description": "Annual share-price change plus cash dividends earned during the holding period, before taxes, trading fees, and dividend reinvestment.",
+        "name": "Annual total shareholder return",
+        "formula": "((current_share_price - prior_share_price + cash_dividends_per_share) / prior_share_price) * 100",
+        "formula_latex": "\\frac{\\text{current share price} - \\text{prior share price} + \\text{cash dividends per share}}{\\text{prior share price}} \\times 100",
+        "applies_when": "Use split-adjusted year-end prices and cash dividends earned during the same calendar holding period. This return assumes dividends are not reinvested and is before taxes and trading fees.",
+        "source": "Calculation defined for this report using issuer year-end closing prices and dividend entitlement dates."
+      },
+      "status": "missing_inputs",
+      "finding": "An issuer-specific assessment is pending.",
+      "sources": null,
+      "metric": {
+        "entity_id": "nominal-shareholder-return",
+        "period": "2025",
+        "status": "missing_inputs",
+        "reason": "Requires two year-end closes and dividends earned during the holding period."
+      }
+    },
+    {
+      "number": 16,
+      "rule": {
         "id": "dividend-policy-as-cash-flow-signal",
         "type": "heuristic",
         "description": "A dividend change can signal management's view of cash-flow durability and investment needs, but payout policy can lag business conditions or mislead investors.",
@@ -15537,7 +15905,7 @@
       "sources": null
     },
     {
-      "number": 15,
+      "number": 17,
       "rule": {
         "id": "earnings-yield-on-original-cost",
         "type": "formula",
@@ -15557,7 +15925,7 @@
       "sources": null
     },
     {
-      "number": 16,
+      "number": 18,
       "rule": {
         "id": "effective-tax-rate",
         "type": "formula",
@@ -15589,7 +15957,7 @@
       }
     },
     {
-      "number": 17,
+      "number": 19,
       "rule": {
         "id": "net-receivables-to-sales",
         "type": "formula",
@@ -15609,7 +15977,7 @@
       "sources": null
     },
     {
-      "number": 18,
+      "number": 20,
       "rule": {
         "id": "customer-concentration-risk",
         "type": "concept",
@@ -15627,7 +15995,7 @@
       "sources": null
     },
     {
-      "number": 19,
+      "number": 21,
       "rule": {
         "id": "customer-financing-risk",
         "type": "heuristic",
@@ -15646,7 +16014,7 @@
       "sources": null
     },
     {
-      "number": 20,
+      "number": 22,
       "rule": {
         "id": "working-capital",
         "type": "formula",
@@ -15665,7 +16033,7 @@
       "sources": null
     },
     {
-      "number": 21,
+      "number": 23,
       "rule": {
         "id": "net-current-asset-value",
         "type": "formula",
@@ -15686,7 +16054,7 @@
       "sources": null
     },
     {
-      "number": 22,
+      "number": 24,
       "rule": {
         "id": "current-ratio",
         "type": "formula",
@@ -15705,7 +16073,7 @@
       "sources": null
     },
     {
-      "number": 23,
+      "number": 25,
       "rule": {
         "id": "quick-ratio",
         "type": "formula",
@@ -15725,7 +16093,7 @@
       "sources": null
     },
     {
-      "number": 24,
+      "number": 26,
       "rule": {
         "id": "total-liabilities-to-equity",
         "type": "formula",
@@ -15756,7 +16124,7 @@
       }
     },
     {
-      "number": 25,
+      "number": 27,
       "rule": {
         "id": "return-on-assets",
         "type": "formula",
@@ -15820,7 +16188,7 @@
       }
     },
     {
-      "number": 26,
+      "number": 28,
       "rule": {
         "id": "return-on-equity",
         "type": "formula",
@@ -15885,7 +16253,7 @@
       }
     },
     {
-      "number": 27,
+      "number": 29,
       "rule": {
         "id": "return-on-invested-capital",
         "type": "formula",
@@ -15906,7 +16274,7 @@
       "sources": null
     },
     {
-      "number": 28,
+      "number": 30,
       "rule": {
         "id": "capital-expenditure-to-net-earnings",
         "type": "formula",
@@ -16131,7 +16499,7 @@
       }
     },
     {
-      "number": 29,
+      "number": 31,
       "rule": {
         "id": "owner-earnings",
         "type": "formula",
@@ -16151,7 +16519,7 @@
       "sources": null
     },
     {
-      "number": 30,
+      "number": 32,
       "rule": {
         "id": "net-change-in-cash",
         "type": "formula",
@@ -16184,7 +16552,7 @@
       }
     },
     {
-      "number": 31,
+      "number": 33,
       "rule": {
         "id": "income-statement",
         "type": "concept",
@@ -16197,7 +16565,7 @@
       "sources": null
     },
     {
-      "number": 32,
+      "number": 34,
       "rule": {
         "id": "income-before-tax",
         "type": "concept",
@@ -16210,7 +16578,7 @@
       "sources": null
     },
     {
-      "number": 33,
+      "number": 35,
       "rule": {
         "id": "balance-sheet",
         "type": "concept",
@@ -16223,7 +16591,7 @@
       "sources": null
     },
     {
-      "number": 34,
+      "number": 36,
       "rule": {
         "id": "preferred-stock-priority",
         "type": "concept",
@@ -16239,7 +16607,7 @@
       "sources": null
     },
     {
-      "number": 35,
+      "number": 37,
       "rule": {
         "id": "convertible-security-analysis",
         "type": "heuristic",
@@ -16258,7 +16626,7 @@
       "sources": null
     },
     {
-      "number": 36,
+      "number": 38,
       "rule": {
         "id": "warrant-bearing-senior-security",
         "type": "heuristic",
@@ -16276,7 +16644,7 @@
       "sources": null
     },
     {
-      "number": 37,
+      "number": 39,
       "rule": {
         "id": "current-asset-cycle",
         "type": "concept",
@@ -16292,7 +16660,7 @@
       "sources": null
     },
     {
-      "number": 38,
+      "number": 40,
       "rule": {
         "id": "unrecognized-intangible-value",
         "type": "concept",
@@ -16309,7 +16677,7 @@
       "sources": null
     },
     {
-      "number": 39,
+      "number": 41,
       "rule": {
         "id": "replacement-value-analysis",
         "type": "concept",
@@ -16328,7 +16696,7 @@
       "sources": null
     },
     {
-      "number": 40,
+      "number": 42,
       "rule": {
         "id": "intrinsic-business-value",
         "type": "concept",
@@ -16344,7 +16712,7 @@
       "sources": null
     },
     {
-      "number": 41,
+      "number": 43,
       "rule": {
         "id": "cash-flow-statement",
         "type": "concept",
@@ -16357,7 +16725,7 @@
       "sources": null
     },
     {
-      "number": 42,
+      "number": 44,
       "rule": {
         "id": "primary-filings-for-financial-analysis",
         "type": "heuristic",
@@ -16375,7 +16743,7 @@
       "sources": null
     },
     {
-      "number": 43,
+      "number": 45,
       "rule": {
         "id": "durable-competitive-advantage",
         "type": "concept",
@@ -16388,7 +16756,7 @@
       "sources": null
     },
     {
-      "number": 44,
+      "number": 46,
       "rule": {
         "id": "industry-growth-vs-investor-returns",
         "type": "concept",
@@ -16405,7 +16773,7 @@
       "sources": null
     },
     {
-      "number": 45,
+      "number": 47,
       "rule": {
         "id": "brand-based-product-advantage",
         "type": "concept",
@@ -16421,7 +16789,7 @@
       "sources": null
     },
     {
-      "number": 46,
+      "number": 48,
       "rule": {
         "id": "institutional-vs-people-specific-service",
         "type": "concept",
@@ -16437,7 +16805,7 @@
       "sources": null
     },
     {
-      "number": 47,
+      "number": 49,
       "rule": {
         "id": "low-cost-buyer-seller-model",
         "type": "concept",
@@ -16453,7 +16821,7 @@
       "sources": null
     },
     {
-      "number": 48,
+      "number": 50,
       "rule": {
         "id": "operating-leverage-sensitivity",
         "type": "heuristic",
@@ -16471,7 +16839,7 @@
       "sources": null
     },
     {
-      "number": 49,
+      "number": 51,
       "rule": {
         "id": "business-quality-before-valuation",
         "type": "heuristic",
@@ -16489,7 +16857,7 @@
       "sources": null
     },
     {
-      "number": 50,
+      "number": 52,
       "rule": {
         "id": "circle-of-competence",
         "type": "heuristic",
@@ -16502,7 +16870,7 @@
       "sources": null
     },
     {
-      "number": 51,
+      "number": 53,
       "rule": {
         "id": "investment-vs-speculation",
         "type": "concept",
@@ -16519,7 +16887,7 @@
       "sources": null
     },
     {
-      "number": 52,
+      "number": 54,
       "rule": {
         "id": "security-economic-risk-classification",
         "type": "heuristic",
@@ -16537,7 +16905,7 @@
       "sources": null
     },
     {
-      "number": 53,
+      "number": 55,
       "rule": {
         "id": "analysis-effort-proportionality",
         "type": "heuristic",
@@ -16554,7 +16922,7 @@
       "sources": null
     },
     {
-      "number": 54,
+      "number": 56,
       "rule": {
         "id": "investor-risk-calibration",
         "type": "heuristic",
@@ -16572,7 +16940,7 @@
       "sources": null
     },
     {
-      "number": 55,
+      "number": 57,
       "rule": {
         "id": "defensive-vs-enterprising-investor-policy",
         "type": "heuristic",
@@ -16589,7 +16957,7 @@
       "sources": null
     },
     {
-      "number": 56,
+      "number": 58,
       "rule": {
         "id": "new-issue-valuation-risk",
         "type": "heuristic",
@@ -16607,7 +16975,7 @@
       "sources": null
     },
     {
-      "number": 57,
+      "number": 59,
       "rule": {
         "id": "special-situation-analysis",
         "type": "heuristic",
@@ -16625,7 +16993,7 @@
       "sources": null
     },
     {
-      "number": 58,
+      "number": 60,
       "rule": {
         "id": "distressed-security-recovery-analysis",
         "type": "heuristic",
@@ -16645,7 +17013,7 @@
       "sources": null
     },
     {
-      "number": 59,
+      "number": 61,
       "rule": {
         "id": "maximum-valuation-for-senior-issues",
         "type": "concept",
@@ -16663,7 +17031,7 @@
       "sources": null
     },
     {
-      "number": 60,
+      "number": 62,
       "rule": {
         "id": "historical-strategy-decay",
         "type": "heuristic",
@@ -16679,7 +17047,7 @@
       "sources": null
     },
     {
-      "number": 61,
+      "number": 63,
       "rule": {
         "id": "real-return-after-inflation",
         "type": "formula",
@@ -16701,7 +17069,7 @@
       }
     },
     {
-      "number": 62,
+      "number": 64,
       "rule": {
         "id": "inflation-and-equity-earnings",
         "type": "concept",
@@ -16719,7 +17087,7 @@
       "sources": null
     },
     {
-      "number": 63,
+      "number": 65,
       "rule": {
         "id": "bond-price-and-purchasing-power-risk",
         "type": "concept",
@@ -16735,7 +17103,7 @@
       "sources": null
     },
     {
-      "number": 64,
+      "number": 66,
       "rule": {
         "id": "market-return-components",
         "type": "concept",
@@ -16753,7 +17121,7 @@
       "sources": null
     },
     {
-      "number": 65,
+      "number": 67,
       "rule": {
         "id": "stock-bond-relative-valuation",
         "type": "heuristic",
@@ -16772,7 +17140,7 @@
       "sources": null
     },
     {
-      "number": 66,
+      "number": 68,
       "rule": {
         "id": "survivorship-bias-in-market-history",
         "type": "heuristic",
@@ -16785,7 +17153,7 @@
       "sources": null
     },
     {
-      "number": 67,
+      "number": 69,
       "rule": {
         "id": "market-price-vs-business-economics",
         "type": "concept",
@@ -16802,7 +17170,7 @@
       "sources": null
     },
     {
-      "number": 68,
+      "number": 70,
       "rule": {
         "id": "durable-advantage-compounding",
         "type": "concept",
@@ -16818,7 +17186,7 @@
       "sources": null
     },
     {
-      "number": 69,
+      "number": 71,
       "rule": {
         "id": "look-through-earnings",
         "type": "formula",
@@ -16838,7 +17206,7 @@
       "sources": null
     },
     {
-      "number": 70,
+      "number": 72,
       "rule": {
         "id": "subsidiary-earnings-reconciliation",
         "type": "heuristic",
@@ -16856,7 +17224,7 @@
       "sources": null
     },
     {
-      "number": 71,
+      "number": 73,
       "rule": {
         "id": "financial-consistency-as-durability-evidence",
         "type": "heuristic",
@@ -16881,7 +17249,7 @@
       "sources": null
     },
     {
-      "number": 72,
+      "number": 74,
       "rule": {
         "id": "inventory-growth-vs-sales",
         "type": "heuristic",
@@ -16898,7 +17266,7 @@
       "sources": null
     },
     {
-      "number": 73,
+      "number": 75,
       "rule": {
         "id": "goodwill-and-acquisition-quality",
         "type": "heuristic",
@@ -16916,7 +17284,7 @@
       "sources": null
     },
     {
-      "number": 74,
+      "number": 76,
       "rule": {
         "id": "long-term-investments-as-capital-allocation",
         "type": "heuristic",
@@ -16934,7 +17302,7 @@
       "sources": null
     },
     {
-      "number": 75,
+      "number": 77,
       "rule": {
         "id": "share-repurchase-value",
         "type": "heuristic",
@@ -16951,7 +17319,7 @@
       "sources": null
     },
     {
-      "number": 76,
+      "number": 78,
       "rule": {
         "id": "stock-based-compensation-cost",
         "type": "concept",
@@ -16968,7 +17336,7 @@
       "sources": null
     },
     {
-      "number": 77,
+      "number": 79,
       "rule": {
         "id": "institutional-imperative",
         "type": "heuristic",
@@ -16984,7 +17352,7 @@
       "sources": null
     },
     {
-      "number": 78,
+      "number": 80,
       "rule": {
         "id": "management-owner-alignment",
         "type": "concept",
@@ -17001,7 +17369,7 @@
       "sources": null
     },
     {
-      "number": 79,
+      "number": 81,
       "rule": {
         "id": "lollapalooza-bias-combination",
         "type": "heuristic",
@@ -17019,7 +17387,7 @@
       "sources": null
     },
     {
-      "number": 80,
+      "number": 82,
       "rule": {
         "id": "debt-maturity-and-refinancing-risk",
         "type": "heuristic",
@@ -17036,7 +17404,7 @@
       "sources": null
     },
     {
-      "number": 81,
+      "number": 83,
       "rule": {
         "id": "lease-obligations-as-fixed-charges",
         "type": "heuristic",
@@ -17053,7 +17421,7 @@
       "sources": null
     },
     {
-      "number": 82,
+      "number": 84,
       "rule": {
         "id": "contractual-guarantee-credit-analysis",
         "type": "heuristic",
@@ -17070,7 +17438,7 @@
       "sources": null
     },
     {
-      "number": 83,
+      "number": 85,
       "rule": {
         "id": "subsidiary-credit-analysis",
         "type": "heuristic",
@@ -17087,7 +17455,7 @@
       "sources": null
     },
     {
-      "number": 84,
+      "number": 86,
       "rule": {
         "id": "credit-covenant-quality-and-remedies",
         "type": "heuristic",
@@ -17104,7 +17472,7 @@
       "sources": null
     },
     {
-      "number": 85,
+      "number": 87,
       "rule": {
         "id": "ongoing-credit-supervision",
         "type": "heuristic",
@@ -17122,7 +17490,7 @@
       "sources": null
     },
     {
-      "number": 86,
+      "number": 88,
       "rule": {
         "id": "regulated-utility-regulatory-risk",
         "type": "heuristic",
@@ -17140,7 +17508,7 @@
       "sources": null
     },
     {
-      "number": 87,
+      "number": 89,
       "rule": {
         "id": "derivative-counterparty-and-contagion-risk",
         "type": "concept",
@@ -17158,7 +17526,7 @@
       "sources": null
     },
     {
-      "number": 88,
+      "number": 90,
       "rule": {
         "id": "liquidity-as-financial-optionality",
         "type": "concept",
@@ -17176,7 +17544,7 @@
       "sources": null
     },
     {
-      "number": 89,
+      "number": 91,
       "rule": {
         "id": "borrower-repayment-capacity",
         "type": "heuristic",
@@ -17193,7 +17561,7 @@
       "sources": null
     },
     {
-      "number": 90,
+      "number": 92,
       "rule": {
         "id": "insurance-underwriting-cycle-discipline",
         "type": "heuristic",
@@ -17206,7 +17574,7 @@
       "sources": null
     },
     {
-      "number": 91,
+      "number": 93,
       "rule": {
         "id": "insurance-float-cost",
         "type": "formula",
@@ -17225,7 +17593,7 @@
       "sources": null
     },
     {
-      "number": 92,
+      "number": 94,
       "rule": {
         "id": "insurance-float-economics",
         "type": "concept",
@@ -17242,7 +17610,7 @@
       "sources": null
     },
     {
-      "number": 93,
+      "number": 95,
       "rule": {
         "id": "normalize-earnings-for-nonrecurring-items",
         "type": "heuristic",
@@ -17260,7 +17628,7 @@
       "sources": null
     },
     {
-      "number": 94,
+      "number": 96,
       "rule": {
         "id": "pre-tax-investment-comparison",
         "type": "heuristic",
@@ -17276,7 +17644,7 @@
       "sources": null
     },
     {
-      "number": 95,
+      "number": 97,
       "rule": {
         "id": "portfolio-diversification",
         "type": "concept",
@@ -17289,7 +17657,7 @@
       "sources": null
     },
     {
-      "number": 96,
+      "number": 98,
       "rule": {
         "id": "low-cost-index-fund-benchmark",
         "type": "heuristic",
@@ -17305,7 +17673,7 @@
       "sources": null
     },
     {
-      "number": 97,
+      "number": 99,
       "rule": {
         "id": "closed-end-fund-discount-to-nav",
         "type": "formula",
@@ -17325,7 +17693,7 @@
       "sources": null
     },
     {
-      "number": 98,
+      "number": 100,
       "rule": {
         "id": "dollar-cost-averaging",
         "type": "heuristic",
@@ -17342,7 +17710,7 @@
       "sources": null
     },
     {
-      "number": 99,
+      "number": 101,
       "rule": {
         "id": "investment-adviser-due-diligence",
         "type": "heuristic",
@@ -17359,7 +17727,7 @@
       "sources": null
     },
     {
-      "number": 100,
+      "number": 102,
       "rule": {
         "id": "capital-gains-tax-deferral",
         "type": "concept",
@@ -17372,7 +17740,7 @@
       "sources": null
     },
     {
-      "number": 101,
+      "number": 103,
       "rule": {
         "id": "intrinsic-value-margin-of-safety",
         "type": "concept",
@@ -17389,7 +17757,7 @@
       "sources": null
     },
     {
-      "number": 102,
+      "number": 104,
       "rule": {
         "id": "dividend-payout-ratio",
         "type": "formula",
@@ -17411,7 +17779,7 @@
       "sources": null
     },
     {
-      "number": 103,
+      "number": 105,
       "rule": {
         "id": "return-on-tangible-common-equity",
         "type": "formula",
@@ -17433,7 +17801,7 @@
       "sources": null
     },
     {
-      "number": 104,
+      "number": 106,
       "rule": {
         "id": "free-cash-flow",
         "type": "formula",
@@ -17458,7 +17826,7 @@
       "sources": null
     },
     {
-      "number": 105,
+      "number": 107,
       "rule": {
         "id": "bank-credit-cost-ratio",
         "type": "formula",
@@ -17526,7 +17894,7 @@
       }
     },
     {
-      "number": 106,
+      "number": 108,
       "rule": {
         "id": "bank-npl-coverage-ratio",
         "type": "formula",
@@ -17581,7 +17949,7 @@
       }
     },
     {
-      "number": 107,
+      "number": 109,
       "rule": {
         "id": "bank-deposit-cost-ratio",
         "type": "formula",
@@ -17648,7 +18016,7 @@
       }
     },
     {
-      "number": 108,
+      "number": 110,
       "rule": {
         "id": "bank-deposit-franchise-resilience",
         "type": "heuristic",
@@ -17667,7 +18035,7 @@
       ]
     },
     {
-      "number": 109,
+      "number": 111,
       "rule": {
         "id": "bank-underwriting-and-concentration",
         "type": "heuristic",
@@ -17688,7 +18056,7 @@
       ]
     },
     {
-      "number": 110,
+      "number": 112,
       "rule": {
         "id": "bank-capital-loss-resilience",
         "type": "heuristic",
@@ -17707,7 +18075,7 @@
       ]
     },
     {
-      "number": 111,
+      "number": 113,
       "rule": {
         "id": "bank-rate-liquidity-and-contingent-risk",
         "type": "heuristic",
@@ -17726,7 +18094,7 @@
       ]
     },
     {
-      "number": 112,
+      "number": 114,
       "rule": {
         "id": "bank-through-cycle-earnings-and-value",
         "type": "heuristic",
@@ -17748,7 +18116,7 @@
       ]
     },
     {
-      "number": 113,
+      "number": 115,
       "rule": {
         "id": "bank-stage-2-loan-share",
         "type": "formula",
@@ -17802,7 +18170,7 @@
       }
     },
     {
-      "number": 114,
+      "number": 116,
       "rule": {
         "id": "bank-stage-3-loan-share",
         "type": "formula",
@@ -17856,7 +18224,7 @@
       }
     },
     {
-      "number": 115,
+      "number": 117,
       "rule": {
         "id": "bank-net-interest-margin",
         "type": "formula",
@@ -17878,7 +18246,7 @@
       ]
     },
     {
-      "number": 116,
+      "number": 118,
       "rule": {
         "id": "bank-cost-to-income-ratio",
         "type": "formula",
@@ -17934,7 +18302,7 @@
       }
     },
     {
-      "number": 117,
+      "number": 119,
       "rule": {
         "id": "bank-loan-to-deposit-ratio",
         "type": "formula",
@@ -17989,7 +18357,7 @@
       }
     },
     {
-      "number": 118,
+      "number": 120,
       "rule": {
         "id": "bank-casa-ratio",
         "type": "formula",
@@ -18010,7 +18378,7 @@
       ]
     },
     {
-      "number": 119,
+      "number": 121,
       "rule": {
         "id": "bank-net-write-off-ratio",
         "type": "formula",
@@ -18032,7 +18400,7 @@
       ]
     },
     {
-      "number": 120,
+      "number": 122,
       "rule": {
         "id": "bank-leverage-ratio",
         "type": "formula",
@@ -18086,7 +18454,7 @@
       }
     },
     {
-      "number": 121,
+      "number": 123,
       "rule": {
         "id": "bank-lcr-ratio",
         "type": "formula",
@@ -18140,7 +18508,7 @@
       }
     },
     {
-      "number": 122,
+      "number": 124,
       "rule": {
         "id": "bank-nsfr-ratio",
         "type": "formula",
@@ -21714,6 +22082,12 @@
         }
       }
     },
+    "share-price-return": {
+      "entity_id": "share-price-return",
+      "period": "2025",
+      "status": "missing_inputs",
+      "reason": "Requires two consecutive split-adjusted year-end share prices."
+    },
     "total-liabilities-to-equity": {
       "entity_id": "total-liabilities-to-equity",
       "period": "2025",
@@ -23374,53 +23748,8 @@
         "role": "Reviewed input or disclosure"
       },
       {
-        "path": "annual_reports/BNGA_AR_2018_part1.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=1",
-        "period": "2018",
-        "approved": 0,
-        "pending": 0,
-        "corroborated": 0,
-        "role": "No matched evidence"
-      },
-      {
-        "path": "annual_reports/BNGA_AR_2018_part2.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=126",
-        "period": "2018",
-        "approved": 0,
-        "pending": 0,
-        "corroborated": 0,
-        "role": "No matched evidence"
-      },
-      {
-        "path": "annual_reports/BNGA_AR_2018_part3.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=251",
-        "period": "2018",
-        "approved": 0,
-        "pending": 0,
-        "corroborated": 0,
-        "role": "No matched evidence"
-      },
-      {
-        "path": "annual_reports/BNGA_AR_2018_part4.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=376",
-        "period": "2018",
-        "approved": 0,
-        "pending": 0,
-        "corroborated": 0,
-        "role": "No matched evidence"
-      },
-      {
-        "path": "annual_reports/BNGA_AR_2018_part5.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=501",
-        "period": "2018",
-        "approved": 0,
-        "pending": 0,
-        "corroborated": 0,
-        "role": "No matched evidence"
-      },
-      {
-        "path": "annual_reports/BNGA_AR_2018_part6.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
+        "path": "annual_reports/BNGA_AR_2018.pdf",
+        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
         "period": "2018",
         "approved": 0,
         "pending": 9,
@@ -23436,33 +23765,6 @@
         ],
         "corroborated": 0,
         "role": "Candidates need source review"
-      },
-      {
-        "path": "annual_reports/BNGA_AR_2018_part7.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=751",
-        "period": "2018",
-        "approved": 0,
-        "pending": 0,
-        "corroborated": 0,
-        "role": "No matched evidence"
-      },
-      {
-        "path": "annual_reports/BNGA_AR_2018_part8.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=876",
-        "period": "2018",
-        "approved": 0,
-        "pending": 0,
-        "corroborated": 0,
-        "role": "No matched evidence"
-      },
-      {
-        "path": "annual_reports/BNGA_AR_2018_part9.pdf",
-        "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=1001",
-        "period": "2018",
-        "approved": 0,
-        "pending": 0,
-        "corroborated": 0,
-        "role": "No matched evidence"
       },
       {
         "path": "audited_statements/BNGA_audited_2018.pdf",
@@ -25736,12 +26038,12 @@
                 "page": 652
               },
               {
-                "id": "2dcd08f08873c03a4d3d952d87459cdc1f152083fb7d3063ceb4db3d4f014920",
-                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
-                "locator": "page:81/balance/row:43/column:3",
+                "id": "8703bd90ad350609d0c4c471725c645b9db5290430cb8f3d6a3245bb8ff298ad",
+                "document": "annual_reports/BNGA_AR_2018.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+                "locator": "page:706/balance/row:43/column:3",
                 "status": "pending",
-                "page": 81
+                "page": 706
               }
             ]
           }
@@ -25777,12 +26079,12 @@
                 "page": 653
               },
               {
-                "id": "6c334c1b861ea912ce1ab928000fb3d4e6db2083019ac73d74e8f3281d824b69",
-                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
-                "locator": "page:82/balance/row:54/column:3",
+                "id": "83862fd075c477580d7f5c9429576d0df3ac77c9c69af9ed7440e70dcbcf1eca",
+                "document": "annual_reports/BNGA_AR_2018.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+                "locator": "page:707/balance/row:54/column:3",
                 "status": "pending",
-                "page": 82
+                "page": 707
               }
             ]
           }
@@ -25818,12 +26120,12 @@
                 "page": 654
               },
               {
-                "id": "ee95ae0ffead909518a95c6d9836a4fbb7ca74fd3f017358d232b1941fe867c2",
-                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
-                "locator": "page:83/balance/row:37/column:3",
+                "id": "c6e1ab30e010316b1120fd4d827d01179ed6c40346993a19ccc618118208ce1f",
+                "document": "annual_reports/BNGA_AR_2018.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+                "locator": "page:708/balance/row:37/column:3",
                 "status": "pending",
-                "page": 83
+                "page": 708
               }
             ]
           }
@@ -25974,12 +26276,12 @@
                 "page": 652
               },
               {
-                "id": "352157aa0483a0cfc02cb2c36fba6681f1be384963ef2c7a70b11edb35c585a2",
-                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
-                "locator": "page:81/balance/row:43/column:2",
+                "id": "47c4e059ee59f4189625b6e8e510e90730bbfd9f32e1dce545aeb39ba11658f6",
+                "document": "annual_reports/BNGA_AR_2018.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+                "locator": "page:706/balance/row:43/column:2",
                 "status": "pending",
-                "page": 81
+                "page": 706
               },
               {
                 "id": "6a408cc7b324d8ce486518432973fbf79620a72d5ef32efd24fc0538d9bcd952",
@@ -26015,12 +26317,12 @@
                 "page": 653
               },
               {
-                "id": "d9da12e4e05339e5dafd7d2f793ddd73d3bcd7e59c7a971b4bb79f85cf7a0e76",
-                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
-                "locator": "page:82/balance/row:54/column:2",
+                "id": "1f8ee08a9e94d4b1f8165c95f320301fd71ad0c2a8716289ffc3c0c1d0d90b24",
+                "document": "annual_reports/BNGA_AR_2018.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+                "locator": "page:707/balance/row:54/column:2",
                 "status": "pending",
-                "page": 82
+                "page": 707
               },
               {
                 "id": "e2409bffae1347b8c5f9eecbf77a7b2c51f1fa0d588e08335eafdf4533f71fa0",
@@ -26056,12 +26358,12 @@
                 "page": 654
               },
               {
-                "id": "1e1faaf6b3f85e7f926e5ad65b69557c819943cafebb1187d143d3c5eb987e7f",
-                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
-                "locator": "page:83/balance/row:37/column:2",
+                "id": "96c7b0ad5a09fe2f16456a0c4b557c0f93cfe266ac191f00f5c81c8a22765166",
+                "document": "annual_reports/BNGA_AR_2018.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+                "locator": "page:708/balance/row:37/column:2",
                 "status": "pending",
-                "page": 83
+                "page": 708
               },
               {
                 "id": "0094d3a28cb2747fadc52c9b6f5d88d69ebd73b35e9bc8406b476a6c14efa0d3",
@@ -26212,12 +26514,12 @@
             "value": "266781498000000",
             "sources": [
               {
-                "id": "f1139fd4456ed187f07891a3d02a3a20819661deca9150bf71a296afdb2122a4",
-                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
-                "locator": "page:81/balance/row:43/column:1",
+                "id": "b2142732067dd718a7eb1d76db19d8455f92e08f8db426dc42c40c88e089aca2",
+                "document": "annual_reports/BNGA_AR_2018.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+                "locator": "page:706/balance/row:43/column:1",
                 "status": "pending",
-                "page": 81
+                "page": 706
               },
               {
                 "id": "131c636dd325fcc1ee1f473c3e909c1a3d5e90f118aced807854b7a67e1a41a1",
@@ -26253,12 +26555,12 @@
             "value": "227200919000000",
             "sources": [
               {
-                "id": "a9dd471de0f9aeceb10987faa3f7ca8d3d94f73d06d5eea92b518cf8c37419ba",
-                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
-                "locator": "page:82/balance/row:54/column:1",
+                "id": "6a936a8f52ccf56b12845fbc3e7d7145b97e04206ef5a53da1260d99e70c077b",
+                "document": "annual_reports/BNGA_AR_2018.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+                "locator": "page:707/balance/row:54/column:1",
                 "status": "pending",
-                "page": 82
+                "page": 707
               },
               {
                 "id": "5d042f76333487c1dbd6b3ad66e4e973369b6cb93132d4a452a47f7222c83888",
@@ -26294,12 +26596,12 @@
             "value": "39580579000000",
             "sources": [
               {
-                "id": "f51bf27c3ab9210246cc9f4f3d29b3cbc9fc38f56b5903a1bedbcd1060a3b226",
-                "document": "annual_reports/BNGA_AR_2018_part6.pdf",
-                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=626",
-                "locator": "page:83/balance/row:37/column:1",
+                "id": "f1dfdb7fee56ae1d29ff077904400219cf6118a511dd16c6ea676b1c7c87ff2e",
+                "document": "annual_reports/BNGA_AR_2018.pdf",
+                "url": "https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf",
+                "locator": "page:708/balance/row:37/column:1",
                 "status": "pending",
-                "page": 83
+                "page": 708
               },
               {
                 "id": "3b0ff2ad88dd2cea2dabba5e41a58dabcd289804804462f2518bf477aa68d7ce",
@@ -38424,7 +38726,7 @@
                 "text": "CASA"
               },
               {
-                "text": "Current and savings accounts; a lower-cost source of customer deposits. Ratio: (casa_deposits / customer_deposits) * 100."
+                "text": "The share of customer deposits held in current and savings accounts, which are generally a lower-cost funding source."
               }
             ],
             [
@@ -38432,7 +38734,7 @@
                 "text": "Credit cost"
               },
               {
-                "text": "Loan impairment expense divided by average gross loans, times 100. Use matching period and scope. Interim results are period-to-date and are not annualized."
+                "text": "The share of average gross loans consumed by loan impairment expense during a period. Match the period and scope; interim results are period-to-date and are not annualized."
               }
             ],
             [
@@ -38440,7 +38742,7 @@
                 "text": "NPL coverage"
               },
               {
-                "text": "Loan loss allowance divided by gross non-performing loans, times 100. Label as a proxy if the disclosed loan perimeters differ."
+                "text": "The amount of loan-loss allowance available relative to gross non-performing loans. Label it as a proxy if the disclosed loan perimeters differ."
               }
             ],
             [
@@ -38448,7 +38750,7 @@
                 "text": "Deposit cost"
               },
               {
-                "text": "Customer deposit interest expense divided by average customer deposits, times 100. The BMRI reported proxy uses interest expense on conventional deposit categories."
+                "text": "The interest cost of customer deposits relative to the average deposit base. The BMRI reported proxy uses interest expense on conventional deposit categories."
               }
             ],
             [
@@ -38456,7 +38758,7 @@
                 "text": "Stage 2 / Stage 3 share"
               },
               {
-                "text": "Gross Stage 2 or Stage 3 loans divided by gross staged loans, times 100."
+                "text": "The portion of gross staged loans classified as Stage 2 or Stage 3."
               }
             ],
             [
@@ -38464,7 +38766,7 @@
                 "text": "NIM"
               },
               {
-                "text": "Net interest income divided by average earning assets, times 100. Match scope and earning-asset definition."
+                "text": "The bank's net interest income relative to its earning assets. Match scope and the earning-asset definition."
               }
             ],
             [
@@ -38472,7 +38774,7 @@
                 "text": "Cost-to-income"
               },
               {
-                "text": "Operating expenses divided by operating income, times 100. Check whether credit provisions are included."
+                "text": "An operating-efficiency measure comparing operating expenses with operating income. Check whether credit provisions are included."
               }
             ],
             [
@@ -38480,7 +38782,7 @@
                 "text": "Loan-to-deposit"
               },
               {
-                "text": "Gross loans divided by customer deposits, times 100. Accounting-balance ratio; regulatory eligibility may differ."
+                "text": "Gross loans compared with customer deposits. This accounting-balance measure may differ from the regulatory ratio."
               }
             ],
             [
@@ -38488,7 +38790,7 @@
                 "text": "Net write-off ratio"
               },
               {
-                "text": "Net loan write-offs divided by average gross loans, times 100."
+                "text": "Net loan losses written off during a period relative to the average gross loan portfolio."
               }
             ],
             [
@@ -38496,7 +38798,7 @@
                 "text": "Basel III leverage"
               },
               {
-                "text": "Tier 1 capital divided by the Basel III exposure measure, times 100."
+                "text": "A non-risk-weighted measure of Tier 1 capital strength against the Basel III exposure base."
               }
             ],
             [
@@ -38504,7 +38806,7 @@
                 "text": "LCR"
               },
               {
-                "text": "High-quality liquid assets divided by 30-day net cash outflows, times 100."
+                "text": "The bank's high-quality liquid assets available to cover expected net cash outflows during a 30-day stress period."
               }
             ],
             [
@@ -38512,7 +38814,7 @@
                 "text": "NSFR"
               },
               {
-                "text": "Available stable funding divided by required stable funding, times 100."
+                "text": "The extent to which stable funding sources support the bank's longer-term funding needs."
               }
             ],
             [
@@ -38520,7 +38822,7 @@
                 "text": "NPL / LAR"
               },
               {
-                "text": "Non-performing loans / loans at risk. These use different definitions; compare only matching scope and basis."
+                "text": "Non-performing loans and loans at risk are separate credit-risk measures with different definitions; compare only matching scope and basis."
               }
             ],
             [
@@ -38536,7 +38838,7 @@
                 "text": "LCR / NSFR"
               },
               {
-                "text": "Liquidity coverage over a 30-day stress period / stable funding available against longer-term needs."
+                "text": "The liquidity coverage ratio describes short-term stress liquidity; the net stable funding ratio describes funding stability over a longer horizon."
               }
             ],
             [
@@ -38544,7 +38846,7 @@
                 "text": "ROA / ROE"
               },
               {
-                "text": "ROA: net earnings divided by average total assets, times 100. ROE: net income available to common shareholders divided by average common shareholders’ equity, times 100."
+                "text": "ROA describes earnings generated from assets; ROE describes earnings generated on common shareholders’ equity."
               }
             ],
             [
@@ -38560,7 +38862,7 @@
                 "text": "EPS"
               },
               {
-                "text": "Net income available to common shareholders divided by weighted average common shares outstanding. EPS and share-price figures use the October 2021 split-adjusted share basis."
+                "text": "Earnings attributable to common shareholders for each share, using the weighted-average share count. EPS and share-price figures use the October 2021 split-adjusted share basis."
               }
             ],
             [
@@ -38568,7 +38870,7 @@
                 "text": "P/E / P/B"
               },
               {
-                "text": "P/E: share price divided by earnings per share. P/B: market price per share divided by book value per common share."
+                "text": "The price-to-earnings multiple compares share price with earnings per share; the price-to-book multiple compares market price with book value per common share."
               }
             ],
             [
@@ -38576,7 +38878,7 @@
                 "text": "Share-price return"
               },
               {
-                "text": "(Current split-adjusted share price / prior-year split-adjusted share price - 1) * 100. Dividends excluded."
+                "text": "The percentage gain or loss from a change in the split-adjusted share price over the holding period, excluding dividends."
               }
             ],
             [
@@ -38584,7 +38886,7 @@
                 "text": "Total return"
               },
               {
-                "text": "((Current share price - prior share price + cash dividends per share) / prior share price) * 100, before tax and trading fees."
+                "text": "The investor's gain or loss from share-price changes and cash dividends during the holding period, before taxes and trading fees, with dividends treated as not reinvested."
               }
             ],
             [
@@ -38592,7 +38894,7 @@
                 "text": "Dividend yield / payout"
               },
               {
-                "text": "Yield: annual cash dividends per share / share price * 100. Payout: annual cash dividends per share / earnings per share * 100."
+                "text": "Dividend yield describes cash dividends relative to the share price; payout describes dividends for a fiscal period relative to earnings per share."
               }
             ],
             [
@@ -38600,7 +38902,7 @@
                 "text": "Real return"
               },
               {
-                "text": "(((1 + nominal return) / (1 + inflation rate)) - 1) * 100, using matching-period returns and Indonesian CPI inflation."
+                "text": "The purchasing-power-adjusted investment return after accounting for Indonesian CPI inflation over the same holding period."
               }
             ]
           ],

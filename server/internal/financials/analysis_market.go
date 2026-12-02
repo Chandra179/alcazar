@@ -138,6 +138,7 @@ func annualMarketMetrics(report *AnalysisReport, row analysisPeriod, prior strin
 		"price-earnings-ratio":        "Requires a reviewed year-end close and positive basic EPS on the same split basis.",
 		"price-to-book-ratio":         "Requires a reviewed year-end close and positive book value per common share on the same split basis.",
 		"dividend-yield":              "Requires a reviewed year-end close and cash dividends paid during the calendar year on the same split basis.",
+		"share-price-return":          "Requires two consecutive split-adjusted year-end share prices.",
 		"real-return-after-inflation": "Requires two year-end closes, dividends earned and national CPI growth for the same holding period.",
 		"nominal-shareholder-return":  "Requires two year-end closes and dividends earned during the holding period.",
 		"fiscal-dividend-payout":      "Requires reviewed fiscal dividends and positive EPS on the same split basis.",
@@ -149,7 +150,7 @@ func annualMarketMetrics(report *AnalysisReport, row analysisPeriod, prior strin
 		results[id] = Metric{EntityID: id, Period: period, Status: status, Reason: reason}
 	}
 	if period == listing {
-		for _, id := range []string{"nominal-shareholder-return", "real-return-after-inflation"} {
+		for _, id := range []string{"share-price-return", "nominal-shareholder-return", "real-return-after-inflation"} {
 			results[id] = Metric{EntityID: id, Period: period, Status: "not_applicable",
 				Reason: fmt.Sprintf("%s listed during %s, so a full-calendar-year holding return is unavailable.", ticker, listing)}
 		}
@@ -171,6 +172,13 @@ func annualMarketMetrics(report *AnalysisReport, row analysisPeriod, prior strin
 	close := find("Year-end close", period)
 	if close.Value == nil || *close.Value <= 0 {
 		return results
+	}
+	if period > listing {
+		open := find("Year-end close", prior)
+		if open.Value != nil && *open.Value > 0 {
+			results["share-price-return"] = derived("share-price-return", period, "%", (*close.Value / *open.Value - 1)*100,
+				map[string]any{"opening_close": open, "ending_close": close})
+		}
 	}
 	if epsValue > 0 {
 		results["price-earnings-ratio"] = derived("price-earnings-ratio", period, "×", *close.Value/epsValue,

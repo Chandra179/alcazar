@@ -87,6 +87,8 @@ var formulasRequiringExternalData = map[string]string{
 	"price-to-book-ratio":             "Requires a market price per share, which are outside the local financial-statement data.",
 	"dividend-yield":                  "Requires a labeled trailing or expected annual dividend per share and market share price.",
 	"dividend-payout-ratio":           "Requires a labeled annual or trailing cash dividend per share matched to the EPS period.",
+	"share-price-return":              "Requires two consecutive split-adjusted year-end share prices.",
+	"nominal-shareholder-return":      "Requires two split-adjusted year-end share prices and cash dividends earned during the holding period.",
 	"earnings-yield-on-original-cost": "Requires investor-specific split-adjusted purchase price and normalized earnings per share.",
 	"real-return-after-inflation":     "Requires a nominal return and a matching-period inflation rate.",
 	"look-through-earnings":           "Requires investee earnings not recognized in reported income and an estimate of incremental distribution taxes.",
@@ -110,6 +112,8 @@ var implementedExpressions = map[string]string{
 	"price-earnings-ratio":                "share_price / earnings_per_share",
 	"price-to-book-ratio":                 "market_price_per_share / book_value_per_common_share",
 	"dividend-yield":                      "(annual_dividends_per_share / share_price) * 100",
+	"share-price-return":                  "((current_share_price - prior_share_price) / prior_share_price) * 100",
+	"nominal-shareholder-return":          "((current_share_price - prior_share_price + cash_dividends_per_share) / prior_share_price) * 100",
 	"real-return-after-inflation":         "(((1 + nominal_return_rate) / (1 + inflation_rate)) - 1) * 100",
 }
 

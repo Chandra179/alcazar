@@ -315,12 +315,7 @@ func (r *AnalysisReport) yearlyMeasures() []yearlyMeasure {
 			return r.yearlyObservation("Net stable funding ratio", row.Period, basis, "%", "percent", 1)
 		}},
 		{group: "Shareholder outcome", label: "Share-price change", unit: "return", get: func(row analysisPeriod) yearlyValue {
-			close := r.marketShareObservation("Year-end close", row.Period)
-			open := r.marketShareObservation("Year-end close", previousBalancePeriod(row.Period))
-			if row.Period == r.listingYear() || open.Value == nil || *open.Value <= 0 || close.Value == nil || *close.Value <= 0 {
-				return yearlyValue{}
-			}
-			return yearlyValue{value: (*close.Value / *open.Value - 1) * 100, unit: "return", basis: "market", links: r.observationLinks(close, open), valid: true}
+			return r.yearlyMetric(row.Values["share-price-return"], "return")
 		}},
 		{group: "Shareholder outcome", label: "Return including cash dividends", unit: "return", get: func(row analysisPeriod) yearlyValue {
 			return r.yearlyMetric(row.Values["nominal-shareholder-return"], "return")
@@ -689,30 +684,30 @@ func yearlyGlossary() reportSection {
 		[2]string{"Level only", "No comparable prior-period value is available on the same basis."},
 	)
 	appendGroup("BANK AND PERFORMANCE MEASURES",
-		[2]string{"CASA", "Current and savings accounts; a lower-cost source of customer deposits. Ratio: (casa_deposits / customer_deposits) * 100."},
-		[2]string{"Credit cost", "Loan impairment expense divided by average gross loans, times 100. Use matching period and scope. Interim results are period-to-date and are not annualized."},
-		[2]string{"NPL coverage", "Loan loss allowance divided by gross non-performing loans, times 100. Label as a proxy if the disclosed loan perimeters differ."},
-		[2]string{"Deposit cost", "Customer deposit interest expense divided by average customer deposits, times 100. The BMRI reported proxy uses interest expense on conventional deposit categories."},
-		[2]string{"Stage 2 / Stage 3 share", "Gross Stage 2 or Stage 3 loans divided by gross staged loans, times 100."},
-		[2]string{"NIM", "Net interest income divided by average earning assets, times 100. Match scope and earning-asset definition."},
-		[2]string{"Cost-to-income", "Operating expenses divided by operating income, times 100. Check whether credit provisions are included."},
-		[2]string{"Loan-to-deposit", "Gross loans divided by customer deposits, times 100. Accounting-balance ratio; regulatory eligibility may differ."},
-		[2]string{"Net write-off ratio", "Net loan write-offs divided by average gross loans, times 100."},
-		[2]string{"Basel III leverage", "Tier 1 capital divided by the Basel III exposure measure, times 100."},
-		[2]string{"LCR", "High-quality liquid assets divided by 30-day net cash outflows, times 100."},
-		[2]string{"NSFR", "Available stable funding divided by required stable funding, times 100."},
-		[2]string{"NPL / LAR", "Non-performing loans / loans at risk. These use different definitions; compare only matching scope and basis."},
+		[2]string{"CASA", "The share of customer deposits held in current and savings accounts, which are generally a lower-cost funding source."},
+		[2]string{"Credit cost", "The share of average gross loans consumed by loan impairment expense during a period. Match the period and scope; interim results are period-to-date and are not annualized."},
+		[2]string{"NPL coverage", "The amount of loan-loss allowance available relative to gross non-performing loans. Label it as a proxy if the disclosed loan perimeters differ."},
+		[2]string{"Deposit cost", "The interest cost of customer deposits relative to the average deposit base. The BMRI reported proxy uses interest expense on conventional deposit categories."},
+		[2]string{"Stage 2 / Stage 3 share", "The portion of gross staged loans classified as Stage 2 or Stage 3."},
+		[2]string{"NIM", "The bank's net interest income relative to its earning assets. Match scope and the earning-asset definition."},
+		[2]string{"Cost-to-income", "An operating-efficiency measure comparing operating expenses with operating income. Check whether credit provisions are included."},
+		[2]string{"Loan-to-deposit", "Gross loans compared with customer deposits. This accounting-balance measure may differ from the regulatory ratio."},
+		[2]string{"Net write-off ratio", "Net loan losses written off during a period relative to the average gross loan portfolio."},
+		[2]string{"Basel III leverage", "A non-risk-weighted measure of Tier 1 capital strength against the Basel III exposure base."},
+		[2]string{"LCR", "The bank's high-quality liquid assets available to cover expected net cash outflows during a 30-day stress period."},
+		[2]string{"NSFR", "The extent to which stable funding sources support the bank's longer-term funding needs."},
+		[2]string{"NPL / LAR", "Non-performing loans and loans at risk are separate credit-risk measures with different definitions; compare only matching scope and basis."},
 		[2]string{"CAR", "Regulatory capital as a share of risk-weighted assets."},
-		[2]string{"LCR / NSFR", "Liquidity coverage over a 30-day stress period / stable funding available against longer-term needs."},
-		[2]string{"ROA / ROE", "ROA: net earnings divided by average total assets, times 100. ROE: net income available to common shareholders divided by average common shareholders’ equity, times 100."},
+		[2]string{"LCR / NSFR", "The liquidity coverage ratio describes short-term stress liquidity; the net stable funding ratio describes funding stability over a longer horizon."},
+		[2]string{"ROA / ROE", "ROA describes earnings generated from assets; ROE describes earnings generated on common shareholders’ equity."},
 	)
 	appendGroup("SHAREHOLDER MEASURES",
-		[2]string{"EPS", "Net income available to common shareholders divided by weighted average common shares outstanding. EPS and share-price figures use the October 2021 split-adjusted share basis."},
-		[2]string{"P/E / P/B", "P/E: share price divided by earnings per share. P/B: market price per share divided by book value per common share."},
-		[2]string{"Share-price return", "(Current split-adjusted share price / prior-year split-adjusted share price - 1) * 100. Dividends excluded."},
-		[2]string{"Total return", "((Current share price - prior share price + cash dividends per share) / prior share price) * 100, before tax and trading fees."},
-		[2]string{"Dividend yield / payout", "Yield: annual cash dividends per share / share price * 100. Payout: annual cash dividends per share / earnings per share * 100."},
-		[2]string{"Real return", "(((1 + nominal return) / (1 + inflation rate)) - 1) * 100, using matching-period returns and Indonesian CPI inflation."},
+		[2]string{"EPS", "Earnings attributable to common shareholders for each share, using the weighted-average share count. EPS and share-price figures use the October 2021 split-adjusted share basis."},
+		[2]string{"P/E / P/B", "The price-to-earnings multiple compares share price with earnings per share; the price-to-book multiple compares market price with book value per common share."},
+		[2]string{"Share-price return", "The percentage gain or loss from a change in the split-adjusted share price over the holding period, excluding dividends."},
+		[2]string{"Total return", "The investor's gain or loss from share-price changes and cash dividends during the holding period, before taxes and trading fees, with dividends treated as not reinvested."},
+		[2]string{"Dividend yield / payout", "Dividend yield describes cash dividends relative to the share price; payout describes dividends for a fiscal period relative to earnings per share."},
+		[2]string{"Real return", "The purchasing-power-adjusted investment return after accounting for Indonesian CPI inflation over the same holding period."},
 	)
 	return reportSection{ID: "yearly-glossary", Kind: "glossary", Title: "Table legend and glossary",
 		Paragraphs: []reportCell{{Text: "Definitions and calculation bases used in the year-by-year tables. Read each result with its reporting scope and period."}},

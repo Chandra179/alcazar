@@ -127,9 +127,11 @@ func TestFormulaDispositionClassifiesNonCalculatedCatalogEntries(t *testing.T) {
 		"free-cash-flow":                   "not_applicable",
 		"insurance-float-cost":             "not_applicable",
 		"look-through-earnings":            "requires_external_data",
+		"nominal-shareholder-return":       "requires_external_data",
 		"owner-earnings":                   "requires_manual_estimate",
 		"price-earnings-ratio":             "requires_external_data",
 		"price-to-book-ratio":              "requires_external_data",
+		"share-price-return":               "requires_external_data",
 		"real-return-after-inflation":      "requires_external_data",
 		"return-on-tangible-common-equity": "requires_manual_estimate",
 	}

@@ -192,6 +192,24 @@ entries:
     applies_when: Use a clearly labeled trailing or expected annual dividend and a positive share price. Dividends can be reduced or suspended, and a high yield may result from a falling share price; assess coverage, business condition, and valuation rather than treating yield as guaranteed income or proof of a bargain.
     source: "Benjamin Graham, The Intelligent Investor (2003 edition), chapter 3; Benjamin Graham and David Dodd, Security Analysis, Sixth Edition (2008), Part IV, chapter 29."
 
+  - id: share-price-return
+    type: formula
+    name: Annual share-price return
+    description: Annual percentage change in the split-adjusted share price, excluding cash dividends.
+    formula: ((current_share_price - prior_share_price) / prior_share_price) * 100
+    formula_latex: '\frac{\text{current share price} - \text{prior share price}}{\text{prior share price}} \times 100'
+    applies_when: Use split-adjusted year-end prices for consecutive calendar years. This price-only return excludes dividends, taxes, and trading fees.
+    source: "Calculation defined for this report using issuer year-end closing prices."
+
+  - id: nominal-shareholder-return
+    type: formula
+    name: Annual total shareholder return
+    description: Annual share-price change plus cash dividends earned during the holding period, before taxes, trading fees, and dividend reinvestment.
+    formula: ((current_share_price - prior_share_price + cash_dividends_per_share) / prior_share_price) * 100
+    formula_latex: '\frac{\text{current share price} - \text{prior share price} + \text{cash dividends per share}}{\text{prior share price}} \times 100'
+    applies_when: Use split-adjusted year-end prices and cash dividends earned during the same calendar holding period. This return assumes dividends are not reinvested and is before taxes and trading fees.
+    source: "Calculation defined for this report using issuer year-end closing prices and dividend entitlement dates."
+
   - id: dividend-policy-as-cash-flow-signal
     type: heuristic
     description: A dividend change can signal management's view of cash-flow durability and investment needs, but payout policy can lag business conditions or mislead investors.

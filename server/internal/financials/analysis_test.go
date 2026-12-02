@@ -182,6 +182,8 @@ func TestAnalysisMarketResultsUseMatchingInputs(t *testing.T) {
 	for id, want := range map[string]float64{
 		"price-earnings-ratio": 17.2967, "price-to-book-ratio": 3.5291,
 		"dividend-yield": 3.7771, "fiscal-dividend-payout": 71.9713,
+		"share-price-return":          (8075.0/9675.0 - 1) * 100,
+		"nominal-shareholder-return":  ((8075.0 - 9675.0 + 305.0) / 9675.0) * 100,
 		"real-return-after-inflation": -15.8424,
 	} {
 		got := values[id]
@@ -353,7 +355,7 @@ func TestListingYearHasNoFullCalendarReturn(t *testing.T) {
 	if yield := metrics["dividend-yield"]; yield.Value == nil || *yield.Value != 0 {
 		t.Fatalf("expected zero listing-year cash yield: %+v", yield)
 	}
-	for _, key := range []string{"nominal-shareholder-return", "real-return-after-inflation"} {
+	for _, key := range []string{"share-price-return", "nominal-shareholder-return", "real-return-after-inflation"} {
 		if got := metrics[key]; got.Value != nil || got.Status != "not_applicable" {
 			t.Errorf("%s must be inapplicable in the listing year: %+v", key, got)
 		}

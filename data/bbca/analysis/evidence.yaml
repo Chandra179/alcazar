@@ -1,4 +1,4 @@
-catalog_hash: 6e8f76c0dec511fe11fc6d6b4266efb560221e013b024e6cf8be317cb5252019
+catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 29f0562762e59f152a50d22c1f91363b88d5f5b2b8b41359a61a10a3ebe85007
 sources:
   bbca-2026-09-published-ratios:
@@ -5641,6 +5641,17 @@ rules:
     - price
     - div
     - agm
+  share-price-return:
+    status: evidence_reviewed
+    finding: FY2025 split-adjusted year-end closes of IDR 9,675 and IDR 8,075 imply a 16.54% price decline, excluding dividends.
+    sources:
+    - price
+  nominal-shareholder-return:
+    status: evidence_reviewed
+    finding: FY2025 total return is -13.39% using split-adjusted year-end closes of IDR 9,675 and IDR 8,075 plus IDR 305 in cash dividends earned during the period. Dividends are not reinvested; taxes and trading fees are excluded.
+    sources:
+    - price
+    - dividend-record
   dividend-policy-as-cash-flow-signal:
     status: evidence_reviewed
     finding: Fiscal DPS rose from IDR 300 to 336 and the EPS payout went from about 67% to 72%. Compare this with retained
