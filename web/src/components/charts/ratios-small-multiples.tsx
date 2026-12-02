@@ -18,12 +18,15 @@ interface RatioPanelConfig {
 }
 
 const PANELS: RatioPanelConfig[] = [
-  { key: "roe", title: "Return on equity (ROE)", unit: "%", decimals: 1 },
+  { key: "roe", title: "Return on equity (ROE)", unit: "%", decimals: 2 },
   { key: "roa", title: "Return on assets (ROA)", unit: "%", decimals: 2 },
   { key: "pe", title: "Price / earnings (P/E)", unit: "×", decimals: 1 },
   { key: "pbv", title: "Price / book value (P/BV)", unit: "×", decimals: 2 },
   { key: "divYield", title: "Dividend yield", unit: "%", decimals: 2 },
   { key: "nim", title: "Net interest margin (NIM)", unit: "%", decimals: 2 },
+  { key: "npl", title: "Gross NPL (bank only)", unit: "%", decimals: 2 },
+  { key: "casa", title: "Low-cost deposit mix (CASA)", unit: "%", decimals: 2 },
+  { key: "car", title: "Capital adequacy ratio (CAR)", unit: "%", decimals: 2 },
 ]
 
 interface RatiosSmallMultiplesProps {

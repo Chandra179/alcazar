@@ -1,6 +1,7 @@
-import type { GlossaryEntry } from "@/types/analysis"
+import type { CatalogRule, GlossaryEntry } from "@/types/analysis"
 
 interface PlainTermDef extends GlossaryEntry {
+  ruleId?: string
   exact?: string[]
   includes?: string[]
 }
@@ -8,6 +9,7 @@ interface PlainTermDef extends GlossaryEntry {
 const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   {
     term: "Scope",
+    ruleId: "reporting-scope",
     group: "Reporting",
     meaning: "Does this number count just the main bank, or the whole company group?",
     exact: ["scope", "reported scope"],
@@ -33,6 +35,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "Net interest margin (NIM)",
+    ruleId: "bank-net-interest-margin",
     group: "Profitability",
     meaning:
       "The bank's lending profit margin—how much interest it earns on loans and investments minus what it pays on customer deposits. Higher is generally better.",
@@ -40,6 +43,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "Group profit",
+    ruleId: "group-profit",
     group: "Profitability",
     meaning:
       "Total net profit of the whole company group (the main bank plus all subsidiaries) after taxes and expenses.",
@@ -110,6 +114,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "Basel III leverage ratio",
+    ruleId: "bank-leverage-ratio",
     group: "Risk & Stress",
     meaning:
       "Core capital compared to total assets (without risk adjustments)—a simple check against taking on too much debt.",
@@ -152,6 +157,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "Free cash flow",
+    ruleId: "free-cash-flow",
     group: "Cash Flow",
     meaning:
       "Cash left over from operations after paying for equipment and upkeep (CapEx)—money available for dividends, debt paydown, or growth.",
@@ -159,6 +165,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "ROIC",
+    ruleId: "return-on-invested-capital",
     group: "Profitability",
     meaning:
       "Return on Invested Capital—how much profit a company earns on all the debt and equity invested in the business. Higher is better.",
@@ -180,6 +187,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "Gross margin",
+    ruleId: "gross-margin",
     group: "Profitability",
     meaning:
       "Share of revenue left after subtracting the direct cost of making goods or delivering services. Higher means stronger pricing power.",
@@ -187,6 +195,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "Operating margin",
+    ruleId: "operating-margin",
     group: "Profitability",
     meaning:
       "Share of revenue left after paying all day-to-day operating costs (before interest and taxes). Higher means a more efficient business.",
@@ -226,6 +235,27 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     includes: ["stage 3"],
   },
   {
+    term: "CET1 available after minimum capital",
+    group: "Risk & Stress",
+    meaning:
+      "Surplus CET1 capital ratio remaining above the regulatory minimum Pillar 1 requirement (used to absorb capital conservation and systemic buffers).",
+    includes: ["cet1 available after minimum capital"],
+  },
+  {
+    term: "Bank-specific CET1 buffer requirements",
+    group: "Risk & Stress",
+    meaning:
+      "Combined regulatory capital buffers (conservation, countercyclical, and D-SIB surcharge) required on top of the minimum CET1 ratio.",
+    includes: ["cet1 buffer requirements"],
+  },
+  {
+    term: "Closing CET1 / target",
+    group: "Risk & Stress",
+    meaning:
+      "Projected year-end CET1 ratio after stress losses compared against the scenario's target CET1 ratio.",
+    includes: ["closing cet1 / target"],
+  },
+  {
     term: "CET1 (Common Equity Tier 1)",
     group: "Risk & Stress",
     meaning: "The bank's emergency safety cushion — money set aside to absorb sudden losses.",
@@ -238,10 +268,24 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     includes: ["risk-weighted assets", "rwa"],
   },
   {
+    term: "Maximum EVE reduction / Tier 1 capital",
+    group: "Risk & Stress",
+    meaning:
+      "Worst-case Economic Value of Equity (EVE) loss under standardized interest-rate shock scenarios, expressed as a percentage of Tier 1 capital.",
+    includes: ["maximum eve reduction"],
+  },
+  {
     term: "EVE (Economic Value of Equity)",
     group: "Risk & Stress",
     meaning: "How much the bank's overall net worth would drop if interest rates suddenly changed.",
     includes: ["eve"],
+  },
+  {
+    term: "Maximum NII reduction / projected income",
+    group: "Risk & Stress",
+    meaning:
+      "Worst-case 12-month Net Interest Income (NII) decline under standardized interest-rate shocks, expressed as a percentage of projected NII.",
+    includes: ["maximum nii reduction"],
   },
   {
     term: "NII (Net Interest Income)",
@@ -254,6 +298,13 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     group: "Risk & Stress",
     meaning: "How much the bank spends on running costs for every rupiah of operating income it earns (lower is more efficient).",
     includes: ["cost-to-income"],
+  },
+  {
+    term: "Published regulatory loan-to-deposit ratio",
+    group: "Funding",
+    meaning:
+      "Bank-only regulatory LDR (RIM / OJK definition) as disclosed in published financial ratios, which may include or exclude specific funding instruments compared with accounting LDR.",
+    includes: ["published regulatory loan-to-deposit"],
   },
   {
     term: "Loan-to-deposit ratio (LDR)",
@@ -281,6 +332,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "Basel III leverage ratio",
+    ruleId: "bank-leverage-ratio",
     group: "Risk & Stress",
     meaning: "Core safety capital divided by total assets and off-balance-sheet commitments, without risk weighting.",
     includes: ["leverage ratio"],
@@ -316,7 +368,15 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     includes: ["normalized earnings"],
   },
   {
+    term: "CASA to total funding",
+    group: "Funding",
+    meaning:
+      "Current and savings account (CASA) deposits as a share of total interest-bearing funding (customer deposits plus other borrowings).",
+    includes: ["casa to total funding"],
+  },
+  {
     term: "CASA (Low-cost deposits)",
+    ruleId: "bank-casa-ratio",
     group: "Funding",
     meaning:
       "Share of the bank's funding from cheap, everyday checking and savings accounts (rather than expensive time deposits). Higher is better.",
@@ -333,29 +393,86 @@ function matchesKeyword(normalized: string, keyword: string): boolean {
   return pattern.test(normalized)
 }
 
-export function getPlainTermTooltip(text: string): string | undefined {
+export interface PlainTermTooltip {
+  meaning: string
+  formula?: string
+}
+
+function findPlainTermDef(text: string): PlainTermDef | undefined {
   const normalized = text.trim().toLowerCase()
   if (!normalized) return undefined
 
   for (const def of PLAIN_ENGLISH_TERMS) {
-    if (def.exact?.includes(normalized)) return def.meaning
+    if (def.exact?.includes(normalized)) return def
   }
   for (const def of PLAIN_ENGLISH_TERMS) {
-    if (def.includes?.some((kw) => matchesKeyword(normalized, kw))) return def.meaning
+    if (def.includes?.some((kw) => matchesKeyword(normalized, kw))) return def
   }
   return undefined
 }
 
-export function mergePlainEnglishGlossary(existing: GlossaryEntry[]): GlossaryEntry[] {
+export function getPlainTermTooltipData(
+  text: string,
+  rulesById?: Map<string, CatalogRule>,
+): PlainTermTooltip | undefined {
+  const def = findPlainTermDef(text)
+  if (!def) return undefined
+  const rule = def.ruleId ? rulesById?.get(def.ruleId) : undefined
+  return {
+    meaning: rule?.description ?? def.meaning,
+    formula: rule?.formula,
+  }
+}
+
+export function getPlainTermTooltip(text: string): string | undefined {
+  return findPlainTermDef(text)?.meaning
+}
+
+const NON_BANK_TERMS = new Set([
+  "ebitda",
+  "free cash flow",
+  "roic",
+  "net debt / ebitda",
+  "interest coverage",
+  "gross margin",
+  "operating margin",
+  "capital spending / earnings",
+])
+
+const GLOSSARY_ALIASES: Record<string, string[]> = {
+  "casa (low-cost deposits)": ["casa"],
+  "credit cost ratio": ["credit cost"],
+  "npl coverage proxy": ["npl coverage"],
+  "deposit cost ratio": ["deposit cost"],
+  "net interest margin (nim)": ["nim"],
+  "cost-to-income ratio": ["cost-to-income"],
+  "loan-to-deposit ratio (ldr)": ["loan-to-deposit"],
+  "basel iii leverage ratio": ["basel iii leverage"],
+  "liquidity coverage ratio (lcr)": ["lcr", "lcr / nsfr"],
+  "net stable funding ratio (nsfr)": ["nsfr", "lcr / nsfr"],
+  "capital adequacy": ["car"],
+  "risk-weighted assets (rwa)": ["risk-weighted assets"],
+  "share-price change": ["share-price return"],
+  "return including cash dividends": ["total return"],
+  "return after inflation": ["real return"],
+  "stage 2 loans": ["stage 2 / stage 3 share"],
+  "stage 3 loans": ["stage 2 / stage 3 share"],
+}
+
+export function mergePlainEnglishGlossary(
+  existing: GlossaryEntry[],
+  options?: { isBank?: boolean },
+): GlossaryEntry[] {
   const seen = new Set(existing.map((entry) => entry.term.trim().toLowerCase()))
   const extras: GlossaryEntry[] = []
 
   for (const def of PLAIN_ENGLISH_TERMS) {
     const key = def.term.trim().toLowerCase()
-    if (!seen.has(key)) {
-      seen.add(key)
-      extras.push({ term: def.term, meaning: def.meaning, group: def.group })
-    }
+    if (options?.isBank && NON_BANK_TERMS.has(key)) continue
+    const aliases = GLOSSARY_ALIASES[key] ?? []
+    if (seen.has(key) || aliases.some((alias) => seen.has(alias))) continue
+    seen.add(key)
+    extras.push({ term: def.term, meaning: def.meaning, group: def.group })
   }
 
   return [...existing, ...extras]

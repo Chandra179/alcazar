@@ -173,7 +173,7 @@ export function buildScenarioOutputTables(
       "Case",
       "Dividend value",
       "Residual income",
-      "Normalized earnings",
+      "Normalized earnings (total)",
       "Year 1 dividend",
     ],
     numeric_columns: [1, 2, 3, 4],

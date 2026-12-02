@@ -79,6 +79,7 @@ const METRICS: {
   {
     key: "totalReturn",
     label: "Annual total return",
+    ruleId: "nominal-shareholder-return",
     meaning: "Share-price change plus cash dividends during the year, before tax and trading fees.",
     unit: "%",
     decimals: 2,
@@ -103,7 +104,7 @@ function RatioTerm({
         </span>
       </TooltipTrigger>
       <TooltipContent className="max-w-sm">
-        {meaning}
+        <p>{meaning}</p>
       </TooltipContent>
     </Tooltip>
   )

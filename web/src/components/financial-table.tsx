@@ -10,12 +10,14 @@ import {
 } from "@/components/ui/table"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import { isGroupRow } from "@/lib/report-data"
-import { getPlainTermTooltip } from "@/lib/glossary-terms"
+import { getPlainTermTooltipData } from "@/lib/glossary-terms"
+import { useRulesMap } from "@/lib/rules-context"
 import { cn } from "@/lib/utils"
 import type { ReportCell, ReportTable } from "@/types/analysis"
 
 function TermWithTooltip({ text }: { text: string }) {
-  const tip = getPlainTermTooltip(text)
+  const rulesById = useRulesMap()
+  const tip = getPlainTermTooltipData(text, rulesById)
   if (!tip) return <>{text}</>
   return (
     <Tooltip>
@@ -27,7 +29,14 @@ function TermWithTooltip({ text }: { text: string }) {
           {text}
         </span>
       </TooltipTrigger>
-      <TooltipContent>{tip}</TooltipContent>
+      <TooltipContent className="max-w-sm">
+        <p>{tip.meaning}</p>
+        {tip.formula ? (
+          <p className="mt-1.5 border-t border-border/40 pt-1.5 font-mono text-[11px] opacity-90">
+            {tip.formula}
+          </p>
+        ) : null}
+      </TooltipContent>
     </Tooltip>
   )
 }

@@ -22,6 +22,7 @@ interface AuditSectionProps {
   glossary: GlossaryEntry[]
   rules: AnalysisRule[]
   sources: Record<string, AnalysisSource>
+  industry?: string
 }
 
 function statusVariant(status: string): "positive" | "warning" | "negative" | "outline" {
@@ -60,8 +61,12 @@ const formulaCategories: Record<string, string> = {
   "return-on-equity": "Shareholder returns",
 }
 
-export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
-  const mergedGlossary = useMemo(() => mergePlainEnglishGlossary(glossary), [glossary])
+export function AuditSection({ glossary, rules, sources, industry }: AuditSectionProps) {
+  const isBank = industry === "bank"
+  const mergedGlossary = useMemo(
+    () => mergePlainEnglishGlossary(glossary, { isBank }),
+    [glossary, isBank],
+  )
   const [expanded, setExpanded] = useState(false)
   const [tab, setTab] = useState<"glossary" | "formulas" | "rules">(
     mergedGlossary.length > 0 ? "glossary" : "rules",
@@ -102,8 +107,14 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
   }, [rules, query, hideNotApplicable])
 
   const formulas = useMemo(
-    () => rules.filter((item) => item.rule.type === "formula" && item.rule.formula),
-    [rules],
+    () =>
+      rules.filter(
+        (item) =>
+          item.rule.type === "formula" &&
+          item.rule.formula &&
+          (!hideNotApplicable || item.status !== "not_applicable"),
+      ),
+    [rules, hideNotApplicable],
   )
   const filter = query.trim().toLowerCase()
   const visibleFormulas = formulas.filter(({ rule }) =>
@@ -119,7 +130,7 @@ export function AuditSection({ glossary, rules, sources }: AuditSectionProps) {
         <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
           <h2 className="text-xl font-semibold tracking-tight">Glossary &amp; Audit</h2>
           <span className="font-mono text-xs text-muted-foreground">
-            {mergedGlossary.length} terms · {rules.length} rules
+            {mergedGlossary.length} terms · {applicableRuleCount} rules
           </span>
         </div>
 

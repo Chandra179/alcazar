@@ -5,6 +5,7 @@ import { Link } from "react-router-dom"
 import { IndexedCompoundingChart } from "@/components/charts/indexed-compounding-chart"
 import { ProfitRoeChart } from "@/components/charts/profit-roe-chart"
 import { FinancialTable } from "@/components/financial-table"
+import { RulesProvider } from "@/lib/rules-context"
 import { AuditSection } from "@/components/sections/audit-section"
 import { HistorySection } from "@/components/sections/history-section"
 import { RatiosSection } from "@/components/sections/ratios-section"
@@ -187,6 +188,7 @@ export function OverviewPage() {
   )
 
   return (
+    <RulesProvider rules={report.rules}>
     <div className="space-y-12 min-w-0">
       {/* 1. OVERVIEW */}
       <section id="sec-overview" className="scroll-mt-14 space-y-8 border-b pb-10 min-w-0">
@@ -385,7 +387,9 @@ export function OverviewPage() {
         glossary={glossary}
         rules={report.rules ?? []}
         sources={report.sources ?? {}}
+        industry={report.company?.industry}
       />
     </div>
+    </RulesProvider>
   )
 }

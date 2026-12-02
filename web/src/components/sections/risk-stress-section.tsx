@@ -28,7 +28,8 @@ import {
   evaluateBankScenario,
   extractScenarioInputs,
 } from "@/lib/bank-scenario-sim"
-import { getPlainTermTooltip } from "@/lib/glossary-terms"
+import { getPlainTermTooltipData } from "@/lib/glossary-terms"
+import { useRulesMap } from "@/lib/rules-context"
 import { getSectionSources, parseMetricNumber } from "@/lib/report-data"
 import type { BankScenarioCase, BankScenarios, ReportSection } from "@/types/analysis"
 
@@ -53,7 +54,8 @@ function cloneDefaultCases(scenarios?: BankScenarios): BankScenarioCase[] {
 }
 
 function HeaderTerm({ text }: { text: string }) {
-  const tip = getPlainTermTooltip(text)
+  const rulesById = useRulesMap()
+  const tip = getPlainTermTooltipData(text, rulesById)
   if (!tip) return <>{text}</>
   return (
     <Tooltip>
@@ -65,7 +67,14 @@ function HeaderTerm({ text }: { text: string }) {
           {text}
         </span>
       </TooltipTrigger>
-      <TooltipContent>{tip}</TooltipContent>
+      <TooltipContent className="max-w-sm">
+        <p>{tip.meaning}</p>
+        {tip.formula ? (
+          <p className="mt-1.5 border-t border-border/40 pt-1.5 font-mono text-[11px] opacity-90">
+            {tip.formula}
+          </p>
+        ) : null}
+      </TooltipContent>
     </Tooltip>
   )
 }
@@ -94,7 +103,7 @@ function InlinePctInput({
           const v = parseFloat(e.target.value)
           if (!Number.isNaN(v)) onChange(v)
         }}
-        className="w-11 border-b border-dashed border-muted-foreground/40 bg-transparent text-right font-mono text-[13px] tabular-nums hover:border-foreground focus:border-solid focus:border-foreground focus:outline-none"
+        className="w-14 border-b border-dashed border-muted-foreground/40 bg-transparent text-right font-mono text-[13px] tabular-nums hover:border-foreground focus:border-solid focus:border-foreground focus:outline-none"
       />
       <span className="font-mono text-[13px]">%</span>
     </span>
@@ -115,6 +124,7 @@ export function RiskStressSection({
     base: BankScenarioCase[]
     cases: BankScenarioCase[]
   } | null>(null)
+  const [activePreset, setActivePreset] = useState<"mild" | "severe" | null>(null)
   const customCases = override && override.base === defaultCases ? override.cases : defaultCases
 
   const simInputs = useMemo(() => extractScenarioInputs(scenarios), [scenarios])
@@ -190,7 +200,9 @@ export function RiskStressSection({
           <div className="flex flex-wrap items-center gap-2.5">
             <h2 className="text-xl font-semibold tracking-tight">Risk &amp; Stress</h2>
             {scenarios?.period ? (
-              <span className="font-mono text-xs text-muted-foreground">{scenarios.period}</span>
+              <span className="font-mono text-xs text-muted-foreground">
+                As of {scenarios.period} (latest balance sheet)
+              </span>
             ) : null}
             <Popover>
               <PopoverTrigger asChild>
@@ -227,8 +239,11 @@ export function RiskStressSection({
               </PopoverContent>
             </Popover>
           </div>
-          <p className="text-[13px] text-muted-foreground">
-            Estimated per-share value and capital resilience across downside, base, and favorable cases.
+          <p className="max-w-3xl text-[13px] leading-relaxed text-muted-foreground">
+            Banks earn money by lending out customer deposits—which means a bad economy can quickly
+            hurt them. This section tests whether the bank has enough safety cushion to survive a
+            bad year without cutting dividends or raising emergency cash, and what one share could
+            be worth in a bad, normal, or good year.
           </p>
         </div>
 
@@ -300,20 +315,110 @@ export function RiskStressSection({
       <div className="space-y-9">
         {canSimulate ? (
           <div className="space-y-2.5 min-w-0">
-            <div className="flex items-center justify-between gap-2">
-              <h3 className="text-sm font-medium text-foreground/90">Valuation assumptions</h3>
-              {isModified ? (
-                <Button
-                  type="button"
-                  size="xs"
-                  variant="ghost"
-                  onClick={() => setOverride(null)}
-                  className="text-muted-foreground hover:text-foreground"
-                >
-                  <RotateCcw className="size-3" />
-                  Reset
-                </Button>
-              ) : null}
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="space-y-0.5">
+                <h3 className="text-sm font-medium text-foreground/90">Valuation assumptions</h3>
+                <p className="text-xs text-muted-foreground">
+                  Pick a preset or edit any % to test how growth, risk, and dividend payout affect the bank.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Button
+                      type="button"
+                      size="xs"
+                      variant={activePreset === "mild" ? "default" : "outline"}
+                      onClick={() => {
+                        setActivePreset("mild")
+                        setOverride({
+                          base: defaultCases,
+                          cases: defaultCases.map((c, i) =>
+                            i === 0
+                              ? {
+                                  ...c,
+                                  earnings_growth: c.earnings_growth - 0.015,
+                                  rwa_growth: c.rwa_growth + 0.005,
+                                  cost_of_equity: c.cost_of_equity + 0.01,
+                                  payout: Math.max(0, c.payout - 0.1),
+                                }
+                              : i === 1
+                                ? {
+                                    ...c,
+                                    earnings_growth: c.earnings_growth - 0.015,
+                                    cost_of_equity: c.cost_of_equity + 0.005,
+                                    payout: Math.max(0, c.payout - 0.05),
+                                  }
+                                : c,
+                          ),
+                        })
+                      }}
+                    >
+                      Mild recession
+                    </Button>
+                  </TooltipTrigger>
+                  <TooltipContent className="max-w-xs text-xs leading-relaxed">
+                    Models a mild slowdown (like the 2020 COVID-19 downturn): slower earnings
+                    growth, slightly higher credit risk, and a modest dividend trim.
+                  </TooltipContent>
+                </Tooltip>
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Button
+                      type="button"
+                      size="xs"
+                      variant={activePreset === "severe" ? "default" : "outline"}
+                      onClick={() => {
+                        setActivePreset("severe")
+                        setOverride({
+                          base: defaultCases,
+                          cases: defaultCases.map((c, i) =>
+                            i === 0
+                              ? {
+                                  ...c,
+                                  earnings_growth: c.earnings_growth - 0.05,
+                                  rwa_growth: c.rwa_growth + 0.015,
+                                  cost_of_equity: c.cost_of_equity + 0.02,
+                                  payout: Math.max(0, c.payout - 0.2),
+                                }
+                              : i === 1
+                                ? {
+                                    ...c,
+                                    earnings_growth: c.earnings_growth - 0.03,
+                                    rwa_growth: c.rwa_growth + 0.005,
+                                    cost_of_equity: c.cost_of_equity + 0.015,
+                                    payout: Math.max(0, c.payout - 0.1),
+                                  }
+                                : c,
+                          ),
+                        })
+                      }}
+                    >
+                      Severe crisis
+                    </Button>
+                  </TooltipTrigger>
+                  <TooltipContent className="max-w-xs text-xs leading-relaxed">
+                    Models a severe downturn (like the 2008 global financial crisis or a sharp
+                    credit squeeze): negative downside earnings, rising credit risk, higher cost of
+                    equity, and steeper dividend cuts.
+                  </TooltipContent>
+                </Tooltip>
+                {isModified || activePreset !== null ? (
+                  <Button
+                    type="button"
+                    size="xs"
+                    variant="ghost"
+                    onClick={() => {
+                      setActivePreset(null)
+                      setOverride(null)
+                    }}
+                    className="text-muted-foreground hover:text-foreground"
+                  >
+                    <RotateCcw className="size-3" />
+                    Reset
+                  </Button>
+                ) : null}
+              </div>
             </div>
             <div className="overflow-x-auto">
               <Table className="text-[13px]">
@@ -350,7 +455,18 @@ export function RiskStressSection({
                       isModified && Math.round(higherRate) !== Math.round(baseHigherRate)
                     return (
                       <TableRow key={c.name} className="border-b/60 hover:bg-muted/30">
-                        <TableCell className="px-2 py-2.5 font-normal">{c.name}</TableCell>
+                        <TableCell className="px-2 py-2.5 font-normal">
+                          {c.name}
+                          <span className="ml-1.5 text-xs text-muted-foreground">
+                            {c.name === "Downside"
+                              ? "(Bad year / recession)"
+                              : c.name === "Base"
+                                ? "(Typical year)"
+                                : c.name === "Favorable"
+                                  ? "(Good year)"
+                                  : ""}
+                          </span>
+                        </TableCell>
                         <TableCell className="px-2 py-2.5 text-right font-mono tabular-nums">
                           <span className="inline-flex items-center gap-1">
                             <InlinePctInput
@@ -411,7 +527,14 @@ export function RiskStressSection({
         ))}
 
         {bankRiskTables.map((table, idx) => (
-          <FinancialTable key={table.title ?? `risk-${idx}`} table={table} />
+          <FinancialTable
+            key={table.title ?? `risk-${idx}`}
+            table={
+              idx === 0 && !table.title
+                ? { ...table, title: "Capital & asset quality" }
+                : table
+            }
+          />
         ))}
       </div>
     </section>
