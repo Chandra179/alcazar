@@ -71,7 +71,7 @@ export function AppShell() {
       ]
     : report
       ? [
-          { id: "sec-overview", label: "Overview", icon: LayoutDashboard },
+          { id: "sec-overview", label: "Summary", icon: LayoutDashboard },
           ...(hasRatios ? [{ id: "sec-ratios", label: "Ratios", icon: TrendingUp }] : []),
           ...(hasRiskOrScenarios
             ? [{ id: "sec-risk", label: "Risk & Stress", icon: ShieldAlert }]
@@ -123,25 +123,25 @@ export function AppShell() {
             </Button>
           </div>
 
-          <nav className="space-y-0.5 p-2.5" aria-label="Report sections">
+          <nav className="space-y-0.5 p-3" aria-label="Report sections">
             {companies.length > 1 ? (
-              <div className="mb-2 grid grid-cols-2 gap-1 rounded-md border bg-muted/30 p-0.5">
+              <div className="mb-3.5 grid grid-cols-2 gap-1 rounded-lg bg-muted/60 p-1">
                 <Link
                   to="/"
                   onClick={() => setDrawerOpen(false)}
-                  className={`flex items-center justify-center gap-1.5 rounded-sm px-2 py-1 text-xs font-medium transition-colors ${
+                  className={`flex items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-medium transition-colors ${
                     !isCompare
                       ? "bg-background text-foreground shadow-xs"
                       : "text-muted-foreground hover:text-foreground"
                   }`}
                 >
                   <LayoutDashboard className="size-3.5" />
-                  <span>Overview</span>
+                  <span>Bank</span>
                 </Link>
                 <Link
                   to="/compare"
                   onClick={() => setDrawerOpen(false)}
-                  className={`flex items-center justify-center gap-1.5 rounded-sm px-2 py-1 text-xs font-medium transition-colors ${
+                  className={`flex items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-medium transition-colors ${
                     isCompare
                       ? "bg-background text-foreground shadow-xs"
                       : "text-muted-foreground hover:text-foreground"
@@ -153,7 +153,7 @@ export function AppShell() {
               </div>
             ) : null}
             {!isCompare && companies.length > 1 ? (
-              <div className="mb-2 px-0.5">
+              <div className="mb-4">
                 <Popover
                   open={companyOpen}
                   onOpenChange={(open) => {
@@ -167,10 +167,15 @@ export function AppShell() {
                       role="combobox"
                       aria-expanded={companyOpen}
                       aria-label="Select company from data directory"
-                      className="flex w-full items-center justify-between rounded-md border bg-background px-3 py-1.5 font-mono text-xs font-semibold uppercase transition-colors hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+                      className="flex w-full items-center justify-between rounded-lg bg-muted/60 px-3 py-2 text-left transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
                     >
-                      <span className="truncate">
-                        {activeCompany ? activeCompany.toUpperCase() : "Select company"}
+                      <span className="flex min-w-0 flex-col">
+                        <span className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
+                          Selected Bank
+                        </span>
+                        <span className="truncate font-mono text-xs font-semibold uppercase">
+                          {activeCompany ? activeCompany.toUpperCase() : "Select company"}
+                        </span>
                       </span>
                       <ChevronsUpDown className="size-3.5 shrink-0 opacity-60" />
                     </button>
