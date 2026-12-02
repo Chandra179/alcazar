@@ -25,7 +25,6 @@ const METRICS: {
   label: string
   ruleId?: string
   meaning: string
-  formula: string
   unit: string
   decimals: number
 }[] = [
@@ -34,7 +33,6 @@ const METRICS: {
     label: "Return on equity (ROE)",
     ruleId: "return-on-equity",
     meaning: "Net profit available to common shareholders compared with average common equity.",
-    formula: "(net_income_available_to_common_shareholders / average_common_shareholders_equity) * 100",
     unit: "%",
     decimals: 2,
   },
@@ -43,7 +41,6 @@ const METRICS: {
     label: "Return on assets (ROA)",
     ruleId: "return-on-assets",
     meaning: "Net profit compared with average total assets.",
-    formula: "(net_earnings / average_total_assets) * 100",
     unit: "%",
     decimals: 2,
   },
@@ -52,7 +49,6 @@ const METRICS: {
     label: "Net interest margin (NIM)",
     ruleId: "bank-net-interest-margin",
     meaning: "Net interest income compared with average earning assets.",
-    formula: "(net_interest_income / average_earning_assets) * 100",
     unit: "%",
     decimals: 2,
   },
@@ -61,7 +57,6 @@ const METRICS: {
     label: "Price / earnings (P/E)",
     ruleId: "price-earnings-ratio",
     meaning: "Share price compared with annual earnings per share.",
-    formula: "share_price / earnings_per_share",
     unit: "×",
     decimals: 1,
   },
@@ -70,7 +65,6 @@ const METRICS: {
     label: "Price / book value (P/BV)",
     ruleId: "price-to-book-ratio",
     meaning: "Share price compared with book value per common share.",
-    formula: "market_price_per_share / book_value_per_common_share",
     unit: "×",
     decimals: 2,
   },
@@ -79,7 +73,6 @@ const METRICS: {
     label: "Dividend yield",
     ruleId: "dividend-yield",
     meaning: "Annual cash dividends per share as a percentage of the share price.",
-    formula: "(annual_dividends_per_share / share_price) * 100",
     unit: "%",
     decimals: 2,
   },
@@ -87,7 +80,6 @@ const METRICS: {
     key: "totalReturn",
     label: "Annual total return",
     meaning: "Share-price change plus cash dividends during the year, before tax and trading fees.",
-    formula: "((current_share_price - prior_share_price + cash_dividends_per_share) / prior_share_price) * 100",
     unit: "%",
     decimals: 2,
   },
@@ -96,11 +88,9 @@ const METRICS: {
 function RatioTerm({
   text,
   meaning,
-  formula,
 }: {
   text: string
   meaning: string
-  formula: string
 }) {
   return (
     <Tooltip>
@@ -113,13 +103,7 @@ function RatioTerm({
         </span>
       </TooltipTrigger>
       <TooltipContent className="max-w-sm">
-        <div className="space-y-1.5">
-          <p>{meaning}</p>
-          <p className="text-xs">
-            <span className="font-medium">Formula: </span>
-            <code className="break-words">{formula}</code>
-          </p>
-        </div>
+        {meaning}
       </TooltipContent>
     </Tooltip>
   )
@@ -142,7 +126,6 @@ export function RatiosSection({ series, rules = [] }: RatiosSectionProps) {
       latest,
       previous,
       meaning: rule?.description ?? m.meaning,
-      formula: rule?.formula ?? m.formula,
     }
   }).filter((r): r is NonNullable<typeof r> => r !== null)
 
@@ -196,7 +179,7 @@ export function RatiosSection({ series, rules = [] }: RatiosSectionProps) {
               {rows.map((r) => (
                 <TableRow key={r.key}>
                   <TableCell className="pr-4 font-medium whitespace-nowrap">
-                    <RatioTerm text={r.label} meaning={r.meaning} formula={r.formula} />
+                    <RatioTerm text={r.label} meaning={r.meaning} />
                   </TableCell>
                   <TableCell className="text-right font-mono font-semibold tabular-nums whitespace-nowrap">
                     {r.latest.v.toFixed(r.decimals)}
