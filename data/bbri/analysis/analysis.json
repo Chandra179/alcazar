@@ -13667,7 +13667,7 @@
       "rule": {
         "id": "operating-profit",
         "type": "formula",
-        "description": "Profit from operations after subtracting operating expenses such as SG\u0026A, research and development, and depreciation from gross profit, before financing and income-tax items.",
+        "description": "Profit from operations after subtracting operating expenses such as SG&A, research and development, and depreciation from gross profit, before financing and income-tax items.",
         "name": "Operating profit",
         "formula": "gross_profit - operating_expenses",
         "formula_latex": "\\text{gross profit} - \\text{operating expenses}",
@@ -13687,10 +13687,10 @@
         "id": "sga-to-gross-profit",
         "type": "formula",
         "description": "Selling, general, and administrative expenses as a share of gross profit.",
-        "name": "SG\u0026A as a share of gross profit",
+        "name": "SG&A as a share of gross profit",
         "formula": "(selling_general_and_administrative_expense / gross_profit) * 100",
-        "formula_latex": "\\frac{\\text{SG\\\u0026A expense}}{\\text{gross profit}} \\times 100",
-        "applies_when": "Compare the ratio over time and with similar business models to assess how much gross profit SG\u0026A absorbs; when sales fall, check whether SG\u0026A adjusts, since sticky costs can consume a rising share of gross profit. Use only when gross profit is positive and avoid treating a fixed threshold as universal.",
+        "formula_latex": "\\frac{\\text{SG\\&A expense}}{\\text{gross profit}} \\times 100",
+        "applies_when": "Compare the ratio over time and with similar business models to assess how much gross profit SG&A absorbs; when sales fall, check whether SG&A adjusts, since sticky costs can consume a rising share of gross profit. Use only when gross profit is positive and avoid treating a fixed threshold as universal.",
         "depends_on": [
           "gross-profit"
         ],
@@ -13706,10 +13706,10 @@
         "id": "rd-to-gross-profit",
         "type": "formula",
         "description": "Research and development expense as a share of gross profit.",
-        "name": "R\u0026D as a share of gross profit",
+        "name": "R&D as a share of gross profit",
         "formula": "(research_and_development_expense / gross_profit) * 100",
-        "formula_latex": "\\frac{\\text{R\\\u0026D expense}}{\\text{gross profit}} \\times 100",
-        "applies_when": "Compare the ratio over time and with similar businesses to assess R\u0026D burden; a high ratio is not inherently bad, so consider whether the spending sustains an advantage and earns adequate returns. Use only when gross profit is positive.",
+        "formula_latex": "\\frac{\\text{R\\&D expense}}{\\text{gross profit}} \\times 100",
+        "applies_when": "Compare the ratio over time and with similar businesses to assess R&D burden; a high ratio is not inherently bad, so consider whether the spending sustains an advantage and earns adequate returns. Use only when gross profit is positive.",
         "depends_on": [
           "gross-profit"
         ],
@@ -15284,8 +15284,8 @@
       "rule": {
         "id": "financial-consistency-as-durability-evidence",
         "type": "heuristic",
-        "description": "A multi-year pattern of stable or strong margins, manageable debt, consistent earnings, and returns not driven mainly by leverage or shrinking equity can be evidence that a competitive advantage is durable; assess R\u0026D spending in light of the business's need to renew products or defend its position.",
-        "applies_when": "- Review margins, earnings, financial strength, and returns over several years and in the\n  context of the industry and business model.\n- Ask whether stable results fit the business’s underlying economics; a brief record may\n  mislead in cyclical or rapidly changing industries. Treat trends as hypotheses, not facts\n  about the future.\n- Check whether leverage, share-count changes, or repurchases explain reported returns.\n  Assess reinvestment needs, including capital expenditure and R\u0026D, using the related\n  measures rather than one fixed cutoff.\n- Separate operating quality from valuation and treat financial consistency as evidence to\n  investigate, not proof of a durable advantage.",
+        "description": "A multi-year pattern of stable or strong margins, manageable debt, consistent earnings, and returns not driven mainly by leverage or shrinking equity can be evidence that a competitive advantage is durable; assess R&D spending in light of the business's need to renew products or defend its position.",
+        "applies_when": "- Review margins, earnings, financial strength, and returns over several years and in the\n  context of the industry and business model.\n- Ask whether stable results fit the business’s underlying economics; a brief record may\n  mislead in cyclical or rapidly changing industries. Treat trends as hypotheses, not facts\n  about the future.\n- Check whether leverage, share-count changes, or repurchases explain reported returns.\n  Assess reinvestment needs, including capital expenditure and R&D, using the related\n  measures rather than one fixed cutoff.\n- Separate operating quality from valuation and treat financial consistency as evidence to\n  investigate, not proof of a durable advantage.",
         "depends_on": [
           "durable-competitive-advantage",
           "gross-margin",
@@ -29603,7 +29603,7 @@
       "charts": [
         {
           "tag": "Scale vs. Profitability",
-          "title": "Group profit (T) \u0026 Return on equity (2017–2025)",
+          "title": "Group profit (T) & Return on equity (2017–2025)",
           "subtitle": "Muted bars show earnings scale; teal line tracks capital efficiency (%).",
           "legend": [
             {
@@ -29646,8 +29646,8 @@
       "period_label": "2017–2025",
       "charts": [
         {
-          "tag": "Profitability \u0026 Valuation Cycles",
-          "title": "Key ratios \u0026 multiples (2017–2025)",
+          "tag": "Profitability & Valuation Cycles",
+          "title": "Key ratios & multiples (2017–2025)",
           "subtitle": "One series per panel with dashed historical median and latest endpoint.",
           "legend": [
             {
@@ -29689,15 +29689,15 @@
       "period_label": "2026 interim",
       "paragraphs": [
         {
-          "text": "The September statement reports nine months of consolidated results.",
+          "text": "Nine-month consolidated results.",
           "label": "At the bank"
         },
         {
-          "text": "A 2026 share return is not shown because a matching dated price and dividend record has not been verified.",
+          "text": "2026 share return is not shown without a verified matching price and dividend record.",
           "label": "For shareholders"
         },
         {
-          "text": "The interim comparisons use matched September dates where the issuer provides them.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -30249,7 +30249,7 @@
           }
         },
         {
-          "title": "Bank efficiency, credit \u0026 Pillar 3 ratios",
+          "title": "Bank efficiency, credit & Pillar 3 ratios",
           "headers": [
             "Measure",
             "FY 2025",
@@ -30822,15 +30822,15 @@
       "period_label": "2025",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit declined from the year before.",
+          "text": "Group profit declined from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "The share price fell. Cash dividends softened the decline, but the annual return remained negative.",
+          "text": "The share price fell; dividends softened the drop, but total return stayed negative.",
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -31513,15 +31513,15 @@
       "period_label": "2024",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit declined from the year before.",
+          "text": "Group profit declined from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "The share price fell. Cash dividends softened the decline, but the annual return remained negative.",
+          "text": "The share price fell; dividends softened the drop, but total return stayed negative.",
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -32178,7 +32178,7 @@
       "period_label": "2023",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
@@ -32186,7 +32186,7 @@
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -32804,7 +32804,7 @@
       "period_label": "2022",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
@@ -32812,7 +32812,7 @@
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -33438,15 +33438,15 @@
       "period_label": "2021",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "The share price fell, but cash dividends more than offset the decline for a full-year holder.",
+          "text": "The share price fell, but cash dividends more than offset the drop.",
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -34070,15 +34070,15 @@
       "period_label": "2020",
       "paragraphs": [
         {
-          "text": "The annual highlights report consolidated earnings and assets. Group profit declined from the year before.",
+          "text": "Group profit declined from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "The share price fell. Cash dividends softened the decline, but the annual return remained negative.",
+          "text": "The share price fell; dividends softened the drop, but total return stayed negative.",
           "label": "For shareholders"
         },
         {
-          "text": "The reported figures are the baseline for the historical comparison.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -34670,7 +34670,7 @@
       "period_label": "2019",
       "paragraphs": [
         {
-          "text": "The annual highlights report consolidated earnings and assets. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
@@ -34678,7 +34678,7 @@
           "label": "For shareholders"
         },
         {
-          "text": "The reported figures are the baseline for the historical comparison.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -35244,15 +35244,15 @@
       "period_label": "2018",
       "paragraphs": [
         {
-          "text": "The annual highlights report consolidated earnings and assets. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "A comparable full-year share-price return could not be verified for this year.",
+          "text": "Full-year share-price return could not be verified.",
           "label": "For shareholders"
         },
         {
-          "text": "The reported figures are the baseline for the historical comparison.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -35730,15 +35730,15 @@
       "period_label": "2017",
       "paragraphs": [
         {
-          "text": "The annual highlights report consolidated earnings and assets. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "A comparable full-year share-price return could not be verified for this year.",
+          "text": "Full-year share-price return could not be verified.",
           "label": "For shareholders"
         },
         {
-          "text": "The reported figures are the baseline for the historical comparison.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -36158,15 +36158,15 @@
       "period_label": "2016",
       "paragraphs": [
         {
-          "text": "The annual highlights report consolidated earnings and assets. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "A comparable full-year share-price return could not be verified for this year.",
+          "text": "Full-year share-price return could not be verified.",
           "label": "For shareholders"
         },
         {
-          "text": "The reported figures are the baseline for the historical comparison.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -36558,15 +36558,15 @@
       "period_label": "2015",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "A comparable full-year share-price return could not be verified for this year.",
+          "text": "Full-year share-price return could not be verified.",
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -36976,15 +36976,15 @@
       "period_label": "2014",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "A comparable full-year share-price return could not be verified for this year.",
+          "text": "Full-year share-price return could not be verified.",
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -37394,15 +37394,15 @@
       "period_label": "2013",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "A comparable full-year share-price return could not be verified for this year.",
+          "text": "Full-year share-price return could not be verified.",
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -37812,15 +37812,15 @@
       "period_label": "2012",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "A comparable full-year share-price return could not be verified for this year.",
+          "text": "Full-year share-price return could not be verified.",
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -38230,15 +38230,15 @@
       "period_label": "2011",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. Group profit increased from the year before.",
+          "text": "Group profit increased from the prior year.",
           "label": "At the bank"
         },
         {
-          "text": "A comparable full-year share-price return could not be verified for this year.",
+          "text": "Full-year share-price return could not be verified.",
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {
@@ -38632,15 +38632,15 @@
       "period_label": "2010",
       "paragraphs": [
         {
-          "text": "The annual report records the consolidated financial position and profit. The group remained profitable.",
+          "text": "The group remained profitable.",
           "label": "At the bank"
         },
         {
-          "text": "A comparable full-year share-price return could not be verified for this year.",
+          "text": "Full-year share-price return could not be verified.",
           "label": "For shareholders"
         },
         {
-          "text": "The financial highlights provide the historical baseline for comparing growth and earnings.",
+          "text": "",
           "label": "Why it mattered"
         },
         {

@@ -129,6 +129,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "Earnings / RWA growth",
+    ruleId: "bank-earnings-rwa-growth",
     group: "Profitability",
     meaning:
       "Compares how fast profit is growing vs. how fast risky loans and assets (RWA) are growing. Profit growing faster than RWA is healthier.",
@@ -136,6 +137,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "Cost of equity / terminal growth",
+    ruleId: "bank-cost-of-equity-terminal-growth",
     group: "Valuation",
     meaning:
       "Investor return target (cost) vs. long-term growth rate. Higher growth raises value; higher cost lowers it.",
@@ -143,10 +145,51 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   },
   {
     term: "CET1 gap vs target",
+    ruleId: "bank-cet1-gap-vs-target",
     group: "Risk & Stress",
     meaning:
       "Extra safety cushion left over (or missing) after a 1-year crisis compared to the target. Plus (+) means a safe surplus; minus (-) means a shortfall.",
     includes: ["cet1 gap"],
+  },
+  {
+    term: "Value at +1 pp cost",
+    ruleId: "bank-value-at-plus-1pp-cost",
+    group: "Valuation",
+    meaning:
+      "Estimated fair value per share (in rupiah) if the bank's cost of equity increases by 1 percentage point.",
+    includes: ["value at +1 pp cost", "value / share (+1 pp cost)"],
+  },
+  {
+    term: "Payout target",
+    ruleId: "bank-payout-target",
+    group: "Valuation",
+    meaning:
+      "Share of annual profit paid out to shareholders as cash dividends rather than retained to grow capital.",
+    includes: ["payout target"],
+  },
+  {
+    term: "Credit hit",
+    ruleId: "bank-credit-hit",
+    group: "Risk & Stress",
+    meaning:
+      "Estimated 1-year capital loss from bad loans and higher credit provisions under the stress scenario.",
+    includes: ["credit hit"],
+  },
+  {
+    term: "Funding hit",
+    ruleId: "bank-funding-hit",
+    group: "Risk & Stress",
+    meaning:
+      "Estimated 1-year hit to net interest income when funding or deposit costs rise under stress.",
+    includes: ["funding hit"],
+  },
+  {
+    term: "Year 1 dividend",
+    ruleId: "bank-year-1-dividend",
+    group: "Valuation",
+    meaning:
+      "Projected cash dividend per share (in rupiah) in the first forecast year under the scenario's payout target.",
+    includes: ["year 1 dividend"],
   },
   {
     term: "EBITDA",

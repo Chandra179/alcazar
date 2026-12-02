@@ -434,10 +434,10 @@ export function RiskStressSection({
                       <HeaderTerm text="Cost of equity / terminal growth" />
                     </TableHead>
                     <TableHead className="h-9 px-2 text-right text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                      Payout target
+                      <HeaderTerm text="Payout target" />
                     </TableHead>
                     <TableHead className="h-9 px-2 text-right text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                      Value at +1 pp cost
+                      <HeaderTerm text="Value at +1 pp cost" />
                     </TableHead>
                   </TableRow>
                 </TableHeader>

@@ -237,3 +237,59 @@ entries:
     name: Net Interest Income (NII) sensitivity
     description: Estimated change in net interest income over the next 12 months under a parallel interest-rate shock.
     source: "Basel III IRRBB framework and Pillar 3 disclosures."
+
+  bank-earnings-rwa-growth:
+    name: "Earnings / RWA growth"
+    category: "scenario-analysis"
+    formula: "Net profit growth vs. risk-weighted assets (RWA) growth"
+    meaning: "Compares how fast profit is growing vs. how fast risky loans and assets (RWA) are growing. Profit growing faster than RWA is healthier."
+    source: "Bank scenario simulation assumptions."
+
+  bank-cost-of-equity-terminal-growth:
+    name: "Cost of equity / terminal growth"
+    category: "valuation"
+    formula: "Required shareholder return (r) vs. perpetual growth rate (g)"
+    meaning: "Investor return target (cost) vs. long-term growth rate. Higher growth raises value; higher cost lowers it."
+    source: "Bank dividend discount and residual income valuation."
+
+  bank-cet1-gap-vs-target:
+    name: "CET1 gap vs target"
+    category: "capital-adequacy"
+    formula: "Closing CET1 capital - Target CET1 capital"
+    meaning: "Extra safety cushion left over (or missing) after a 1-year crisis compared to the target. Plus (+) means a safe surplus; minus (-) means a shortfall."
+    source: "Bank 1-year stress test model."
+
+  bank-value-at-plus-1pp-cost:
+    name: "Value at +1 pp cost"
+    category: "valuation"
+    formula: "Per-share fair value when cost of equity = r + 1.0%"
+    meaning: "Estimated fair value per share (in rupiah) if the bank's cost of equity increases by 1 percentage point."
+    source: "Bank scenario sensitivity analysis."
+
+  bank-payout-target:
+    name: "Payout target"
+    category: "valuation"
+    formula: "Target cash dividends / Net profit"
+    meaning: "Share of annual profit paid out to shareholders as cash dividends rather than retained to grow capital."
+    source: "Bank scenario simulation assumptions."
+
+  bank-credit-hit:
+    name: "Credit hit"
+    category: "stress-testing"
+    formula: "Stressed loan-loss provisions over 1 year"
+    meaning: "Estimated 1-year capital loss from bad loans and higher credit provisions under the stress scenario."
+    source: "Bank 1-year stress test model."
+
+  bank-funding-hit:
+    name: "Funding hit"
+    category: "stress-testing"
+    formula: "Stressed net interest income impact from higher deposit/funding costs"
+    meaning: "Estimated 1-year hit to net interest income when funding or deposit costs rise under stress."
+    source: "Bank 1-year stress test model."
+
+  bank-year-1-dividend:
+    name: "Year 1 dividend"
+    category: "valuation"
+    formula: "Year 1 projected cash dividend per share"
+    meaning: "Projected cash dividend per share (in rupiah) in the first forecast year under the scenario's payout target."
+    source: "Bank dividend discount valuation."
