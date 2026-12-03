@@ -2,6 +2,10 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 1113e2466980ce24c5972b91d2b0f24b0481327f14491411446c6d6225f8652f
 partial_rule_assessments: true
 sources:
+  rights-bbri-2021:
+    title: BBRI 2021 annual report
+    url: https://ir-bri.com/misc/AR/Final-AR-BRI-2021-English-Version-R.pdf#page=39
+    where: PDF pages 39 and 42, September rights issue and entitlement ratio
   consolidated-capital-2017:
     title: BBRI published capital 2017-12
     url: https://ir-bri.com/misc/MR/BRI_Quarterly_Publication_December_31_2017.pdf#page=11
@@ -522,6 +526,13 @@ sources:
     url: https://www.bps.go.id/id/statistics-table/1/OTE0IzE%3D/tingkat-inflasi-harga-
     where: December row, calendar-year headline inflation
 observations:
+- key: Rights entitlements per opening share
+  period: '2021'
+  basis: market
+  unit: shares/share
+  value: 0.23
+  source: rights-bbri-2021
+  subject: BBRI
 - key: Capital adequacy ratio
   period: '2017'
   basis: consolidated

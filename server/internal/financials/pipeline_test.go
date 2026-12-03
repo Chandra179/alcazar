@@ -62,8 +62,8 @@ func TestImportReviewApprovalAndReadAPI(t *testing.T) {
 	if err := db.QueryRow(`SELECT normalized_value FROM financial_facts WHERE canonical_key = 'total_assets' AND period = '2025'`).Scan(&decimal); err != nil {
 		t.Fatal(err)
 	}
-	if decimal != "1.25" {
-		t.Fatalf("XLSX decimal normalized as %q, want 1.25", decimal)
+	if decimal != "1.234" {
+		t.Fatalf("XLSX decimal normalized as %q, want 1.234", decimal)
 	}
 	pending, err := ListApprovedFacts(context.Background(), db, "2025")
 	if err != nil {
@@ -86,6 +86,15 @@ func TestImportReviewApprovalAndReadAPI(t *testing.T) {
 		t.Fatal(err)
 	}
 	approveCandidates(t, reviewPath, map[string]bool{"net_earnings": true, "revenue": true})
+	if _, err := db.Exec("UPDATE financial_documents SET source_url = 'https://example.test/changed'"); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := ApplyReviewCSV(context.Background(), db, reviewPath); err == nil {
+		t.Fatal("approval accepted changed source provenance")
+	}
+	if _, err := db.Exec("UPDATE financial_documents SET source_url = 'https://example.test/bbca-2025.xlsx'"); err != nil {
+		t.Fatal(err)
+	}
 	if _, err := ApplyReviewCSV(context.Background(), db, reviewPath); err != nil {
 		t.Fatal(err)
 	}
@@ -542,7 +551,7 @@ func writeTestWorkbook(t *testing.T, filename string) {
 		{"Income tax expense", 20},
 		{"Total liabilities", 900},
 		{"Total equity", 100},
-		{"Total assets", 1.25},
+		{"Total assets", 1.234},
 		{"Adjustment for portfolio already deducted from total assets", 3},
 	}
 	for rowIndex, row := range rows {

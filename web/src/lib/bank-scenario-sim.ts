@@ -22,7 +22,7 @@ export function extractScenarioInputs(scenarios?: BankScenarios): BankSimulation
 
   const byKey = new Map<string, number>()
   for (const item of obs) {
-    if (item.key && typeof item.value === "number" && item.value > 0) {
+    if (item.key && typeof item.value === "number" && Number.isFinite(item.value) && item.value > 0) {
       byKey.set(item.key, item.value)
     }
   }
@@ -40,6 +40,26 @@ export function extractScenarioInputs(scenarios?: BankScenarios): BankSimulation
   return { commonEquity, cet1, rwa, shares, loans, deposits }
 }
 
+export function scenarioValidationError(item: BankScenarioCase): string | null {
+  const roe = item.normalized_roe ?? item.roe ?? 0
+  const stress = item.one_year_stress
+  const rates = [
+    roe, item.cost_of_equity, item.terminal_growth, item.earnings_growth,
+    item.rwa_growth, item.payout, item.cet1_target,
+    ...(stress ? [stress.affected_loan_share, stress.incremental_loss_severity,
+      stress.policy_rate_increase, stress.deposit_beta, stress.deposit_repricing_share,
+      stress.deposit_runoff_share, stress.replacement_funding_spread, stress.rwa_increase,
+      stress.tax_rate] : []),
+  ]
+  if (rates.some((value) => !Number.isFinite(value) || value < 0 || value > 1)) {
+    return "Enter rates between 0% and 100%."
+  }
+  if (roe === 0 || item.cet1_target === 0) return "ROE and the CET1 target must be greater than zero."
+  if (!Number.isFinite(stress?.cet1_adjustment_idr_million ?? 0)) return "Enter a finite CET1 adjustment."
+  if (item.cost_of_equity <= item.terminal_growth) return "Cost of equity must exceed terminal growth."
+  return null
+}
+
 function bankDividendValue(
   inputs: BankSimulationInputs,
   item: BankScenarioCase,
@@ -51,7 +71,7 @@ function bankDividendValue(
   let rwa = inputs.rwa
   let capital = inputs.cet1
 
-  const forecast: { year: number; earnings: number; rwa: number; dividendPerShare: number }[] = []
+  const forecast: { year: number; earnings: number; rwa: number; capital: number; dividendPerShare: number }[] = []
   let value = 0
 
   for (let year = 1; year <= 5; year++) {
@@ -62,7 +82,7 @@ function bankDividendValue(
     capital += earnings - dividend
     const dps = (dividend * 1e6) / inputs.shares
     value += dps / Math.pow(1 + discount, year)
-    forecast.push({ year, earnings, rwa, dividendPerShare: dps })
+    forecast.push({ year, earnings, rwa, capital, dividendPerShare: dps })
   }
 
   const terminalEarnings = earnings * (1 + item.terminal_growth)
@@ -73,7 +93,7 @@ function bankDividendValue(
   )
   const shortfall = Math.max(0, item.cet1_target * rwa - capital)
   const terminalDPS = (terminalDividend * 1e6) / inputs.shares
-  const denom = Math.max(0.0001, discount - item.terminal_growth)
+  const denom = discount - item.terminal_growth
   const terminalValue = Math.max(0, terminalDPS / denom - (shortfall * 1e6) / inputs.shares)
 
   return {
@@ -86,7 +106,8 @@ function bankDividendValue(
 export function evaluateBankScenario(
   item: BankScenarioCase,
   inputs: BankSimulationInputs,
-): BankScenarioResult {
+): BankScenarioResult | null {
+  if (scenarioValidationError(item)) return null
   const roe = item.normalized_roe ?? item.roe ?? 0
   const base = bankDividendValue(inputs, item)
   const higherRate = bankDividendValue(inputs, item, item.cost_of_equity + 0.01)
@@ -100,7 +121,7 @@ export function evaluateBankScenario(
   }
   const last = base.forecast[base.forecast.length - 1]
   const terminalIncome = last.earnings * (1 + item.terminal_growth)
-  const denom = Math.max(0.0001, item.cost_of_equity - item.terminal_growth)
+  const denom = item.cost_of_equity - item.terminal_growth
   residual +=
     (terminalIncome - item.cost_of_equity * book) /
     denom /
@@ -140,7 +161,7 @@ export function evaluateBankScenario(
       net_income: yr.earnings,
       dividend_per_share: yr.dividendPerShare,
       rwa: yr.rwa,
-      cet1: 0,
+      cet1: yr.capital,
     })),
     incremental_credit_loss_idr_million: credit,
     incremental_funding_cost_idr_million: funding,
@@ -156,9 +177,10 @@ function cells(...texts: string[]): ReportCell[] {
 
 /** Build the `One-year stress` and `Valuation in rupiah per share` tables from live results. */
 export function buildScenarioOutputTables(
-  results: BankScenarioResult[],
+  results: (BankScenarioResult | null)[],
   baselineResults?: BankScenarioResult[],
   currencySymbol = "Rp",
+  cases?: BankScenarioCase[],
 ): ReportTable[] {
   const stress: ReportTable = {
     title: "One-year stress",
@@ -180,7 +202,13 @@ export function buildScenarioOutputTables(
     rows: [],
   }
 
-  for (const row of results) {
+  for (const [index, row] of results.entries()) {
+    if (!row) {
+      const label = cases?.[index]?.name ?? "Unavailable"
+      stress.rows.push(cells(label, "—", "—", "—", "—"))
+      values.rows.push(cells(label, "—", "—", "—", "—"))
+      continue
+    }
     const item = row.assumptions ?? row.case
     if (!item) continue
     const divVal = row.dividend_value_per_share ?? row.dividend_value ?? 0
@@ -229,7 +257,7 @@ export function buildScenarioOutputTables(
         const baseRow = baseTable?.rows[rIdx]
         if (!baseRow) return
         row.forEach((cell, cIdx) => {
-          if (cIdx > 0 && baseRow[cIdx] && cell.text !== baseRow[cIdx].text) {
+          if (cIdx > 0 && cell.text !== "—" && baseRow[cIdx] && cell.text !== baseRow[cIdx].text) {
             cell.changed = true
           }
         })

@@ -8,8 +8,10 @@ import (
 	"io"
 	"net/url"
 	"os"
+	"os/signal"
 	"path/filepath"
 	"strings"
+	"syscall"
 
 	"github.com/Chandra179/alcazar/server/internal/financials"
 	"github.com/Chandra179/alcazar/server/store"
@@ -24,11 +26,12 @@ func main() {
 
 func run(args []string) error {
 	if len(args) == 0 {
-		return errors.New("expected import, catalog, review, approve, or analysis subcommand")
+		return errors.New("expected import, bind-issuer, catalog, review, approve, or analysis subcommand")
 	}
 	command := args[0]
 	flags := flag.NewFlagSet(command, flag.ContinueOnError)
 	flags.SetOutput(io.Discard)
+	issuer := flags.String("issuer", "", "verified issuer ticker for import or legacy binding")
 	dataDir := flags.String("data", filepath.Join(".", "data", "bbca"), "directory containing source reports")
 	extractedDir := flags.String("extracted", "", "page text output directory (default: <data>/extracted)")
 	dbPath := flags.String("db", defaultDBPath(), "SQLite database path")
@@ -55,7 +58,8 @@ func run(args []string) error {
 		return fmt.Errorf("unexpected arguments: %s", strings.Join(flags.Args(), " "))
 	}
 
-	ctx := context.Background()
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	defer stop()
 	if command == "analysis" {
 		return runAnalysis(ctx, *dbPath, *catalogPath, *evidencePath, *bankCatalogPath, *bankEvidencePath, *bankScenarioPath, *profilePath, *analysisFormat, *view)
 	}
@@ -68,9 +72,21 @@ func run(args []string) error {
 		return err
 	}
 	switch command {
+	case "bind-issuer":
+		return store.BindFinancialIssuer(ctx, db, strings.ToUpper(strings.TrimSpace(*issuer)), true)
 	case "catalog":
 		return financials.Initialize(ctx, db, *catalogPath)
 	case "import":
+		dataTicker := strings.ToUpper(filepath.Base(filepath.Clean(*dataDir)))
+		ticker := strings.ToUpper(strings.TrimSpace(*issuer))
+		if ticker == "" {
+			ticker = dataTicker
+		} else if dataTicker != ticker && strings.EqualFold(filepath.Base(filepath.Dir(filepath.Clean(*dataDir))), "data") {
+			return fmt.Errorf("data directory issuer %s does not match %s", dataTicker, ticker)
+		}
+		if err := store.BindFinancialIssuer(ctx, db, ticker, false); err != nil {
+			return err
+		}
 		summary, err := financials.Import(ctx, db, financials.ImportOptions{
 			DataDir: *dataDir, CatalogPath: *catalogPath,
 			ExtractedDir: *extractedDir, OCRLanguage: *ocrLanguage,
@@ -99,7 +115,7 @@ func run(args []string) error {
 		fmt.Printf("reviewed facts=%d\n", count)
 		return nil
 	default:
-		return fmt.Errorf("unknown subcommand %q (use import, catalog, review, approve, or analysis)", command)
+		return fmt.Errorf("unknown subcommand %q (use import, bind-issuer, catalog, review, approve, or analysis)", command)
 	}
 }
 

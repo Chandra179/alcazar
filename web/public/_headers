@@ -1,0 +1,8 @@
+/__alcazar/reports.json
+  Cache-Control: no-cache
+
+/__alcazar/reports/*
+  Cache-Control: no-cache
+
+/__alcazar/versions/*
+  Cache-Control: public, max-age=31536000, immutable

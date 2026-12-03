@@ -19,6 +19,3 @@ middleware:
 
 sqlite:
   dsn: "alcazar.db"
-
-badger:
-  dir: "alcazar"

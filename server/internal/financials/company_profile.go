@@ -4,7 +4,9 @@ import (
 	"fmt"
 	"io"
 	"os"
+	"strconv"
 	"strings"
+	"time"
 
 	"gopkg.in/yaml.v3"
 )
@@ -12,17 +14,20 @@ import (
 // CompanyProfile describes the analyzed issuer so the pipeline and UI can
 // generalize across banks and industries without hardcoded ticker constants.
 type CompanyProfile struct {
-	Ticker          string   `yaml:"ticker" json:"ticker"`
-	Name            string   `yaml:"name,omitempty" json:"name,omitempty"`
-	ShortName       string   `yaml:"short_name,omitempty" json:"short_name,omitempty"`
-	Industry        string   `yaml:"industry,omitempty" json:"industry,omitempty"`
-	Currency        string   `yaml:"currency,omitempty" json:"currency,omitempty"`
-	CurrencySymbol  string   `yaml:"currency_symbol,omitempty" json:"currency_symbol,omitempty"`
-	ListingYear     string   `yaml:"listing_year,omitempty" json:"listing_year,omitempty"`
-	FirstFiscalYear int      `yaml:"first_fiscal_year,omitempty" json:"-"`
-	ShareBasis      string   `yaml:"share_basis,omitempty" json:"-"`
-	CPIKey          string   `yaml:"cpi_key,omitempty" json:"cpi_key,omitempty"`
-	Peers           []string `yaml:"peers,omitempty" json:"peers,omitempty"`
+	Ticker            string   `yaml:"ticker" json:"ticker"`
+	Name              string   `yaml:"name,omitempty" json:"name,omitempty"`
+	ShortName         string   `yaml:"short_name,omitempty" json:"short_name,omitempty"`
+	Industry          string   `yaml:"industry,omitempty" json:"industry,omitempty"`
+	Currency          string   `yaml:"currency,omitempty" json:"currency,omitempty"`
+	CurrencySymbol    string   `yaml:"currency_symbol,omitempty" json:"currency_symbol,omitempty"`
+	ListingYear       string   `yaml:"listing_year,omitempty" json:"listing_year,omitempty"`
+	LatestFiscalYear  int      `yaml:"latest_fiscal_year,omitempty" json:"latest_fiscal_year,omitempty"`
+	GroupInterimMonth int      `yaml:"group_interim_month,omitempty" json:"group_interim_month,omitempty"`
+	BankInterimMonth  int      `yaml:"bank_interim_month,omitempty" json:"bank_interim_month,omitempty"`
+	FirstFiscalYear   int      `yaml:"first_fiscal_year,omitempty" json:"-"`
+	ShareBasis        string   `yaml:"share_basis,omitempty" json:"-"`
+	CPIKey            string   `yaml:"cpi_key,omitempty" json:"cpi_key,omitempty"`
+	Peers             []string `yaml:"peers,omitempty" json:"peers,omitempty"`
 }
 
 func defaultBBCAProfile() CompanyProfile {
@@ -76,6 +81,14 @@ func readCompanyProfile(path string) (CompanyProfile, error) {
 	if profile.CPIKey == "" {
 		profile.CPIKey = "CPI growth"
 	}
+	if year := profile.LatestFiscalYear; year != 0 && (year < 1901 || year >= 9999) {
+		return profile, fmt.Errorf("invalid latest fiscal year %d", year)
+	}
+	for _, month := range []int{profile.GroupInterimMonth, profile.BankInterimMonth} {
+		if month < 0 || month > 12 {
+			return profile, fmt.Errorf("invalid interim month %d", month)
+		}
+	}
 	return profile, nil
 }
 
@@ -119,4 +132,42 @@ func (r *AnalysisReport) shareBasis() string {
 		return basis
 	}
 	return analysisShareBasis
+}
+
+func (r *AnalysisReport) latestFiscalYear() int {
+	if year := r.profile().LatestFiscalYear; year != 0 {
+		return year
+	}
+	if len(r.Annual) > 0 {
+		if year, err := strconv.Atoi(r.Annual[len(r.Annual)-1].Period); err == nil {
+			return year
+		}
+	}
+	return 2025
+}
+
+func reportPeriod(year, month int) string {
+	return fmt.Sprintf("%04d-%02d", year, month)
+}
+
+func periodLabel(period, format string) string {
+	date, err := time.Parse("2006-01", period)
+	if err != nil {
+		return period
+	}
+	return date.Format(format)
+}
+
+func (r *AnalysisReport) groupInterimMonth() int {
+	if month := r.profile().GroupInterimMonth; month != 0 {
+		return month
+	}
+	return 9
+}
+
+func (r *AnalysisReport) bankInterimMonth() int {
+	if month := r.profile().BankInterimMonth; month != 0 {
+		return month
+	}
+	return 10
 }

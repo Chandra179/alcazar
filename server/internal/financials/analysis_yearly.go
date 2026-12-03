@@ -5,6 +5,7 @@ import (
 	"maps"
 	"math"
 	"slices"
+	"strconv"
 	"strings"
 
 	"github.com/Chandra179/alcazar/server/internal/report"
@@ -37,7 +38,8 @@ func (r *AnalysisReport) yearlySections(stories map[string]analysisYearStory, st
 	if stories == nil {
 		return nil, nil
 	}
-	const interimYear = "2026"
+	annualYear := r.latestFiscalYear()
+	interimYear := strconv.Itoa(annualYear + 1)
 	sources := make(map[string]analysisSource, len(r.Sources)+len(storySources))
 	for key, source := range r.Sources {
 		sources[key] = source
@@ -71,7 +73,7 @@ func (r *AnalysisReport) yearlySections(stories map[string]analysisYearStory, st
 		return nil, fmt.Errorf("yearly report requires at least one annual period")
 	}
 	cover := reportSection{ID: "yearly-cover", Kind: "cover", Paragraphs: []reportCell{{
-		Text: "A year-by-year comparison of " + r.companyShortName() + "’s business, financial position and shareholder outcomes, from the first available annual record through FY2025, with a 2026 update.",
+		Text: "A year-by-year comparison of " + r.companyShortName() + "’s business, financial position and shareholder outcomes, from the first available annual record through FY" + strconv.Itoa(annualYear) + ", with a " + interimYear + " update.",
 	}}}
 	sections := []reportSection{cover, r.yearlyInterim(interim, sources)}
 	if r.profile().Industry != "corporate" {
@@ -96,6 +98,10 @@ func (r *AnalysisReport) yearlySections(stories map[string]analysisYearStory, st
 		}
 		close := r.marketShareObservation("Year-end close", row.Period)
 		table := r.yearlyComparisonTable(i)
+		links := yearlySourceLinks(sources, story.Sources, close.Source, false)
+		if rights, ok := row.Values["nominal-shareholder-return"].Inputs["rights_entitlement"].(analysisObservation); ok {
+			links = append(links, r.sourceLinks(rights.Source)...)
+		}
 		sections = append(sections, reportSection{
 			ID: "year-" + row.Period, Kind: "annual", PeriodLabel: row.Period,
 			Title: row.Period + " — " + story.Title,
@@ -103,7 +109,7 @@ func (r *AnalysisReport) yearlySections(stories map[string]analysisYearStory, st
 				{Label: "At the bank", Text: strings.TrimSpace(story.Bank + r.qualitativeProfitSummary(row.Facts["net_earnings"], prior))},
 				{Label: "For shareholders", Text: r.yearlyStockSummary(row, close)},
 				{Label: "Why it mattered", Text: story.Impact},
-				{Label: "Sources", Links: yearlySourceLinks(sources, story.Sources, close.Source, false)},
+				{Label: "Sources", Links: links},
 			},
 			Tables: []reportTable{table},
 		})
@@ -165,7 +171,11 @@ func (r *AnalysisReport) yearlyStockSummary(row analysisPeriod, close analysisOb
 		return "A comparable full-year share-price return could not be verified for this year."
 	}
 	price := 100 * (*close.Value - *open.Value) / *open.Value
-	total := row.Values["nominal-shareholder-return"].Value
+	returnMetric := row.Values["nominal-shareholder-return"]
+	if returnMetric.Status == "incomplete_corporate_action" {
+		return "The year included a rights issue. A full shareholder return requires a verified value for the rights, and the compounding chart resumes from the next verified holding period."
+	}
+	total := returnMetric.Value
 	if total == nil {
 		if price < 0 {
 			return "The share price fell; the dividend-inclusive return is unavailable in the reviewed records."
@@ -394,7 +404,11 @@ func (r *AnalysisReport) yearlyMetric(metric Metric, display string) yearlyValue
 }
 
 func yearlyCitationCell(value yearlyValue, unit string) reportCell {
-	return reportCell{Text: displayYearlyValue(value, unit), Links: value.links}
+	cell := reportCell{Text: displayYearlyValue(value, unit), Links: value.links}
+	if value.valid {
+		cell.Value = &value.value
+	}
+	return cell
 }
 
 func (r *AnalysisReport) observationLinks(observations ...analysisObservation) []reportLink {
@@ -553,22 +567,26 @@ func commaNumber(value float64, decimals int) string {
 }
 
 func (r *AnalysisReport) yearlyInterim(story analysisYearStory, sources map[string]analysisSource) reportSection {
-	return reportSection{ID: "year-2026", Kind: "interim", PeriodLabel: "2026 interim",
-		Title: "2026 interim — " + story.Title, Paragraphs: []reportCell{
+	year := strconv.Itoa(r.latestFiscalYear() + 1)
+	return reportSection{ID: "year-" + year, Kind: "interim", PeriodLabel: year + " interim",
+		Title: year + " interim — " + story.Title, Paragraphs: []reportCell{
 			{Label: "At the bank", Text: story.Bank},
-			{Label: "For shareholders", Text: "A 2026 share return is not shown because a matching dated price and dividend record has not been verified."},
+			{Label: "For shareholders", Text: "A " + year + " share return is not shown because a matching dated price and dividend record has not been verified."},
 			{Label: "Why it mattered", Text: story.Impact},
 			{Label: "Sources", Links: yearlySourceLinks(sources, story.Sources, "", true)},
 		}, Tables: []reportTable{r.interimEarningsTable(), r.interimRiskTable(), r.interimPublishedRatios()}}
 }
 
 func (r *AnalysisReport) interimEarningsTable() reportTable {
+	year := r.latestFiscalYear() + 1
+	groupMonth, bankMonth := r.groupInterimMonth(), r.bankInterimMonth()
+	groupPeriod, bankPeriod := reportPeriod(year, groupMonth), reportPeriod(year, bankMonth)
 	table := reportTable{Title: "Year-to-date earnings",
-		Headers:        []string{"Measure", "2025 matched period", "2026 matched period", "Change"},
+		Headers:        []string{"Measure", fmt.Sprintf("%d matched period", year-1), fmt.Sprintf("%d matched period", year), "Change"},
 		NumericColumns: []int{1, 2, 3}, CurrentColumn: 2}
 	for _, item := range []struct{ period, prior, basis, title string }{
-		{"2026-09", "2025-09", "consolidated", "Group · January–September profit"},
-		{"2026-10", "2025-10", "unconsolidated", "Bank only · January–October profit"},
+		{groupPeriod, reportPeriod(year-1, groupMonth), "consolidated", "Group · January–" + periodLabel(groupPeriod, "January") + " profit"},
+		{bankPeriod, reportPeriod(year-1, bankMonth), "unconsolidated", "Bank only · January–" + periodLabel(bankPeriod, "January") + " profit"},
 	} {
 		current, prior := r.interimPeriod(item.period, item.basis), r.interimPeriod(item.prior, item.basis)
 		if current == nil {
@@ -600,8 +618,10 @@ func (r *AnalysisReport) interimEarningsTable() reportTable {
 }
 
 func (r *AnalysisReport) interimRiskTable() reportTable {
+	year := r.latestFiscalYear()
+	yearEnd, groupPeriod := reportPeriod(year, 12), reportPeriod(year+1, r.groupInterimMonth())
 	table := reportTable{Title: "Selected group balance-sheet and risk indicators",
-		Headers:        []string{"Measure", "Dec 2025", "Sep 2026", "Change"},
+		Headers:        []string{"Measure", periodLabel(yearEnd, "Jan 2006"), periodLabel(groupPeriod, "Jan 2006"), "Change"},
 		NumericColumns: []int{1, 2, 3}, CurrentColumn: 2}
 	for _, measure := range []struct{ key, unit, display string }{
 		{"Gross loans and financing", "IDR billion", "Loans · group (IDR T)"},
@@ -609,11 +629,11 @@ func (r *AnalysisReport) interimRiskTable() reportTable {
 		{"Liquidity coverage ratio (KM1)", "%", "Liquidity coverage · group"},
 		{"Net stable funding ratio (KM1)", "%", "Stable funding · group"},
 	} {
-		priorPeriod, currentPeriod := "2025-12", "2026-09"
+		priorPeriod, currentPeriod := yearEnd, groupPeriod
 		ticker := r.companyTicker()
 		prior, current := r.findObservation(measure.key, ticker, priorPeriod, "consolidated", measure.unit), r.findObservation(measure.key, ticker, currentPeriod, "consolidated", measure.unit)
 		if measure.key == "Gross loans and financing" && prior.Value == nil {
-			priorPeriod, currentPeriod = "2025", "2026-09"
+			priorPeriod, currentPeriod = strconv.Itoa(year), groupPeriod
 			prior, current = r.findObservation(measure.key, ticker, priorPeriod, "consolidated", measure.unit), r.findObservation(measure.key, ticker, currentPeriod, "consolidated", measure.unit)
 		}
 		if current.Value == nil {
@@ -639,14 +659,16 @@ func (r *AnalysisReport) interimRiskTable() reportTable {
 }
 
 func (r *AnalysisReport) interimPublishedRatios() reportTable {
+	year, month := r.latestFiscalYear(), r.groupInterimMonth()
+	priorPeriod, currentPeriod := reportPeriod(year, month), reportPeriod(year+1, month)
 	table := reportTable{Title: "Published profitability and credit ratios (bank only)",
-		Headers: []string{"Measure", "Sep 2025", "Sep 2026", "Change"}, NumericColumns: []int{1, 2, 3}, CurrentColumn: 2}
+		Headers: []string{"Measure", periodLabel(priorPeriod, "Jan 2006"), periodLabel(currentPeriod, "Jan 2006"), "Change"}, NumericColumns: []int{1, 2, 3}, CurrentColumn: 2}
 	for _, label := range []string{"Return on assets (after tax)", "Return on assets (before tax)", "Return on equity", "Net interest margin", "Gross NPL"} {
-		prior := r.yearlyObservation(label, "2025-09", "bank only", "%", "percent", 1)
-		current := r.yearlyObservation(label, "2026-09", "bank only", "%", "percent", 1)
+		prior := r.yearlyObservation(label, priorPeriod, "bank only", "%", "percent", 1)
+		current := r.yearlyObservation(label, currentPeriod, "bank only", "%", "percent", 1)
 		if current.valid {
 			table.Rows = append(table.Rows, []reportCell{{Text: label}, yearlyCitationCell(prior, "percent"),
-				yearlyCitationCell(current, "percent"), {Text: yearlyChange(prior, current, "percent", "2026-09")}})
+				yearlyCitationCell(current, "percent"), {Text: yearlyChange(prior, current, "percent", currentPeriod)}})
 		}
 	}
 	return table
@@ -670,8 +692,8 @@ func yearlyGlossary() reportSection {
 		}
 	}
 	appendGroup("REPORTING SCOPE AND PERIODS",
-		[2]string{"Group", "BCA and its subsidiaries, reported on a consolidated basis."},
-		[2]string{"Bank only", "BCA parent bank without subsidiaries. Do not combine with group figures."},
+		[2]string{"Group", "The bank and its subsidiaries, reported on a consolidated basis."},
+		[2]string{"Bank only", "The parent bank on a standalone basis, excluding its subsidiaries."},
 		[2]string{"FY", "Full financial year. Profit and expenses cover the year; balance-sheet ratios describe a date."},
 		[2]string{"YTD", "Year to date, compared with the same months of the prior year."},
 		[2]string{"As filed / restated", "As-filed values preserve the original report. Restated values reflect later corrections or reclassifications."},
@@ -702,7 +724,7 @@ func yearlyGlossary() reportSection {
 		[2]string{"ROA / ROE", "ROA describes earnings generated from assets; ROE describes earnings generated on common shareholders’ equity."},
 	)
 	appendGroup("SHAREHOLDER MEASURES",
-		[2]string{"EPS", "Earnings attributable to common shareholders for each share, using the weighted-average share count. EPS and share-price figures use the October 2021 split-adjusted share basis."},
+		[2]string{"EPS", "Earnings attributable to common shareholders for each share, using the weighted-average share count."},
 		[2]string{"P/E / P/B", "The price-to-earnings multiple compares share price with earnings per share; the price-to-book multiple compares market price with book value per common share."},
 		[2]string{"Share-price return", "The percentage gain or loss from a change in the split-adjusted share price over the holding period, excluding dividends."},
 		[2]string{"Total return", "The investor's gain or loss from share-price changes and cash dividends during the holding period, before taxes and trading fees, with dividends treated as not reinvested."},

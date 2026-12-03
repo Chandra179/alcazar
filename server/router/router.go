@@ -6,43 +6,38 @@ import (
 	"runtime/debug"
 
 	"github.com/gin-gonic/gin"
-	swaggerFiles "github.com/swaggo/files"
-	ginSwagger "github.com/swaggo/gin-swagger"
 	"go.uber.org/zap"
 
 	"github.com/Chandra179/alcazar/server/middleware"
 )
 
-// New builds the Gin engine: middleware chain, health/swagger routes, and
-// module handlers.
+// New builds the middleware chain and mounts the configured handlers.
 func (d *dependencies) New() *gin.Engine {
 	r := gin.New()
 
-	middlewareChain := []gin.HandlerFunc{
-		gin.CustomRecovery(func(c *gin.Context, err any) {
-			path := c.FullPath()
-			if path == "" {
-				path = "<unmatched>"
-			}
-			fields := []zap.Field{
-				zap.String("panic", fmt.Sprintf("%v", err)),
-				zap.String("stack", string(debug.Stack())),
-				zap.String("method", c.Request.Method),
-				zap.String("path", path),
-			}
-			if requestID := middleware.GetRequestID(c.Request.Context()); requestID != "" {
-				fields = append(fields, zap.String("request_id", requestID))
-			}
-			d.logger.Error("panic recovered", fields...)
-			c.AbortWithStatus(http.StatusInternalServerError)
-		}),
-		middleware.RequestID,
-	}
-	if d.requestBodyLimit != nil {
-		middlewareChain = append(middlewareChain, d.requestBodyLimit)
-	}
+	middlewareChain := []gin.HandlerFunc{middleware.RequestID}
 	if d.requestLog != nil {
 		middlewareChain = append(middlewareChain, d.requestLog)
+	}
+	middlewareChain = append(middlewareChain, gin.CustomRecovery(func(c *gin.Context, err any) {
+		path := c.FullPath()
+		if path == "" {
+			path = "<unmatched>"
+		}
+		fields := []zap.Field{
+			zap.String("panic", fmt.Sprintf("%v", err)),
+			zap.String("stack", string(debug.Stack())),
+			zap.String("method", c.Request.Method),
+			zap.String("path", path),
+		}
+		if requestID := middleware.GetRequestID(c.Request.Context()); requestID != "" {
+			fields = append(fields, zap.String("request_id", requestID))
+		}
+		d.logger.Error("panic recovered", fields...)
+		c.AbortWithStatus(http.StatusInternalServerError)
+	}))
+	if d.requestBodyLimit != nil {
+		middlewareChain = append(middlewareChain, d.requestBodyLimit)
 	}
 	r.Use(middlewareChain...)
 
@@ -52,8 +47,9 @@ func (d *dependencies) New() *gin.Engine {
 	if d.readiness != nil {
 		r.GET("/ready", d.readiness)
 	}
-	r.GET("/swagger/*any", ginSwagger.WrapHandler(swaggerFiles.Handler))
-	r.POST("/example", d.example)
+	if d.example != nil {
+		r.POST("/example", d.example)
+	}
 	bbca := r.Group("/api/v1/companies/BBCA")
 	if d.financialCoverage != nil {
 		bbca.GET("/coverage", d.financialCoverage)

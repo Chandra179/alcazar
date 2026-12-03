@@ -77,7 +77,6 @@ export function ProfitRoeChart({ data, currency = "IDR" }: ProfitRoeChartProps) 
             strokeWidth={2.25}
             dot={{ r: 2.5, fill: "#0f766e" }}
             activeDot={{ r: 5 }}
-            connectNulls
           />
         </ComposedChart>
       </ResponsiveContainer>

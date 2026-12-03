@@ -1,6 +1,7 @@
 package financials
 
 import (
+	"bytes"
 	"context"
 	"crypto/sha256"
 	"database/sql"
@@ -14,6 +15,7 @@ import (
 	"regexp"
 	"strconv"
 	"strings"
+	"time"
 
 	"github.com/Chandra179/alcazar/server/store"
 )
@@ -127,7 +129,7 @@ func Import(ctx context.Context, db *sql.DB, options ImportOptions) (ImportSumma
 			return summary, err
 		}
 		parserVersion := documentParserVersion(document, options.SkipOCR)
-		processed, err := registerDocument(db, document, parserVersion)
+		processed, err := registerDocument(ctx, db, document, parserVersion)
 		if err != nil {
 			return summary, err
 		}
@@ -136,12 +138,19 @@ func Import(ctx context.Context, db *sql.DB, options ImportOptions) (ImportSumma
 			summary.Skipped++
 			continue
 		}
-		pages, facts, err := extractDocument(ctx, db, document, options)
+		docContext, cancel := context.WithTimeout(ctx, 20*time.Minute)
+		pages, facts, err := extractDocument(docContext, db, document, options)
+		cancel()
 		if err != nil {
 			return summary, fmt.Errorf("extract %s: %w", document.LocalPath, err)
 		}
 		if err := storeExtractedDocument(ctx, db, document, pages, facts, parserVersion); err != nil {
 			return summary, err
+		}
+		if len(pages) > 0 {
+			if err := writeExtractedPages(options.ExtractedDir, document.SHA256, pages); err != nil {
+				return summary, fmt.Errorf("database committed; could not refresh extracted page cache: %w", err)
+			}
 		}
 		summary.Pages += len(pages)
 		summary.Facts += len(facts)
@@ -167,6 +176,9 @@ func inventoryDocuments(dataDir string) ([]importDocument, error) {
 			if filename != root && (entry.Name() == "extracted" || entry.Name() == "review") {
 				return filepath.SkipDir
 			}
+			return nil
+		}
+		if entry.Type()&os.ModeSymlink != 0 {
 			return nil
 		}
 		ext := strings.ToLower(filepath.Ext(filename))
@@ -263,23 +275,25 @@ func documentParserVersion(document importDocument, skipOCR bool) string {
 	return statementParserVersion
 }
 
-func registerDocument(db *sql.DB, document importDocument, parserVersion string) (bool, error) {
+func registerDocument(ctx context.Context, db *sql.DB, document importDocument, parserVersion string) (bool, error) {
 	var status, version string
-	err := db.QueryRow(`SELECT d.extraction_status, COALESCE(p.version, '') FROM financial_documents d
+	err := db.QueryRowContext(ctx, `SELECT d.extraction_status, COALESCE(p.version, '') FROM financial_documents d
 		LEFT JOIN financial_document_parsers p ON p.document_id = d.id WHERE d.sha256 = ?`, document.SHA256).Scan(&status, &version)
 	processed := err == nil && status == "processed" &&
 		(version == parserVersion || (version == statementParserVersion && parserVersion != version))
 	if err != nil && err != sql.ErrNoRows {
 		return false, fmt.Errorf("check document %s: %w", document.LocalPath, err)
 	}
-	_, err = db.Exec(`INSERT INTO financial_documents
+	_, err = db.ExecContext(ctx, `INSERT INTO financial_documents
 		(id, sha256, local_path, source_url, period, document_type, format, audited, extraction_status)
 		VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'pending')
 		ON CONFLICT(sha256) DO UPDATE SET local_path = excluded.local_path,
 			source_url = excluded.source_url, period = excluded.period,
 			document_type = excluded.document_type, format = excluded.format,
 			audited = excluded.audited,
-		extraction_status = financial_documents.extraction_status`,
+		extraction_status = financial_documents.extraction_status
+      WHERE NOT EXISTS (SELECT 1 FROM financial_facts f
+        WHERE f.document_id = financial_documents.id AND f.status IN ('approved', 'rejected'))`,
 		document.ID, document.SHA256, document.LocalPath, document.SourceURL,
 		document.Period, document.DocumentType, document.Format, boolInt(document.Audited))
 	if err != nil {
@@ -299,20 +313,14 @@ func extractDocument(ctx context.Context, db *sql.DB, document importDocument, o
 		if err != nil {
 			return nil, nil, err
 		}
-		extracted := len(pages) == 0
-		if extracted {
+		if len(pages) == 0 {
 			pages, err = extractPDF(ctx, filename, options)
 			if err != nil {
 				return nil, nil, err
 			}
 		} else {
-			extracted, err = enrichSparsePagesWithOCR(ctx, filename, pages, options)
+			_, err = enrichSparsePagesWithOCR(ctx, filename, pages, options)
 			if err != nil {
-				return nil, nil, err
-			}
-		}
-		if extracted {
-			if err := writeExtractedPages(options.ExtractedDir, document.SHA256, pages); err != nil {
 				return nil, nil, err
 			}
 		}
@@ -336,13 +344,17 @@ func extractDocument(ctx context.Context, db *sql.DB, document importDocument, o
 			if document.Audited {
 				auditedStatus = "audited"
 			}
+			normalized := strconv.FormatFloat(value, 'f', -1, 64)
+			if candidate.AmbiguousNumber {
+				normalized = ""
+			}
 			facts = append(facts, factCandidate{
 				ID: deterministicID(document.SHA256, 0, index, strings.Join([]string{statementCandidateVersion, candidate.Sheet, candidate.Cell, candidate.Label, candidate.Value, document.Period}, "|")), PageNumber: 0,
 				SourceLocator: candidate.Sheet + "!" + candidate.Cell,
 				Period:        document.Period, PeriodStart: periodStart, PeriodEnd: periodEnd,
 				PeriodType: periodType, RawLabel: candidate.Sheet + " / " + candidate.Label,
 				RawValue: candidate.Value, EvidenceText: candidate.Evidence, CanonicalKey: key,
-				NormalizedValue: strconv.FormatFloat(value, 'f', -1, 64), Currency: candidate.Currency,
+				NormalizedValue: normalized, Currency: candidate.Currency,
 				Unit: candidate.Unit, ReportingBasis: "unknown", AuditedStatus: auditedStatus,
 				ExtractionMethod: "xlsx",
 			})
@@ -374,9 +386,37 @@ func loadStoredPages(ctx context.Context, db *sql.DB, documentID string) ([]Page
 	return pages, nil
 }
 
+type cappedExtractionOutput struct {
+	bytes.Buffer
+	maxBytes int
+}
+
+func (w *cappedExtractionOutput) Write(chunk []byte) (int, error) {
+	if len(chunk) > w.maxBytes-w.Len() {
+		return 0, fmt.Errorf("extractor output exceeds %d bytes", w.maxBytes)
+	}
+	return w.Buffer.Write(chunk)
+}
+
+func runExtraction(ctx context.Context, name string, args ...string) ([]byte, error) {
+	ctx, cancel := context.WithTimeout(ctx, 2*time.Minute)
+	defer cancel()
+	command := exec.CommandContext(ctx, name, args...)
+	command.WaitDelay = 5 * time.Second
+	output := cappedExtractionOutput{maxBytes: 64 << 20}
+	log := cappedExtractionOutput{maxBytes: 128 << 10}
+	command.Stdout, command.Stderr = &output, &log
+	if err := command.Run(); err != nil {
+		if ctx.Err() != nil {
+			return nil, fmt.Errorf("%s: %w", name, ctx.Err())
+		}
+		return nil, fmt.Errorf("%s: %w (%s)", name, err, strings.TrimSpace(log.String()))
+	}
+	return output.Bytes(), nil
+}
+
 func extractPDF(ctx context.Context, filename string, options ImportOptions) ([]Page, error) {
-	command := exec.CommandContext(ctx, "pdftotext", "-layout", filename, "-")
-	output, err := command.Output()
+	output, err := runExtraction(ctx, "pdftotext", "-layout", filename, "-")
 	if err != nil {
 		return nil, fmt.Errorf("run pdftotext: %w", err)
 	}
@@ -423,17 +463,12 @@ func ocrPDFPage(ctx context.Context, filename string, page int, languages string
 	}
 	defer func() { _ = os.RemoveAll(tmpDir) }()
 	prefix := filepath.Join(tmpDir, "page")
-	render := exec.CommandContext(ctx, "pdftoppm", "-f", strconv.Itoa(page), "-l", strconv.Itoa(page), "-r", "300", "-png", "-singlefile", filename, prefix)
-	if output, err := render.CombinedOutput(); err != nil {
-		return "", fmt.Errorf("render PDF page: %w (%s)", err, strings.TrimSpace(string(output)))
+	if _, err := runExtraction(ctx, "pdftoppm", "-f", strconv.Itoa(page), "-l", strconv.Itoa(page), "-scale-to", "4000", "-png", "-singlefile", filename, prefix); err != nil {
+		return "", fmt.Errorf("render PDF page: %w", err)
 	}
 	imagePath := prefix + ".png"
-	ocr := exec.CommandContext(ctx, "tesseract", imagePath, "stdout", "-l", languages, "--psm", "6")
-	output, err := ocr.Output()
+	output, err := runExtraction(ctx, "tesseract", imagePath, "stdout", "-l", languages, "--psm", "6")
 	if err != nil {
-		if process, ok := err.(*exec.ExitError); ok {
-			return "", fmt.Errorf("run tesseract: %w (%s)", err, strings.TrimSpace(string(process.Stderr)))
-		}
 		return "", fmt.Errorf("run tesseract: %w", err)
 	}
 	return string(output), nil
@@ -472,7 +507,8 @@ func storeExtractedDocument(ctx context.Context, db *sql.DB, document importDocu
 			return fmt.Errorf("store candidate fact %s: %w", fact.ID, err)
 		}
 		if _, err := tx.ExecContext(ctx, `INSERT INTO financial_fact_sources (fact_id, source_locator)
-				VALUES (?, ?) ON CONFLICT(fact_id) DO UPDATE SET source_locator = excluded.source_locator`,
+				VALUES (?, ?) ON CONFLICT(fact_id) DO UPDATE SET source_locator = excluded.source_locator
+          WHERE EXISTS (SELECT 1 FROM financial_facts WHERE id = excluded.fact_id AND status = 'pending')`,
 			fact.ID, fact.SourceLocator); err != nil {
 			return fmt.Errorf("store source locator for fact %s: %w", fact.ID, err)
 		}

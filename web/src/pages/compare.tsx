@@ -50,7 +50,7 @@ function formatPct(val: number | null): string {
 }
 
 export function ComparePage() {
-  const { companies, activeCompany, reportsByCompany, loadReports, loading } = useReport()
+  const { companies, activeCompany, reportsByCompany, loadReports, reportErrors, loading } = useReport()
   const [searchParams, setSearchParams] = useSearchParams()
 
   const [span, setSpan] = useState<CompareSpan>("10")
@@ -79,12 +79,12 @@ export function ComparePage() {
     return fallback
   }, [searchParams, companies, activeCompany])
 
-  const isSyncing = selectedIds.some((id) => !reportsByCompany[id])
+  const failedIds = selectedIds.filter((id) => reportErrors[id] && !reportsByCompany[id])
+  const isSyncing = selectedIds.some((id) => !reportsByCompany[id] && !reportErrors[id])
 
   useEffect(() => {
-    if (!isSyncing) return
     void loadReports(selectedIds)
-  }, [isSyncing, selectedIds, loadReports])
+  }, [selectedIds, loadReports])
 
   const updateTickers = (next: string[]) => {
     setSearchParams({ tickers: next.join(",") }, { replace: true })
@@ -120,11 +120,15 @@ export function ComparePage() {
         .map((item) => {
           const row = pillar3Rows.find((r) => r.measure === item.match)
           if (!row) return null
+          const comparable = row.cells.filter((cell) => cell.numeric !== null)
+          const first = comparable[0]
+          if (comparable.length < 2 || !first.scope || first.period === "—" ||
+              comparable.some((cell) => cell.scope !== first.scope || cell.period !== first.period)) return null
           const point: { label: string; [companyId: string]: number | string | null } = {
             label: item.label,
           }
-          row.cells.forEach((c) => {
-            point[c.id] = c.numeric
+          comparable.forEach((cell) => {
+            point[cell.id] = cell.numeric
           })
           return point
         })
@@ -138,7 +142,7 @@ export function ComparePage() {
       ]),
       assetQualityChartData: buildChartData([
         { match: "Gross Stage 2 loan share", label: "Stage 2" },
-        { match: "Gross Stage 3 loan share", label: "Stage 3 (NPL)" },
+        { match: "Gross Stage 3 loan share", label: "Stage 3 loan share" },
       ]),
       efficiencyChartData: buildChartData([
         { match: "Cost-to-income ratio", label: "Cost / Income" },
@@ -216,6 +220,12 @@ export function ComparePage() {
               <span>Peer Comparison</span>
               {isSyncing ? <span className="font-mono">· Syncing…</span> : null}
             </div>
+            {failedIds.length > 0 && (
+              <p role="status" className="mt-2 text-sm text-muted-foreground">
+                Partial comparison. Could not load {failedIds.map((id) => id.toUpperCase()).join(", ")}.{" "}
+                <button type="button" className="underline" onClick={() => void loadReports(failedIds)}>Retry</button>
+              </p>
+            )}
             <h1 className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl">
               {entries.map((e) => e.ticker).join(" vs ")}
             </h1>
@@ -524,7 +534,7 @@ export function ComparePage() {
         <div>
           <h2 className="text-lg font-semibold tracking-tight">Pillar 3 &amp; Risk Benchmarks</h2>
           <p className="text-xs text-muted-foreground">
-            Latest available regulatory capital, asset quality staging, and efficiency metrics per bank.
+            Charts require a shared reporting date and scope. The table includes each bank’s available disclosures.
           </p>
         </div>
 

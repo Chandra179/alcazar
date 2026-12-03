@@ -9,14 +9,6 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
-type readinessStoreStub struct {
-	closed bool
-}
-
-func (s readinessStoreStub) IsClosed() bool {
-	return s.closed
-}
-
 func TestReadinessHandler(t *testing.T) {
 	t.Parallel()
 
@@ -28,11 +20,11 @@ func TestReadinessHandler(t *testing.T) {
 
 	tests := []struct {
 		name       string
-		store      readinessStoreStub
+		dev        bool
 		wantStatus int
 	}{
-		{name: "ready", wantStatus: http.StatusOK},
-		{name: "badger closed", store: readinessStoreStub{closed: true}, wantStatus: http.StatusServiceUnavailable},
+		{name: "development database", dev: true, wantStatus: http.StatusOK},
+		{name: "unprovisioned production database", wantStatus: http.StatusServiceUnavailable},
 	}
 
 	for _, tt := range tests {
@@ -42,7 +34,7 @@ func TestReadinessHandler(t *testing.T) {
 			context, _ := gin.CreateTestContext(response)
 			context.Request = httptest.NewRequest(http.MethodGet, "/ready", nil)
 
-			readinessHandler(db, tt.store)(context)
+			readinessHandler(db, tt.dev)(context)
 
 			if response.Code != tt.wantStatus {
 				t.Fatalf("status = %d, want %d", response.Code, tt.wantStatus)

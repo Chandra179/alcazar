@@ -1,0 +1,40 @@
+import assert from "node:assert/strict"
+import { readFileSync } from "node:fs"
+import { test } from "node:test"
+import { URL } from "node:url"
+
+import { evaluateBankScenario, extractScenarioInputs } from "../src/lib/bank-scenario-sim.ts"
+
+function near(actual, expected) {
+  assert.ok(Math.abs(actual - expected) <= 1e-9 * Math.max(1, Math.abs(expected)),
+    `expected ${actual} to match ${expected}`)
+}
+
+for (const bank of ["bbca", "bbri", "bmri", "bnga", "nisp"]) {
+  const path = new URL(`../../data/${bank}/analysis/analysis.json`, import.meta.url)
+  const { bank_scenarios } = JSON.parse(readFileSync(path, "utf8"))
+
+  test(`${bank} live scenarios reconcile to stored Go results`, () => {
+    const inputs = extractScenarioInputs(bank_scenarios)
+    assert.ok(inputs)
+    for (const saved of bank_scenarios.results) {
+      const result = evaluateBankScenario(saved.assumptions, inputs)
+      assert.ok(result)
+      near(result.dividend_value_per_share, saved.dividend_value_per_share)
+      near(result.residual_income_value_per_share, saved.residual_income_value_per_share)
+      near(result.dividend_value_at_cost_plus_1pp, saved.dividend_value_at_cost_plus_1pp)
+      near(result.stressed_cet1_idr_million, saved.stressed_cet1_idr_million)
+      near(result.forecast[0].cet1, saved.forecast[0].closing_cet1_idr_million)
+    }
+  })
+}
+
+test("rejects invalid terminal discount assumptions", () => {
+  const bank = JSON.parse(readFileSync(new URL("../../data/bbca/analysis/analysis.json", import.meta.url)))
+  const inputs = extractScenarioInputs(bank.bank_scenarios)
+  const item = bank.bank_scenarios.results[0].assumptions
+  for (const discount of [0, item.terminal_growth, NaN, Infinity]) {
+    assert.equal(evaluateBankScenario({ ...item, cost_of_equity: discount }, inputs), null)
+  }
+  assert.ok(evaluateBankScenario({ ...item, cost_of_equity: item.terminal_growth + 0.00001 }, inputs))
+})

@@ -45,6 +45,7 @@ type SQLiteConfig struct {
 	DSN string `yaml:"dsn"`
 }
 
+// BadgerConfig accepts the legacy setting while existing deployments migrate.
 type BadgerConfig struct {
 	Dir string `yaml:"dir"`
 }
@@ -118,9 +119,6 @@ func (c Config) Validate() error {
 
 	if strings.TrimSpace(c.SQLite.DSN) == "" {
 		problems = append(problems, "sqlite.dsn is required")
-	}
-	if strings.TrimSpace(c.Badger.Dir) == "" {
-		problems = append(problems, "badger.dir is required")
 	}
 	if c.Middleware.RequestLog.LogQuery && len(c.Middleware.RequestLog.QueryAllowlist) == 0 {
 		problems = append(problems, "middleware.request_log.query_allowlist is required when log_query is enabled")

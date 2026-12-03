@@ -19,6 +19,3 @@ middleware:
 
 sqlite:
   dsn: ""
-
-badger:
-  dir: ""

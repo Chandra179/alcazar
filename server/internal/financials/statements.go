@@ -8,7 +8,7 @@ import (
 	"time"
 )
 
-const statementParserVersion = "statements-v8"
+const statementParserVersion = "statements-v9"
 
 // Unchanged rows retain the IDs used by published review decisions.
 const statementCandidateVersion = "statements-v4"
@@ -425,11 +425,16 @@ func statementPageFacts(document importDocument, page Page, lines []string, head
 			if kind == "highlights" && (key == "total_assets" || key == "shareholders_equity") {
 				column.start, column.kind = "", "instant"
 			}
+			normalized := strconv.FormatFloat(value, 'f', -1, 64)
+			if amountUnit == "per share" && ambiguousThreeDigitSeparator(raw) {
+				// Keep the exact source token for a reviewer to resolve.
+				normalized = ""
+			}
 			locator := fmt.Sprintf("page:%d/%s/row:%d/column:%d", page.Number, kind, index+1, columnIndex+1)
 			facts = append(facts, factCandidate{
 				ID:         deterministicID(document.SHA256, page.Number, index, strings.Join([]string{statementCandidateVersion, locator, raw, key, column.period, column.audit, amountUnit, amountCurrency}, "|")),
 				PageNumber: page.Number, SourceLocator: locator, Period: column.period, PeriodStart: column.start, PeriodEnd: column.end, PeriodType: column.kind,
-				RawLabel: label, RawValue: raw, EvidenceText: line, CanonicalKey: key, NormalizedValue: strconv.FormatFloat(value, 'f', -1, 64),
+				RawLabel: label, RawValue: raw, EvidenceText: line, CanonicalKey: key, NormalizedValue: normalized,
 				Currency: amountCurrency, Unit: amountUnit, ReportingBasis: column.basis, AuditedStatus: column.audit, ExtractionMethod: page.ExtractionMethod,
 			})
 		}

@@ -26,7 +26,7 @@ func TestConfigValidateRejectsMissingRequiredValues(t *testing.T) {
 	if err == nil {
 		t.Fatal("Validate() returned nil for an invalid config")
 	}
-	for _, want := range []string{"sqlite.dsn is required", "badger.dir is required"} {
+	for _, want := range []string{"sqlite.dsn is required"} {
 		if !strings.Contains(err.Error(), want) {
 			t.Errorf("Validate() error = %q, want %q", err, want)
 		}

@@ -92,7 +92,6 @@ export function RatiosSmallMultiples({ data }: RatiosSmallMultiplesProps) {
                     strokeWidth={2}
                     dot={false}
                     activeDot={{ r: 4 }}
-                    connectNulls
                   />
                 </LineChart>
               </ResponsiveContainer>

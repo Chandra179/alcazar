@@ -3,6 +3,7 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useRef,
   useState,
   type ReactNode,
 } from "react"
@@ -18,7 +19,8 @@ interface ReportContextValue {
   loading: boolean
   error: string
   selectCompany: (company: string) => Promise<void>
-  loadReports: (companyIds: string[]) => Promise<Record<string, AnalysisReport>>
+  loadReports: (companyIds: string[]) => Promise<void>
+  reportErrors: Record<string, string>
   exportReport: () => void
 }
 
@@ -32,93 +34,83 @@ export function ReportProvider({ children }: { children: ReactNode }) {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState("")
 
-  const fetchCompanyReport = useCallback(async (company: string): Promise<AnalysisReport | null> => {
-    const res = await fetch(`/__alcazar/reports/${encodeURIComponent(company)}.json`)
-    if (!res.ok) throw new Error(`Failed to load ${company}`)
-    const parsed = (await res.json()) as AnalysisReport
-    if (parsed && Array.isArray(parsed.yearly_sections)) {
-      return parsed
-    }
-    return null
+  const [reportErrors, setReportErrors] = useState<Record<string, string>>({})
+  const cache = useRef(new Map<string, AnalysisReport>())
+  const inFlight = useRef(new Map<string, Promise<AnalysisReport>>())
+  const selection = useRef(0)
+  const reportURLs = useRef<Record<string, string>>({})
+
+  const fetchCompanyReport = useCallback((company: string): Promise<AnalysisReport> => {
+    const cached = cache.current.get(company)
+    if (cached) return Promise.resolve(cached)
+    const pending = inFlight.current.get(company)
+    if (pending) return pending
+
+    const url = reportURLs.current[company] ?? `/__alcazar/reports/${encodeURIComponent(company)}.json`
+    const request = (async () => {
+      try {
+        const res = await fetch(url, { signal: AbortSignal.timeout(30_000) })
+        if (!res.ok) throw new Error(`Report request failed (${res.status})`)
+        const parsed = (await res.json()) as AnalysisReport
+        if (!Array.isArray(parsed?.yearly_sections) || parsed.company?.ticker?.toLowerCase() !== company) {
+          throw new Error("Invalid report or issuer")
+        }
+        cache.current.set(company, parsed)
+        setReportsByCompany((previous) => ({ ...previous, [company]: parsed }))
+        setReportErrors((previous) => ({ ...previous, [company]: "" }))
+        return parsed
+      } catch (cause) {
+        setReportErrors((previous) => ({ ...previous, [company]: `Could not load ${company.toUpperCase()}` }))
+        throw cause
+      } finally {
+        inFlight.current.delete(company)
+      }
+    })()
+    inFlight.current.set(company, request)
+    return request
   }, [])
 
-  const selectCompany = useCallback(
-    async (company: string) => {
-      setLoading(true)
-      setError("")
-      try {
-        const cached = reportsByCompany[company]
-        const parsed = cached ?? (await fetchCompanyReport(company))
-        if (parsed) {
-          if (!cached) {
-            setReportsByCompany((prev) => ({ ...prev, [company]: parsed }))
-          }
-          setReport(parsed)
-          setActiveCompany(company)
-        }
-      } catch {
-        setError(`Could not load ${company.toUpperCase()} from data/.`)
-      } finally {
-        setLoading(false)
-      }
-    },
-    [fetchCompanyReport, reportsByCompany],
-  )
+  const selectCompany = useCallback(async (company: string) => {
+    const request = ++selection.current
+    setLoading(true)
+    setError("")
+    try {
+      const parsed = await fetchCompanyReport(company)
+      if (selection.current !== request) return
+      setReport(parsed)
+      setActiveCompany(company)
+    } catch {
+      if (selection.current === request) setError(`Could not load ${company.toUpperCase()}.`)
+    } finally {
+      if (selection.current === request) setLoading(false)
+    }
+  }, [fetchCompanyReport])
 
-  const loadReports = useCallback(
-    async (companyIds: string[]): Promise<Record<string, AnalysisReport>> => {
-      const unique = Array.from(new Set(companyIds.map((c) => c.trim().toLowerCase()).filter(Boolean)))
-      const missing = unique.filter((c) => !reportsByCompany[c])
-      if (missing.length === 0) return reportsByCompany
-
-      const entries = await Promise.all(
-        missing.map(async (c) => {
-          try {
-            const parsed = await fetchCompanyReport(c)
-            return parsed ? ([c, parsed] as const) : null
-          } catch {
-            return null
-          }
-        }),
-      )
-
-      const fetched: Record<string, AnalysisReport> = {}
-      for (const entry of entries) {
-        if (entry) fetched[entry[0]] = entry[1]
-      }
-      if (Object.keys(fetched).length > 0) {
-        setReportsByCompany((prev) => ({ ...prev, ...fetched }))
-      }
-      return { ...reportsByCompany, ...fetched }
-    },
-    [fetchCompanyReport, reportsByCompany],
-  )
+  const loadReports = useCallback(async (companyIds: string[]) => {
+    await Promise.allSettled(companyIds.map(fetchCompanyReport))
+  }, [fetchCompanyReport])
 
   useEffect(() => {
-    let cancelled = false
+    const controller = new AbortController()
     async function init() {
       try {
-        const res = await fetch("/__alcazar/reports.json")
-        if (!res.ok) {
-          if (!cancelled) setLoading(false)
-          return
-        }
-        const data = (await res.json()) as { companies?: string[] }
-        const list = data.companies ?? []
-        if (cancelled) return
-        setCompanies(list)
-        if (list.length > 0) {
-          await selectCompany(list[0])
-        } else {
-          setLoading(false)
-        }
+        const res = await fetch("/__alcazar/reports.json", { signal: AbortSignal.any([controller.signal, AbortSignal.timeout(15_000)]), cache: "no-cache" })
+        if (!res.ok) throw new Error("Could not load report index")
+        const data = (await res.json()) as { companies?: string[]; reports?: Record<string, string> }
+        if (controller.signal.aborted) return
+        if (!Array.isArray(data.companies) || !data.companies.length) throw new Error("No bank reports available")
+        reportURLs.current = data.reports ?? {}
+        setCompanies(data.companies)
+        await selectCompany(data.companies[0])
       } catch {
-        if (!cancelled) setLoading(false)
+        if (controller.signal.aborted) return
+        setLoading(false)
+        setError("Could not load the bank report index.")
       }
     }
     void init()
     return () => {
-      cancelled = true
+      controller.abort()
     }
   }, [selectCompany])
 
@@ -147,6 +139,7 @@ export function ReportProvider({ children }: { children: ReactNode }) {
         error,
         selectCompany,
         loadReports,
+        reportErrors,
         exportReport,
       }}
     >

@@ -58,9 +58,10 @@ func bankDividendValue(inputs bankValuationInputs, scenario bankValuationScenari
 }
 
 func addBankValuation(report *AnalysisReport) {
-	const period = "2025"
+	year := report.latestFiscalYear()
+	period := fmt.Sprint(year)
 	results := report.Results
-	reason := "Requires five approved annual ROEs, positive FY2025 common equity and shares, and comparable consolidated CET1 and RWA disclosures."
+	reason := "Requires five approved annual ROEs, positive latest-year common equity and shares, and comparable consolidated CET1 and RWA disclosures."
 	for _, id := range []string{"dividend-value-conservative", "dividend-value-base", "dividend-value-favorable", "dividend-value-weighted", "margin-of-safety"} {
 		results[id] = Metric{EntityID: id, Period: period, Status: "missing_inputs", Reason: reason}
 	}
@@ -68,7 +69,7 @@ func addBankValuation(report *AnalysisReport) {
 	var historical []Metric
 	var equity Fact
 	for _, row := range report.Annual {
-		if row.Period < "2021" || row.Period > period {
+		if row.Period < fmt.Sprint(year-4) || row.Period > period {
 			continue
 		}
 		metric := row.Values["return-on-equity"]
@@ -91,7 +92,8 @@ func addBankValuation(report *AnalysisReport) {
 	cet1 := report.findObservation("Common Equity Tier 1 capital", ticker, period, "consolidated", "IDR million")
 	shares := report.findObservation("Closing common shares ex treasury", ticker, period, "consolidated", "shares")
 	rwa := make([]analysisObservation, 0, 3)
-	for _, year := range []string{"2023", "2024", "2025"} {
+	for index := year - 2; index <= year; index++ {
+		year := fmt.Sprint(index)
 		observation := report.findObservation("Risk-weighted assets", ticker, year, "consolidated", "IDR million")
 		if observation.Value == nil || *observation.Value <= 0 {
 			return

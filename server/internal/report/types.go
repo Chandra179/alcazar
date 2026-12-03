@@ -20,9 +20,10 @@ type Link struct {
 }
 
 type Cell struct {
-	Text  string `json:"text"`
-	Links []Link `json:"links,omitempty"`
-	Label string `json:"label,omitempty"`
+	Text  string   `json:"text"`
+	Value *float64 `json:"value,omitempty"`
+	Links []Link   `json:"links,omitempty"`
+	Label string   `json:"label,omitempty"`
 }
 
 type Table struct {
@@ -31,6 +32,7 @@ type Table struct {
 	Rows           [][]Cell     `json:"rows"`
 	NumericColumns []int        `json:"numeric_columns,omitempty"`
 	CurrentColumn  int          `json:"current_column,omitempty"`
+	Periods        []string     `json:"periods,omitempty"`
 	Layout         *TableLayout `json:"layout,omitempty"`
 }
 

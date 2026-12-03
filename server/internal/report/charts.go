@@ -30,20 +30,8 @@ func YearlyChartSections(sections []Section) []Section {
 	if len(points) < 4 {
 		return nil
 	}
-	// Find first year with positive profit and core ratios so pre-reorg/crisis gaps don't break log/ratio scales.
-	start := 0
-	for start < len(points) && (points[start].Profit == nil || *points[start].Profit <= 0 || points[start].ROE == nil) {
-		start++
-	}
-	if len(points)-start < 4 {
-		return nil
-	}
-	series := points[start:]
+	series := points
 	periodSpan := fmt.Sprintf("%s–%s", series[0].Label, series[len(series)-1].Label)
-	skippedNote := ""
-	if start > 0 {
-		skippedNote = fmt.Sprintf("Note: Pre-reorganization / crisis years (%s–%s) are omitted from the %s scale.", points[0].Label, points[start-1].Label, periodSpan)
-	}
 
 	unit := "T"
 	for _, p := range series {
@@ -68,7 +56,6 @@ func YearlyChartSections(sections []Section) []Section {
 					{Label: "ROE (%)", Color: "#0f766e", Kind: "line"},
 				},
 				Body: template.HTML(renderProfitROEComboSVG(series, unit)),
-				Note: skippedNote,
 			},
 		},
 	}
@@ -165,6 +152,9 @@ func extractAnnualSeries(sections []Section) []annualPoint {
 				name := strings.TrimSpace(row[0].Text)
 				raw := strings.TrimSpace(row[col].Text)
 				val, unit, ok := parseMetricValue(raw)
+				if row[col].Value != nil {
+					val, ok = *row[col].Value, true
+				}
 				if !ok {
 					continue
 				}
@@ -241,14 +231,21 @@ func renderProfitROEComboSVG(series []annualPoint, unit string) string {
 	const L, R, T, B = 38.0, 40.0, 18.0, 22.0
 	pw, ph := W-L-R, H-T-B
 
-	maxProf, maxROE := 0.0, 0.0
+	minProf, maxProf, minROE, maxROE := 0.0, 0.0, 0.0, 0.0
 	for _, p := range series {
-		if p.Profit != nil && *p.Profit > maxProf {
-			maxProf = *p.Profit
+		if p.Profit != nil {
+			minProf, maxProf = min(minProf, *p.Profit), max(maxProf, *p.Profit)
 		}
-		if p.ROE != nil && *p.ROE > maxROE {
-			maxROE = *p.ROE
+		if p.ROE != nil {
+			minROE, maxROE = min(minROE, *p.ROE), max(maxROE, *p.ROE)
 		}
+	}
+	profBottom, roeBottom := 0.0, 0.0
+	if minProf < 0 {
+		profBottom = -niceMax(-minProf*1.08, 3)
+	}
+	if minROE < 0 {
+		roeBottom = -niceMax(-minROE*1.12, 3)
 	}
 	profTop := niceMax(maxProf*1.08, 3)
 	roeTop := niceMax(maxROE*1.12, 3)
@@ -256,8 +253,8 @@ func renderProfitROEComboSVG(series []annualPoint, unit string) string {
 	n := len(series)
 	xAt := func(i int) float64 { return L + (float64(i)+0.5)*(pw/float64(n)) }
 	bw := (pw / float64(n)) * 0.62
-	yProf := func(v float64) float64 { return T + ph - (v/profTop)*ph }
-	yROE := func(v float64) float64 { return T + ph - (v/roeTop)*ph }
+	yProf := func(v float64) float64 { return T + ph - ((v-profBottom)/(profTop-profBottom))*ph }
+	yROE := func(v float64) float64 { return T + ph - ((v-roeBottom)/(roeTop-roeBottom))*ph }
 
 	var sb strings.Builder
 	fmt.Fprintf(&sb, `<svg viewBox="0 0 %.0f %.0f" xmlns="http://www.w3.org/2000/svg">`, W, H)
@@ -277,25 +274,29 @@ func renderProfitROEComboSVG(series []annualPoint, unit string) string {
 
 	// Gridlines & left axis (Profit)
 	for k := 0; k <= 3; k++ {
-		v := profTop * float64(k) / 3.0
+		v := profBottom + (profTop-profBottom)*float64(k)/3
 		y := yProf(v)
 		stroke, sw := "#e5e7eb", "0.75"
-		if k == 0 {
+		if v == 0 {
 			stroke, sw = "#9ca3af", "1"
 		}
 		fmt.Fprintf(&sb, `<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="%s"/>`, L, y, W-R, y, stroke, sw)
 		fmt.Fprintf(&sb, `<text x="%.1f" y="%.1f" text-anchor="end" font-size="9" fill="#6b7280">%.0f%s</text>`, L-5, y+3, v, html.EscapeString(unit))
 	}
+	if profBottom < 0 {
+		zero := yProf(0)
+		fmt.Fprintf(&sb, `<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="#9ca3af" stroke-width="1"/>`, L, zero, W-R, zero)
+	}
 	// Right axis (ROE)
 	for k := 0; k <= 3; k++ {
-		v := roeTop * float64(k) / 3.0
+		v := roeBottom + (roeTop-roeBottom)*float64(k)/3
 		y := yROE(v)
 		fmt.Fprintf(&sb, `<text x="%.1f" y="%.1f" font-size="9" fill="#0f766e">%.0f%%</text>`, W-R+5, y+3, v)
 	}
 
 	// Bars
 	for i, p := range series {
-		if p.Profit == nil || *p.Profit < 0 {
+		if p.Profit == nil {
 			continue
 		}
 		y := yProf(*p.Profit)
@@ -303,19 +304,26 @@ func renderProfitROEComboSVG(series []annualPoint, unit string) string {
 		if i == n-1 {
 			fill = "#94a3b8"
 		}
-		fmt.Fprintf(&sb, `<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="1.5" fill="%s"/>`, xAt(i)-bw/2, y, bw, yProf(0)-y, fill)
+		fmt.Fprintf(&sb, `<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="1.5" fill="%s"/>`, xAt(i)-bw/2, min(y, yProf(0)), bw, math.Abs(yProf(0)-y), fill)
 	}
 
-	// ROE line
+	// Break the line at undisclosed years.
 	var pts []string
+	drawROE := func() {
+		if len(pts) > 1 {
+			fmt.Fprintf(&sb, `<polyline points="%s" fill="none" stroke="#0f766e" stroke-width="2.1" stroke-linejoin="round"/>`, strings.Join(pts, " "))
+		}
+		pts = pts[:0]
+	}
 	for i, p := range series {
+		if p.ROE == nil || (i > 0 && p.Year != series[i-1].Year+1) {
+			drawROE()
+		}
 		if p.ROE != nil {
 			pts = append(pts, fmt.Sprintf("%.1f,%.1f", xAt(i), yROE(*p.ROE)))
 		}
 	}
-	if len(pts) > 1 {
-		fmt.Fprintf(&sb, `<polyline points="%s" fill="none" stroke="#0f766e" stroke-width="2.1" stroke-linejoin="round"/>`, strings.Join(pts, " "))
-	}
+	drawROE()
 
 	// X ticks & endpoint labels
 	for i, p := range series {

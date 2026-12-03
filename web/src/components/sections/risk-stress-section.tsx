@@ -24,6 +24,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import {
   buildScenarioOutputTables,
   evaluateBankScenario,
+  scenarioValidationError,
   extractScenarioInputs,
 } from "@/lib/bank-scenario-sim"
 import { getPlainTermTooltipData } from "@/lib/glossary-terms"
@@ -88,6 +89,7 @@ function InlinePctInput({
   onChange: (pct: number) => void
   ariaLabel: string
 }) {
+  const [draft, setDraft] = useState<string | null>(null)
   return (
     <span className="inline-flex items-baseline">
       <input
@@ -96,10 +98,11 @@ function InlinePctInput({
         min={0}
         max={100}
         aria-label={ariaLabel}
-        value={Number((value * 100).toFixed(1))}
+        value={draft ?? (Number.isFinite(value) ? Number((value * 100).toFixed(6)) : "")}
+        onBlur={() => setDraft(null)}
         onChange={(e) => {
-          const v = parseFloat(e.target.value)
-          if (!Number.isNaN(v)) onChange(v)
+          setDraft(e.target.value)
+          onChange(e.target.valueAsNumber)
         }}
         className="w-14 border-b border-dashed border-muted-foreground/40 bg-transparent text-right font-mono text-[13px] tabular-nums hover:border-foreground focus:border-solid focus:border-foreground focus:outline-none"
       />
@@ -137,9 +140,9 @@ export function RiskStressSection({
   }, [canSimulate, customCases, scenarios?.results, simInputs])
 
   const outputTables = useMemo(() => {
-    if (canSimulate) return buildScenarioOutputTables(liveResults, scenarios?.results, currencySymbol)
+    if (canSimulate) return buildScenarioOutputTables(liveResults, scenarios?.results, currencySymbol, customCases)
     return scenarioSection?.tables ?? []
-  }, [canSimulate, currencySymbol, liveResults, scenarioSection?.tables, scenarios?.results])
+  }, [canSimulate, currencySymbol, customCases, liveResults, scenarioSection?.tables, scenarios?.results])
 
   const sourceLinks = useMemo(() => {
     const seen = new Set<string>()
@@ -163,12 +166,12 @@ export function RiskStressSection({
   }
 
   const updateCaseField = (idx: number, key: keyof BankScenarioCase, pctValue: number) => {
-    const clamped = Math.min(1, Math.max(0, pctValue / 100))
+    const rate = pctValue / 100
     setOverride((prev) => {
       const current = prev && prev.base === defaultCases ? prev.cases : defaultCases
       return {
         base: defaultCases,
-        cases: current.map((c, i) => (i === idx ? { ...c, [key]: clamped } : c)),
+        cases: current.map((c, i) => (i === idx ? { ...c, [key]: rate } : c)),
       }
     })
   }
@@ -399,14 +402,14 @@ export function RiskStressSection({
                   {customCases.map((c, idx) => {
                     const res = liveResults[idx]
                     const higherRate =
-                      res?.dividend_value_at_cost_plus_1pp ?? res?.dividend_value_higher_rate ?? 0
+                      res?.dividend_value_at_cost_plus_1pp ?? res?.dividend_value_higher_rate
                     const baseRes = scenarios?.results?.[idx]
                     const baseHigherRate =
                       baseRes?.dividend_value_at_cost_plus_1pp ??
                       baseRes?.dividend_value_higher_rate ??
                       higherRate
                     const higherRateChanged =
-                      isModified && Math.round(higherRate) !== Math.round(baseHigherRate)
+                      isModified && higherRate != null && baseHigherRate != null && Math.round(higherRate) !== Math.round(baseHigherRate)
                     return (
                       <TableRow key={c.name} className="border-b/60 hover:bg-muted/30">
                         <TableCell className="px-2 py-2.5 font-normal">
@@ -464,8 +467,9 @@ export function RiskStressSection({
                             higherRateChanged ? "font-medium text-teal-700 dark:text-teal-400" : ""
                           }`}
                         >
-                          {currencySymbol}
-                          {Math.round(higherRate)}
+                          {higherRate == null ? (
+                            <span role="status" className="text-xs">{scenarioValidationError(c) ?? "Unavailable"}</span>
+                          ) : `${currencySymbol}${Math.round(higherRate)}`}
                         </td>
                       </TableRow>
                     )

@@ -1,10 +1,10 @@
 import {
   extractAnnualSeries,
-  extractRowValue,
+  extractRowCell,
   getReportTicker,
   getSectionById,
   getSectionsByKind,
-  parseMetricNumber,
+  reportCellNumber,
 } from "@/lib/report-data"
 import type { AnalysisReport, AnnualPoint } from "@/types/analysis"
 
@@ -205,8 +205,9 @@ export function buildScorecardGroups(
         const prefix = mode === "interim" ? (spec.interimPrefix ?? spec.prefix) : spec.prefix
         const raw = entries.map((e) => {
           const sec = getSectionsByKind(e.report, mode)[0]
-          const display = extractRowValue(sec, prefix)
-          const numeric = parseMetricNumber(display)
+          const cell = extractRowCell(sec, prefix)
+          const display = cell?.text ?? "—"
+          const numeric = reportCellNumber(cell)
           return { id: e.id, display, numeric }
         })
         const validNums = raw.map((r) => r.numeric).filter((v): v is number => v !== null)
@@ -320,7 +321,7 @@ function extractLatestPillar3Cell(
     if (!row || current == null || current < 1) continue
     const scope = row[table.headers.findIndex((header) => header.toLowerCase() === "scope")]?.text ?? ""
     const display = row[current]?.text.trim() ?? "—"
-    return { display, numeric: parseMetricNumber(display), period: table.headers[current] || "—", scope }
+    return { display, numeric: reportCellNumber(row[current]), period: table.periods?.[current] || table.headers[current] || "—", scope }
   }
   return { display: "—", numeric: null, period: "—", scope: "" }
 }

@@ -16,7 +16,7 @@ import (
 // RequestLog returns Gin middleware that logs one canonical line per HTTP
 // request. Level follows the response status (Info 2xx/3xx, Warn 4xx,
 // Error 5xx); a handler's c.Error(err) is attached for 4xx/5xx. Request
-// and response bodies are never logged. Details: docs/logging.md.
+// and response bodies are never logged.
 func (d *dependencies) RequestLog(cfg config.RequestLogConfig) gin.HandlerFunc {
 	queryAllowlist := make(map[string]struct{}, len(cfg.QueryAllowlist))
 	for _, key := range cfg.QueryAllowlist {

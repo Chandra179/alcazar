@@ -20,10 +20,16 @@ var reviewCSVHeader = []string{
 	"candidate_revision", "period_start", "period_end", "period_type",
 }
 
-const observationJSON = `json_object('id', f.id, 'raw_label', f.raw_label, 'raw_value', f.raw_value,
+const legacyObservationFields = `'id', f.id, 'raw_label', f.raw_label, 'raw_value', f.raw_value,
  'evidence', f.evidence_text, 'key', f.canonical_key, 'period', f.period, 'period_start', f.period_start,
  'period_end', f.period_end, 'period_type', f.period_type, 'value', f.normalized_value,
- 'currency', f.currency, 'unit', f.unit, 'basis', f.reporting_basis, 'audit', f.audited_status)`
+ 'currency', f.currency, 'unit', f.unit, 'basis', f.reporting_basis, 'audit', f.audited_status`
+
+const legacyObservationJSON = `json_object(` + legacyObservationFields + `)`
+const observationJSON = `json_object(` + legacyObservationFields + `,
+ 'document_path', d.local_path, 'source_url', d.source_url, 'page', f.page_number,
+ 'locator', COALESCE(s.source_locator, ''), 'document_sha256', d.sha256, 'document_period', d.period,
+ 'document_type', d.document_type, 'document_format', d.format, 'document_audited', d.audited)`
 
 func observationRevision(observation string) string {
 	return fmt.Sprintf("%x", sha256.Sum256([]byte(observation)))
@@ -74,7 +80,7 @@ func ExportReviewCSV(ctx context.Context, db *sql.DB, filename string, filter Re
 			return fmt.Errorf("scan pending fact: %w", err)
 		}
 		row = []string{id, status, key, period, value, currency, unit, basis, audited, note,
-			docPath, sourceURL, strconv.Itoa(page), sourceLocator, label, raw, evidence, observationRevision(observation), start, end, kind}
+			spreadsheetText(docPath), spreadsheetText(sourceURL), strconv.Itoa(page), spreadsheetText(sourceLocator), spreadsheetText(label), spreadsheetText(raw), spreadsheetText(evidence), observationRevision(observation), start, end, kind}
 		if err := csvWriter.Write(row); err != nil {
 			return fmt.Errorf("write review row: %w", err)
 		}
@@ -93,6 +99,18 @@ func ExportReviewCSV(ctx context.Context, db *sql.DB, filename string, filter Re
 		return fmt.Errorf("publish review CSV: %w", err)
 	}
 	return nil
+}
+
+// spreadsheetText is used only for display columns, which are ignored on reimport.
+func spreadsheetText(value string) string {
+	trimmed := strings.TrimLeft(value, " \t\r\n")
+	if _, numeric := parseCanonicalNumber(trimmed); numeric {
+		return value
+	}
+	if trimmed != "" && strings.ContainsRune("=+-@", rune(trimmed[0])) {
+		return "'" + value
+	}
+	return value
 }
 
 func ApplyReviewCSV(ctx context.Context, db *sql.DB, filename string) (int, error) {
@@ -158,13 +176,25 @@ func ApplyReviewCSV(ctx context.Context, db *sql.DB, filename string) (int, erro
 		if status == "pending" {
 			continue
 		}
-		var observation, extractedKind string
-		err = tx.QueryRowContext(ctx, `SELECT `+observationJSON+`, f.period_type FROM financial_facts f WHERE f.id = ? AND f.status = 'pending'`, id).Scan(&observation, &extractedKind)
-		if err == sql.ErrNoRows || (err == nil && observationRevision(observation) != get(row, "candidate_revision")) {
-			return 0, fmt.Errorf("row %d: stale or already reviewed candidate %q; export a fresh review CSV", line, id)
-		}
-		if err != nil {
+		var observation, legacyObservation, extractedKind string
+		var legacySourceMatches bool
+		err = tx.QueryRowContext(ctx, `SELECT `+observationJSON+`, `+legacyObservationJSON+`, f.period_type,
+        (d.local_path = ? AND d.source_url = ? AND CAST(f.page_number AS TEXT) = ?
+         AND COALESCE(s.source_locator,'') = ?)
+        FROM financial_facts f
+        JOIN financial_documents d ON d.id = f.document_id
+        LEFT JOIN financial_fact_sources s ON s.fact_id = f.id
+        WHERE f.id = ? AND f.status = 'pending'`,
+			get(row, "document_path"), get(row, "source_url"), get(row, "page_number"),
+			get(row, "source_locator"), id).Scan(&observation, &legacyObservation, &extractedKind, &legacySourceMatches)
+		if err != nil && err != sql.ErrNoRows {
 			return 0, fmt.Errorf("read candidate %q: %w", id, err)
+		}
+		revision := get(row, "candidate_revision")
+		current := observationRevision(observation) == revision
+		legacy := legacySourceMatches && observationRevision(legacyObservation) == revision
+		if err == sql.ErrNoRows || (!current && !legacy) {
+			return 0, fmt.Errorf("row %d: stale or already reviewed candidate %q; export a fresh review CSV", line, id)
 		}
 		if status == "approved" {
 			key, period := get(row, "canonical_key"), get(row, "period")

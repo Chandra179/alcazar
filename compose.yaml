@@ -3,6 +3,13 @@ services:
     build:
       context: .
       dockerfile: Containerfile.ingest
+    userns_mode: keep-id
+    cap_drop:
+      - ALL
+    mem_limit: 2g
+    pids_limit: 128
+    security_opt:
+      - no-new-privileges
     working_dir: /workspace
     volumes:
       - .:/workspace:Z

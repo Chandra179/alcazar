@@ -205,6 +205,11 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 		if err != nil {
 			return nil, err
 		}
+		for _, item := range bankEvidence.Observations {
+			if item.Key != "Reported CASA share" && item.Subject != profile.Ticker {
+				return nil, fmt.Errorf("bank observation for %s does not match profile %s", item.Subject, profile.Ticker)
+			}
+		}
 		if bankEvidence.CatalogHash != bankHash {
 			return nil, fmt.Errorf("bank catalog differs from the bank evidence; review the changed bank rules")
 		}
@@ -222,6 +227,20 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 		return nil, err
 	}
 	defer func() { _ = tx.Rollback() }()
+	var haveIssuerTable bool
+	if err := tx.QueryRowContext(ctx, "SELECT EXISTS (SELECT 1 FROM sqlite_schema WHERE name = 'financial_issuer')").Scan(&haveIssuerTable); err != nil {
+		return nil, err
+	}
+	if haveIssuerTable {
+		var issuer string
+		err := tx.QueryRowContext(ctx, "SELECT ticker FROM financial_issuer WHERE singleton = 1").Scan(&issuer)
+		if err != nil && err != sql.ErrNoRows {
+			return nil, err
+		}
+		if err == nil && issuer != profile.Ticker {
+			return nil, fmt.Errorf("database issuer %s does not match profile %s", issuer, profile.Ticker)
+		}
+	}
 	var storedHash string
 	if err := tx.QueryRowContext(ctx, "SELECT catalog_hash FROM fundamental_entities LIMIT 1").Scan(&storedHash); err != nil {
 		return nil, fmt.Errorf("load analysis database catalog: %w", err)
@@ -287,10 +306,11 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 	if firstYear == 0 {
 		firstYear = 1998
 	}
-	if firstYear < 1900 || firstYear > 2024 {
+	latestYear := report.latestFiscalYear()
+	if firstYear < 1900 || firstYear >= latestYear {
 		return nil, fmt.Errorf("invalid first fiscal year %d", firstYear)
 	}
-	for year := firstYear; year <= 2025; year++ {
+	for year := firstYear; year <= latestYear; year++ {
 		period := strconv.Itoa(year)
 		row, err := analysisPeriodFor(ctx, tx, period, "consolidated", facts, evidence.HistoryNotes[period])
 		if err != nil {
@@ -318,11 +338,11 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 			report.InterimRisk = append(report.InterimRisk, item)
 		}
 	}
-	report.PeerRows = analysisPeersFor(evidence.Observations, report.profile().Peers)
+	report.PeerRows = analysisPeersFor(evidence.Observations, report.profile().Peers, strconv.Itoa(latestYear))
 
-	fy25 := report.Annual[len(report.Annual)-1]
-	fy24 := report.Annual[len(report.Annual)-2]
-	report.Results = analysisResultsForProfile(profile, fy24, fy25, evidence.Observations, facts)
+	latest := report.Annual[len(report.Annual)-1]
+	prior := report.Annual[len(report.Annual)-2]
+	report.Results = analysisResultsForProfile(profile, prior, latest, evidence.Observations, facts)
 	addBankValuation(report)
 	addInsurerFloatProxies(report)
 	if !evidence.PartialRuleAssessments && len(evidence.Rules) != len(catalog) {
@@ -608,10 +628,10 @@ type analysisPeerRow struct {
 }
 
 func analysisPeers(items []analysisObservation) []analysisPeerRow {
-	return analysisPeersFor(items, nil)
+	return analysisPeersFor(items, nil, "2025")
 }
 
-func analysisPeersFor(items []analysisObservation, subjects []string) []analysisPeerRow {
+func analysisPeersFor(items []analysisObservation, subjects []string, period string) []analysisPeerRow {
 	if len(subjects) == 0 {
 		subjects = []string{"BBCA", "BBRI", "BMRI"}
 	}
@@ -620,7 +640,7 @@ func analysisPeersFor(items []analysisObservation, subjects []string) []analysis
 		row := analysisPeerRow{Key: key, Basis: "bank only"}
 		for _, subject := range subjects {
 			for _, item := range items {
-				if item.Period == "2025" && item.Key == key && item.Subject == subject && item.Basis == row.Basis && item.Unit == "%" {
+				if item.Period == period && item.Key == key && item.Subject == subject && item.Basis == row.Basis && item.Unit == "%" {
 					row.Observations = append(row.Observations, item)
 				}
 			}

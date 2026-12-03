@@ -2,32 +2,36 @@ package financials
 
 import (
 	"fmt"
+	"math"
+	"strconv"
 	"strings"
 
 	"github.com/xuri/excelize/v2"
 )
 
 type xlsxCandidate struct {
-	Sheet    string
-	Cell     string
-	Label    string
-	Value    string
-	Evidence string
-	Number   float64
-	IsNumber bool
-	Currency string
-	Unit     string
+	Sheet           string
+	Cell            string
+	Label           string
+	Value           string
+	Evidence        string
+	Number          float64
+	IsNumber        bool
+	AmbiguousNumber bool
+	Currency        string
+	Unit            string
 }
 
 type xlsxCellValue struct {
-	cell    string
-	text    string
-	number  float64
-	numeric bool
+	cell      string
+	text      string
+	number    float64
+	numeric   bool
+	ambiguous bool
 }
 
 func extractXLSX(filename string) ([]xlsxCandidate, error) {
-	workbook, err := excelize.OpenFile(filename)
+	workbook, err := excelize.OpenFile(filename, excelize.Options{UnzipSizeLimit: 512 << 20, UnzipXMLSizeLimit: 8 << 20})
 	if err != nil {
 		return nil, fmt.Errorf("open workbook: %w", err)
 	}
@@ -51,8 +55,25 @@ func extractXLSX(filename string) ([]xlsxCandidate, error) {
 					continue
 				}
 				number, numeric := ParseNumber(displayValue)
+				ambiguous := numeric && ambiguousThreeDigitSeparator(strings.TrimSuffix(displayValue, "%"))
+				cellType, err := workbook.GetCellType(sheet, cellRef)
+				if err != nil {
+					return nil, err
+				}
+				if cellType == excelize.CellTypeNumber || cellType == excelize.CellTypeUnset || cellType == excelize.CellTypeFormula {
+					raw, err := workbook.GetCellValue(sheet, cellRef, excelize.Options{RawCellValue: true})
+					if err != nil {
+						return nil, err
+					}
+					if value, err := strconv.ParseFloat(raw, 64); err == nil && !math.IsInf(value, 0) && !math.IsNaN(value) {
+						if strings.HasSuffix(displayValue, "%") {
+							value *= 100
+						}
+						number, numeric, ambiguous = value, true, false
+					}
+				}
 				values = append(values, xlsxCellValue{
-					cell: cellRef, text: displayValue, number: number, numeric: numeric,
+					cell: cellRef, text: displayValue, number: number, numeric: numeric, ambiguous: ambiguous,
 				})
 			}
 			label := ""
@@ -80,7 +101,7 @@ func extractXLSX(filename string) ([]xlsxCandidate, error) {
 				currency, unit := displayedCellMetadata(value.text)
 				candidates = append(candidates, xlsxCandidate{
 					Sheet: sheet, Cell: value.cell, Label: label, Value: value.text,
-					Evidence: evidence, Number: value.number, IsNumber: true,
+					Evidence: evidence, Number: value.number, IsNumber: true, AmbiguousNumber: value.ambiguous,
 					Currency: currency, Unit: unit,
 				})
 			}

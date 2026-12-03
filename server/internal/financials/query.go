@@ -24,7 +24,12 @@ var coreStatementFacts = []string{"total_assets", "total_liabilities", "sharehol
 
 func GetCoverage(ctx context.Context, db *sql.DB) (Coverage, error) {
 	var result Coverage
-	rows, err := db.QueryContext(ctx, `SELECT d.id, d.sha256, d.local_path, d.source_url, d.period,
+	tx, err := db.BeginTx(ctx, &sql.TxOptions{ReadOnly: true})
+	if err != nil {
+		return result, err
+	}
+	defer tx.Rollback()
+	rows, err := tx.QueryContext(ctx, `SELECT d.id, d.sha256, d.local_path, d.source_url, d.period,
 		d.document_type, d.format, d.audited, d.extraction_status,
 		(SELECT COUNT(*) FROM financial_pages p WHERE p.document_id = d.id),
 		(SELECT COUNT(*) FROM financial_facts f WHERE f.document_id = d.id)
@@ -59,7 +64,7 @@ func GetCoverage(ctx context.Context, db *sql.DB) (Coverage, error) {
 		return result, fmt.Errorf("iterate coverage documents: %w", err)
 	}
 	_ = rows.Close()
-	gapRows, err := db.QueryContext(ctx, `SELECT id, period, description, source_url, status
+	gapRows, err := tx.QueryContext(ctx, `SELECT id, period, description, source_url, status
 		FROM financial_coverage_gaps ORDER BY period, id`)
 	if err != nil {
 		return result, fmt.Errorf("query coverage gaps: %w", err)
@@ -78,18 +83,18 @@ func GetCoverage(ctx context.Context, db *sql.DB) (Coverage, error) {
 	if err := gapRows.Close(); err != nil {
 		return result, err
 	}
-	result.Periods, err = approvedCoverage(ctx, db)
+	result.Periods, err = approvedCoverage(ctx, tx)
 	if err != nil {
 		return result, err
 	}
-	err = db.QueryRowContext(ctx, `SELECT catalog_hash FROM fundamental_entities LIMIT 1`).Scan(&result.CatalogHash)
+	err = tx.QueryRowContext(ctx, `SELECT catalog_hash FROM fundamental_entities LIMIT 1`).Scan(&result.CatalogHash)
 	if err == sql.ErrNoRows {
 		err = nil
 	}
 	return result, err
 }
 
-func approvedCoverage(ctx context.Context, db *sql.DB) ([]PeriodCoverage, error) {
+func approvedCoverage(ctx context.Context, db coverageQuery) ([]PeriodCoverage, error) {
 	periods, err := ListPeriods(ctx, db)
 	if err != nil {
 		return nil, err
@@ -140,7 +145,11 @@ func approvedCoverage(ctx context.Context, db *sql.DB) ([]PeriodCoverage, error)
 	return result, nil
 }
 
-func ListPeriods(ctx context.Context, db *sql.DB) ([]string, error) {
+type coverageQuery interface {
+	QueryContext(context.Context, string, ...any) (*sql.Rows, error)
+}
+
+func ListPeriods(ctx context.Context, db coverageQuery) ([]string, error) {
 	rows, err := db.QueryContext(ctx, `SELECT period FROM (
 		SELECT period FROM financial_documents WHERE period <> ''
 		UNION SELECT period FROM financial_facts WHERE period <> '' AND status <> 'rejected'

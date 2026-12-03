@@ -1,4 +1,4 @@
-import { execFileSync } from "node:child_process"
+import { createHash } from "node:crypto"
 import fs from "node:fs"
 import path from "node:path"
 import { fileURLToPath } from "node:url"
@@ -8,125 +8,83 @@ import tailwindcss from "@tailwindcss/vite"
 import { defineConfig, type Plugin } from "vite"
 
 const rootDirectory = path.dirname(fileURLToPath(import.meta.url))
-const repoRoot = path.resolve(rootDirectory, "..")
-const dataRoot = path.join(repoRoot, "data")
+const dataRoot = path.resolve(rootDirectory, "../data")
+const companies = ["bbca", "bbri", "bmri", "bnga", "nisp"]
+const publicFields = [
+  "company", "catalog_hash", "facts_hash", "reviewed_catalog_hash", "bank_catalog_hash",
+  "yearly_template", "yearly_sections", "bank_scenarios", "rules", "sections", "sources",
+  "peer_comparisons",
+]
 
-function discoverCompanies(): string[] {
-  if (!fs.existsSync(dataRoot)) return []
-  return fs
-    .readdirSync(dataRoot, { withFileTypes: true })
-    .filter((entry) => entry.isDirectory())
-    .map((entry) => entry.name)
-    .filter((name) => {
-      const analysisDir = path.join(dataRoot, name, "analysis")
-      return (
-        fs.existsSync(path.join(analysisDir, "analysis.json")) ||
-        (fs.existsSync(path.join(analysisDir, "analysis.db")) &&
-          fs.existsSync(path.join(analysisDir, "evidence.yaml")))
-      )
-    })
-    .sort()
+function reportSource(company: string) {
+  return path.join(dataRoot, company, "analysis", "analysis.json")
 }
 
-const reportCache = new Map<string, string>()
-
-function loadCompanyReportJson(company: string): string | null {
-  const analysisDir = path.join(dataRoot, company, "analysis")
-  const jsonPath = path.join(analysisDir, "analysis.json")
-  if (fs.existsSync(jsonPath)) {
-    return fs.readFileSync(jsonPath, "utf8")
+function loadReports() {
+  const files = new Map<string, string>()
+  const reports: Record<string, string> = {}
+  for (const company of companies) {
+    const source = reportSource(company)
+    const report = JSON.parse(fs.readFileSync(source, "utf8"))
+    if (report?.company?.ticker !== company.toUpperCase() ||
+        !Array.isArray(report.yearly_sections) || report.yearly_sections.length === 0 ||
+        !Array.isArray(report.rules) || report.rules.length === 0 ||
+        !report.sources || Object.keys(report.sources).length === 0 ||
+        !/^[a-f0-9]{64}$/.test(report.facts_hash) ||
+        !/^[a-f0-9]{64}$/.test(report.catalog_hash) ||
+        report.reviewed_catalog_hash !== report.catalog_hash) {
+      throw new Error(`Report snapshot failed validation: ${source}`)
+    }
+    const publicReport = Object.fromEntries(publicFields.map((field) => [field, report[field]]))
+    // Some formula rule entries embed private calculation inputs and reviewed facts.
+    publicReport.rules = report.rules.map(({ metric, ...rule }: Record<string, unknown>) => {
+      void metric
+      return rule
+    })
+    const payload = JSON.stringify(publicReport)
+    const digest = createHash("sha256").update(payload).digest("hex")
+    const filename = `__alcazar/versions/${company}.${digest}.json`
+    reports[company] = `/${filename}`
+    files.set(filename, payload)
+    files.set(`__alcazar/reports/${company}.json`, payload)
   }
-  if (reportCache.has(company)) {
-    return reportCache.get(company) ?? null
-  }
-
-  const dbPath = path.join(analysisDir, "analysis.db")
-  if (!fs.existsSync(dbPath)) return null
-
-  const args = ["run", "./server/cmd/bbca", "analysis", "--db", dbPath, "--format", "json"]
-  const evidencePath = path.join(analysisDir, "evidence.yaml")
-  if (fs.existsSync(evidencePath)) args.push("--evidence", evidencePath)
-
-  const bankEvidencePath = path.join(analysisDir, "bank-analysis.yaml")
-  if (fs.existsSync(bankEvidencePath)) {
-    args.push("--bank-catalog", "bank-analysis.yaml", "--bank-evidence", bankEvidencePath)
-  }
-  const scenariosPath = path.join(analysisDir, "valuation-scenarios.yaml")
-  if (fs.existsSync(scenariosPath)) {
-    args.push("--bank-scenarios", scenariosPath)
-  }
-
-  const out = execFileSync("go", args, {
-    cwd: repoRoot,
-    encoding: "utf8",
-    maxBuffer: 32 * 1024 * 1024,
-  })
-  reportCache.set(company, out)
-  return out
+  files.set("__alcazar/reports.json", JSON.stringify({ companies, reports }))
+  return files
 }
 
 function alcazarDataPlugin(): Plugin {
   return {
     name: "alcazar-data-plugin",
     configureServer(server) {
+      let snapshotKey = ""
+      let files = new Map<string, string>()
       server.middlewares.use((req, res, next) => {
-        const urlPath = (req.url ?? "").split("?")[0]
-        if (urlPath === "/__alcazar/reports" || urlPath === "/__alcazar/reports.json") {
-          const companies = discoverCompanies()
-          res.setHeader("Content-Type", "application/json")
-          res.end(JSON.stringify({ companies }))
-          return
-        }
-        const match = urlPath.match(/^\/__alcazar\/reports\/([a-zA-Z0-9_-]+?)(?:\.json)?$/)
-        if (match) {
-          try {
-            const payload = loadCompanyReportJson(match[1])
-            if (!payload) {
-              res.statusCode = 404
-              res.end(JSON.stringify({ error: "Report not found" }))
-              return
-            }
-            res.setHeader("Content-Type", "application/json")
-            res.end(payload)
-          } catch (err) {
-            res.statusCode = 500
-            res.end(JSON.stringify({ error: String(err) }))
+        const route = (req.url ?? "").split("?")[0].replace(/^\//, "")
+        if (!route.startsWith("__alcazar/reports") && !route.startsWith("__alcazar/versions/")) return next()
+        try {
+          const canonical = route === "__alcazar/reports" ? route + ".json" : route
+          const key = companies.map((company) => {
+            const stat = fs.statSync(reportSource(company))
+            return `${stat.mtimeMs}:${stat.size}`
+          }).join("|")
+          if (key !== snapshotKey) {
+            files = loadReports()
+            snapshotKey = key
           }
-          return
+          const payload = files.get(canonical)
+          res.statusCode = payload ? 200 : 404
+          res.setHeader("Content-Type", "application/json")
+          res.end(payload ?? JSON.stringify({ error: "Report not found" }))
+        } catch (cause) {
+          server.config.logger.error(String(cause))
+          res.statusCode = 500
+          res.end("Report snapshot is unavailable")
         }
-        next()
       })
     },
-    closeBundle() {
-      const companies = discoverCompanies()
-      if (companies.length === 0) return
-
-      const alcazarDir = path.join(rootDirectory, "dist", "__alcazar")
-      const reportsDir = path.join(alcazarDir, "reports")
-      const built: string[] = []
-
-      for (const company of companies) {
-        try {
-          const payload = loadCompanyReportJson(company)
-          if (!payload) continue
-          fs.mkdirSync(reportsDir, { recursive: true })
-          fs.writeFileSync(path.join(reportsDir, `${company}.json`), payload, "utf8")
-          built.push(company)
-        } catch (err) {
-          console.warn(
-            `[alcazar] skipping static report for ${company}:`,
-            err instanceof Error ? err.message : String(err),
-          )
-        }
-      }
-
-      if (built.length > 0) {
-        fs.mkdirSync(alcazarDir, { recursive: true })
-        fs.writeFileSync(
-          path.join(alcazarDir, "reports.json"),
-          JSON.stringify({ companies: built }),
-          "utf8",
-        )
+    generateBundle() {
+      for (const [fileName, source] of loadReports()) {
+        this.emitFile({ type: "asset", fileName, source })
       }
     },
   }

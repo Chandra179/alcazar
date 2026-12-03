@@ -9,6 +9,13 @@ import (
 
 var amountToken = regexp.MustCompile(`\(?-?\d[\d.,]*\)?`)
 
+var ambiguousSingleSeparator = regexp.MustCompile(`[0-9][,.][0-9]{3}$`)
+
+func ambiguousThreeDigitSeparator(raw string) bool {
+	text := strings.TrimSpace(strings.Trim(raw, "()"))
+	return strings.Count(text, ".")+strings.Count(text, ",") == 1 && ambiguousSingleSeparator.MatchString(text)
+}
+
 var canonicalAmount = regexp.MustCompile(`^-?\d+(?:\.\d+)?$`)
 
 func parseCanonicalNumber(raw string) (float64, bool) {

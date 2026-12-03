@@ -3,48 +3,60 @@ package financials
 import "fmt"
 
 func (r *AnalysisReport) yearlyBankRisk() reportSection {
-	metricAt := func(id, period, basis string) string {
+	year := r.latestFiscalYear()
+	annualPeriod := fmt.Sprint(year)
+	yearEnd := reportPeriod(year, 12)
+	quarterMonth := r.groupInterimMonth() - 3
+	quarterYear := year + 1
+	if quarterMonth <= 0 {
+		quarterMonth += 12
+		quarterYear--
+	}
+	previousQuarter := reportPeriod(quarterYear, quarterMonth)
+	currentPeriod := reportPeriod(year+1, r.groupInterimMonth())
+	metricAt := func(id, period, basis string) reportCell {
 		for _, metric := range r.BankMetrics {
 			if metric.EntityID == id && metric.Period == period && (basis == "" || metric.Basis == basis) {
-				return metricText(metric)
+				return reportCell{Text: metricText(metric), Value: metric.Value}
 			}
 		}
-		return "—"
+		return reportCell{Text: "—"}
 	}
 
-	compare := reportTable{Headers: []string{"Measure", "Dec 2025", "Jun 2026", "Sep 2026", "Scope"},
-		NumericColumns: []int{1, 2, 3}, CurrentColumn: 3}
+	compare := reportTable{Headers: []string{"Measure", periodLabel(yearEnd, "Jan 2006"), periodLabel(previousQuarter, "Jan 2006"), periodLabel(currentPeriod, "Jan 2006"), "Scope"},
+		NumericColumns: []int{1, 2, 3}, CurrentColumn: 3, Periods: []string{"", yearEnd, previousQuarter, currentPeriod}}
 	for _, measure := range []struct{ id, label string }{
 		{bankStage2Rule, "Gross Stage 2 loan share"},
 		{bankStage3Rule, "Gross Stage 3 loan share"},
 	} {
 		basis, scope := "unconsolidated", "Bank only"
-		if metricAt(measure.id, "2026-09", basis) == "—" && metricAt(measure.id, "2026-09", "consolidated") != "—" {
+		if metricAt(measure.id, currentPeriod, basis).Text == "—" && metricAt(measure.id, currentPeriod, "consolidated").Text != "—" {
 			basis, scope = "consolidated", "Group"
 			switch r.companyTicker() {
 			case "BMRI", "BNGA", "BBRI":
 				scope = "Group (conventional staged loans)"
 			}
 		}
-		row := textCells(measure.label,
-			metricAt(measure.id, "2025", basis),
-			metricAt(measure.id, "2026-06", basis),
-			metricAt(measure.id, "2026-09", basis),
-			scope)
+		row := []reportCell{{Text: measure.label},
+			metricAt(measure.id, annualPeriod, basis),
+			metricAt(measure.id, previousQuarter, basis),
+			metricAt(measure.id, currentPeriod, basis),
+			{Text: scope}}
 		compare.Rows = append(compare.Rows, row)
 	}
-	observationValue := func(key, period, basis, unit string, scale float64) string {
+	observationValue := func(key, period, basis, unit string, scale float64) reportCell {
 		item, ok, _, _ := bankObservation(key, period, basis, r.bankObservations, r.bankConflicts)
 		if !ok || item.Unit != unit {
-			return "—"
+			return reportCell{Text: "—"}
 		}
 		switch unit {
 		case "%":
-			return fmt.Sprintf("%.2f%%", *item.Value)
+			return reportCell{Text: fmt.Sprintf("%.2f%%", *item.Value), Value: item.Value}
 		case "years":
-			return fmt.Sprintf("%.0f years", *item.Value)
+			return reportCell{Text: fmt.Sprintf("%.0f years", *item.Value), Value: item.Value}
 		default:
-			return fmt.Sprintf("%.2fT", *item.Value*scale)
+			value := *item.Value * scale
+			return reportCell{Text: fmt.Sprintf("%.2fT", value), Value: &value}
 		}
 	}
 	for _, measure := range []struct{ key, label, unit string }{
@@ -57,64 +69,64 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 		{"Maximum NII reduction relative to projected income", "Maximum NII reduction / projected income", "%"},
 		{"Capital adequacy ratio (KM1)", "Total capital ratio (CAR)", "%"},
 	} {
-		annual := observationValue(measure.key, "2025", "consolidated", measure.unit, 1e-6)
-		june := observationValue(measure.key, "2026-06", "consolidated", measure.unit, 1e-6)
-		september := observationValue(measure.key, "2026-09", "consolidated", measure.unit, 1e-6)
+		annual := observationValue(measure.key, annualPeriod, "consolidated", measure.unit, 1e-6)
+		june := observationValue(measure.key, previousQuarter, "consolidated", measure.unit, 1e-6)
+		september := observationValue(measure.key, currentPeriod, "consolidated", measure.unit, 1e-6)
 		if measure.key == "Capital adequacy ratio (KM1)" {
-			if annual == "—" {
-				annual = displayYearlyValue(r.yearlyObservation(measure.key, "2025-12", "consolidated", "%", "percent", 1), "percent")
+			if annual.Text == "—" {
+				annual = yearlyCitationCell(r.yearlyObservation(measure.key, yearEnd, "consolidated", "%", "percent", 1), "percent")
 			}
-			if september == "—" {
-				september = displayYearlyValue(r.yearlyObservation(measure.key, "2026-09", "consolidated", "%", "percent", 1), "percent")
+			if september.Text == "—" {
+				september = yearlyCitationCell(r.yearlyObservation(measure.key, currentPeriod, "consolidated", "%", "percent", 1), "percent")
 			}
 		}
-		compare.Rows = append(compare.Rows, textCells(measure.label,
-			annual, june, september, "Group"))
+		compare.Rows = append(compare.Rows, []reportCell{{Text: measure.label}, annual, june, september, {Text: "Group"}})
 	}
 
 	ratios := reportTable{
 		Title:          "Bank efficiency, credit & Pillar 3 ratios",
-		Headers:        []string{"Measure", "FY 2025", "Jun 2026", "Sep 2026", "Scope"},
+		Headers:        []string{"Measure", "FY " + annualPeriod, periodLabel(previousQuarter, "Jan 2006"), periodLabel(currentPeriod, "Jan 2006"), "Scope"},
 		NumericColumns: []int{1, 2, 3},
 		CurrentColumn:  3,
+		Periods:        []string{"", yearEnd, previousQuarter, currentPeriod},
 	}
 	for _, item := range []struct {
 		id, label, annualPeriod, scope, basis string
 	}{
-		{bankCIRRule, "Cost-to-income ratio", "2025", "Group", "consolidated"},
-		{bankLDRRule, "Loan-to-deposit ratio", "2025", "Bank only (accounting balances)", "unconsolidated"},
-		{bankCreditCostRule, "Credit cost ratio (YTD)", "2025", "Bank only", "unconsolidated"},
-		{bankNPLCoverageRule, "NPL coverage proxy", "2025", "Bank only", "unconsolidated"},
-		{bankDepositCostRule, "Deposit cost ratio (YTD)", "2025", "Group", "consolidated"},
-		{bankLeverageRatioRule, "Basel III leverage ratio", "2025", "Group", "consolidated"},
-		{bankLCRRule, "Liquidity coverage ratio (LCR)", "2025", "Group", "consolidated"},
-		{bankNSFRRule, "Net stable funding ratio (NSFR)", "2025", "Group", "consolidated"},
+		{bankCIRRule, "Cost-to-income ratio", annualPeriod, "Group", "consolidated"},
+		{bankLDRRule, "Loan-to-deposit ratio", annualPeriod, "Bank only (accounting balances)", "unconsolidated"},
+		{bankCreditCostRule, "Credit cost ratio (YTD)", annualPeriod, "Bank only", "unconsolidated"},
+		{bankNPLCoverageRule, "NPL coverage proxy", annualPeriod, "Bank only", "unconsolidated"},
+		{bankDepositCostRule, "Deposit cost ratio (YTD)", annualPeriod, "Group", "consolidated"},
+		{bankLeverageRatioRule, "Basel III leverage ratio", annualPeriod, "Group", "consolidated"},
+		{bankLCRRule, "Liquidity coverage ratio (LCR)", annualPeriod, "Group", "consolidated"},
+		{bankNSFRRule, "Net stable funding ratio (NSFR)", annualPeriod, "Group", "consolidated"},
 	} {
-		if item.id == bankCreditCostRule && metricAt(item.id, "2026-09", item.basis) == "—" &&
-			metricAt(item.id, "2026-09", "consolidated") != "—" {
+		if item.id == bankCreditCostRule && metricAt(item.id, currentPeriod, item.basis).Text == "—" &&
+			metricAt(item.id, currentPeriod, "consolidated").Text != "—" {
 			item.basis, item.scope = "consolidated", "Group"
 		}
 		if item.id == bankDepositCostRule && r.companyTicker() == "BMRI" {
 			item.scope = "Group (conventional deposit proxy)"
 		}
 		vAnnual := metricAt(item.id, item.annualPeriod, item.basis)
-		vJun := metricAt(item.id, "2026-06", item.basis)
-		vSep := metricAt(item.id, "2026-09", item.basis)
-		if vAnnual == "—" && vJun == "—" && vSep == "—" {
+		vJun := metricAt(item.id, previousQuarter, item.basis)
+		vSep := metricAt(item.id, currentPeriod, item.basis)
+		if vAnnual.Text == "—" && vJun.Text == "—" && vSep.Text == "—" {
 			continue
 		}
-		ratios.Rows = append(ratios.Rows, textCells(item.label, vAnnual, vJun, vSep, item.scope))
+		ratios.Rows = append(ratios.Rows, []reportCell{{Text: item.label}, vAnnual, vJun, vSep, {Text: item.scope}})
 	}
-	if published := observationValue("Published loan-to-deposit ratio", "2026-09", "unconsolidated", "%", 1); published != "—" {
-		ratios.Rows = append(ratios.Rows, textCells("Published regulatory loan-to-deposit ratio",
-			observationValue("Published loan-to-deposit ratio", "2025", "unconsolidated", "%", 1),
-			observationValue("Published loan-to-deposit ratio", "2026-06", "unconsolidated", "%", 1), published, "Bank only"))
+	if published := observationValue("Published loan-to-deposit ratio", currentPeriod, "unconsolidated", "%", 1); published.Text != "—" {
+		ratios.Rows = append(ratios.Rows, []reportCell{{Text: "Published regulatory loan-to-deposit ratio"},
+			observationValue("Published loan-to-deposit ratio", annualPeriod, "unconsolidated", "%", 1),
+			observationValue("Published loan-to-deposit ratio", previousQuarter, "unconsolidated", "%", 1), published, {Text: "Bank only"}})
 	}
 
-	peers := reportTable{Title: "Issuer-reported CASA at September 2026", Headers: []string{"Bank", "Share", "Reported scope"},
+	peers := reportTable{Title: "Issuer-reported CASA at " + periodLabel(currentPeriod, "January 2006"), Headers: []string{"Bank", "Share", "Reported scope"},
 		NumericColumns: []int{1}}
 	for _, item := range r.bankObservations {
-		if item.Key != "Reported CASA share" || item.Period != "2026-09" || item.Unit != "%" {
+		if item.Key != "Reported CASA share" || item.Period != currentPeriod || item.Unit != "%" || item.Value == nil {
 			continue
 		}
 		peers.Rows = append(peers.Rows, []reportCell{{Text: item.Subject, Links: r.sourceLinks(item.Source)},
@@ -132,7 +144,7 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 		},
 		Tables: []reportTable{compare, ratios, peers},
 	}
-	if r.companyTicker() != "BBCA" {
+	if r.companyTicker() != "BBCA" || currentPeriod != "2026-09" || year != 2025 {
 		section.Paragraphs = []reportCell{
 			{Label: "Credit", Text: "Staging ratios cover the disclosed loan balances. Read impairment stages alongside separately defined prudential NPLs."},
 			{Label: "Capital", Text: "Capital and liquidity ratios on a group basis come from the consolidated KM1 disclosure."},

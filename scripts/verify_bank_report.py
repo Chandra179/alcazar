@@ -42,7 +42,6 @@ REQUIRED_SECTIONS = [
     "yearly-cover",
     "yearly-charts-growth",
     "yearly-charts-outcomes",
-    "year-2026",
     "yearly-bank-risk",
     "yearly-bank-scenarios",
     "yearly-glossary",
@@ -96,8 +95,6 @@ REQUIRED_SCENARIO_INPUTS = [
 ]
 
 REQUIRED_INTERIM_MEASURES = [
-    "Group · January–September profit",
-    "Group · January–September profit · per share",
     "Loans · group (IDR T)",
     "Capital adequacy · group",
     "Return on equity",
@@ -331,10 +328,16 @@ def verify(company: str) -> tuple[list[str], dict]:
                         )
                     prev_by_metric[bal_key] = (yr, val)
 
-    interim = current_rows(sections.get("year-2026", {}))
-    require_indicators(interim, REQUIRED_INTERIM_MEASURES, "year-2026", errors)
+    interim_section = next((s for s in sections.values() if s.get("kind") == "interim"), {})
+    interim_id = interim_section.get("id", "interim")
+    interim = current_rows(interim_section)
+    require_indicators(interim, REQUIRED_INTERIM_MEASURES, interim_id, errors)
+    for suffix in (" profit", " profit · per share"):
+        if not any(label.startswith("Group · January–") and label.endswith(suffix) and _parse_num(value) is not None
+                   for label, value in interim.items()):
+            errors.append(f"{interim_id} missing matched group{suffix}")
     if all(_parse_num(interim.get(f"Return on assets ({basis} tax)", "")) is None for basis in ("before", "after")):
-        errors.append("year-2026 missing a numeric and scope-labeled return on assets")
+        errors.append(f"{interim_id} missing a numeric and scope-labeled return on assets")
     risk = sections.get("yearly-bank-risk", {})
     require_indicators(current_rows(risk), REQUIRED_BANK_RISK_METRICS, "yearly-bank-risk", errors)
     peer_rows = {}

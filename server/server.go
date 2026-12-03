@@ -65,16 +65,32 @@ func runHTTPServer() error {
 		return fmt.Errorf("initialize BBCA financial data: %w", err)
 	}
 
-	badgerDB, err := store.NewBadger(cfg.Badger.Dir)
-	if err != nil {
+	dev := appEnvironment == "dev"
+	var sample gin.HandlerFunc
+	if dev {
+		if err := store.EnsureExampleSchema(context.Background(), db); err != nil {
+			return fmt.Errorf("initialize dev example: %w", err)
+		}
+		sample = example.NewDependencies(&example.DependenciesConfig{Logger: log, DB: db}).HandleExample
+	}
+	var issuer string
+	err = db.QueryRow("SELECT ticker FROM financial_issuer WHERE singleton = 1").Scan(&issuer)
+	if err != nil && !errors.Is(err, sql.ErrNoRows) {
 		return err
 	}
-	defer func() { _ = badgerDB.Close() }()
+	if issuer != "" && issuer != "BBCA" {
+		return fmt.Errorf("BBCA API cannot serve the %s database", issuer)
+	}
+	if dev && issuer == "" {
+		var hasDocuments bool
+		if err := db.QueryRow("SELECT EXISTS (SELECT 1 FROM financial_documents)").Scan(&hasDocuments); err != nil {
+			return err
+		}
+		if hasDocuments {
+			return fmt.Errorf("verify and bind the financial database to BBCA before serving it")
+		}
+	}
 
-	exampleDeps := example.NewDependencies(&example.DependenciesConfig{
-		Logger: log,
-		DB:     db,
-	})
 	financialDeps := financials.NewDependencies(&financials.DependenciesConfig{DB: db})
 	middlewareDeps := middleware.NewDependencies(log)
 
@@ -82,13 +98,12 @@ func runHTTPServer() error {
 		Logger:            log,
 		RequestLog:        middlewareDeps.RequestLog(cfg.Middleware.RequestLog),
 		RequestBodyLimit:  middleware.RequestBodyLimit(cfg.HTTP.MaxBodySizeInBytes),
-		Readiness:         readinessHandler(db, badgerDB),
-		Example:           exampleDeps.HandleExample,
-		FinancialCoverage: financialDeps.HandleCoverage,
-		FinancialPeriods:  financialDeps.HandlePeriods,
-		FinancialFacts:    financialDeps.HandleFacts,
-		FinancialMetrics:  financialDeps.HandleMetrics,
-		FinancialPrompts:  financialDeps.HandlePrompts,
+		Readiness:         readinessHandler(db, dev),
+		Example:           sample,
+		FinancialCoverage: requireFinancialData(db, dev, financialDeps.HandleCoverage),
+		FinancialPeriods:  requireFinancialData(db, dev, financialDeps.HandlePeriods),
+		FinancialFacts:    requireFinancialData(db, dev, financialDeps.HandleFacts),
+		FinancialMetrics:  requireFinancialData(db, dev, financialDeps.HandleMetrics),
 	}).New()
 
 	httpServer := &http.Server{
@@ -127,17 +142,39 @@ func runHTTPServer() error {
 	}
 }
 
-type readinessStore interface {
-	IsClosed() bool
+func financialReady(ctx context.Context, db *sql.DB, dev bool) bool {
+	if dev {
+		return db.PingContext(ctx) == nil
+	}
+	var ready bool
+	err := db.QueryRowContext(ctx, `SELECT
+		EXISTS (SELECT 1 FROM financial_issuer WHERE ticker = 'BBCA')
+		AND EXISTS (SELECT 1 FROM fundamental_entities)
+		AND EXISTS (SELECT 1 FROM financial_facts WHERE status = 'approved')`).Scan(&ready)
+	return err == nil && ready
 }
 
-func readinessHandler(db *sql.DB, badgerDB readinessStore) gin.HandlerFunc {
+func requireFinancialData(db *sql.DB, dev bool, handler gin.HandlerFunc) gin.HandlerFunc {
 	return func(c *gin.Context) {
-		if err := db.PingContext(c.Request.Context()); err != nil || badgerDB.IsClosed() {
+		ctx, cancel := context.WithTimeout(c.Request.Context(), time.Second)
+		ready := financialReady(ctx, db, dev)
+		cancel()
+		if !ready {
+			c.JSON(http.StatusServiceUnavailable, gin.H{"error": "financial data is not ready"})
+			return
+		}
+		handler(c)
+	}
+}
+
+func readinessHandler(db *sql.DB, dev bool) gin.HandlerFunc {
+	return func(c *gin.Context) {
+		ctx, cancel := context.WithTimeout(c.Request.Context(), time.Second)
+		defer cancel()
+		if !financialReady(ctx, db, dev) {
 			c.JSON(http.StatusServiceUnavailable, gin.H{"status": "not_ready"})
 			return
 		}
-
 		c.JSON(http.StatusOK, gin.H{"status": "ready"})
 	}
 }

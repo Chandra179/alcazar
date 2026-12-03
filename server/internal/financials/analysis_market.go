@@ -205,6 +205,15 @@ func annualMarketMetrics(report *AnalysisReport, row analysisPeriod, prior strin
 	if period <= report.listingYear() {
 		return results
 	}
+	rights := report.findObservation("Rights entitlements per opening share", ticker, period, "market", "shares/share")
+	if rights.Value != nil && *rights.Value > 0 {
+		for _, id := range []string{"nominal-shareholder-return", "real-return-after-inflation"} {
+			results[id] = Metric{EntityID: id, Period: period, Unit: "%", Status: "incomplete_corporate_action",
+				Reason: "A rights issue occurred. A full shareholder return requires a reviewed rights valuation and a holding-period convention.",
+				Inputs: map[string]any{"rights_entitlement": rights}}
+		}
+		return results
+	}
 	open, earned := find("Year-end close", prior), find("Dividends earned", period)
 	if open.Value != nil && *open.Value > 0 && earned.Value != nil && *earned.Value >= 0 {
 		nominal := shareholderReturn(*open.Value, *close.Value, *earned.Value)

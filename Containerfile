@@ -1,11 +1,11 @@
-FROM docker.io/library/golang:1.27 AS build
+FROM docker.io/library/golang:1.26.5 AS build
 
 WORKDIR /src
 
 COPY go.mod go.sum ./
 RUN go mod download
 
-COPY . .
+COPY server ./server
 RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/alcazar-server ./server/cmd/example
 
 FROM docker.io/library/alpine:3.22
@@ -20,8 +20,7 @@ COPY --from=build --chown=alcazar:alcazar /out/alcazar-server /app/alcazar-serve
 COPY --from=build --chown=alcazar:alcazar /src/server/config /app/server/config
 
 ENV APP_ENVIRONMENT=prd \
-    SQLITE_DSN=/data/alcazar.db \
-    BADGER_DIR=/data/alcazar
+    SQLITE_DSN=/data/alcazar.db
 
 EXPOSE 8080
 VOLUME ["/data"]

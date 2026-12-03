@@ -2,13 +2,12 @@ GO ?= go
 GOLANGCI_LINT ?= golangci-lint
 NPM ?= npm
 PODMAN ?= podman
-WRANGLER ?= npx --yes wrangler
+WRANGLER ?= npx --yes wrangler@4.170.0
 WRANGLER_CONFIG ?= wrangler.jsonc
 
 BINARY ?= bin/alcazar-server
 APP_ENVIRONMENT ?= dev
 SQLITE_DSN ?= alcazar.db
-BADGER_DIR ?= alcazar
 
 .PHONY: all build run test lint fmt tidy verify migrate-up podman-build \
 	web-install web-dev web-build web-lint web-typecheck cf-local cf-deploy
@@ -20,13 +19,13 @@ build:
 	CGO_ENABLED=0 $(GO) build -trimpath -o "$(BINARY)" ./server/cmd/example
 
 run:
-	APP_ENVIRONMENT="$(APP_ENVIRONMENT)" SQLITE_DSN="$(SQLITE_DSN)" BADGER_DIR="$(BADGER_DIR)" $(GO) run ./server/cmd/example
+	APP_ENVIRONMENT="$(APP_ENVIRONMENT)" SQLITE_DSN="$(SQLITE_DSN)" $(GO) run ./server/cmd/example
 
 test:
-	$(GO) test -short -race -count=1 ./...
+	$(GO) test -short -race -count=1 ./server/...
 
 lint:
-	$(GOLANGCI_LINT) run ./...
+	$(GOLANGCI_LINT) run ./server/...
 
 fmt:
 	gofmt -w $$(find server -type f -name '*.go' -print)
@@ -38,7 +37,7 @@ verify:
 	$(GO) mod verify
 
 migrate-up:
-	$(GO) run github.com/pressly/goose/v3/cmd/goose@latest -dir server/store/migrations/sqlite sqlite3 "$(SQLITE_DSN)" up
+	$(GO) run -tags no_azuresql,no_clickhouse,no_libsql,no_mssql,no_mysql,no_postgres,no_vertica,no_ydb github.com/pressly/goose/v3/cmd/goose@v3.29.0 -dir server/store/migrations/sqlite sqlite3 "$(SQLITE_DSN)" up
 
 podman-build:
 	$(PODMAN) build -t alcazar-server .
@@ -61,7 +60,11 @@ web-typecheck:
 cf-local: web-build
 	$(WRANGLER) dev -c $(WRANGLER_CONFIG) --local
 
-cf-deploy: web-build
+verify-reports:
+	python3 scripts/verify_bank_report.py bbca bbri bmri bnga nisp
+
+.PHONY: verify-reports
+cf-deploy: verify-reports web-build
 	$(WRANGLER) deploy -c $(WRANGLER_CONFIG)
 
 include scripts/bbca.mk

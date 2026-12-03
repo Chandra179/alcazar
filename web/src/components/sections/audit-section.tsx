@@ -1,8 +1,5 @@
 import { ChevronDown, ExternalLink, Search, X } from "lucide-react"
-import katex from "katex"
-import { memo, useMemo, useState } from "react"
-
-import "katex/dist/katex.min.css"
+import { lazy, Suspense, useMemo, useState } from "react"
 
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -33,28 +30,7 @@ function statusVariant(status: string): "positive" | "warning" | "negative" | "o
   return "outline"
 }
 
-function formulaLatex(expression: string): string {
-  return expression.replace(/\b[a-z][a-z0-9_]*\b/g, (name) => {
-    if (["sum", "over", "same"].includes(name)) return `\\text{${name}}`
-    return `\\text{${name.replaceAll("_", " ")}}`
-  }).replaceAll("*", "\\times ")
-}
-
-const Formula = memo(function Formula({ expression, latex }: { expression: string; latex?: string }) {
-  const html = katex.renderToString(latex || formulaLatex(expression), {
-    displayMode: true,
-    throwOnError: false,
-  })
-
-  return (
-    <div
-      className="audit-formula min-w-0 overflow-x-auto rounded-md bg-muted px-2 py-3 sm:px-4 sm:py-5"
-      role="img"
-      aria-label={expression}
-      dangerouslySetInnerHTML={{ __html: html }}
-    />
-  )
-})
+const Formula = lazy(() => import("./audit-formula"))
 
 const formulaCategories: Record<string, string> = {
   "bank-net-interest-margin": "Bank profitability",
@@ -252,7 +228,9 @@ export function AuditSection({ glossary, rules, sources, industry }: AuditSectio
                     )}
                     <h3 className="text-base leading-snug font-semibold">{rule.name ?? rule.description ?? rule.id}</h3>
                   </header>
-                  <Formula expression={rule.formula ?? ""} latex={rule.formula_latex} />
+                  <Suspense fallback={<code>{rule.formula}</code>}>
+                    <Formula expression={rule.formula ?? ""} latex={rule.formula_latex} />
+                  </Suspense>
                   {rule.name && rule.description && rule.description !== rule.name && (
                     <p className="text-sm leading-relaxed text-muted-foreground">{rule.description}</p>
                   )}

@@ -35,7 +35,7 @@ func (r *AnalysisReport) sourceLinks(keys ...string) []reportLink {
 	var links []reportLink
 	for _, key := range keys {
 		if src, ok := r.Sources[key]; ok {
-			links = append(links, reportLink{src.Title + " · " + src.Where, src.URL})
+			links = append(links, reportLink{Text: src.Title + " · " + src.Where, URL: src.URL})
 		}
 	}
 	return links

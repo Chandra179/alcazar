@@ -5,6 +5,7 @@ export interface ReportLink {
 
 export interface ReportCell {
   text: string
+  value?: number
   links?: ReportLink[]
   label?: string
   changed?: boolean
@@ -22,6 +23,7 @@ export interface ReportTable {
   rows: ReportCell[][]
   numeric_columns?: number[]
   current_column?: number
+  periods?: string[]
   layout?: TableLayout
 }
 

@@ -29,14 +29,15 @@ def render_pdf(html_path: Path, output_path: Path) -> None:
             browser,
             "--headless=new",
             "--disable-gpu",
-            "--no-sandbox",
             "--no-pdf-header-footer",
             f"--user-data-dir={Path(directory, 'chrome-profile').resolve()}",
             f"--print-to-pdf={draft.resolve()}",
             html_path.resolve().as_uri(),
         ]
         try:
-            subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+            subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, timeout=120)
+        except subprocess.TimeoutExpired as error:
+            raise SystemExit("Chrome PDF export timed out.") from error
         except subprocess.CalledProcessError as error:
             raise SystemExit(f"Chrome PDF export failed ({error.returncode})\n{error.stderr.strip()}") from error
         if not draft.is_file() or not draft.stat().st_size:

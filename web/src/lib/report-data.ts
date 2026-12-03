@@ -18,8 +18,13 @@ export function parseMetricNumber(raw: string): number | null {
     .replace(/T$/i, "")
     .replace(/\s*Rp$/i, "")
     .replace(/\s*pp$/i, "")
-  const num = Number.parseFloat(normalized)
+  if (!/^[+-]?(?:\d+(?:\.\d+)?|\.\d+)$/.test(normalized.trim())) return null
+  const num = Number(normalized)
   return Number.isFinite(num) ? num : null
+}
+
+export function reportCellNumber(cell?: ReportCell): number | null {
+  return cell?.value != null && Number.isFinite(cell.value) ? cell.value : parseMetricNumber(cell?.text ?? "")
 }
 
 export function getReportTicker(report: AnalysisReport): string {
@@ -98,7 +103,7 @@ export function extractAnnualSeries(report: AnalysisReport): AnnualPoint[] {
         const row = table.rows[i]
         if (row.length <= col || isGroupRow(table, i, row)) continue
         const name = row[0].text.trim()
-        const val = parseMetricNumber(row[col].text)
+        const val = reportCellNumber(row[col])
         if (val === null) continue
 
         switch (name) {
@@ -155,7 +160,7 @@ export function extractAnnualSeries(report: AnalysisReport): AnnualPoint[] {
   if (baseProfit) {
     for (const point of points) {
       if (point.profit !== null && point.profit > 0) {
-        point.profitIndex = Number(((point.profit / baseProfit) * 100).toFixed(2))
+        point.profitIndex = (point.profit / baseProfit) * 100
       }
     }
   }
@@ -171,7 +176,7 @@ export function extractAnnualSeries(report: AnalysisReport): AnnualPoint[] {
     points[returnBase].returnIndex = cumulative
     for (const point of points.slice(returnBase + 1)) {
       cumulative *= 1 + point.totalReturn! / 100
-      point.returnIndex = Number(cumulative.toFixed(2))
+      point.returnIndex = cumulative
     }
   }
 
@@ -185,8 +190,8 @@ export function computeMedian(values: (number | null)[]): number | null {
   return valid.length % 2 === 0 ? (valid[mid - 1] + valid[mid]) / 2 : valid[mid]
 }
 
-export function extractRowValue(section: ReportSection | undefined, measurePrefix: string): string {
-  if (!section) return "—"
+export function extractRowCell(section: ReportSection | undefined, measurePrefix: string): ReportCell | undefined {
+  if (!section) return undefined
   for (const table of section.tables ?? []) {
     const col =
       table.current_column && table.current_column > 0
@@ -194,11 +199,14 @@ export function extractRowValue(section: ReportSection | undefined, measurePrefi
         : Math.max(0, table.headers.length - 1)
     for (const row of table.rows) {
       if (row[0]?.text.startsWith(measurePrefix) && row[col]?.text) {
-        return row[col].text
+        return row[col]
       }
     }
   }
-  return "—"
+}
+
+export function extractRowValue(section: ReportSection | undefined, measurePrefix: string): string {
+  return extractRowCell(section, measurePrefix)?.text ?? "—"
 }
 
 export function extractRowDelta(section: ReportSection | undefined, measurePrefix: string): string {
