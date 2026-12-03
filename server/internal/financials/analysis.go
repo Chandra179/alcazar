@@ -322,7 +322,7 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 
 	fy25 := report.Annual[len(report.Annual)-1]
 	fy24 := report.Annual[len(report.Annual)-2]
-	report.Results = analysisResultsForTicker(report.companyTicker(), fy24, fy25, evidence.Observations, facts)
+	report.Results = analysisResultsForProfile(profile, fy24, fy25, evidence.Observations, facts)
 	addBankValuation(report)
 	addInsurerFloatProxies(report)
 	if !evidence.PartialRuleAssessments && len(evidence.Rules) != len(catalog) {
@@ -639,10 +639,10 @@ func derived(id, period, unit string, value float64, inputs map[string]any) Metr
 }
 
 func analysisResults(fy24, fy25 analysisPeriod, items []analysisObservation, facts map[string][]periodFact) map[string]Metric {
-	return analysisResultsForTicker("BBCA", fy24, fy25, items, facts)
+	return analysisResultsForProfile(defaultBBCAProfile(), fy24, fy25, items, facts)
 }
 
-func analysisResultsForTicker(ticker string, fy24, fy25 analysisPeriod, items []analysisObservation, facts map[string][]periodFact) map[string]Metric {
+func analysisResultsForProfile(profile CompanyProfile, fy24, fy25 analysisPeriod, items []analysisObservation, facts map[string][]periodFact) map[string]Metric {
 	results := make(map[string]Metric)
 	for _, rule := range []string{"earnings-per-share", "return-on-assets", "return-on-equity", "effective-tax-rate",
 		"total-liabilities-to-equity", "net-change-in-cash", "capital-expenditure-to-net-earnings", "net-profit-margin"} {
@@ -652,13 +652,13 @@ func analysisResultsForTicker(ticker string, fy24, fy25 analysisPeriod, items []
 	}
 	obs := func(key, period, basis, unit string) (float64, any, bool) {
 		for _, item := range items {
-			if item.Subject == ticker && item.Period == period && item.Key == key && item.Basis == basis && item.Unit == unit {
+			if item.Subject == profile.Ticker && item.Period == period && item.Key == key && item.Basis == basis && item.Unit == unit {
 				return *item.Value, item, true
 			}
 		}
 		return 0, nil, false
 	}
-	for id, metric := range annualMarketMetrics(&AnalysisReport{Observations: items}, fy25, fy24.Period) {
+	for id, metric := range annualMarketMetrics(&AnalysisReport{Company: &profile, Observations: items}, fy25, fy24.Period) {
 		results[id] = metric
 	}
 	for _, row := range []analysisPeriod{fy24, fy25} {

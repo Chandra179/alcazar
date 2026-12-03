@@ -2,6 +2,98 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 1113e2466980ce24c5972b91d2b0f24b0481327f14491411446c6d6225f8652f
 partial_rule_assessments: true
 sources:
+  audited-parent-equity-2009:
+    title: BBRI audited FY2010
+    url: https://ir-bri.com/misc/QR/2010/Full_Year_2010_Financial_Statement_Audited_Full_Report.pdf#page=9
+    where: Consolidated equity with no non-controlling interest
+  audited-parent-equity-2010:
+    title: BBRI audited FY2010
+    url: https://ir-bri.com/misc/QR/2010/Full_Year_2010_Financial_Statement_Audited_Full_Report.pdf#page=9
+    where: Consolidated equity with no non-controlling interest
+  audited-parent-equity-2011:
+    title: BBRI audited FY2011
+    url: https://ir-bri.com/misc/QR/2011/Full%20Year%202011%20Financial%20Statement%20(Full%20Report).pdf#page=8
+    where: Consolidated equity attributable to owners of the parent
+  audited-parent-equity-2012:
+    title: BBRI audited FY2012
+    url: https://ir-bri.com/misc/QR/2012/Full_Year_2012_Financial_Statement_AuditedFullReport.pdf#page=8
+    where: Consolidated equity attributable to owners of the parent
+  audited-parent-equity-2013:
+    title: BBRI audited FY2013
+    url: https://ir-bri.com/misc/QR/2013/Full_Year_2013_Financial_Statement_Audited-FullReport.pdf#page=9
+    where: Consolidated equity attributable to owners of the parent
+  audited-parent-equity-2014:
+    title: BBRI audited FY2015
+    url: https://ir-bri.com/misc/QR/2015/Full_Year_2015_Financial_Statement_Full_Report_Audited2__.pdf#page=9
+    where: Consolidated equity attributable to owners of the parent (restated comparator)
+  audited-parent-equity-2015:
+    title: BBRI audited FY2015
+    url: https://ir-bri.com/misc/QR/2015/Full_Year_2015_Financial_Statement_Full_Report_Audited2__.pdf#page=9
+    where: Consolidated equity attributable to owners of the parent
+  audited-restated-equity-2013:
+    title: BBRI audited FY2015
+    url: https://ir-bri.com/misc/QR/2015/Full_Year_2015_Financial_Statement_Full_Report_Audited2__.pdf#page=9
+    where: Restated opening parent equity for FY2014
+  audited-assets-2009:
+    title: BBRI audited FY2010
+    url: https://ir-bri.com/misc/QR/2010/Full_Year_2010_Financial_Statement_Audited_Full_Report.pdf#page=6
+    where: Consolidated opening total assets for FY2010
+  year-end-close-2009:
+    title: BBRI annual report FY2009
+    url: https://ir-bri.com/misc/AR/2009AnnualReportBBRIsep10b.pdf#page=13
+    where: Quarter IV close divided by ten for the January 2011 and November 2017 splits
+  year-end-close-2010:
+    title: BBRI annual report FY2011
+    url: https://ir-bri.com/misc/AR/BRI_2011_Annual_Report.pdf#page=14
+    where: Quarter IV close divided by five for the November 2017 split
+  year-end-close-2011:
+    title: BBRI annual report FY2011
+    url: https://ir-bri.com/misc/AR/BRI_2011_Annual_Report.pdf#page=14
+    where: Quarter IV close divided by five for the November 2017 split
+  year-end-close-2012:
+    title: BBRI annual report FY2013
+    url: https://ir-bri.com/misc/AR/BANK_BRI_Annual_Report_2013.pdf#page=75
+    where: Quarter IV close divided by five for the November 2017 split
+  year-end-close-2013:
+    title: BBRI annual report FY2013
+    url: https://ir-bri.com/misc/AR/BANK_BRI_Annual_Report_2013.pdf#page=75
+    where: Quarter IV close divided by five for the November 2017 split
+  year-end-close-2014:
+    title: BBRI annual report FY2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=28
+    where: Quarter IV close divided by five for the November 2017 split
+  year-end-close-2015:
+    title: BBRI annual report FY2015
+    url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=29
+    where: Quarter IV close divided by five for the November 2017 split
+  year-end-close-2016:
+    title: BBRI annual report FY2017
+    url: https://ir-bri.com/misc/AR/AR-BRI-2017-English-new.pdf#page=28
+    where: Quarter IV close already adjusted for the November 2017 split
+  year-end-close-2017:
+    title: BBRI annual report FY2017
+    url: https://ir-bri.com/misc/AR/AR-BRI-2017-English-new.pdf#page=28
+    where: Quarter IV close on the post-split share basis
+  paid-dividend-2018:
+    title: BBRI annual report FY2018
+    url: https://ir-bri.com/misc/AR/AR-BRI-EN-2018.pdf#page=295
+    where: Actual cash dividend per share for FY2017 paid in April 2018
+  paid-dividend-2019:
+    title: BBRI annual report FY2019
+    url: https://www.ir-bri.com/misc/AR/AR-BBRI-2019-EN.pdf#page=300
+    where: Dividend payout table for the FY2018 distribution paid in June 2019
+  paid-dividend-2020:
+    title: BBRI annual report FY2020
+    url: https://ir-bri.com/misc/AR/AR2020-BBRI.pdf#page=369
+    where: Dividend payout table for the FY2019 distribution paid in March 2020
+  paid-dividend-2021:
+    title: BBRI annual report FY2021
+    url: https://ir-bri.com/misc/AR/Final-AR-BRI-2021-English-Version-R.pdf#page=389
+    where: FY2020 declared cash dividend per share paid in 2021
+  historical-dividends:
+    title: BBRI annual report FY2017
+    url: https://ir-bri.com/misc/AR/AR-BRI-2017-English-new.pdf#page=32
+    where: Actual distributions per share. Pre-November 2017 payments are adjusted for the 2017 split and pre-January 2011 amounts for both splits.
   financial-position-2015:
     title: BBRI AR 2015
     url: https://ir-bri.com/misc/AR-BRI-2015-FULL-Bhs.Inggris-small.pdf#page=26
@@ -270,6 +362,262 @@ sources:
     url: https://www.bps.go.id/id/statistics-table/1/OTE0IzE%3D/tingkat-inflasi-harga-
     where: December row, calendar-year headline inflation
 observations:
+- key: Year-end close
+  period: '2009'
+  basis: market
+  unit: IDR/share
+  value: 765
+  source: year-end-close-2009
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 1050
+  source: year-end-close-2010
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 1350
+  source: year-end-close-2011
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 1390
+  source: year-end-close-2012
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 1450
+  source: year-end-close-2013
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 2330
+  source: year-end-close-2014
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 2285
+  source: year-end-close-2015
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 2335
+  source: year-end-close-2016
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Year-end close
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 3640
+  source: year-end-close-2017
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 17.801
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 14.008
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 24.456
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 45.046
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 51.444
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 58.96
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 62.332
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Cash dividends paid
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 85.722
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 17.801
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 14.008
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 24.456
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 45.046
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 51.444
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 58.96
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 62.332
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Dividends earned
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 85.722
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 18.601
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 24.456
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 45.046
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 51.444
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 58.96
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 62.332
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Fiscal dividends
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 85.722
+  source: historical-dividends
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
 - key: Basic EPS on 2025 share basis
   period: '2011'
   basis: consolidated
@@ -831,256 +1179,96 @@ observations:
   period: '2020'
   basis: market
   unit: IDR/share
-  value: 96.49
-  source: issuer-dividend
+  value: 98.90
+  source: paid-dividend-2021
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Cash dividends paid
   period: '2021'
   basis: market
   unit: IDR/share
-  value: 96.49
-  source: issuer-dividend
+  value: 98.90
+  source: paid-dividend-2021
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Dividends earned
   period: '2021'
   basis: market
   unit: IDR/share
-  value: 96.49
-  source: issuer-dividend
+  value: 98.90
+  source: paid-dividend-2021
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Fiscal dividends
   period: '2019'
   basis: market
   unit: IDR/share
-  value: 164.1
-  source: issuer-dividend
+  value: 168.11
+  source: paid-dividend-2020
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Cash dividends paid
   period: '2020'
   basis: market
   unit: IDR/share
-  value: 164.1
-  source: issuer-dividend
+  value: 168.11
+  source: paid-dividend-2020
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Dividends earned
   period: '2020'
   basis: market
   unit: IDR/share
-  value: 164.1
-  source: issuer-dividend
+  value: 168.11
+  source: paid-dividend-2020
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Fiscal dividends
   period: '2018'
   basis: market
   unit: IDR/share
-  value: 128.95
-  source: issuer-dividend
+  value: 131.17
+  source: paid-dividend-2019
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Cash dividends paid
   period: '2019'
   basis: market
   unit: IDR/share
-  value: 128.95
-  source: issuer-dividend
+  value: 131.17
+  source: paid-dividend-2019
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Dividends earned
   period: '2019'
   basis: market
   unit: IDR/share
-  value: 128.95
-  source: issuer-dividend
+  value: 131.17
+  source: paid-dividend-2019
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Fiscal dividends
   period: '2017'
   basis: market
   unit: IDR/share
-  value: 104.14
-  source: issuer-dividend
+  value: 106.75
+  source: paid-dividend-2018
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Cash dividends paid
   period: '2018'
   basis: market
   unit: IDR/share
-  value: 104.14
-  source: issuer-dividend
+  value: 106.75
+  source: paid-dividend-2018
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Dividends earned
   period: '2018'
   basis: market
   unit: IDR/share
-  value: 104.14
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Fiscal dividends
-  period: '2016'
-  basis: market
-  unit: IDR/share
-  value: 83.63
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Cash dividends paid
-  period: '2017'
-  basis: market
-  unit: IDR/share
-  value: 83.63
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Dividends earned
-  period: '2017'
-  basis: market
-  unit: IDR/share
-  value: 83.63
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Fiscal dividends
-  period: '2015'
-  basis: market
-  unit: IDR/share
-  value: 60.81
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Cash dividends paid
-  period: '2016'
-  basis: market
-  unit: IDR/share
-  value: 60.81
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Dividends earned
-  period: '2016'
-  basis: market
-  unit: IDR/share
-  value: 60.81
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Fiscal dividends
-  period: '2014'
-  basis: market
-  unit: IDR/share
-  value: 57.52
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Cash dividends paid
-  period: '2015'
-  basis: market
-  unit: IDR/share
-  value: 57.52
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Dividends earned
-  period: '2015'
-  basis: market
-  unit: IDR/share
-  value: 57.52
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Fiscal dividends
-  period: '2013'
-  basis: market
-  unit: IDR/share
-  value: 50.21
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Cash dividends paid
-  period: '2014'
-  basis: market
-  unit: IDR/share
-  value: 50.21
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Dividends earned
-  period: '2014'
-  basis: market
-  unit: IDR/share
-  value: 50.21
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Fiscal dividends
-  period: '2012'
-  basis: market
-  unit: IDR/share
-  value: 43.95
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Cash dividends paid
-  period: '2013'
-  basis: market
-  unit: IDR/share
-  value: 43.95
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Dividends earned
-  period: '2013'
-  basis: market
-  unit: IDR/share
-  value: 43.95
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Fiscal dividends
-  period: '2011'
-  basis: market
-  unit: IDR/share
-  value: 23.86
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Cash dividends paid
-  period: '2012'
-  basis: market
-  unit: IDR/share
-  value: 23.86
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Dividends earned
-  period: '2012'
-  basis: market
-  unit: IDR/share
-  value: 23.86
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Cash dividends paid
-  period: '2011'
-  basis: market
-  unit: IDR/share
-  value: 13.67
-  source: issuer-dividend
-  subject: BBRI
-  share_basis: november-2017-split-share-basis
-- key: Dividends earned
-  period: '2011'
-  basis: market
-  unit: IDR/share
-  value: 13.67
-  source: issuer-dividend
+  value: 106.75
+  source: paid-dividend-2018
   subject: BBRI
   share_basis: november-2017-split-share-basis
 - key: Net interest margin
@@ -1638,6 +1826,69 @@ observations:
   source: bps-dec-series
   subject: BBRI
 statement_inputs:
+- period: '2009'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2009
+  values:
+    common_shareholders_equity: 27257381
+- period: '2010'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2010
+  values:
+    common_shareholders_equity: 36673110
+- period: '2011'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2011
+  values:
+    common_shareholders_equity: 49774560
+- period: '2012'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2012
+  values:
+    common_shareholders_equity: 64806758
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2013
+  values:
+    common_shareholders_equity: 79163671
+- period: '2014'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2014
+  values:
+    common_shareholders_equity: 97530650
+- period: '2015'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2015
+  values:
+    common_shareholders_equity: 112832861
+- period: '2013'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-restated-equity-2013
+  values:
+    restated_common_shareholders_equity: 79411841
+- period: '2009'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-assets-2009
+  values:
+    total_assets: 316947029
 - period: '2011'
   basis: consolidated
   audit: audited
