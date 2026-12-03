@@ -15221,14 +15221,37 @@
         ],
         "source": "Benjamin Graham, The Intelligent Investor (2003 edition), chapters 3, 11, 13-15, and 17; Jason Zweig, commentary on chapter 14."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "price-earnings-ratio",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires a reviewed year-end close and positive basic EPS on the same split basis."
+        "value": 6.2156889433328795,
+        "unit": "×",
+        "status": "calculated",
+        "inputs": {
+          "close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 1370,
+            "source": "year-end-close-2025",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          },
+          "eps": {
+            "key": "Basic EPS on 2025 share basis",
+            "period": "2025",
+            "basis": "consolidated",
+            "unit": "IDR/share",
+            "value": 220.41,
+            "source": "financial-highlights-2025",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          }
+        }
       }
     },
     {
@@ -15247,14 +15270,61 @@
         ],
         "source": "Benjamin Graham, The Intelligent Investor (2003 edition), chapter 14 and commentary on chapter 14; Benjamin Graham and David Dodd, Security Analysis, Sixth Edition (2008), Part VI, chapter 42."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "price-to-book-ratio",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires a reviewed year-end close and positive book value per common share on the same split basis."
+        "value": 0.7167732609293702,
+        "unit": "×",
+        "status": "calculated",
+        "inputs": {
+          "book_value_per_share": 1911.343621026898,
+          "close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 1370,
+            "source": "year-end-close-2025",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          },
+          "common_equity": {
+            "id": "",
+            "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=14",
+            "document_path": "NISP audited 2025",
+            "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=14",
+            "page_number": 0,
+            "source_locator": "Total equity less non-controlling interests on the consolidated statement",
+            "period": "2025",
+            "period_end": "2025-12-31",
+            "period_type": "instant",
+            "raw_label": "",
+            "raw_value": "",
+            "evidence_text": "",
+            "canonical_key": "common_shareholders_equity",
+            "normalized_value": "43856347",
+            "currency": "IDR",
+            "unit": "millions",
+            "reporting_basis": "consolidated",
+            "audited_status": "audited",
+            "extraction_method": "",
+            "status": "reviewed",
+            "review_note": "Reviewed statement input"
+          },
+          "shares": {
+            "key": "Closing common shares ex treasury",
+            "period": "2025",
+            "basis": "consolidated",
+            "unit": "shares",
+            "value": 22945296972,
+            "source": "latest-share-count",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          }
+        }
       }
     },
     {
@@ -15269,14 +15339,37 @@
         "applies_when": "Use a clearly labeled trailing or expected annual dividend and a positive share price. Dividends can be reduced or suspended, and a high yield may result from a falling share price; assess coverage, business condition, and valuation rather than treating yield as guaranteed income or proof of a bargain.",
         "source": "Benjamin Graham, The Intelligent Investor (2003 edition), chapter 3; Benjamin Graham and David Dodd, Security Analysis, Sixth Edition (2008), Part IV, chapter 29."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "dividend-yield",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires a reviewed year-end close and cash dividends paid during the calendar year on the same split basis."
+        "value": 7.737226277372263,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "cash_dividends_paid": {
+            "key": "Cash dividends paid",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 106,
+            "source": "calendar-dividends-2024-2025",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          },
+          "close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 1370,
+            "source": "year-end-close-2025",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          }
+        }
       }
     },
     {
@@ -15291,14 +15384,37 @@
         "applies_when": "Use split-adjusted year-end prices for consecutive calendar years. This price-only return excludes dividends, taxes, and trading fees.",
         "source": "Calculation defined for this report using issuer year-end closing prices."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "share-price-return",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires two consecutive split-adjusted year-end share prices."
+        "value": 4.1825095057034245,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "ending_close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 1370,
+            "source": "year-end-close-2025",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          },
+          "opening_close": {
+            "key": "Year-end close",
+            "period": "2024",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 1315,
+            "source": "year-end-close-2024",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          }
+        }
       }
     },
     {
@@ -15313,14 +15429,47 @@
         "applies_when": "Use split-adjusted year-end prices and cash dividends earned during the same calendar holding period. This return assumes dividends are not reinvested and is before taxes and trading fees.",
         "source": "Calculation defined for this report using issuer year-end closing prices and dividend entitlement dates."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "nominal-shareholder-return",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires two year-end closes and dividends earned during the holding period."
+        "value": 12.243346007604572,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "dividends_earned": {
+            "key": "Dividends earned",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 106,
+            "source": "calendar-dividends-2024-2025",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          },
+          "ending_close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 1370,
+            "source": "year-end-close-2025",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          },
+          "opening_close": {
+            "key": "Year-end close",
+            "period": "2024",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 1315,
+            "source": "year-end-close-2024",
+            "subject": "NISP",
+            "share_basis": "may-2018-bonus-shares"
+          }
+        }
       }
     },
     {
@@ -16494,14 +16643,65 @@
         "applies_when": "Express nominal_return_rate and inflation_rate as decimal rates for the same period. This measures return after inflation but before taxes, fees, and other costs; a positive nominal return can still be a negative real return.",
         "source": "Jason Zweig, commentary on chapter 2 in Benjamin Graham, The Intelligent Investor (2003 edition), discussion of money illusion and real returns."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "real-return-after-inflation",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires two year-end closes, dividends earned and national CPI growth for the same holding period."
+        "value": 9.058828223478987,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "inflation": {
+            "key": "CPI growth",
+            "period": "2025",
+            "basis": "Indonesia CPI",
+            "unit": "%",
+            "value": 2.92,
+            "source": "bps",
+            "subject": "NISP"
+          },
+          "nominal_return": {
+            "entity_id": "nominal-shareholder-return",
+            "period": "2025",
+            "value": 12.243346007604572,
+            "unit": "%",
+            "status": "calculated",
+            "inputs": {
+              "dividends_earned": {
+                "key": "Dividends earned",
+                "period": "2025",
+                "basis": "market",
+                "unit": "IDR/share",
+                "value": 106,
+                "source": "calendar-dividends-2024-2025",
+                "subject": "NISP",
+                "share_basis": "may-2018-bonus-shares"
+              },
+              "ending_close": {
+                "key": "Year-end close",
+                "period": "2025",
+                "basis": "market",
+                "unit": "IDR/share",
+                "value": 1370,
+                "source": "year-end-close-2025",
+                "subject": "NISP",
+                "share_basis": "may-2018-bonus-shares"
+              },
+              "opening_close": {
+                "key": "Year-end close",
+                "period": "2024",
+                "basis": "market",
+                "unit": "IDR/share",
+                "value": 1315,
+                "source": "year-end-close-2024",
+                "subject": "NISP",
+                "share_basis": "may-2018-bonus-shares"
+              }
+            }
+          }
+        }
       }
     },
     {
@@ -18042,6 +18242,11 @@
       "url": "https://www.bankmandiri.co.id/documents/38265486/0/3Q26%2BAnalyst%2BMeeting%2B-%2BLong%2BForm%2B%2811%29.pdf/f49c0191-00d0-81cd-ce60-29373a0af1f9?t=1793175245796",
       "locator": "Key profitability ratios, CASA on consolidated basis excluding BSI."
     },
+    "bank-ratios-2012-2013": {
+      "title": "NISP AR 2016",
+      "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11",
+      "locator": "Financial highlights, published NIM and gross NPL comparable to the bank-only publication"
+    },
     "bank-ratios-2025": {
       "title": "NISP published 2025-12",
       "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2025/2025-Q4-laporan-publikasi-triwulan.pdf?rev=f8b5a8e2af62480aa074af99a922c4db#page=7",
@@ -18152,6 +18357,11 @@
       "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=9",
       "locator": "Financial ratios table, gross NPL and NIM"
     },
+    "group-car-2018-comparative": {
+      "title": "NISP published 2019-12",
+      "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2019/Laporan-Publikasi-Triwulan-Iv--2019-Audited.pdf?rev=-1#page=8",
+      "locator": "December 2018 consolidated comparative in regulatory capital table"
+    },
     "historical-shares": {
       "title": "NISP AR 2025",
       "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=65",
@@ -18206,6 +18416,11 @@
       "title": "NISP AR 2025",
       "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2025/2025_annual-report-ocbc.pdf?rev=19d02c7478544179ab45fa27dd18f71a#page=11",
       "locator": "Outstanding ordinary shares at year end and unchanged shares since the 2018 issuance"
+    },
+    "older-bank-capital": {
+      "title": "NISP published 2018-12",
+      "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2018/Laporan-Publikasi-Triwulan-IV--2018-Audited.pdf?rev=-1#page=8",
+      "locator": "Published individual capital ratio for December 2018 and 2017"
     },
     "parent-equity-2019": {
       "title": "NISP audited 2019",
@@ -18449,6 +18664,114 @@
     }
   },
   "observations": [
+    {
+      "key": "Net interest margin",
+      "period": "2012",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 4.17,
+      "source": "bank-ratios-2012-2013",
+      "subject": "NISP"
+    },
+    {
+      "key": "Gross NPL",
+      "period": "2012",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 0.91,
+      "source": "bank-ratios-2012-2013",
+      "subject": "NISP"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2013",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 4.11,
+      "source": "bank-ratios-2012-2013",
+      "subject": "NISP"
+    },
+    {
+      "key": "Gross NPL",
+      "period": "2013",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 0.73,
+      "source": "bank-ratios-2012-2013",
+      "subject": "NISP"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2012",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 16.49,
+      "source": "bank-ratios-2012-2013",
+      "subject": "NISP"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2013",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 19.28,
+      "source": "bank-ratios-2012-2013",
+      "subject": "NISP"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2014",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 18.74,
+      "source": "bank-ratios-2012-2013",
+      "subject": "NISP"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2015",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 17.32,
+      "source": "bank-ratios-2012-2013",
+      "subject": "NISP"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2016",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 18.28,
+      "source": "bank-ratios-2012-2013",
+      "subject": "NISP"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2018",
+      "basis": "consolidated",
+      "unit": "%",
+      "value": 17.63,
+      "source": "group-car-2018-comparative",
+      "subject": "NISP"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2017",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 17.51,
+      "source": "older-bank-capital",
+      "subject": "NISP"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2018",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 17.63,
+      "source": "older-bank-capital",
+      "subject": "NISP"
+    },
     {
       "key": "Gross loans and financing",
       "period": "2012",
@@ -21472,8 +21795,31 @@
     "dividend-yield": {
       "entity_id": "dividend-yield",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires a reviewed year-end close and cash dividends paid during the calendar year on the same split basis."
+      "value": 7.737226277372263,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "cash_dividends_paid": {
+          "key": "Cash dividends paid",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 106,
+          "source": "calendar-dividends-2024-2025",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        },
+        "close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 1370,
+          "source": "year-end-close-2025",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        }
+      }
     },
     "earnings-per-share": {
       "entity_id": "earnings-per-share",
@@ -21510,8 +21856,31 @@
     "fiscal-dividend-payout": {
       "entity_id": "fiscal-dividend-payout",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires reviewed fiscal dividends and positive EPS on the same split basis."
+      "value": 20.41649652919559,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "dps": {
+          "key": "Fiscal dividends",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 45,
+          "source": "cash-dividends",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        },
+        "eps": {
+          "key": "Basic EPS on 2025 share basis",
+          "period": "2025",
+          "basis": "consolidated",
+          "unit": "IDR/share",
+          "value": 220.41,
+          "source": "financial-highlights-2025",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        }
+      }
     },
     "margin-of-safety": {
       "entity_id": "margin-of-safety",
@@ -21548,26 +21917,180 @@
     "nominal-shareholder-return": {
       "entity_id": "nominal-shareholder-return",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires two year-end closes and dividends earned during the holding period."
+      "value": 12.243346007604572,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "dividends_earned": {
+          "key": "Dividends earned",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 106,
+          "source": "calendar-dividends-2024-2025",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        },
+        "ending_close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 1370,
+          "source": "year-end-close-2025",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        },
+        "opening_close": {
+          "key": "Year-end close",
+          "period": "2024",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 1315,
+          "source": "year-end-close-2024",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        }
+      }
     },
     "price-earnings-ratio": {
       "entity_id": "price-earnings-ratio",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires a reviewed year-end close and positive basic EPS on the same split basis."
+      "value": 6.2156889433328795,
+      "unit": "×",
+      "status": "calculated",
+      "inputs": {
+        "close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 1370,
+          "source": "year-end-close-2025",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        },
+        "eps": {
+          "key": "Basic EPS on 2025 share basis",
+          "period": "2025",
+          "basis": "consolidated",
+          "unit": "IDR/share",
+          "value": 220.41,
+          "source": "financial-highlights-2025",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        }
+      }
     },
     "price-to-book-ratio": {
       "entity_id": "price-to-book-ratio",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires a reviewed year-end close and positive book value per common share on the same split basis."
+      "value": 0.7167732609293702,
+      "unit": "×",
+      "status": "calculated",
+      "inputs": {
+        "book_value_per_share": 1911.343621026898,
+        "close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 1370,
+          "source": "year-end-close-2025",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        },
+        "common_equity": {
+          "id": "",
+          "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=14",
+          "document_path": "NISP audited 2025",
+          "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=14",
+          "page_number": 0,
+          "source_locator": "Total equity less non-controlling interests on the consolidated statement",
+          "period": "2025",
+          "period_end": "2025-12-31",
+          "period_type": "instant",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "common_shareholders_equity",
+          "normalized_value": "43856347",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "shares": {
+          "key": "Closing common shares ex treasury",
+          "period": "2025",
+          "basis": "consolidated",
+          "unit": "shares",
+          "value": 22945296972,
+          "source": "latest-share-count",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        }
+      }
     },
     "real-return-after-inflation": {
       "entity_id": "real-return-after-inflation",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires two year-end closes, dividends earned and national CPI growth for the same holding period."
+      "value": 9.058828223478987,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "inflation": {
+          "key": "CPI growth",
+          "period": "2025",
+          "basis": "Indonesia CPI",
+          "unit": "%",
+          "value": 2.92,
+          "source": "bps",
+          "subject": "NISP"
+        },
+        "nominal_return": {
+          "entity_id": "nominal-shareholder-return",
+          "period": "2025",
+          "value": 12.243346007604572,
+          "unit": "%",
+          "status": "calculated",
+          "inputs": {
+            "dividends_earned": {
+              "key": "Dividends earned",
+              "period": "2025",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 106,
+              "source": "calendar-dividends-2024-2025",
+              "subject": "NISP",
+              "share_basis": "may-2018-bonus-shares"
+            },
+            "ending_close": {
+              "key": "Year-end close",
+              "period": "2025",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 1370,
+              "source": "year-end-close-2025",
+              "subject": "NISP",
+              "share_basis": "may-2018-bonus-shares"
+            },
+            "opening_close": {
+              "key": "Year-end close",
+              "period": "2024",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 1315,
+              "source": "year-end-close-2024",
+              "subject": "NISP",
+              "share_basis": "may-2018-bonus-shares"
+            }
+          }
+        }
+      }
     },
     "return-on-assets": {
       "entity_id": "return-on-assets",
@@ -21660,8 +22183,31 @@
     "share-price-return": {
       "entity_id": "share-price-return",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires two consecutive split-adjusted year-end share prices."
+      "value": 4.1825095057034245,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "ending_close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 1370,
+          "source": "year-end-close-2025",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        },
+        "opening_close": {
+          "key": "Year-end close",
+          "period": "2024",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 1315,
+          "source": "year-end-close-2024",
+          "subject": "NISP",
+          "share_basis": "may-2018-bonus-shares"
+        }
+      }
     },
     "total-liabilities-to-equity": {
       "entity_id": "total-liabilities-to-equity",
@@ -23015,6 +23561,7 @@
         "approved": 0,
         "pending": 0,
         "periods": [
+          "2017",
           "2018"
         ],
         "corroborated": 0,
@@ -23083,6 +23630,7 @@
         "approved": 0,
         "pending": 0,
         "periods": [
+          "2018",
           "2019"
         ],
         "corroborated": 0,
@@ -34773,7 +35321,13 @@
                 "text": "Capital adequacy ratio (group)"
               },
               {
-                "text": "—"
+                "text": "17.63%",
+                "links": [
+                  {
+                    "text": "NISP published 2019-12",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2019/Laporan-Publikasi-Triwulan-Iv--2019-Audited.pdf?rev=-1#page=8"
+                  }
+                ]
               },
               {
                 "text": "19.17%",
@@ -34785,7 +35339,7 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "+1.54 pp"
               }
             ],
             [
@@ -35459,6 +36013,40 @@
             ],
             [
               {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (group)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "17.63%",
+                "links": [
+                  {
+                    "text": "NISP published 2019-12",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2019/Laporan-Publikasi-Triwulan-Iv--2019-Audited.pdf?rev=-1#page=8"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -35735,7 +36323,8 @@
               0,
               6,
               12,
-              14
+              14,
+              16
             ]
           }
         }
@@ -36127,6 +36716,46 @@
             ],
             [
               {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "18.28%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "17.51%",
+                "links": [
+                  {
+                    "text": "NISP published 2018-12",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2018/Laporan-Publikasi-Triwulan-IV--2018-Audited.pdf?rev=-1#page=8"
+                  }
+                ]
+              },
+              {
+                "text": "-0.77 pp"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -36395,7 +37024,8 @@
               0,
               6,
               12,
-              14
+              14,
+              16
             ]
           }
         }
@@ -36775,6 +37405,46 @@
             ],
             [
               {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "17.32%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "18.28%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "+0.96 pp"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -37013,7 +37683,8 @@
               0,
               6,
               12,
-              14
+              14,
+              16
             ]
           }
         }
@@ -37393,6 +38064,46 @@
             ],
             [
               {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "18.74%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "17.32%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "-1.42 pp"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -37533,7 +38244,8 @@
               0,
               6,
               12,
-              14
+              14,
+              16
             ]
           }
         }
@@ -37850,7 +38562,13 @@
                 "text": "Net interest margin (bank only)"
               },
               {
-                "text": "—"
+                "text": "4.11%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
               },
               {
                 "text": "4.15%",
@@ -37862,7 +38580,7 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "+0.04 pp"
               }
             ],
             [
@@ -37884,7 +38602,13 @@
                 "text": "Gross non-performing loans (bank only)"
               },
               {
-                "text": "—"
+                "text": "0.73%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
               },
               {
                 "text": "1.34%",
@@ -37896,7 +38620,47 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "+0.61 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "19.28%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "18.74%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "-0.54 pp"
               }
             ],
             [
@@ -37965,7 +38729,8 @@
               0,
               6,
               12,
-              14
+              14,
+              16
             ]
           }
         }
@@ -38271,6 +39036,112 @@
             ],
             [
               {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "4.17%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "4.11%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "-0.06 pp"
+              }
+            ],
+            [
+              {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "0.91%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "0.73%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "-0.18 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "16.49%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "19.28%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "+2.79 pp"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -38530,7 +39401,9 @@
             "group_rows": [
               0,
               6,
-              11
+              12,
+              14,
+              16
             ]
           }
         }
@@ -38754,6 +39627,94 @@
             ],
             [
               {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "4.17%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "0.91%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "16.49%",
+                "links": [
+                  {
+                    "text": "NISP AR 2016",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -38961,7 +39922,9 @@
             "group_rows": [
               0,
               6,
-              9
+              10,
+              12,
+              14
             ]
           }
         }

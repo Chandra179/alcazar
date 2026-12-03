@@ -2,6 +2,31 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 6d905a4b0c84be11222d5609034ef9ac06657cb74637503182288d361e65a48a
 partial_rule_assessments: true
 sources:
+  restated-2000-parent-income:
+    title: BMRI AR 2001
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2001+Annual+Report+-+English.pdf/84a92fb3-6f5f-5936-c736-c844b9919772?t=1531880549549#page=34
+    where: Restated FY2000 consolidated net profit after minority interest in the comparative income summary
+  early-bank-npl-series:
+    title: BMRI AR 2003
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23
+    where: Published historical gross nonperforming loan ratios. FY1999 reflects the post-merger loan book.
+  original-1999-deposit-composition:
+    title: BMRI AR 2000
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2000+Annual+Report+-+English.pdf/bebfe0b8-bb34-a353-ddd1-41839af9ee70?t=1531880549468#page=47
+    where: December 1999 consolidated comparative demand and savings balances divided by total deposits, including
+      certificates of deposit
+  annual-highlights-nim-2004:
+    title: BMRI AR 2004
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24
+    where: Financial highlights, net interest margin series and bank-only capital ratios
+  bank-capital-1999-2003:
+    title: BMRI AR 2003
+    url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23
+    where: Non-consolidated capital adequacy in the financial highlights and scope footnote
+  audited-2001-parent-income:
+    title: BMRI audited 2002
+    url: https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=5
+    where: Consolidated income statement, 2001 comparative net profit after minority interests
   mandiri-year-1999:
     title: Mandiri 1999 annual report
     url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+1999+Annual+Report+-+English.pdf/14964b34-e9ea-d6c4-cbba-b02d933a69e6?t=1531880549369
@@ -1077,6 +1102,104 @@ sources:
     where: Parent bank net interest income corroborates the reported NIM after division by average bank-only interest-earning
       assets
 observations:
+- key: Gross NPL
+  period: '1999'
+  basis: bank only
+  unit: '%'
+  value: 70.9
+  source: early-bank-npl-series
+  subject: BMRI
+- key: Gross NPL
+  period: '2000'
+  basis: bank only
+  unit: '%'
+  value: 19.8
+  source: early-bank-npl-series
+  subject: BMRI
+- key: Gross NPL
+  period: '2001'
+  basis: bank only
+  unit: '%'
+  value: 9.7
+  source: early-bank-npl-series
+  subject: BMRI
+- key: CASA ratio
+  period: '1999'
+  basis: consolidated
+  unit: '%'
+  value: 23.0850717462916
+  source: original-1999-deposit-composition
+  subject: BMRI
+- key: Net interest margin
+  period: '2000'
+  basis: bank only
+  unit: '%'
+  value: 2.7
+  source: annual-highlights-nim-2004
+  subject: BMRI
+- key: Net interest margin
+  period: '2001'
+  basis: bank only
+  unit: '%'
+  value: 3
+  source: annual-highlights-nim-2004
+  subject: BMRI
+- key: Net interest margin
+  period: '2002'
+  basis: bank only
+  unit: '%'
+  value: 2.9
+  source: annual-highlights-nim-2004
+  subject: BMRI
+- key: Net interest margin
+  period: '2003'
+  basis: bank only
+  unit: '%'
+  value: 3.4
+  source: annual-highlights-nim-2004
+  subject: BMRI
+- key: Net interest margin
+  period: '2004'
+  basis: bank only
+  unit: '%'
+  value: 4.4
+  source: annual-highlights-nim-2004
+  subject: BMRI
+- key: Capital adequacy ratio
+  period: '1999'
+  basis: bank only
+  unit: '%'
+  value: 15.9
+  source: bank-capital-1999-2003
+  subject: BMRI
+- key: Capital adequacy ratio
+  period: '2000'
+  basis: bank only
+  unit: '%'
+  value: 31.3
+  source: bank-capital-1999-2003
+  subject: BMRI
+- key: Capital adequacy ratio
+  period: '2001'
+  basis: bank only
+  unit: '%'
+  value: 26.4
+  source: bank-capital-1999-2003
+  subject: BMRI
+- key: Capital adequacy ratio
+  period: '2002'
+  basis: bank only
+  unit: '%'
+  value: 23.4
+  source: bank-capital-1999-2003
+  subject: BMRI
+- key: Capital adequacy ratio
+  period: '2003'
+  basis: bank only
+  unit: '%'
+  value: 27.7
+  source: bank-capital-1999-2003
+  subject: BMRI
 - key: Net interest margin
   period: '2005'
   basis: bank only
@@ -3764,6 +3887,20 @@ history_notes:
     excluding temporary syirkah funds.
   2026-10: October individual publication. The matching October 2025 statement has not been reviewed.
 statement_inputs:
+- period: '2000'
+  basis: consolidated
+  audit: audited
+  unit: billions
+  source: restated-2000-parent-income
+  values:
+    net_income_available_to_common_shareholders: 1181
+- period: '2001'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-2001-parent-income
+  values:
+    net_income_available_to_common_shareholders: 2745757
 - period: 2026-03
   basis: consolidated
   audit: unaudited

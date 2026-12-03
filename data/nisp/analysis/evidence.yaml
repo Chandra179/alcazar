@@ -2,6 +2,18 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: ad39a284d81361f1b2645b6963fbee78f57c2444c1d4b517bb433ad2e72de34f
 partial_rule_assessments: true
 sources:
+  bank-ratios-2012-2013:
+    title: NISP AR 2016
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=11
+    where: Financial highlights, published NIM and gross NPL comparable to the bank-only publication
+  group-car-2018-comparative:
+    title: NISP published 2019-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2019/Laporan-Publikasi-Triwulan-Iv--2019-Audited.pdf?rev=-1#page=8
+    where: December 2018 consolidated comparative in regulatory capital table
+  older-bank-capital:
+    title: NISP published 2018-12
+    url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2018/Laporan-Publikasi-Triwulan-IV--2018-Audited.pdf?rev=-1#page=8
+    where: Published individual capital ratio for December 2018 and 2017
   financial-highlights-2016:
     title: NISP AR 2016
     url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Laporan-Tahunan/2016/OCBC-NISP-AR-2016-EN-s.pdf?rev=-1#page=10
@@ -259,6 +271,90 @@ sources:
     url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Bulanan/2026/202610-laporan-keuangan-bulanan_id.pdf?rev=b420f2cc042e45218e23409e8e50a38e#page=2
     where: Individual October publication, net income for the year to date
 observations:
+- key: Net interest margin
+  period: '2012'
+  basis: bank only
+  unit: '%'
+  value: 4.17
+  source: bank-ratios-2012-2013
+  subject: NISP
+- key: Gross NPL
+  period: '2012'
+  basis: bank only
+  unit: '%'
+  value: 0.91
+  source: bank-ratios-2012-2013
+  subject: NISP
+- key: Net interest margin
+  period: '2013'
+  basis: bank only
+  unit: '%'
+  value: 4.11
+  source: bank-ratios-2012-2013
+  subject: NISP
+- key: Gross NPL
+  period: '2013'
+  basis: bank only
+  unit: '%'
+  value: 0.73
+  source: bank-ratios-2012-2013
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2012'
+  basis: bank only
+  unit: '%'
+  value: 16.49
+  source: bank-ratios-2012-2013
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2013'
+  basis: bank only
+  unit: '%'
+  value: 19.28
+  source: bank-ratios-2012-2013
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2014'
+  basis: bank only
+  unit: '%'
+  value: 18.74
+  source: bank-ratios-2012-2013
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2015'
+  basis: bank only
+  unit: '%'
+  value: 17.32
+  source: bank-ratios-2012-2013
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 18.28
+  source: bank-ratios-2012-2013
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2018'
+  basis: consolidated
+  unit: '%'
+  value: 17.63
+  source: group-car-2018-comparative
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 17.51
+  source: older-bank-capital
+  subject: NISP
+- key: Capital adequacy ratio
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 17.63
+  source: older-bank-capital
+  subject: NISP
 - key: Gross loans and financing
   period: '2012'
   basis: consolidated

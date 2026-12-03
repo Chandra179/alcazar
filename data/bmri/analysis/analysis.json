@@ -795,6 +795,30 @@
           "status": "reviewed",
           "review_note": "Reviewed statement input"
         },
+        "net_income_available_to_common_shareholders": {
+          "id": "",
+          "document_id": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2001+Annual+Report+-+English.pdf/84a92fb3-6f5f-5936-c736-c844b9919772?t=1531880549549#page=34",
+          "document_path": "BMRI AR 2001",
+          "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2001+Annual+Report+-+English.pdf/84a92fb3-6f5f-5936-c736-c844b9919772?t=1531880549549#page=34",
+          "page_number": 0,
+          "source_locator": "Restated FY2000 consolidated net profit after minority interest in the comparative income summary",
+          "period": "2000",
+          "period_start": "2000-01-01",
+          "period_end": "2000-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_income_available_to_common_shareholders",
+          "normalized_value": "1181",
+          "currency": "IDR",
+          "unit": "billions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "total_assets": {
           "id": "",
           "document_id": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12",
@@ -957,7 +981,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_income_available_to_common_shareholders",
               "weighted_average_common_shares_outstanding"
             ]
           }
@@ -1156,13 +1179,45 @@
         "return-on-equity": {
           "entity_id": "return-on-equity",
           "period": "2000",
+          "value": 7.8996655518394645,
           "unit": "percent",
-          "status": "missing_inputs",
-          "reason": "Required approved inputs are missing or conflicting.",
+          "status": "calculated",
           "inputs": {
-            "missing": [
-              "net_income_available_to_common_shareholders"
-            ]
+            "average_common_shareholders_equity": {
+              "currency": "IDR",
+              "period_end": "2000-12-31",
+              "source_facts": [
+                {
+                  "document_path": "Mandiri 2002 annual report",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2000",
+                  "source_locator": "Consolidated historical financial highlights, IDR billions",
+                  "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12"
+                },
+                {
+                  "document_path": "Mandiri 2002 annual report",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "1999",
+                  "source_locator": "Consolidated historical financial highlights, IDR billions",
+                  "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12"
+                }
+              ],
+              "unit": "billions",
+              "value": 14950
+            },
+            "net_income_available_to_common_shareholders": {
+              "currency": "IDR",
+              "document_path": "BMRI AR 2001",
+              "fact_id": "",
+              "page_number": 0,
+              "period_end": "2000-12-31",
+              "source_locator": "Restated FY2000 consolidated net profit after minority interest in the comparative income summary",
+              "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2001+Annual+Report+-+English.pdf/84a92fb3-6f5f-5936-c736-c844b9919772?t=1531880549549#page=34",
+              "unit": "billions",
+              "value": 1181
+            }
           }
         },
         "return-on-invested-capital": {
@@ -1255,6 +1310,30 @@
           "normalized_value": "2746",
           "currency": "IDR",
           "unit": "billions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_income_available_to_common_shareholders": {
+          "id": "",
+          "document_id": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=5",
+          "document_path": "BMRI audited 2002",
+          "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=5",
+          "page_number": 0,
+          "source_locator": "Consolidated income statement, 2001 comparative net profit after minority interests",
+          "period": "2001",
+          "period_start": "2001-01-01",
+          "period_end": "2001-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_income_available_to_common_shareholders",
+          "normalized_value": "2745757",
+          "currency": "IDR",
+          "unit": "millions",
           "reporting_basis": "consolidated",
           "audited_status": "audited",
           "extraction_method": "",
@@ -1437,7 +1516,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_income_available_to_common_shareholders",
               "weighted_average_common_shares_outstanding"
             ]
           }
@@ -1636,13 +1714,45 @@
         "return-on-equity": {
           "entity_id": "return-on-equity",
           "period": "2001",
+          "value": 21.931842325971484,
           "unit": "percent",
-          "status": "missing_inputs",
-          "reason": "Required approved inputs are missing or conflicting.",
+          "status": "calculated",
           "inputs": {
-            "missing": [
-              "net_income_available_to_common_shareholders"
-            ]
+            "average_common_shareholders_equity": {
+              "currency": "IDR",
+              "period_end": "2001-12-31",
+              "source_facts": [
+                {
+                  "document_path": "Mandiri 2002 annual report",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2001",
+                  "source_locator": "Consolidated historical financial highlights, IDR billions",
+                  "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12"
+                },
+                {
+                  "document_path": "Mandiri 2002 annual report",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2000",
+                  "source_locator": "Consolidated historical financial highlights, IDR billions",
+                  "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12"
+                }
+              ],
+              "unit": "billions",
+              "value": 12519.5
+            },
+            "net_income_available_to_common_shareholders": {
+              "currency": "IDR",
+              "document_path": "BMRI audited 2002",
+              "fact_id": "",
+              "page_number": 0,
+              "period_end": "2001-12-31",
+              "source_locator": "Consolidated income statement, 2001 comparative net profit after minority interests",
+              "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=5",
+              "unit": "millions",
+              "value": 2745757
+            }
           }
         },
         "return-on-invested-capital": {
@@ -25221,14 +25331,37 @@
         ],
         "source": "Benjamin Graham, The Intelligent Investor (2003 edition), chapters 3, 11, 13-15, and 17; Jason Zweig, commentary on chapter 14."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "price-earnings-ratio",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires a reviewed year-end close and positive basic EPS on the same split basis."
+        "value": 8.454486680039123,
+        "unit": "×",
+        "status": "calculated",
+        "inputs": {
+          "close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 5100,
+            "source": "mandiri-market-p43",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          },
+          "eps": {
+            "key": "Basic EPS on 2025 share basis",
+            "period": "2025",
+            "basis": "consolidated",
+            "unit": "IDR/share",
+            "value": 603.23,
+            "source": "mandiri-basic-eps-2025",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          }
+        }
       }
     },
     {
@@ -25247,14 +25380,61 @@
         ],
         "source": "Benjamin Graham, The Intelligent Investor (2003 edition), chapter 14 and commentary on chapter 14; Benjamin Graham and David Dodd, Security Analysis, Sixth Edition (2008), Part VI, chapter 42."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "price-to-book-ratio",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires a reviewed year-end close and positive book value per common share on the same split basis."
+        "value": 1.6189591213942052,
+        "unit": "×",
+        "status": "calculated",
+        "inputs": {
+          "book_value_per_share": 3150.1721894052603,
+          "close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 5100,
+            "source": "mandiri-market-p43",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          },
+          "common_equity": {
+            "id": "",
+            "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=29",
+            "document_path": "Mandiri 2025 audited financial statement",
+            "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=29",
+            "page_number": 0,
+            "source_locator": "Consolidated balance sheet, subtotal attributable to owners of parent before non-controlling interests",
+            "period": "2025",
+            "period_end": "2025-12-31",
+            "period_type": "instant",
+            "raw_label": "",
+            "raw_value": "",
+            "evidence_text": "",
+            "canonical_key": "common_shareholders_equity",
+            "normalized_value": "293750669",
+            "currency": "IDR",
+            "unit": "millions",
+            "reporting_basis": "consolidated",
+            "audited_status": "audited",
+            "extraction_method": "",
+            "status": "reviewed",
+            "review_note": "Reviewed statement input"
+          },
+          "shares": {
+            "key": "Closing common shares ex treasury",
+            "period": "2025",
+            "basis": "consolidated",
+            "unit": "shares",
+            "value": 93249083332,
+            "source": "mandiri-issued-and-treasury-fy25",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          }
+        }
       }
     },
     {
@@ -25269,14 +25449,37 @@
         "applies_when": "Use a clearly labeled trailing or expected annual dividend and a positive share price. Dividends can be reduced or suspended, and a high yield may result from a falling share price; assess coverage, business condition, and valuation rather than treating yield as guaranteed income or proof of a bargain.",
         "source": "Benjamin Graham, The Intelligent Investor (2003 edition), chapter 3; Benjamin Graham and David Dodd, Security Analysis, Sixth Edition (2008), Part IV, chapter 29."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "dividend-yield",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires a reviewed year-end close and cash dividends paid during the calendar year on the same split basis."
+        "value": 9.140869476568628,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "cash_dividends_paid": {
+            "key": "Cash dividends paid",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 466.184343305,
+            "source": "mandiri-dividend-history",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          },
+          "close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 5100,
+            "source": "mandiri-market-p43",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          }
+        }
       }
     },
     {
@@ -25291,14 +25494,37 @@
         "applies_when": "Use split-adjusted year-end prices for consecutive calendar years. This price-only return excludes dividends, taxes, and trading fees.",
         "source": "Calculation defined for this report using issuer year-end closing prices."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "share-price-return",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires two consecutive split-adjusted year-end share prices."
+        "value": -10.526315789473683,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "ending_close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 5100,
+            "source": "mandiri-market-p43",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          },
+          "opening_close": {
+            "key": "Year-end close",
+            "period": "2024",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 5700,
+            "source": "mandiri-market-p43",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          }
+        }
       }
     },
     {
@@ -25313,14 +25539,47 @@
         "applies_when": "Use split-adjusted year-end prices and cash dividends earned during the same calendar holding period. This return assumes dividends are not reinvested and is before taxes and trading fees.",
         "source": "Calculation defined for this report using issuer year-end closing prices and dividend entitlement dates."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "nominal-shareholder-return",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires two year-end closes and dividends earned during the holding period."
+        "value": -2.3476430999122777,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "dividends_earned": {
+            "key": "Dividends earned",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 466.184343305,
+            "source": "mandiri-dividend-history",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          },
+          "ending_close": {
+            "key": "Year-end close",
+            "period": "2025",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 5100,
+            "source": "mandiri-market-p43",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          },
+          "opening_close": {
+            "key": "Year-end close",
+            "period": "2024",
+            "basis": "market",
+            "unit": "IDR/share",
+            "value": 5700,
+            "source": "mandiri-market-p43",
+            "subject": "BMRI",
+            "share_basis": "april-2023-split"
+          }
+        }
       }
     },
     {
@@ -26527,14 +26786,65 @@
         "applies_when": "Express nominal_return_rate and inflation_rate as decimal rates for the same period. This measures return after inflation but before taxes, fees, and other costs; a positive nominal return can still be a negative real return.",
         "source": "Jason Zweig, commentary on chapter 2 in Benjamin Graham, The Intelligent Investor (2003 edition), discussion of money illusion and real returns."
       },
-      "status": "missing_inputs",
+      "status": "calculated",
       "finding": "An issuer-specific assessment is pending.",
       "sources": null,
       "metric": {
         "entity_id": "real-return-after-inflation",
         "period": "2025",
-        "status": "missing_inputs",
-        "reason": "Requires two year-end closes, dividends earned and national CPI growth for the same holding period."
+        "value": -5.118191896533486,
+        "unit": "%",
+        "status": "calculated",
+        "inputs": {
+          "inflation": {
+            "key": "CPI growth",
+            "period": "2025",
+            "basis": "Indonesia CPI",
+            "unit": "%",
+            "value": 2.92,
+            "source": "bps",
+            "subject": "BMRI"
+          },
+          "nominal_return": {
+            "entity_id": "nominal-shareholder-return",
+            "period": "2025",
+            "value": -2.3476430999122777,
+            "unit": "%",
+            "status": "calculated",
+            "inputs": {
+              "dividends_earned": {
+                "key": "Dividends earned",
+                "period": "2025",
+                "basis": "market",
+                "unit": "IDR/share",
+                "value": 466.184343305,
+                "source": "mandiri-dividend-history",
+                "subject": "BMRI",
+                "share_basis": "april-2023-split"
+              },
+              "ending_close": {
+                "key": "Year-end close",
+                "period": "2025",
+                "basis": "market",
+                "unit": "IDR/share",
+                "value": 5100,
+                "source": "mandiri-market-p43",
+                "subject": "BMRI",
+                "share_basis": "april-2023-split"
+              },
+              "opening_close": {
+                "key": "Year-end close",
+                "period": "2024",
+                "basis": "market",
+                "unit": "IDR/share",
+                "value": 5700,
+                "source": "mandiri-market-p43",
+                "subject": "BMRI",
+                "share_basis": "april-2023-split"
+              }
+            }
+          }
+        }
       }
     },
     {
@@ -28059,10 +28369,25 @@
     }
   ],
   "sources": {
+    "annual-highlights-nim-2004": {
+      "title": "BMRI AR 2004",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24",
+      "locator": "Financial highlights, net interest margin series and bank-only capital ratios"
+    },
+    "audited-2001-parent-income": {
+      "title": "BMRI audited 2002",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=5",
+      "locator": "Consolidated income statement, 2001 comparative net profit after minority interests"
+    },
     "bank-bca-sep26-funding": {
       "title": "BCA 9M26 investor presentation",
       "url": "https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=12",
       "locator": "PDF p. 12, CASA to total funding."
+    },
+    "bank-capital-1999-2003": {
+      "title": "BMRI AR 2003",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23",
+      "locator": "Non-consolidated capital adequacy in the financial highlights and scope footnote"
     },
     "bank-peer-bni": {
       "title": "BNI 3Q26 corporate presentation",
@@ -28093,6 +28418,11 @@
       "title": "Statistics Indonesia national CPI",
       "url": "https://www.bps.go.id/id/statistics-table/1/OTE0IzE%3D/tingkat-inflasi-harga-",
       "locator": "December row, calendar-year headline inflation"
+    },
+    "early-bank-npl-series": {
+      "title": "BMRI AR 2003",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23",
+      "locator": "Published historical gross nonperforming loan ratios. FY1999 reflects the post-merger loan book."
     },
     "mandiri-2000-deposit-mix": {
       "title": "Mandiri 2001 annual report",
@@ -29598,9 +29928,145 @@
       "title": "Mandiri 2025 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762",
       "locator": "Issuer document"
+    },
+    "original-1999-deposit-composition": {
+      "title": "BMRI AR 2000",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2000+Annual+Report+-+English.pdf/bebfe0b8-bb34-a353-ddd1-41839af9ee70?t=1531880549468#page=47",
+      "locator": "December 1999 consolidated comparative demand and savings balances divided by total deposits, including certificates of deposit"
+    },
+    "restated-2000-parent-income": {
+      "title": "BMRI AR 2001",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2001+Annual+Report+-+English.pdf/84a92fb3-6f5f-5936-c736-c844b9919772?t=1531880549549#page=34",
+      "locator": "Restated FY2000 consolidated net profit after minority interest in the comparative income summary"
     }
   },
   "observations": [
+    {
+      "key": "Gross NPL",
+      "period": "1999",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 70.9,
+      "source": "early-bank-npl-series",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Gross NPL",
+      "period": "2000",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 19.8,
+      "source": "early-bank-npl-series",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Gross NPL",
+      "period": "2001",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 9.7,
+      "source": "early-bank-npl-series",
+      "subject": "BMRI"
+    },
+    {
+      "key": "CASA ratio",
+      "period": "1999",
+      "basis": "consolidated",
+      "unit": "%",
+      "value": 23.0850717462916,
+      "source": "original-1999-deposit-composition",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2000",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 2.7,
+      "source": "annual-highlights-nim-2004",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2001",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 3,
+      "source": "annual-highlights-nim-2004",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2002",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 2.9,
+      "source": "annual-highlights-nim-2004",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2003",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 3.4,
+      "source": "annual-highlights-nim-2004",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Net interest margin",
+      "period": "2004",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 4.4,
+      "source": "annual-highlights-nim-2004",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "1999",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 15.9,
+      "source": "bank-capital-1999-2003",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2000",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 31.3,
+      "source": "bank-capital-1999-2003",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2001",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 26.4,
+      "source": "bank-capital-1999-2003",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2002",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 23.4,
+      "source": "bank-capital-1999-2003",
+      "subject": "BMRI"
+    },
+    {
+      "key": "Capital adequacy ratio",
+      "period": "2003",
+      "basis": "bank only",
+      "unit": "%",
+      "value": 27.7,
+      "source": "bank-capital-1999-2003",
+      "subject": "BMRI"
+    },
     {
       "key": "Net interest margin",
       "period": "2005",
@@ -34651,8 +35117,31 @@
     "dividend-yield": {
       "entity_id": "dividend-yield",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires a reviewed year-end close and cash dividends paid during the calendar year on the same split basis."
+      "value": 9.140869476568628,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "cash_dividends_paid": {
+          "key": "Cash dividends paid",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 466.184343305,
+          "source": "mandiri-dividend-history",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        },
+        "close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 5100,
+          "source": "mandiri-market-p43",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        }
+      }
     },
     "earnings-per-share": {
       "entity_id": "earnings-per-share",
@@ -34689,8 +35178,31 @@
     "fiscal-dividend-payout": {
       "entity_id": "fiscal-dividend-payout",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires reviewed fiscal dividends and positive EPS on the same split basis."
+      "value": 79.06717818228536,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "dps": {
+          "key": "Fiscal dividends",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 476.956938949,
+          "source": "mandiri-fy25-dividend",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        },
+        "eps": {
+          "key": "Basic EPS on 2025 share basis",
+          "period": "2025",
+          "basis": "consolidated",
+          "unit": "IDR/share",
+          "value": 603.23,
+          "source": "mandiri-basic-eps-2025",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        }
+      }
     },
     "margin-of-safety": {
       "entity_id": "margin-of-safety",
@@ -34755,26 +35267,180 @@
     "nominal-shareholder-return": {
       "entity_id": "nominal-shareholder-return",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires two year-end closes and dividends earned during the holding period."
+      "value": -2.3476430999122777,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "dividends_earned": {
+          "key": "Dividends earned",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 466.184343305,
+          "source": "mandiri-dividend-history",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        },
+        "ending_close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 5100,
+          "source": "mandiri-market-p43",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        },
+        "opening_close": {
+          "key": "Year-end close",
+          "period": "2024",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 5700,
+          "source": "mandiri-market-p43",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        }
+      }
     },
     "price-earnings-ratio": {
       "entity_id": "price-earnings-ratio",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires a reviewed year-end close and positive basic EPS on the same split basis."
+      "value": 8.454486680039123,
+      "unit": "×",
+      "status": "calculated",
+      "inputs": {
+        "close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 5100,
+          "source": "mandiri-market-p43",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        },
+        "eps": {
+          "key": "Basic EPS on 2025 share basis",
+          "period": "2025",
+          "basis": "consolidated",
+          "unit": "IDR/share",
+          "value": 603.23,
+          "source": "mandiri-basic-eps-2025",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        }
+      }
     },
     "price-to-book-ratio": {
       "entity_id": "price-to-book-ratio",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires a reviewed year-end close and positive book value per common share on the same split basis."
+      "value": 1.6189591213942052,
+      "unit": "×",
+      "status": "calculated",
+      "inputs": {
+        "book_value_per_share": 3150.1721894052603,
+        "close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 5100,
+          "source": "mandiri-market-p43",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        },
+        "common_equity": {
+          "id": "",
+          "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=29",
+          "document_path": "Mandiri 2025 audited financial statement",
+          "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=29",
+          "page_number": 0,
+          "source_locator": "Consolidated balance sheet, subtotal attributable to owners of parent before non-controlling interests",
+          "period": "2025",
+          "period_end": "2025-12-31",
+          "period_type": "instant",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "common_shareholders_equity",
+          "normalized_value": "293750669",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "shares": {
+          "key": "Closing common shares ex treasury",
+          "period": "2025",
+          "basis": "consolidated",
+          "unit": "shares",
+          "value": 93249083332,
+          "source": "mandiri-issued-and-treasury-fy25",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        }
+      }
     },
     "real-return-after-inflation": {
       "entity_id": "real-return-after-inflation",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires two year-end closes, dividends earned and national CPI growth for the same holding period."
+      "value": -5.118191896533486,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "inflation": {
+          "key": "CPI growth",
+          "period": "2025",
+          "basis": "Indonesia CPI",
+          "unit": "%",
+          "value": 2.92,
+          "source": "bps",
+          "subject": "BMRI"
+        },
+        "nominal_return": {
+          "entity_id": "nominal-shareholder-return",
+          "period": "2025",
+          "value": -2.3476430999122777,
+          "unit": "%",
+          "status": "calculated",
+          "inputs": {
+            "dividends_earned": {
+              "key": "Dividends earned",
+              "period": "2025",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 466.184343305,
+              "source": "mandiri-dividend-history",
+              "subject": "BMRI",
+              "share_basis": "april-2023-split"
+            },
+            "ending_close": {
+              "key": "Year-end close",
+              "period": "2025",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 5100,
+              "source": "mandiri-market-p43",
+              "subject": "BMRI",
+              "share_basis": "april-2023-split"
+            },
+            "opening_close": {
+              "key": "Year-end close",
+              "period": "2024",
+              "basis": "market",
+              "unit": "IDR/share",
+              "value": 5700,
+              "source": "mandiri-market-p43",
+              "subject": "BMRI",
+              "share_basis": "april-2023-split"
+            }
+          }
+        }
+      }
     },
     "return-on-assets": {
       "entity_id": "return-on-assets",
@@ -34867,8 +35533,31 @@
     "share-price-return": {
       "entity_id": "share-price-return",
       "period": "2025",
-      "status": "missing_inputs",
-      "reason": "Requires two consecutive split-adjusted year-end share prices."
+      "value": -10.526315789473683,
+      "unit": "%",
+      "status": "calculated",
+      "inputs": {
+        "ending_close": {
+          "key": "Year-end close",
+          "period": "2025",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 5100,
+          "source": "mandiri-market-p43",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        },
+        "opening_close": {
+          "key": "Year-end close",
+          "period": "2024",
+          "basis": "market",
+          "unit": "IDR/share",
+          "value": 5700,
+          "source": "mandiri-market-p43",
+          "subject": "BMRI",
+          "share_basis": "april-2023-split"
+        }
+      }
     },
     "total-liabilities-to-equity": {
       "entity_id": "total-liabilities-to-equity",
@@ -36678,8 +37367,11 @@
         "period": "2000",
         "approved": 0,
         "pending": 0,
+        "periods": [
+          "1999"
+        ],
         "corroborated": 0,
-        "role": "No matched evidence"
+        "role": "Reviewed input or disclosure"
       },
       {
         "path": "annual_reports/BMRI_AR_2001.pdf",
@@ -36687,6 +37379,13 @@
         "period": "2001",
         "approved": 0,
         "pending": 0,
+        "reviewed_statement_inputs": 1,
+        "rules": [
+          "earnings-per-share",
+          "income-statement",
+          "return-on-equity",
+          "subsidiary-earnings-reconciliation"
+        ],
         "periods": [
           "2000"
         ],
@@ -36724,7 +37423,7 @@
         "period": "2002",
         "approved": 1,
         "pending": 9,
-        "reviewed_statement_inputs": 3,
+        "reviewed_statement_inputs": 4,
         "rules": [
           "balance-sheet",
           "capital-expenditure-to-net-earnings",
@@ -36753,6 +37452,10 @@
         "approved": 0,
         "pending": 0,
         "periods": [
+          "1999",
+          "2000",
+          "2001",
+          "2002",
           "2003"
         ],
         "corroborated": 0,
@@ -36786,6 +37489,10 @@
         "approved": 0,
         "pending": 0,
         "periods": [
+          "2000",
+          "2001",
+          "2002",
+          "2003",
           "2004"
         ],
         "corroborated": 0,
@@ -49188,7 +49895,7 @@
                 ]
               },
               {
-                "text": "2002–2025"
+                "text": "2000–2025"
               }
             ],
             [
@@ -49202,7 +49909,7 @@
                 ]
               },
               {
-                "text": "2002–2025"
+                "text": "2000–2025"
               }
             ],
             [
@@ -49291,11 +49998,11 @@
       "id": "yearly-charts-growth",
       "title": "Long-term growth and compounding",
       "kind": "charts",
-      "period_label": "2002–2025",
+      "period_label": "2000–2025",
       "charts": [
         {
           "tag": "Scale vs. Profitability",
-          "title": "Group profit (T) & Return on equity (2002–2025)",
+          "title": "Group profit (T) & Return on equity (2000–2025)",
           "subtitle": "Muted bars show earnings scale; teal line tracks capital efficiency (%).",
           "legend": [
             {
@@ -49309,7 +50016,7 @@
               "kind": "line"
             }
           ],
-          "note": "Note: Pre-reorganization / crisis years (1999–2001) are omitted from the 2002–2025 scale."
+          "note": "Note: Pre-reorganization / crisis years (1999–1999) are omitted from the 2000–2025 scale."
         },
         {
           "tag": "Multi-Decade Compounding",
@@ -49335,11 +50042,11 @@
       "id": "yearly-charts-outcomes",
       "title": "Long-term ratios and shareholder returns",
       "kind": "charts",
-      "period_label": "2002–2025",
+      "period_label": "2000–2025",
       "charts": [
         {
           "tag": "Profitability & Valuation Cycles",
-          "title": "Key ratios & multiples (2002–2025)",
+          "title": "Key ratios & multiples (2000–2025)",
           "subtitle": "One series per panel with dashed historical median and latest endpoint.",
           "legend": [
             {
@@ -65296,7 +66003,13 @@
                 "text": "Net interest margin (bank only)"
               },
               {
-                "text": "—"
+                "text": "4.40%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
               },
               {
                 "text": "3.80%",
@@ -65308,7 +66021,7 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "-0.60 pp"
               }
             ],
             [
@@ -65994,6 +66707,32 @@
             ],
             [
               {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "3.40%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "4.40%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "+1.00 pp"
+              }
+            ],
+            [
+              {
                 "text": "Credit risk"
               },
               {
@@ -66051,7 +66790,13 @@
                 "text": "Capital adequacy ratio (bank only)"
               },
               {
-                "text": "—"
+                "text": "27.70%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
               },
               {
                 "text": "24.48%",
@@ -66063,7 +66808,7 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "-3.22 pp"
               }
             ],
             [
@@ -66309,9 +67054,9 @@
             "group_rows": [
               0,
               5,
-              10,
-              12,
-              14
+              11,
+              13,
+              15
             ]
           }
         }
@@ -66629,6 +67374,32 @@
             ],
             [
               {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "2.90%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "3.40%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "+0.50 pp"
+              }
+            ],
+            [
+              {
                 "text": "Credit risk"
               },
               {
@@ -66665,6 +67436,46 @@
               },
               {
                 "text": "+1.45 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "23.40%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "27.70%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "+4.30 pp"
               }
             ],
             [
@@ -66814,8 +67625,9 @@
             "group_rows": [
               0,
               5,
-              10,
-              12
+              11,
+              13,
+              15
             ]
           }
         }
@@ -67062,7 +67874,17 @@
                 "text": "Return on equity"
               },
               {
-                "text": "—"
+                "text": "21.93%",
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=5"
+                  }
+                ]
               },
               {
                 "text": "28.44%",
@@ -67082,7 +67904,33 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "+6.51 pp"
+              }
+            ],
+            [
+              {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "3.00%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "2.90%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "-0.10 pp"
               }
             ],
             [
@@ -67104,7 +67952,13 @@
                 "text": "Gross non-performing loans (bank only)"
               },
               {
-                "text": "—"
+                "text": "9.70%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
               },
               {
                 "text": "7.39%",
@@ -67116,7 +67970,47 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "-2.31 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "26.40%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "23.40%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "-3.00 pp"
               }
             ]
           ],
@@ -67136,7 +68030,8 @@
             "group_rows": [
               0,
               5,
-              9
+              10,
+              12
             ]
           }
         }
@@ -67369,6 +68264,146 @@
               {
                 "text": "+0.59 pp"
               }
+            ],
+            [
+              {
+                "text": "Return on equity"
+              },
+              {
+                "text": "7.90%",
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2001+Annual+Report+-+English.pdf/84a92fb3-6f5f-5936-c736-c844b9919772?t=1531880549549#page=34"
+                  }
+                ]
+              },
+              {
+                "text": "21.93%",
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=5"
+                  }
+                ]
+              },
+              {
+                "text": "+14.03 pp"
+              }
+            ],
+            [
+              {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "2.70%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "3.00%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "+0.30 pp"
+              }
+            ],
+            [
+              {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "19.80%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "9.70%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "-10.10 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "31.30%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "26.40%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "-4.90 pp"
+              }
             ]
           ],
           "numeric_columns": [
@@ -67386,7 +68421,9 @@
             ],
             "group_rows": [
               0,
-              5
+              5,
+              10,
+              12
             ]
           }
         }
@@ -67533,7 +68570,13 @@
                 "text": "Low-cost deposit mix (CASA) (group)"
               },
               {
-                "text": "—"
+                "text": "23.09%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2000",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2000+Annual+Report+-+English.pdf/bebfe0b8-bb34-a353-ddd1-41839af9ee70?t=1531880549468#page=47"
+                  }
+                ]
               },
               {
                 "text": "32.92%",
@@ -67545,7 +68588,7 @@
                 ]
               },
               {
-                "text": "level only"
+                "text": "+9.83 pp"
               }
             ],
             [
@@ -67607,6 +68650,130 @@
               {
                 "text": "level only"
               }
+            ],
+            [
+              {
+                "text": "Return on equity"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "7.90%",
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2002+Annual+Report+-+English.pdf/b2889d0a-6aa2-3e35-7187-de8a1d443c03?t=1531880549700#page=12"
+                  },
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2001+Annual+Report+-+English.pdf/84a92fb3-6f5f-5936-c736-c844b9919772?t=1531880549549#page=34"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Net interest margin (bank only)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "2.70%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2004",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "70.90%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "19.80%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "-51.10 pp"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "15.90%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "31.30%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "+15.40 pp"
+              }
             ]
           ],
           "numeric_columns": [
@@ -67624,7 +68791,9 @@
             ],
             "group_rows": [
               0,
-              5
+              5,
+              10,
+              12
             ]
           }
         }
@@ -67750,6 +68919,26 @@
             ],
             [
               {
+                "text": "Low-cost deposit mix (CASA) (group)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "23.09%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2000",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2000+Annual+Report+-+English.pdf/bebfe0b8-bb34-a353-ddd1-41839af9ee70?t=1531880549468#page=47"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
                 "text": "Earnings"
               },
               {
@@ -67781,6 +68970,74 @@
               {
                 "text": "level only"
               }
+            ],
+            [
+              {
+                "text": "Credit risk"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Gross non-performing loans (bank only)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "70.90%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Capital and liquidity"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": ""
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy ratio (bank only)"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "15.90%",
+                "links": [
+                  {
+                    "text": "BMRI AR 2003",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
             ]
           ],
           "numeric_columns": [
@@ -67798,7 +69055,9 @@
             ],
             "group_rows": [
               0,
-              4
+              5,
+              7,
+              9
             ]
           }
         }

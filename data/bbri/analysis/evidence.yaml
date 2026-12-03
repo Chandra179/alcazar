@@ -2,6 +2,166 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 1113e2466980ce24c5972b91d2b0f24b0481327f14491411446c6d6225f8652f
 partial_rule_assessments: true
 sources:
+  consolidated-capital-2017:
+    title: BBRI published capital 2017-12
+    url: https://ir-bri.com/misc/MR/BRI_Quarterly_Publication_December_31_2017.pdf#page=11
+    where: As-filed December consolidated capital adequacy ratio in the regulatory capital table
+  consolidated-capital-2018:
+    title: BBRI published capital 2018-12
+    url: https://ir-bri.com/misc/MR/2018/BRI-Quarterly-Publication-December-31-2018.pdf#page=11
+    where: As-filed December consolidated capital adequacy ratio in the regulatory capital table
+  consolidated-capital-2019:
+    title: BBRI published capital 2019-12
+    url: https://ir-bri.com/misc/QR/2019/BRI-Quarterly-Publication-December-31-2019-Rev2.pdf#page=11
+    where: As-filed December consolidated capital adequacy ratio in the regulatory capital table
+  consolidated-capital-2020:
+    title: BBRI published capital 2020-12
+    url: https://ir-bri.com/misc/QR/2020/BRI-Quarterly-Publication-December-31-2020.pdf#page=10
+    where: As-filed December consolidated capital adequacy ratio in the regulatory capital table
+  consolidated-capital-2021:
+    title: BBRI published capital 2021-12
+    url: https://ir-bri.com/misc/QR/2021/FY-2021.pdf#page=11
+    where: As-filed December consolidated capital adequacy ratio in the regulatory capital table
+  consolidated-capital-2022:
+    title: BBRI published capital 2022-12
+    url: https://ir-bri.com/misc/QR/2022/BRI-Lapkeu-Q4-2022.pdf#page=10
+    where: As-filed December consolidated capital adequacy ratio in the regulatory capital table
+  consolidated-capital-2023:
+    title: BBRI published capital 2023-12
+    url: https://ir-bri.com/misc/QR/2023/BRI-Lapkeu-Q4-2023-EN.pdf#page=9
+    where: As-filed December consolidated capital adequacy ratio in the regulatory capital table
+  group-and-bank-car-2010:
+    title: BBRI published 2010-12
+    url: https://ir-bri.com/misc/QR/2010/Full_Year_2010_Financial_Statement_Audited.pdf#page=11
+    where: December regulatory capital ratio, comparing matching consolidated and individual columns including
+      market risk
+  group-and-bank-car-2011:
+    title: BBRI published 2011-12
+    url: https://ir-bri.com/misc/QR/2011/Full%20Year%202011%20Financial%20Statement%20(Audited).pdf#page=11
+    where: December regulatory capital ratio, comparing matching consolidated and individual columns including
+      market risk
+  group-and-bank-car-2012:
+    title: BBRI published 2012-12
+    url: https://ir-bri.com/misc/QR/2012/Full%20Year%202012%20Financial%20Statement%20(Audited).pdf#page=11
+    where: December regulatory capital ratio, comparing matching consolidated and individual columns including
+      market risk
+  group-and-bank-car-2013:
+    title: BBRI published 2013-12
+    url: https://ir-bri.com/misc/QR/2013/Full_Year2013_Financial_Statement_Audited.pdf#page=11
+    where: December regulatory capital ratio, comparing matching consolidated and individual columns including
+      market risk
+  group-and-bank-car-2014:
+    title: BBRI published 2014-12
+    url: https://ir-bri.com/misc/QR/2014/Full%20Year%202014%20Financial%20Statement(audited).pdf#page=11
+    where: December regulatory capital ratio, comparing matching consolidated and individual columns including
+      market risk
+  group-and-bank-car-2015:
+    title: BBRI published 2015-12
+    url: https://ir-bri.com/misc/QR/2015/Full_Year_2015_Financial_Statement_audited__.pdf#page=10
+    where: December regulatory capital ratio, comparing matching consolidated and individual columns including
+      market risk
+  group-and-bank-car-2016:
+    title: BBRI published 2016-12
+    url: https://ir-bri.com/misc/QR/2016/Full-Year-2016-Financial-Statement-Audited--.pdf#page=11
+    where: December regulatory capital ratio, comparing matching consolidated and individual columns including
+      market risk
+  old-individual-car-2017:
+    title: BBRI audited 2017
+    url: https://ir-bri.com/misc/QR/2017/BRI_Eng_31_Des_2017.pdf#page=217
+    where: Audited financial risk notes, individual bank total capital ratio
+  old-individual-car-2018:
+    title: BBRI audited 2018
+    url: https://ir-bri.com/misc/QR/2018/BRI_Eng_3th_31_Des_2018_Released.pdf#page=273
+    where: Audited financial risk notes, individual bank total capital ratio
+  old-individual-car-2019:
+    title: BBRI audited 2019
+    url: https://ir-bri.com/misc/QR/2019/BRI-31-Desember-2019-released-EN.pdf#page=318
+    where: Audited financial risk notes, individual bank total capital ratio
+  old-individual-car-2020:
+    title: BBRI audited 2020
+    url: https://ir-bri.com/misc/QR/2020/FY-2020.pdf#page=304
+    where: Audited financial risk notes, individual bank total capital ratio
+  old-individual-car-2021:
+    title: BBRI audited 2021
+    url: https://ir-bri.com/misc/QR/2021/FY-2021-Audited.pdf#page=306
+    where: Audited financial risk notes, individual bank total capital ratio
+  old-individual-car-2022:
+    title: BBRI audited 2022
+    url: https://ir-bri.com/misc/QR/2022/FY2022.pdf#page=331
+    where: Audited financial risk notes, individual bank total capital ratio
+  old-individual-car-2023:
+    title: BBRI audited 2023
+    url: https://ir-bri.com/misc/QR/2023/FY-2023-EN.pdf#page=347
+    where: Audited financial risk notes, individual bank total capital ratio
+  historical-group-deposit-mix:
+    title: BBRI AR 2021
+    url: https://ir-bri.com/misc/AR/Final-AR-BRI-2021-English-Version-R.pdf#page=32
+    where: Group financial highlights, current accounts and savings divided by the sum of current accounts, savings
+      and time deposits
+  group-casa-2016:
+    title: BBRI audited 2016
+    url: https://ir-bri.com/misc/QR/2016/Full-Year-2016-Financial-Statement-Full-Report-Audited-.pdf#page=8
+    where: Consolidated customer deposits. The figure includes wadiah and mudharabah demand and savings balances.
+  audited-share-count-2010:
+    title: BBRI audited 2010
+    url: https://ir-bri.com/misc/QR/2010/Full_Year_2010_Financial_Statement_Audited_Full_Report.pdf#page=9
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2011:
+    title: BBRI audited 2011
+    url: https://ir-bri.com/misc/QR/2011/Full%20Year%202011%20Financial%20Statement%20(Full%20Report).pdf#page=8
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2012:
+    title: BBRI audited 2012
+    url: https://ir-bri.com/misc/QR/2012/Full_Year_2012_Financial_Statement_AuditedFullReport.pdf#page=8
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2013:
+    title: BBRI audited 2013
+    url: https://ir-bri.com/misc/QR/2013/Full_Year_2013_Financial_Statement_Audited-FullReport.pdf#page=9
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2014:
+    title: BBRI audited 2014
+    url: https://ir-bri.com/misc/QR/2014/Full_Year_2014_Financial_Statement_Full_Report_Audited1.pdf#page=9
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2015:
+    title: BBRI audited 2015
+    url: https://ir-bri.com/misc/QR/2015/Full_Year_2015_Financial_Statement_Full_Report_Audited2__.pdf#page=132
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2016:
+    title: BBRI audited 2016
+    url: https://ir-bri.com/misc/QR/2016/Full-Year-2016-Financial-Statement-Full-Report-Audited-.pdf#page=140
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2017:
+    title: BBRI audited 2017
+    url: https://ir-bri.com/misc/QR/2017/BRI_Eng_31_Des_2017.pdf#page=138
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2018:
+    title: BBRI audited 2018
+    url: https://ir-bri.com/misc/QR/2018/BRI_Eng_3th_31_Des_2018_Released.pdf#page=177
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2019:
+    title: BBRI audited 2019
+    url: https://ir-bri.com/misc/QR/2019/BRI-31-Desember-2019-released-EN.pdf#page=216
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2020:
+    title: BBRI audited 2020
+    url: https://ir-bri.com/misc/QR/2020/FY-2020.pdf#page=215
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2021:
+    title: BBRI audited 2021
+    url: https://ir-bri.com/misc/QR/2021/FY-2021-Audited.pdf#page=220
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2022:
+    title: BBRI audited 2022
+    url: https://ir-bri.com/misc/QR/2022/FY2022.pdf#page=244
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2023:
+    title: BBRI audited 2023
+    url: https://ir-bri.com/misc/QR/2023/FY-2023-EN.pdf#page=257
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
+  audited-share-count-2024:
+    title: BBRI audited 2024
+    url: https://ir-bri.com/misc/QR/2024/FY-2024.pdf#page=277
+    where: Issued ordinary shares less Treasury shares, adjusted to the November 2017 share basis
   audited-parent-equity-2009:
     title: BBRI audited FY2010
     url: https://ir-bri.com/misc/QR/2010/Full_Year_2010_Financial_Statement_Audited_Full_Report.pdf#page=9
@@ -362,6 +522,357 @@ sources:
     url: https://www.bps.go.id/id/statistics-table/1/OTE0IzE%3D/tingkat-inflasi-harga-
     where: December row, calendar-year headline inflation
 observations:
+- key: Capital adequacy ratio
+  period: '2017'
+  basis: consolidated
+  unit: '%'
+  value: 22.84
+  source: consolidated-capital-2017
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2018'
+  basis: consolidated
+  unit: '%'
+  value: 21.35
+  source: consolidated-capital-2018
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2019'
+  basis: consolidated
+  unit: '%'
+  value: 22.77
+  source: consolidated-capital-2019
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2020'
+  basis: consolidated
+  unit: '%'
+  value: 21.17
+  source: consolidated-capital-2020
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2021'
+  basis: consolidated
+  unit: '%'
+  value: 27.16
+  source: consolidated-capital-2021
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2022'
+  basis: consolidated
+  unit: '%'
+  value: 25.54
+  source: consolidated-capital-2022
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2023'
+  basis: consolidated
+  unit: '%'
+  value: 27.27
+  source: consolidated-capital-2023
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2010'
+  basis: consolidated
+  unit: '%'
+  value: 13.91
+  source: group-and-bank-car-2010
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2010'
+  basis: bank only
+  unit: '%'
+  value: 13.76
+  source: group-and-bank-car-2010
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2011'
+  basis: consolidated
+  unit: '%'
+  value: 14.99
+  source: group-and-bank-car-2011
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2011'
+  basis: bank only
+  unit: '%'
+  value: 14.96
+  source: group-and-bank-car-2011
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2012'
+  basis: consolidated
+  unit: '%'
+  value: 16.8
+  source: group-and-bank-car-2012
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2012'
+  basis: bank only
+  unit: '%'
+  value: 16.95
+  source: group-and-bank-car-2012
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2013'
+  basis: consolidated
+  unit: '%'
+  value: 16.97
+  source: group-and-bank-car-2013
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2013'
+  basis: bank only
+  unit: '%'
+  value: 16.99
+  source: group-and-bank-car-2013
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2014'
+  basis: consolidated
+  unit: '%'
+  value: 18.14
+  source: group-and-bank-car-2014
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2014'
+  basis: bank only
+  unit: '%'
+  value: 18.31
+  source: group-and-bank-car-2014
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2015'
+  basis: consolidated
+  unit: '%'
+  value: 20.39
+  source: group-and-bank-car-2015
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2015'
+  basis: bank only
+  unit: '%'
+  value: 20.59
+  source: group-and-bank-car-2015
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2016'
+  basis: consolidated
+  unit: '%'
+  value: 22.69
+  source: group-and-bank-car-2016
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 22.91
+  source: group-and-bank-car-2016
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 22.96
+  source: old-individual-car-2017
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 21.21
+  source: old-individual-car-2018
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 22.55
+  source: old-individual-car-2019
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 20.61
+  source: old-individual-car-2020
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 25.28
+  source: old-individual-car-2021
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 23.3
+  source: old-individual-car-2022
+  subject: BBRI
+- key: Capital adequacy ratio
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 25.23
+  source: old-individual-car-2023
+  subject: BBRI
+- key: CASA ratio
+  period: '2017'
+  basis: consolidated
+  unit: '%'
+  value: 59.0355455601867
+  source: historical-group-deposit-mix
+  subject: BBRI
+- key: CASA ratio
+  period: '2018'
+  basis: consolidated
+  unit: '%'
+  value: 60.136346545167896
+  source: historical-group-deposit-mix
+  subject: BBRI
+- key: CASA ratio
+  period: '2019'
+  basis: consolidated
+  unit: '%'
+  value: 58.150552246748134
+  source: historical-group-deposit-mix
+  subject: BBRI
+- key: CASA ratio
+  period: '2020'
+  basis: consolidated
+  unit: '%'
+  value: 59.664813622353925
+  source: historical-group-deposit-mix
+  subject: BBRI
+- key: CASA ratio
+  period: '2016'
+  basis: consolidated
+  unit: '%'
+  value: 59.08569486266891
+  source: group-casa-2016
+  subject: BBRI
+- key: Closing common shares ex treasury
+  period: '2010'
+  basis: consolidated
+  unit: shares
+  value: 123345810000
+  source: audited-share-count-2010
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2011'
+  basis: consolidated
+  unit: shares
+  value: 123345810000
+  source: audited-share-count-2011
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2012'
+  basis: consolidated
+  unit: shares
+  value: 123345810000
+  source: audited-share-count-2012
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2013'
+  basis: consolidated
+  unit: shares
+  value: 123345810000
+  source: audited-share-count-2013
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2014'
+  basis: consolidated
+  unit: shares
+  value: 123345810000
+  source: audited-share-count-2014
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2015'
+  basis: consolidated
+  unit: shares
+  value: 122295217000
+  source: audited-share-count-2015
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2016'
+  basis: consolidated
+  unit: shares
+  value: 122237220000
+  source: audited-share-count-2016
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2017'
+  basis: consolidated
+  unit: shares
+  value: 122237220000
+  source: audited-share-count-2017
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2018'
+  basis: consolidated
+  unit: shares
+  value: 122237220000
+  source: audited-share-count-2018
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2019'
+  basis: consolidated
+  unit: shares
+  value: 122380635500
+  source: audited-share-count-2019
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2020'
+  basis: consolidated
+  unit: shares
+  value: 122595346500
+  source: audited-share-count-2020
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2021'
+  basis: consolidated
+  unit: shares
+  value: 151543070004
+  source: audited-share-count-2021
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2022'
+  basis: consolidated
+  unit: shares
+  value: 151070680004
+  source: audited-share-count-2022
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2023'
+  basis: consolidated
+  unit: shares
+  value: 150790856704
+  source: audited-share-count-2023
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Closing common shares ex treasury
+  period: '2024'
+  basis: consolidated
+  unit: shares
+  value: 150649123304
+  source: audited-share-count-2024
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
 - key: Year-end close
   period: '2009'
   basis: market

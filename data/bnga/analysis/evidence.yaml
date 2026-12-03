@@ -2,6 +2,150 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 5df432fe2ece62f01cedb839b16cd07a2dfc1a5bf62be696e212b5b4df2c8202
 partial_rule_assessments: true
 sources:
+  as-filed-book-value-2007:
+    title: BNGA AR 2007
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2007.pdf#page=180
+    where: As-filed Bank Niaga book value per listed ordinary share before the merger
+  early-casa-highlights:
+    title: BNGA AR 2010
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2010.pdf#page=23
+    where: Historical CASA ratio in the financial highlights. Consolidated deposit splits confirm the 2008–2010
+      percentages.
+  pre-merger-opening-balances:
+    title: BNGA AR 2010
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2010.pdf#page=22
+    where: Consolidated opening assets and equity from the same historical table as the FY2007 report inputs
+  pre-2011-share-count:
+    title: BNGA AR 2010
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2010.pdf#page=22
+    where: Historical shares issued and fully paid in full units, with no treasury shares shown in the year-end
+      capital accounts
+  audited-early-share-count:
+    title: BNGA audited 2013
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2013/Laporan-Keuangan-Konsolidasian-Dec13.pdf#page=8
+    where: Issued and fully paid Class A and Class B common shares for 2011 through 2013
+  early-share-count-2014:
+    title: BNGA AR 2014
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2014.pdf#page=71
+    where: Year-end issued and outstanding ordinary shares in the share information
+  early-share-count-2015:
+    title: BNGA AR 2015
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2015.pdf#page=91
+    where: Year-end issued and outstanding ordinary shares in the share information
+  early-share-count-2016:
+    title: BNGA AR 2016
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2016.pdf#page=94
+    where: Year-end issued and outstanding ordinary shares in the share information
+  early-share-count-2017:
+    title: BNGA AR 2017
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2017.pdf#page=117
+    where: Year-end issued and outstanding ordinary shares in the share information
+  share-register-2018:
+    title: BNGA AR 2018 part1
+    url: https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=1#page=120
+    where: Shareholder register showing 25,131,606,843 shares issued, of which 198,218,388 were treasury shares
+  early-audited-deposit-mix:
+    title: BNGA audited 2013
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2013/Laporan-Keuangan-Konsolidasian-Dec13.pdf#page=7
+    where: Consolidated year-end demand and savings deposits (related and third parties) over total customer
+      deposits
+  pre-2011-bank-ratios:
+    title: BNGA AR 2010
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2010.pdf#page=23
+    where: Financial highlights, bank-only NIM, gross NPL, and regulatory capital ratios
+  early-share-prices-2010:
+    title: BNGA AR 2010
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2010.pdf#page=24
+    where: Fourth-quarter or December closing prices in the issuer share trading table
+  early-share-prices-2014:
+    title: BNGA AR 2014
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2014.pdf#page=66
+    where: Fourth-quarter or December closing prices in the issuer share trading table
+  early-share-prices-2016:
+    title: BNGA AR 2016
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2016.pdf#page=20
+    where: Fourth-quarter or December closing prices in the issuer share trading table
+  early-share-prices-2017:
+    title: BNGA AR 2017
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2017.pdf#page=26
+    where: Fourth-quarter or December closing prices in the issuer share trading table
+  early-share-prices-2018_part1:
+    title: BNGA AR 2018 part1
+    url: https://investor.cimbniaga.co.id/misc/AR/CIMBNIAGA_AR_2018_ENG-New.pdf#page=1#page=28
+    where: Fourth-quarter or December closing prices in the issuer share trading table
+  historical-book-value-per-share:
+    title: BNGA AR 2024
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2024-EN.pdf#page=26
+    where: Published year-end book value per share in the share highlights
+  audited-parent-equity-2011:
+    title: BNGA audited 2013
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2013/Laporan-Keuangan-Konsolidasian-Dec13.pdf#page=8
+    where: FY2011 consolidated total equity of Rp18,369,491 million less non-controlling interests of Rp66,884
+      million
+  early-group-casa-2013-2017:
+    title: BNGA AR 2017
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2017.pdf#page=23
+    where: CASA in the consolidated financial highlights
+  early-group-casa-2018-2020:
+    title: BNGA AR 2020
+    url: https://investor.cimbniaga.co.id/misc/AR/AR-2020-EN.pdf#page=24
+    where: CASA in the consolidated financial highlights
+  annual-capital-2011:
+    title: BNGA published 2012-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2012/Quarterly-financial-statement-4Q12.pdf#page=12
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2012:
+    title: BNGA published 2012-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2012/Quarterly-financial-statement-4Q12.pdf#page=12
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2013:
+    title: BNGA published 2013-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2013/QuarterlyFinancialStatement4Q13.pdf#page=13
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2014:
+    title: BNGA published 2014-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2014/QuarterlyFinancialStatement4Q14.pdf#page=10
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2015:
+    title: BNGA published 2015-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2015/QuarterlyFinancialStatement4Q15.pdf#page=11
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2016:
+    title: BNGA published 2016-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2016/QuarterlyFinancialStatement4Q16.pdf#page=11
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2017:
+    title: BNGA published 2017-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2017/QuarterlyFinancialStatement4Q17.pdf#page=9
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2018:
+    title: BNGA published 2018-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2018/Quarterly-Financial-Report-Dec-18-ENG.pdf#page=9
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2019:
+    title: BNGA published 2020-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2020/Published-Dec-20.pdf#page=9
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2020:
+    title: BNGA published 2020-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2020/Published-Dec-20.pdf#page=9
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2021:
+    title: BNGA published 2021-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2021/Published-Dec-2021.pdf#page=8
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2022:
+    title: BNGA published 2022-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2022/Publication-Report-Dec-2022-EN.pdf#page=8
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2023:
+    title: BNGA published 2023-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2023/Published-Dec-2023.pdf#page=8
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
+  annual-capital-2024:
+    title: BNGA published 2024-12
+    url: https://investor.cimbniaga.co.id/misc/QR/2024/Published-Dec-2024.pdf#page=8
+    where: Consolidated and individual CAR in the two explicitly labeled financial ratio tables
   financial-position-2015:
     title: BNGA AR 2015
     url: https://investor.cimbniaga.co.id/misc/AR/AR-2015.pdf#page=26
@@ -247,6 +391,872 @@ sources:
     url: https://www.bps.go.id/id/statistics-table/1/OTE0IzE%3D/tingkat-inflasi-harga-
     where: December row, calendar-year headline inflation
 observations:
+- key: Published book value per share
+  period: '2007'
+  basis: market
+  unit: IDR/share
+  value: 420.83
+  source: as-filed-book-value-2007
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: CASA ratio
+  period: '2007'
+  basis: consolidated
+  unit: '%'
+  value: 45.75
+  source: early-casa-highlights
+  subject: BNGA
+- key: CASA ratio
+  period: '2008'
+  basis: consolidated
+  unit: '%'
+  value: 43
+  source: early-casa-highlights
+  subject: BNGA
+- key: CASA ratio
+  period: '2009'
+  basis: consolidated
+  unit: '%'
+  value: 45.67
+  source: early-casa-highlights
+  subject: BNGA
+- key: CASA ratio
+  period: '2010'
+  basis: consolidated
+  unit: '%'
+  value: 43.58
+  source: early-casa-highlights
+  subject: BNGA
+- key: Closing common shares ex treasury
+  period: '2008'
+  basis: consolidated
+  unit: shares
+  value: 23934863660
+  source: pre-2011-share-count
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2009'
+  basis: consolidated
+  unit: shares
+  value: 23934863660
+  source: pre-2011-share-count
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2010'
+  basis: consolidated
+  unit: shares
+  value: 23934863660
+  source: pre-2011-share-count
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2011'
+  basis: consolidated
+  unit: shares
+  value: 25131606843
+  source: audited-early-share-count
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2012'
+  basis: consolidated
+  unit: shares
+  value: 25131606843
+  source: audited-early-share-count
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2013'
+  basis: consolidated
+  unit: shares
+  value: 25131606843
+  source: audited-early-share-count
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2014'
+  basis: consolidated
+  unit: shares
+  value: 25131606843
+  source: early-share-count-2014
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2015'
+  basis: consolidated
+  unit: shares
+  value: 25131606843
+  source: early-share-count-2015
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2016'
+  basis: consolidated
+  unit: shares
+  value: 25131606843
+  source: early-share-count-2016
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2017'
+  basis: consolidated
+  unit: shares
+  value: 25131606843
+  source: early-share-count-2017
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Closing common shares ex treasury
+  period: '2018'
+  basis: consolidated
+  unit: shares
+  value: 24933388455
+  source: share-register-2018
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: CASA ratio
+  period: '2011'
+  basis: consolidated
+  unit: '%'
+  value: 44.31730034397481
+  source: early-audited-deposit-mix
+  subject: BNGA
+- key: CASA ratio
+  period: '2012'
+  basis: consolidated
+  unit: '%'
+  value: 43.472962465433675
+  source: early-audited-deposit-mix
+  subject: BNGA
+- key: Net interest margin
+  period: '2007'
+  basis: bank only
+  unit: '%'
+  value: 6.08
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Gross NPL
+  period: '2007'
+  basis: bank only
+  unit: '%'
+  value: 3.03
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2007'
+  basis: bank only
+  unit: '%'
+  value: 17.03
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Net interest margin
+  period: '2008'
+  basis: bank only
+  unit: '%'
+  value: 5.69
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Gross NPL
+  period: '2008'
+  basis: bank only
+  unit: '%'
+  value: 2.5
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2008'
+  basis: bank only
+  unit: '%'
+  value: 15.59
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Net interest margin
+  period: '2009'
+  basis: bank only
+  unit: '%'
+  value: 6.78
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Gross NPL
+  period: '2009'
+  basis: bank only
+  unit: '%'
+  value: 3.06
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2009'
+  basis: bank only
+  unit: '%'
+  value: 13.59
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Net interest margin
+  period: '2010'
+  basis: bank only
+  unit: '%'
+  value: 6.46
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Gross NPL
+  period: '2010'
+  basis: bank only
+  unit: '%'
+  value: 2.53
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2010'
+  basis: bank only
+  unit: '%'
+  value: 13.24
+  source: pre-2011-bank-ratios
+  subject: BNGA
+- key: Year-end close
+  period: '2006'
+  basis: market
+  unit: IDR/share
+  value: 920
+  source: early-share-prices-2010
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2007'
+  basis: market
+  unit: IDR/share
+  value: 900
+  source: early-share-prices-2010
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2008'
+  basis: market
+  unit: IDR/share
+  value: 495
+  source: early-share-prices-2010
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2009'
+  basis: market
+  unit: IDR/share
+  value: 710
+  source: early-share-prices-2010
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 1910
+  source: early-share-prices-2010
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 1220
+  source: early-share-prices-2014
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 1100
+  source: early-share-prices-2014
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 920
+  source: early-share-prices-2014
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 835
+  source: early-share-prices-2014
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 595
+  source: early-share-prices-2016
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 845
+  source: early-share-prices-2016
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 1350
+  source: early-share-prices-2017
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Year-end close
+  period: '2018'
+  basis: market
+  unit: IDR/share
+  value: 915
+  source: early-share-prices-2018_part1
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Published book value per share
+  period: '2024'
+  basis: market
+  unit: IDR/share
+  value: 2117
+  source: historical-book-value-per-share
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Published book value per share
+  period: '2023'
+  basis: market
+  unit: IDR/share
+  value: 1977
+  source: historical-book-value-per-share
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Published book value per share
+  period: '2022'
+  basis: market
+  unit: IDR/share
+  value: 1816
+  source: historical-book-value-per-share
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Published book value per share
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 1740
+  source: historical-book-value-per-share
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2007'
+  basis: market
+  unit: IDR/share
+  value: 29.89
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2007'
+  basis: market
+  unit: IDR/share
+  value: 29.89
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2007'
+  basis: market
+  unit: IDR/share
+  value: 31.12
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2008'
+  basis: market
+  unit: IDR/share
+  value: 11.37
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2008'
+  basis: market
+  unit: IDR/share
+  value: 11.37
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2008'
+  basis: market
+  unit: IDR/share
+  value: 12.75
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2009'
+  basis: market
+  unit: IDR/share
+  value: 12.75
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2009'
+  basis: market
+  unit: IDR/share
+  value: 12.75
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2009'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2010'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 7.95
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 7.95
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2011'
+  basis: market
+  unit: IDR/share
+  value: 7.95
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2012'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2013'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2014'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2015'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Fiscal dividends
+  period: '2016'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Cash dividends paid
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: Dividends earned
+  period: '2017'
+  basis: market
+  unit: IDR/share
+  value: 0
+  source: issuer-dividends
+  subject: BNGA
+  share_basis: ordinary-share-basis
+- key: CASA ratio
+  period: '2013'
+  basis: consolidated
+  unit: '%'
+  value: 43.99
+  source: early-group-casa-2013-2017
+  subject: BNGA
+- key: CASA ratio
+  period: '2014'
+  basis: consolidated
+  unit: '%'
+  value: 44.87
+  source: early-group-casa-2013-2017
+  subject: BNGA
+- key: CASA ratio
+  period: '2015'
+  basis: consolidated
+  unit: '%'
+  value: 46.81
+  source: early-group-casa-2013-2017
+  subject: BNGA
+- key: CASA ratio
+  period: '2016'
+  basis: consolidated
+  unit: '%'
+  value: 50.84
+  source: early-group-casa-2013-2017
+  subject: BNGA
+- key: CASA ratio
+  period: '2017'
+  basis: consolidated
+  unit: '%'
+  value: 52.55
+  source: early-group-casa-2013-2017
+  subject: BNGA
+- key: CASA ratio
+  period: '2018'
+  basis: consolidated
+  unit: '%'
+  value: 52.61
+  source: early-group-casa-2018-2020
+  subject: BNGA
+- key: CASA ratio
+  period: '2019'
+  basis: consolidated
+  unit: '%'
+  value: 55.35
+  source: early-group-casa-2018-2020
+  subject: BNGA
+- key: CASA ratio
+  period: '2020'
+  basis: consolidated
+  unit: '%'
+  value: 59.62
+  source: early-group-casa-2018-2020
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2011'
+  basis: consolidated
+  unit: '%'
+  value: 13.16
+  source: annual-capital-2011
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2011'
+  basis: bank only
+  unit: '%'
+  value: 13.09
+  source: annual-capital-2011
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2012'
+  basis: consolidated
+  unit: '%'
+  value: 15.16
+  source: annual-capital-2012
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2012'
+  basis: bank only
+  unit: '%'
+  value: 15.08
+  source: annual-capital-2012
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2013'
+  basis: consolidated
+  unit: '%'
+  value: 15.36
+  source: annual-capital-2013
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2013'
+  basis: bank only
+  unit: '%'
+  value: 15.38
+  source: annual-capital-2013
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2014'
+  basis: consolidated
+  unit: '%'
+  value: 15.58
+  source: annual-capital-2014
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2014'
+  basis: bank only
+  unit: '%'
+  value: 15.39
+  source: annual-capital-2014
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2015'
+  basis: consolidated
+  unit: '%'
+  value: 16.28
+  source: annual-capital-2015
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2015'
+  basis: bank only
+  unit: '%'
+  value: 16.16
+  source: annual-capital-2015
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2016'
+  basis: consolidated
+  unit: '%'
+  value: 17.96
+  source: annual-capital-2016
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2016'
+  basis: bank only
+  unit: '%'
+  value: 17.71
+  source: annual-capital-2016
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2017'
+  basis: consolidated
+  unit: '%'
+  value: 18.6
+  source: annual-capital-2017
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2017'
+  basis: bank only
+  unit: '%'
+  value: 18.22
+  source: annual-capital-2017
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2018'
+  basis: consolidated
+  unit: '%'
+  value: 19.66
+  source: annual-capital-2018
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2018'
+  basis: bank only
+  unit: '%'
+  value: 19.2
+  source: annual-capital-2018
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2019'
+  basis: consolidated
+  unit: '%'
+  value: 21.47
+  source: annual-capital-2019
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2019'
+  basis: bank only
+  unit: '%'
+  value: 20.92
+  source: annual-capital-2019
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2020'
+  basis: consolidated
+  unit: '%'
+  value: 21.92
+  source: annual-capital-2020
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2020'
+  basis: bank only
+  unit: '%'
+  value: 21.24
+  source: annual-capital-2020
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2021'
+  basis: consolidated
+  unit: '%'
+  value: 22.68
+  source: annual-capital-2021
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2021'
+  basis: bank only
+  unit: '%'
+  value: 22.29
+  source: annual-capital-2021
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2022'
+  basis: consolidated
+  unit: '%'
+  value: 22.19
+  source: annual-capital-2022
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2022'
+  basis: bank only
+  unit: '%'
+  value: 21.86
+  source: annual-capital-2022
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2023'
+  basis: consolidated
+  unit: '%'
+  value: 24.02
+  source: annual-capital-2023
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2023'
+  basis: bank only
+  unit: '%'
+  value: 23.53
+  source: annual-capital-2023
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2024'
+  basis: consolidated
+  unit: '%'
+  value: 23.34
+  source: annual-capital-2024
+  subject: BNGA
+- key: Capital adequacy ratio
+  period: '2024'
+  basis: bank only
+  unit: '%'
+  value: 22.96
+  source: annual-capital-2024
+  subject: BNGA
 - key: Basic EPS on 2025 share basis
   period: '2011'
   basis: consolidated
@@ -1508,6 +2518,21 @@ observations:
   source: bps-dec-series
   subject: BNGA
 statement_inputs:
+- period: '2006'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: pre-merger-opening-balances
+  values:
+    common_shareholders_equity: 8138861
+    total_assets: 79891925
+- period: '2011'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: audited-parent-equity-2011
+  values:
+    common_shareholders_equity: 18302607
 - period: '2011'
   basis: consolidated
   audit: audited
