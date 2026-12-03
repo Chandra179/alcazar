@@ -29,6 +29,11 @@ func GetCoverage(ctx context.Context, db *sql.DB) (Coverage, error) {
 		return result, err
 	}
 	defer tx.Rollback()
+	return getCoverage(ctx, tx)
+}
+
+func getCoverage(ctx context.Context, tx *sql.Tx) (Coverage, error) {
+	var result Coverage
 	rows, err := tx.QueryContext(ctx, `SELECT d.id, d.sha256, d.local_path, d.source_url, d.period,
 		d.document_type, d.format, d.audited, d.extraction_status,
 		(SELECT COUNT(*) FROM financial_pages p WHERE p.document_id = d.id),

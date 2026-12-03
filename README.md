@@ -25,15 +25,21 @@ Run `make cf-deploy` to validate the reports, build and deploy the static site. 
 make run
 ```
 
-The development API listens on `http://localhost:8080`. It supports an empty local database and enables the sample write route. Production readiness requires a BBCA database with the financial catalog and approved facts. The production API serves approved BBCA financial data and exposes `/health` and `/ready`.
+The development API listens on `http://localhost:8080`. It supports an empty local database and enables the sample write route. Production readiness requires the current catalog and an issuer-bound database with verified source documents. The latest approved audited year needs consolidated assets, parent equity and earnings attributable to the parent. The production API serves approved BBCA financial data and exposes `/health` and `/ready`.
 
-During provisioning, use `make bbca-import` to bind a fresh database to BBCA and import source documents. Apply a current reviewed fact export before serving the API. To adopt an existing database, confirm the issuer using its source inventory and explicitly bind it:
+During provisioning, use `make bbca-import` to bind a fresh database to BBCA and import source documents. Apply a current reviewed fact export before serving the API. Import checks each source against the issuer and SHA-256 registered in its manifest. A correction to a decided source requires rebuilding and reviewing a replacement database. To adopt an existing database, confirm the issuer using its source inventory and explicitly bind it:
 
 ```sh
-go run ./server/cmd/bbca bind-issuer --db /path/to/verified-bbca.db --issuer BBCA
+go run ./server/cmd/bbca bind-issuer --db /path/to/verified-bbca.db --data data/bbca --issuer BBCA
 ```
 
 Mount the database at the path configured by `SQLITE_DSN`. Use a single maintenance writer and make an SQLite-aware backup before migrations or deployment. The current issuer migration is additive. Restore a compatible database backup if a rollback needs the previous SQLite contents.
+
+### Operations
+
+Set `ALCAZAR_METRICS_TOKEN` to enable authenticated Prometheus scraping at `/metrics`. Configure the scraper to use the token as a bearer credential over protected transport. Counters cover status by route, cumulative request duration and recovered panics. Alert on an increase in `alcazar_http_recovered_panics_total`, sustained increases in failures, and repeated failed probes of `/ready` and the public report manifest. A static-site probe should verify a manifest URL and fetch each named snapshot.
+
+Test a deployment in staging with a verified SQLite backup. Check current and previous report manifests against both deployments, then restore the previous deployment and confirm that the original report URLs and cache headers resolve. Run Goose down and up only against a disposable database during rollout verification. Keep the prior database and site artifact until the new release passes.
 
 ### Report periods and source review
 

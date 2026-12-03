@@ -169,3 +169,20 @@ func TestCatalogValidatesScopeAndExcludedSectors(t *testing.T) {
 		t.Fatal("LoadCatalog accepted unknown scope")
 	}
 }
+
+func TestAmbiguousMonetaryAmountsNeedReview(t *testing.T) {
+	document := importDocument{Document: Document{SHA256: "test", Period: "2025", Audited: true}}
+	page := Page{Number: 1, Text: `PT BANK CENTRAL ASIA Tbk AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF FINANCIAL POSITION
+31 DECEMBER 2025 AND 2024
+(Expressed in millions of Rupiah)
+                                               Notes       2025          2024
+TOTAL LIABILITIES                               12        1.234         2.345`, ExtractionMethod: "pdftotext"}
+	facts := parseStatements(document, []Page{page})
+	if len(facts) != 2 || facts[0].NormalizedValue != "" || facts[1].NormalizedValue != "" {
+		t.Fatalf("ambiguous statement amounts were normalized: %+v", facts)
+	}
+	if err := verifyStatementIssuer([]Page{page}, "BBRI"); err == nil {
+		t.Fatal("recognized BBCA statement was accepted for BBRI")
+	}
+}

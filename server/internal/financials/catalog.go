@@ -133,10 +133,10 @@ func storeCatalog(ctx context.Context, db *sql.DB, entries []CatalogEntry, hash 
 	return nil
 }
 
-func listCatalog(db interface {
-	Query(string, ...any) (*sql.Rows, error)
+func listCatalog(ctx context.Context, db interface {
+	QueryContext(context.Context, string, ...any) (*sql.Rows, error)
 }) ([]CatalogEntry, error) {
-	rows, err := db.Query(`SELECT id, type, description, formula, applies_when, depends_on, source
+	rows, err := db.QueryContext(ctx, `SELECT id, type, description, formula, applies_when, depends_on, source
 		FROM fundamental_entities ORDER BY id`)
 	if err != nil {
 		return nil, fmt.Errorf("query catalog: %w", err)

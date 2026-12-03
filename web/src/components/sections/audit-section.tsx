@@ -93,9 +93,10 @@ export function AuditSection({ glossary, rules, sources, industry }: AuditSectio
     [rules, hideNotApplicable],
   )
   const filter = query.trim().toLowerCase()
+  const terms = filter.split(/\s+/).filter(Boolean)
   const visibleFormulas = formulas.filter(({ rule }) =>
-    !filter || [rule.id, rule.id.replaceAll("-", " "), rule.name, rule.description, rule.formula]
-      .some((value) => value?.toLowerCase().includes(filter)),
+    terms.every((term) => [rule.id, rule.name, rule.description, rule.formula]
+      .some((value) => value?.toLowerCase().includes(term))),
   )
 
   if (mergedGlossary.length === 0 && rules.length === 0) return null

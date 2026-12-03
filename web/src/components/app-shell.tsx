@@ -35,7 +35,7 @@ export function AppShell() {
   const [companyQuery, setCompanyQuery] = useState("")
   const location = useLocation()
   const isCompare = location.pathname.startsWith("/compare")
-  const { report, companies, activeCompany, error, selectCompany, exportReport } = useReport()
+  const { report, companies, activeCompany, error, indexError, retryIndex, selectCompany, exportReport } = useReport()
   const filteredCompanies = companies.filter((c) =>
     c.toLowerCase().includes(companyQuery.trim().toLowerCase()),
   )
@@ -244,7 +244,9 @@ export function AppShell() {
 
         <div className="relative border-t px-3 py-2.5">
           {error ? (
-            <p className="mb-2 text-xs text-rose-700 dark:text-rose-400">{error}</p>
+            <div role="status" className="mb-2 text-xs text-rose-700 dark:text-rose-400">
+              {error} {indexError && <button type="button" className="underline" onClick={retryIndex}>Retry</button>}
+            </div>
           ) : null}
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span className="truncate font-mono">{span}</span>

@@ -19,7 +19,7 @@ var promptFactKeys = map[string][]string{
 }
 
 func ListReviewPrompts(ctx context.Context, db *sql.DB, period string) ([]ReviewPrompt, error) {
-	entries, err := listCatalog(db)
+	entries, err := listCatalog(ctx, db)
 	if err != nil {
 		return nil, err
 	}

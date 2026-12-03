@@ -106,6 +106,8 @@ type ImportSummary struct {
 }
 
 type sourceMetadata struct {
+	Issuer       string
+	SHA256       string
 	Period       string
 	DocumentType string
 	SourceURL    string

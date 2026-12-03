@@ -16,11 +16,11 @@ func TestFinancialIssuerBinding(t *testing.T) {
 		t.Fatal(err)
 	}
 	for range 2 {
-		if err := BindFinancialIssuer(ctx, db, "BBRI", false); err != nil {
+		if err := BindFinancialIssuer(ctx, db, "BBRI", nil); err != nil {
 			t.Fatal(err)
 		}
 	}
-	if err := BindFinancialIssuer(ctx, db, "BBCA", true); err == nil {
+	if err := BindFinancialIssuer(ctx, db, "BBCA", map[string]string{}); err == nil {
 		t.Fatal("an explicitly adopted database must still reject a different issuer")
 	}
 	var foreignKeys, busyTimeout int

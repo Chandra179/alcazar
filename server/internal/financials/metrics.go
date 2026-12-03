@@ -38,7 +38,7 @@ func calculateMetrics(ctx context.Context, tx *sql.Tx, period, basis string) ([]
 }
 
 func calculateMetricsFrom(ctx context.Context, tx *sql.Tx, period string, load func(string) ([]periodFact, error)) ([]Metric, error) {
-	entries, err := listCatalog(tx)
+	entries, err := listCatalog(ctx, tx)
 	if err != nil {
 		return nil, err
 	}

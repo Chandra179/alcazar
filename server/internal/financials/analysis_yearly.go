@@ -176,6 +176,9 @@ func (r *AnalysisReport) yearlyStockSummary(row analysisPeriod, close analysisOb
 		return "The year included a rights issue. A full shareholder return requires a verified value for the rights, and the compounding chart resumes from the next verified holding period."
 	}
 	total := returnMetric.Value
+	if _, exercised := returnMetric.Inputs["rights_subscription_price"]; exercised && total != nil {
+		return fmt.Sprintf("The share price changed %+.2f%%. A holder who exercised all rights and kept the new shares earned %+.2f%% including cash dividends, after deducting the subscription cost and before taxes and fees.", price, *total)
+	}
 	if total == nil {
 		if price < 0 {
 			return "The share price fell; the dividend-inclusive return is unavailable in the reviewed records."

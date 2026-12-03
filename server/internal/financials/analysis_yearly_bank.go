@@ -1,6 +1,9 @@
 package financials
 
-import "fmt"
+import (
+	"fmt"
+	"slices"
+)
 
 func (r *AnalysisReport) yearlyBankRisk() reportSection {
 	year := r.latestFiscalYear()
@@ -132,6 +135,31 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 		peers.Rows = append(peers.Rows, []reportCell{{Text: item.Subject, Links: r.sourceLinks(item.Source)},
 			{Text: fmt.Sprintf("%.1f%%", *item.Value)}, {Text: item.Basis}})
 	}
+	for _, item := range []struct{ key, label string }{
+		{"Reported bank-only liquidity coverage ratio", "Reported liquidity coverage ratio (bank only)"},
+		{"Reported bank-only net stable funding ratio", "Reported net stable funding ratio (bank only)"},
+	} {
+		at := func(period string) reportCell {
+			return yearlyCitationCell(r.yearlyObservation(item.key, period, "bank only", "%", "percent", 1), "percent")
+		}
+		current := at(currentPeriod)
+		if current.Value != nil {
+			ratios.Rows = append(ratios.Rows, []reportCell{
+				{Text: item.label}, at(yearEnd), at(previousQuarter), current, {Text: "Bank only"},
+			})
+		}
+	}
+	if previousQuarter == yearEnd {
+		for _, table := range []*reportTable{&compare, &ratios} {
+			table.Headers = slices.Delete(table.Headers, 2, 3)
+			table.Periods = slices.Delete(table.Periods, 2, 3)
+			table.NumericColumns = []int{1, 2}
+			table.CurrentColumn = 2
+			for i := range table.Rows {
+				table.Rows[i] = slices.Delete(table.Rows[i], 2, 3)
+			}
+		}
+	}
 	section := reportSection{
 		ID: "yearly-bank-risk", Kind: "analysis", Title: "Bank risk and funding",
 		Paragraphs: []reportCell{
@@ -149,6 +177,14 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 			{Label: "Credit", Text: "Staging ratios cover the disclosed loan balances. Read impairment stages alongside separately defined prudential NPLs."},
 			{Label: "Capital", Text: "Capital and liquidity ratios on a group basis come from the consolidated KM1 disclosure."},
 			{Label: "Funding", Text: "The calculated loan-to-deposit ratio uses accounting balances. Reported CASA comparisons retain each issuer’s definition."},
+		}
+		if metricAt(bankLeverageRatioRule, currentPeriod, "consolidated").Value == nil ||
+			metricAt(bankLCRRule, currentPeriod, "consolidated").Value == nil ||
+			metricAt(bankNSFRRule, currentPeriod, "consolidated").Value == nil {
+			section.Paragraphs = append(section.Paragraphs, reportCell{
+				Label: "Disclosure gap",
+				Text:  "A dash identifies an unavailable consolidated ratio for the displayed period. Bank-only liquidity disclosures use separate rows.",
+			})
 		}
 		if r.BankScenarios != nil {
 			var keys []string

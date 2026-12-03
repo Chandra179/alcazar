@@ -4,12 +4,13 @@
 Logs detailed gap/extraction diagnostics to /tmp/alcazar_verify_<company>.json
 whenever any required or recommended fields are missing or '—'.
 """
+import argparse
 import calendar
 import csv
+import hashlib
 import json
 import math
 import re
-import sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -103,8 +104,8 @@ REQUIRED_INTERIM_MEASURES = [
 ]
 
 REQUIRED_METADATA = {"ticker", "name", "short_name", "industry", "currency", "currency_symbol", "listing_year", "peers"}
-ARCHIVE_FOLDERS = {"annual_reports", "audited_statements", "2026_interim", "financial_data_archives", "presentations"}
-SOURCE_COLUMNS = {"period", "document_type", "local_file", "format", "direct_source_url"}
+ARCHIVE_FOLDERS = {"annual_reports", "audited_statements", "financial_data_archives", "presentations"}
+SOURCE_COLUMNS = {"period", "document_type", "local_file", "format", "direct_source_url", "issuer", "sha256"}
 ASSUMPTIONS = {
     "normalized_roe", "earnings_growth", "rwa_growth", "terminal_growth", "cost_of_equity", "payout", "cet1_target",
 }
@@ -120,8 +121,14 @@ STRESS_RESULTS = {
 }
 
 
-def verify_archive(root: Path, errors: list[str]) -> None:
-    for folder in ARCHIVE_FOLDERS:
+def file_hash(file: Path) -> str:
+    with file.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def verify_archive(root: Path, interim_year: str, errors: list[str]) -> None:
+    folders = ARCHIVE_FOLDERS | {f"{interim_year}_interim"}
+    for folder in folders:
         if not (root / folder).is_dir():
             errors.append(f"Missing archive folder: {folder}")
     if not (root / "README.md").is_file():
@@ -142,10 +149,13 @@ def verify_archive(root: Path, errors: list[str]) -> None:
             source = urlsplit(row.get("direct_source_url") or "")
             if not all(row.get(k) for k in SOURCE_COLUMNS) or source.scheme != "https" or not source.netloc:
                 errors.append(f"Invalid source metadata for {local or 'empty path'}")
-            if not local or path.is_absolute() or ".." in path.parts or local in seen or not (root / path).is_file():
+            document = root / path
+            if not local or path.is_absolute() or ".." in path.parts or local in seen or document.is_symlink() or not document.is_file():
                 errors.append(f"Invalid, duplicate, or missing archive path: {local}")
+            elif row.get("issuer") != root.name.upper() or row.get("sha256") != file_hash(document):
+                errors.append(f"Archive issuer or SHA-256 verification failed: {local}")
             seen.add(local)
-    for folder in ARCHIVE_FOLDERS:
+    for folder in folders:
         if not any(path.startswith(f"{folder}/") for path in seen):
             errors.append(f"Archive folder has no manifest entries: {folder}")
     for path in root.rglob("*"):
@@ -155,7 +165,7 @@ def verify_archive(root: Path, errors: list[str]) -> None:
                 errors.append(f"Archive document missing from manifest: {relative}")
 
 
-def current_rows(section: dict) -> dict[str, str]:
+def current_cells(section: dict) -> dict[str, dict]:
     values = {}
     for table in section.get("tables", []):
         headers = table.get("headers", [])
@@ -166,14 +176,48 @@ def current_rows(section: dict) -> dict[str, str]:
             continue
         for row in table.get("rows", []):
             if len(row) > index:
-                values[row[0].get("text", "")] = row[index].get("text", "")
+                values[row[0].get("text", "")] = row[index]
     return values
 
 
-def require_indicators(rows: dict, required: list[str], context: str, errors: list[str]) -> None:
+def current_rows(section: dict) -> dict[str, str]:
+    return {label: cell.get("text", "") for label, cell in current_cells(section).items()}
+
+
+def check_value(label: str, cell: dict, context: str, errors: list[str]) -> None:
+    text = cell.get("text", "")
+    match = re.fullmatch(r"(?:Rp\s*)?([+-]?\d[\d,]*(?:\.(\d+))?)\s*(?:[%×T]|Rp)?", text.strip())
+    typed = _number(cell.get("value"))
+    if not match or typed is None:
+        errors.append(f"{context} missing a finite typed value for {label}")
+        return
+    precision = len(match[2] or "")
+    rounded = float(match[1].replace(",", ""))
+    if abs(typed - rounded) > 0.5 * 10**-precision + 1e-9:
+        errors.append(f"{context} {label} display does not reconcile to its typed value")
+
+
+def require_indicators(section: dict, required: list[str], context: str, errors: list[str]) -> None:
+    cells = current_cells(section)
     for key in required:
-        if _parse_num(rows.get(key, "")) is None:
+        if _parse_num(cells.get(key, {}).get("text", "")) is None:
             errors.append(f"{context} missing a numeric value: {key}")
+        else:
+            check_value(key, cells[key], context, errors)
+
+
+def verify_catalogs(report: dict, root: Path, errors: list[str]) -> None:
+    shared = file_hash(Path("fundamental-analysis.yaml"))
+    bank = file_hash(Path("bank-analysis.yaml"))
+    if report.get("catalog_hash") != shared or report.get("reviewed_catalog_hash") != shared:
+        errors.append("Snapshot fundamental catalog hash differs from the tracked YAML")
+    if report.get("bank_catalog_hash") != bank:
+        errors.append("Snapshot bank catalog hash differs from the tracked YAML")
+    for name, catalog in (("evidence.yaml", shared), ("bank-analysis.yaml", bank)):
+        proof = (root / "analysis" / name).read_text(encoding="utf-8")
+        hashes = dict(re.findall(r"^(catalog_hash|facts_hash): ([a-f0-9]{64})\s*$", proof, re.M))
+        if hashes != {"catalog_hash": catalog, "facts_hash": report.get("facts_hash")}:
+            errors.append(f"Snapshot hashes do not match reviewed {name}")
 
 
 def verify_scenarios(block: dict, company: str, sources: dict, errors: list[str]) -> None:
@@ -218,10 +262,13 @@ def verify_scenarios(block: dict, company: str, sources: dict, errors: list[str]
         }):
             errors.append(f"Bank scenario {name} has incomplete results")
             continue
-        if result["dividend_value_per_share"] > 0 and not (
-            0 < result["dividend_value_at_cost_plus_1pp"] < result["dividend_value_per_share"]
-        ):
-            errors.append(f"Bank scenario {name} has an invalid discount-rate sensitivity")
+        discount = assumptions["cost_of_equity"]
+        growth = assumptions["terminal_growth"]
+        if not 0 <= growth < discount <= 1 or assumptions["normalized_roe"] <= 0 or assumptions["cet1_target"] <= 0 or any(
+            not 0 <= assumptions[key] <= 1 for key in ASSUMPTIONS
+        ) or any(not 0 <= stress[key] <= 1 for key in STRESS_ASSUMPTIONS - {"cet1_adjustment_idr_million"}):
+            errors.append(f"Bank scenario {name} has rates outside supported valuation bounds")
+            continue
         forecast = result.get("forecast", [])
         if [row.get("year") for row in forecast] != list(range(1, 6)):
             errors.append(f"Bank scenario {name} must have years 1 through 5")
@@ -255,22 +302,40 @@ def verify_scenarios(block: dict, company: str, sources: dict, errors: list[str]
         for key, expected in stress_expected.items():
             if not math.isclose(result[key], expected, abs_tol=1e-6):
                 errors.append(f"Bank scenario {name} {key} does not reconcile to the stress assumptions")
+        book = inputs["Common equity attributable to parent"]
+        residual = book
+        expected_dps = []
         for year, row in enumerate(forecast, 1):
             rwa *= 1 + assumptions["rwa_growth"]
             earnings *= 1 + assumptions["earnings_growth"]
             required = rwa * assumptions["cet1_target"]
             dividends = min(earnings * assumptions["payout"], max(0, capital + earnings - required))
             capital += earnings - dividends
+            expected_dps.append(dividends * 1e6 / shares)
+            residual += (earnings - discount * book) / (1 + discount)**year
+            book += earnings - dividends
             check = {"rwa_idr_million": rwa, "common_earnings_idr_million": earnings, "required_cet1_idr_million": required,
                      "closing_cet1_idr_million": capital, "dividend_idr_per_share": dividends * 1e6 / shares}
             for key, expected in check.items():
                 actual = _number(row.get(key))
                 if actual is None or not math.isclose(actual, expected, abs_tol=1e-6):
                     errors.append(f"Bank scenario {name} year {year} {key} does not reconcile to the inputs")
+        terminal_earnings = earnings * (1 + growth)
+        retained = rwa * assumptions["cet1_target"] * growth
+        terminal_dps = min(terminal_earnings * assumptions["payout"], max(0, terminal_earnings - retained)) * 1e6 / shares
+        shortfall = max(0, rwa * assumptions["cet1_target"] - capital) * 1e6 / shares
+        for key, rate in (("dividend_value_per_share", discount), ("dividend_value_at_cost_plus_1pp", discount + .01)):
+            expected = sum(dps / (1 + rate)**year for year, dps in enumerate(expected_dps, 1))
+            expected += max(0, terminal_dps / (rate - growth) - shortfall) / (1 + rate)**5
+            if not math.isclose(result[key], expected, abs_tol=1e-6):
+                errors.append(f"Bank scenario {name} {key} does not reconcile to the assumptions")
+        residual += (terminal_earnings - discount * book) / (discount - growth) / (1 + discount)**5
+        if not math.isclose(result["residual_income_value_per_share"], residual * 1e6 / shares, abs_tol=1e-6):
+            errors.append(f"Bank scenario {name} residual income valuation does not reconcile to the assumptions")
     if seen != {"Downside", "Base", "Favorable"}:
         errors.append("Bank scenarios must contain exactly Downside, Base, and Favorable")
 
-def verify(company: str) -> tuple[list[str], dict]:
+def verify(company: str, snapshots_only: bool = False) -> tuple[list[str], dict]:
     root = Path("data") / company
     path = root / "analysis" / "analysis.json"
     if not path.is_file():
@@ -281,7 +346,7 @@ def verify(company: str) -> tuple[list[str], dict]:
 
     errors: list[str] = []
     warnings: list[str] = []
-    verify_archive(root, errors)
+    verify_catalogs(rep, root, errors)
 
     comp = rep.get("company", {})
     if comp.get("industry") != "bank":
@@ -292,18 +357,30 @@ def verify(company: str) -> tuple[list[str], dict]:
     if comp.get("ticker") != company.upper() or comp.get("currency") != "IDR" or comp.get("currency_symbol") != "Rp":
         errors.append("Report issuer or currency does not match the archive")
 
-    sections = {s.get("id"): s for s in rep.get("yearly_sections", [])}
+    section_rows = rep.get("yearly_sections", [])
+    sections = {s.get("id"): s for s in section_rows}
+    if len(sections) != len(section_rows) or not all(sections):
+        errors.append("Yearly report section IDs must be present and unique")
+    for section in section_rows:
+        for label, cell in current_cells(section).items():
+            if "value" in cell and _parse_num(cell.get("text", "")) is not None:
+                check_value(label, cell, section.get("id", "yearly report"), errors)
     for sid in REQUIRED_SECTIONS:
         if sid not in sections:
             errors.append(f"Missing required section: {sid}")
 
     annuals = [s for s in rep.get("yearly_sections", []) if s.get("kind") == "annual"]
     annual_gaps: dict[str, list[str]] = {}
-    if len(annuals) < 15:
+    latest_year = None
+    if any(not re.fullmatch(r"[0-9]{4}", s.get("period_label", "")) or
+           s.get("id") != "year-" + s.get("period_label", "") for s in annuals):
+        errors.append("Annual sections must have a four-digit year matching the section ID")
+    elif len(annuals) < 15:
         errors.append(f"Expected >= 15 annual sections, found {len(annuals)}")
     else:
         latest = max(annuals, key=lambda s: int(s.get("period_label", 0)))
-        require_indicators(current_rows(latest), REQUIRED_LATEST_ANNUAL_METRICS,
+        latest_year = int(latest["period_label"])
+        require_indicators(latest, REQUIRED_LATEST_ANNUAL_METRICS,
                            f"Latest annual ({latest.get('period_label')})", errors)
 
         listing_yr = int(comp.get("listing_year") or 2000)
@@ -331,15 +408,34 @@ def verify(company: str) -> tuple[list[str], dict]:
     interim_section = next((s for s in sections.values() if s.get("kind") == "interim"), {})
     interim_id = interim_section.get("id", "interim")
     interim = current_rows(interim_section)
-    require_indicators(interim, REQUIRED_INTERIM_MEASURES, interim_id, errors)
-    for suffix in (" profit", " profit · per share"):
-        if not any(label.startswith("Group · January–") and label.endswith(suffix) and _parse_num(value) is not None
-                   for label, value in interim.items()):
-            errors.append(f"{interim_id} missing matched group{suffix}")
+    scenario_period = rep.get("bank_scenarios", {}).get("period", "")
+    interim_year = str(latest_year + 1) if latest_year is not None else scenario_period[:4]
+    if not snapshots_only:
+        verify_archive(root, interim_year, errors)
+    if interim_id != f"year-{interim_year}" or scenario_period[:4] != interim_year:
+        errors.append("Interim and scenario years must follow the latest fiscal year")
+    require_indicators(interim_section, REQUIRED_INTERIM_MEASURES, interim_id, errors)
+    period_match = re.fullmatch(r"[0-9]{4}-(0[1-9]|1[0-2])", scenario_period)
+    if period_match:
+        month = calendar.month_name[int(period_match[1])]
+        require_indicators(interim_section, [f"Group · January–{month} profit{suffix}" for suffix in ("", " · per share")],
+                           interim_id, errors)
     if all(_parse_num(interim.get(f"Return on assets ({basis} tax)", "")) is None for basis in ("before", "after")):
         errors.append(f"{interim_id} missing a numeric and scope-labeled return on assets")
     risk = sections.get("yearly-bank-risk", {})
-    require_indicators(current_rows(risk), REQUIRED_BANK_RISK_METRICS, "yearly-bank-risk", errors)
+    require_indicators(risk, REQUIRED_BANK_RISK_METRICS, "yearly-bank-risk", errors)
+    group_only_ratios = {"Basel III leverage ratio", "Liquidity coverage ratio (LCR)", "Net stable funding ratio (NSFR)"}
+    for table in risk.get("tables", []):
+        column = table.get("current_column")
+        if not column:
+            continue
+        periods = table.get("periods", [])
+        dated = [period for period in periods if period]
+        if len(set(dated)) != len(dated) or column >= len(periods) or periods[column] != scenario_period:
+            errors.append("Pillar 3 dates must be unique and align with the scenario period")
+        for row in table.get("rows", []):
+            if row[0].get("text") in group_only_ratios and row[-1].get("text") != "Group":
+                errors.append(f"{row[0]['text']} must use consolidated Pillar 3 evidence")
     peer_rows = {}
     for table in risk.get("tables", []):
         if table.get("title", "").startswith("Issuer-reported CASA"):
@@ -368,13 +464,45 @@ def verify(company: str) -> tuple[list[str], dict]:
     return errors, audit
 
 
+def verify_assets(directory: Path, companies: list[str]) -> list[str]:
+    root = directory / "__alcazar"
+    manifest = json.loads((root / "reports.json").read_bytes())
+    expected_companies = {"bbca", "bbri", "bmri", "bnga", "nisp"}
+    if set(manifest["companies"]) != expected_companies or set(manifest["reports"]) != expected_companies:
+        return ["Built report manifest does not identify all five verified banks"]
+    fields = {
+        "company", "catalog_hash", "facts_hash", "reviewed_catalog_hash", "bank_catalog_hash",
+        "yearly_template", "yearly_sections", "bank_scenarios", "rules", "sections", "sources", "peer_comparisons",
+    }
+    errors = []
+    for company in companies:
+        asset = manifest["reports"][company]
+        prefix = f"/__alcazar/versions/{company}."
+        if not re.fullmatch(re.escape(prefix) + r"[a-f0-9]{64}\.json", asset):
+            errors.append(f"Invalid versioned report path for {company}")
+            continue
+        payload = (directory / asset.lstrip("/")).read_bytes()
+        if hashlib.sha256(payload).hexdigest() != asset.removeprefix(prefix).removesuffix(".json"):
+            errors.append(f"Version hash mismatch for {company}")
+        if (root / "reports" / f"{company}.json").read_bytes() != payload:
+            errors.append(f"Compatibility report differs from the versioned report for {company}")
+        source = json.loads((Path("data") / company / "analysis" / "analysis.json").read_bytes())
+        projected = {key: value for key, value in source.items() if key in fields}
+        projected["rules"] = [{key: value for key, value in rule.items() if key != "metric"} for rule in source["rules"]]
+        if json.loads(payload) != projected:
+            errors.append(f"Built report differs from the verified public projection for {company}")
+    return errors
+
+
 def main() -> int:
-    if len(sys.argv) < 2:
-        print("Usage: verify_bank_report.py <company> [<company> ...]", file=sys.stderr)
-        return 2
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--snapshots-only", action="store_true", help="skip source file hashing on sparse CI checkouts")
+    parser.add_argument("--assets", type=Path, help="verify the exact public reports from a completed web build")
+    parser.add_argument("companies", nargs="+", choices=("bbca", "bbri", "bmri", "bnga", "nisp"))
+    options = parser.parse_args()
     failed = False
-    for company in sys.argv[1:]:
-        errs, audit = verify(company)
+    for company in options.companies:
+        errs, audit = verify(company, options.snapshots_only)
         log_path = f"/tmp/alcazar_verify_{company}.json"
         if errs or audit.get("warnings") or audit.get("post_listing_annual_gaps"):
             with open(log_path, "w", encoding="utf-8") as f:
@@ -387,6 +515,10 @@ def main() -> int:
         else:
             extra = f" (warnings/gaps logged to {log_path})" if (audit.get("warnings") or audit.get("post_listing_annual_gaps")) else ""
             print(f"[PASS] {company}: all bank parity checks passed{extra}")
+    if options.assets:
+        for error in verify_assets(options.assets, options.companies):
+            failed = True
+            print(f"[FAIL] {error}")
     return 1 if failed else 0
 
 

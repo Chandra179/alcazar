@@ -34,7 +34,7 @@ func TestReadinessHandler(t *testing.T) {
 			context, _ := gin.CreateTestContext(response)
 			context.Request = httptest.NewRequest(http.MethodGet, "/ready", nil)
 
-			readinessHandler(db, tt.dev)(context)
+			readinessHandler(db, tt.dev, financialCatalog{})(context)
 
 			if response.Code != tt.wantStatus {
 				t.Fatalf("status = %d, want %d", response.Code, tt.wantStatus)

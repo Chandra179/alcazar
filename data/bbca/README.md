@@ -53,7 +53,7 @@ API routes:
 - `GET /api/v1/companies/BBCA/facts?period=2025`
 - `GET /api/v1/companies/BBCA/metrics?period=2025`
 
-Metrics use approved facts only and require compatible, known reporting basis, audit status, currency, and unit metadata. ROA and ROE average balances are derived from approved current- and prior-period balances, and the metric response includes both source facts. The capital-expenditure burden uses a trailing ten fiscal-year window for annual periods; interim requests remain `requires_multi_period`, and the response links every annual input to its source. Formula statuses distinguish `missing_inputs`, `conflict`, `not_applicable`, `requires_external_data`, `requires_multi_period`, and `requires_manual_estimate`; an unknown formula ID remains `unsupported`. Coverage reports pending and approved facts by period and identifies missing consolidated statement inputs. Pending evidence stays in the local research workflow.
+Metrics use approved facts only and require compatible, known reporting basis, audit status, currency, and unit metadata. ROA and ROE average balances are derived from approved current- and prior-period balances, and the metric response includes both source facts. The capital-expenditure burden uses a trailing ten fiscal-year window for annual periods; interim requests remain `requires_multi_period`, and the response links every annual input to its source. Formula statuses distinguish `missing_inputs`, `conflict`, `not_applicable`, `requires_external_data`, `requires_multi_period`, and `requires_manual_estimate`; an unknown formula ID remains `unsupported`. Coverage reports pending and approved facts by period and identifies missing consolidated statement inputs. The facts API returns canonical values and source locators. Raw extracts and review notes stay in the local research workflow.
 
 ## BBCA yearly report
 
@@ -67,7 +67,7 @@ make bbca-approve SQLITE_DSN=data/bbca/analysis/analysis.db \
   REVIEW_FILE=data/bbca/analysis/review.csv
 ```
 
-If `alcazar.db` already contains the matching initial 40-document import and has no reviewed facts, it can supply the initial candidates. With `sqlite3` installed, run `sqlite3 -readonly alcazar.db '.backup data/bbca/analysis/analysis.db'` to seed a fresh analysis database. Run the import against that database to pick up the additional manifest files, then apply the decision CSV. For a cached import with only text-layer additions, the native import accepts `--skip-ocr` when Tesseract is unavailable.
+If `alcazar.db` already contains the matching initial 40-document import and has no reviewed facts, it can supply the initial candidates after `bind-issuer --data data/bbca --issuer BBCA` verifies the source hashes. With `sqlite3` installed, run `sqlite3 -readonly alcazar.db '.backup data/bbca/analysis/analysis.db'` to seed a fresh analysis database. Run the import against that database to pick up the additional manifest files, then apply the decision CSV. For a cached import with only text-layer additions, the native import accepts `--skip-ocr` when Tesseract is unavailable.
 
 ```sh
 make bbca-analysis

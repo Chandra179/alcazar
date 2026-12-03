@@ -9,6 +9,7 @@ import (
 	"os"
 	"path/filepath"
 	"strconv"
+	"strings"
 	"testing"
 
 	"github.com/Chandra179/alcazar/server/router"
@@ -26,8 +27,12 @@ func TestImportReviewApprovalAndReadAPI(t *testing.T) {
 		t.Fatal(err)
 	}
 	writeTestWorkbook(t, filepath.Join(dataDir, "bbca-2025.xlsx"))
-	manifest := "period,document_type,local_file,format,direct_source_url\n" +
-		"2025,Audited financial statements,bbca-2025.xlsx,XLSX,https://example.test/bbca-2025.xlsx\n"
+	digest, err := sourceDigest(context.Background(), filepath.Join(dataDir, "bbca-2025.xlsx"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	manifest := "period,document_type,local_file,format,direct_source_url,issuer,sha256\n" +
+		"2025,Audited financial statements,bbca-2025.xlsx,XLSX,https://example.test/bbca-2025.xlsx,BBCA," + digest + "\n"
 	if err := os.WriteFile(filepath.Join(dataDir, "manifest.csv"), []byte(manifest), 0o644); err != nil {
 		t.Fatal(err)
 	}
@@ -50,7 +55,11 @@ func TestImportReviewApprovalAndReadAPI(t *testing.T) {
 	}
 	defer func() { _ = db.Close() }()
 
-	options := ImportOptions{DataDir: dataDir, CatalogPath: catalogPath}
+	options := ImportOptions{DataDir: dataDir, CatalogPath: catalogPath, Issuer: "BMRI"}
+	if _, err := Import(context.Background(), db, options); err == nil {
+		t.Fatal("import accepted a manifest for another issuer")
+	}
+	options.Issuer = "BBCA"
 	first, err := Import(context.Background(), db, options)
 	if err != nil {
 		t.Fatal(err)
@@ -79,6 +88,22 @@ func TestImportReviewApprovalAndReadAPI(t *testing.T) {
 	}
 	if second.Documents != 1 || second.Facts != 0 || second.Skipped != 1 {
 		t.Fatalf("repeat import summary = %#v", second)
+	}
+
+	manifestPath := filepath.Join(dataDir, "manifest.csv")
+	for _, year := range []string{"2024", "2025"} {
+		updated := strings.Replace(manifest, "\n2025,", "\n"+year+",", 1)
+		if err := os.WriteFile(manifestPath, []byte(updated), 0o644); err != nil {
+			t.Fatal(err)
+		}
+		summary, err := Import(context.Background(), db, options)
+		if err != nil || summary.Skipped != 0 {
+			t.Fatalf("metadata change should regenerate candidates: %+v, %v", summary, err)
+		}
+		var period string
+		if err := db.QueryRow("SELECT DISTINCT period FROM financial_facts").Scan(&period); err != nil || period != year {
+			t.Fatalf("pending facts period after manifest change = %q, err = %v", period, err)
+		}
 	}
 
 	reviewPath := filepath.Join(root, "review.csv")
@@ -204,7 +229,7 @@ func TestForceImportRebuildsCandidatesFromCachedPDFPages(t *testing.T) {
 	if err := store.EnsureFinancialSchema(context.Background(), db); err != nil {
 		t.Fatal(err)
 	}
-	documents, err := inventoryDocuments(dataDir)
+	documents, err := inventoryDocuments(context.Background(), dataDir, "")
 	if err != nil || len(documents) != 1 {
 		t.Fatalf("inventory documents = %d, err = %v", len(documents), err)
 	}
@@ -225,7 +250,20 @@ Net profit     100           80')`, document.ID)
 	if err != nil {
 		t.Fatal(err)
 	}
-	if _, err := Import(context.Background(), db, ImportOptions{DataDir: dataDir, CatalogPath: catalogPath, Force: true}); err != nil {
+	unusableCache := filepath.Join(root, "file-not-directory")
+	if err := os.WriteFile(unusableCache, nil, 0o600); err != nil {
+		t.Fatal(err)
+	}
+	options := ImportOptions{DataDir: dataDir, CatalogPath: catalogPath, Force: true, ExtractedDir: unusableCache}
+	if _, err := Import(context.Background(), db, options); err == nil || !strings.Contains(err.Error(), "database committed") {
+		t.Fatalf("expected a post-commit cache error, got %v", err)
+	}
+	options.Force = false
+	options.ExtractedDir = filepath.Join(root, "working-cache")
+	if summary, err := Import(context.Background(), db, options); err != nil || summary.Skipped != 1 {
+		t.Fatalf("expected repair from SQLite without re-extraction: %+v, %v", summary, err)
+	}
+	if _, err := os.Stat(filepath.Join(options.ExtractedDir, document.ID, "page-0001.txt")); err != nil {
 		t.Fatal(err)
 	}
 	rows, err := db.Query(`SELECT period FROM financial_facts ORDER BY page_number, period`)

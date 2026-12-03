@@ -1,5 +1,5 @@
 GO ?= go
-GOLANGCI_LINT ?= golangci-lint
+GOLANGCI_LINT ?= $(GO) run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.12.0
 NPM ?= npm
 PODMAN ?= podman
 WRANGLER ?= npx --yes wrangler@4.170.0
@@ -60,11 +60,14 @@ web-typecheck:
 cf-local: web-build
 	$(WRANGLER) dev -c $(WRANGLER_CONFIG) --local
 
+BANKS := bbca bbri bmri bnga nisp
+
 verify-reports:
-	python3 scripts/verify_bank_report.py bbca bbri bmri bnga nisp
+	python3 scripts/verify_bank_report.py $(BANKS)
 
 .PHONY: verify-reports
-cf-deploy: verify-reports web-build
+cf-deploy: web-build
+	python3 scripts/verify_bank_report.py --assets web/dist $(BANKS)
 	$(WRANGLER) deploy -c $(WRANGLER_CONFIG)
 
 include scripts/bbca.mk

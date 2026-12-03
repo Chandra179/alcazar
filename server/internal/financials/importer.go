@@ -9,6 +9,7 @@ import (
 	"encoding/hex"
 	"fmt"
 	"io"
+	"net/url"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -21,6 +22,7 @@ import (
 )
 
 type ImportOptions struct {
+	Issuer       string
 	DataDir      string
 	CatalogPath  string
 	ExtractedDir string
@@ -113,15 +115,28 @@ func Import(ctx context.Context, db *sql.DB, options ImportOptions) (ImportSumma
 	if err := store.EnsureFinancialSchema(ctx, db); err != nil {
 		return summary, err
 	}
+	var boundIssuer string
+	err := db.QueryRowContext(ctx, "SELECT ticker FROM financial_issuer WHERE singleton = 1").Scan(&boundIssuer)
+	if err != nil && err != sql.ErrNoRows {
+		return summary, err
+	}
+	if options.Issuer == "" {
+		options.Issuer = boundIssuer
+	}
+	documents, err := inventoryDocuments(ctx, options.DataDir, options.Issuer)
+	if err != nil {
+		return summary, err
+	}
 	entries, catalogHash, err := LoadCatalog(options.CatalogPath)
 	if err != nil {
 		return summary, err
 	}
-	if err := storeCatalog(ctx, db, entries, catalogHash); err != nil {
-		return summary, err
+	if options.Issuer != "" {
+		if err := store.BindFinancialIssuer(ctx, db, options.Issuer, nil); err != nil {
+			return summary, err
+		}
 	}
-	documents, err := inventoryDocuments(options.DataDir)
-	if err != nil {
+	if err := storeCatalog(ctx, db, entries, catalogHash); err != nil {
 		return summary, err
 	}
 	for _, document := range documents {
@@ -129,17 +144,36 @@ func Import(ctx context.Context, db *sql.DB, options ImportOptions) (ImportSumma
 			return summary, err
 		}
 		parserVersion := documentParserVersion(document, options.SkipOCR)
-		processed, err := registerDocument(ctx, db, document, parserVersion)
+		processed, err := documentCanBeSkipped(ctx, db, document, parserVersion)
 		if err != nil {
 			return summary, err
 		}
 		summary.Documents++
 		if processed && !options.Force {
+			if document.Format == "PDF" {
+				if _, err := os.Stat(filepath.Join(options.ExtractedDir, document.ID, ".complete")); err != nil {
+					pages, err := loadStoredPages(ctx, db, document.ID)
+					if err != nil {
+						return summary, err
+					}
+					if err := writeExtractedPages(ctx, options.ExtractedDir, document.ID, pages); err != nil {
+						return summary, fmt.Errorf("repair extracted page cache: %w", err)
+					}
+				}
+			}
 			summary.Skipped++
 			continue
 		}
 		docContext, cancel := context.WithTimeout(ctx, 20*time.Minute)
 		pages, facts, err := extractDocument(docContext, db, document, options)
+		if err == nil && options.Issuer != "" {
+			digest, hashErr := sourceDigest(docContext, filepath.Join(options.DataDir, filepath.FromSlash(document.LocalPath)))
+			if hashErr != nil {
+				err = hashErr
+			} else if digest != document.SHA256 {
+				err = fmt.Errorf("source document changed during import")
+			}
+		}
 		cancel()
 		if err != nil {
 			return summary, fmt.Errorf("extract %s: %w", document.LocalPath, err)
@@ -148,7 +182,7 @@ func Import(ctx context.Context, db *sql.DB, options ImportOptions) (ImportSumma
 			return summary, err
 		}
 		if len(pages) > 0 {
-			if err := writeExtractedPages(options.ExtractedDir, document.SHA256, pages); err != nil {
+			if err := writeExtractedPages(ctx, options.ExtractedDir, document.SHA256, pages); err != nil {
 				return summary, fmt.Errorf("database committed; could not refresh extracted page cache: %w", err)
 			}
 		}
@@ -158,19 +192,60 @@ func Import(ctx context.Context, db *sql.DB, options ImportOptions) (ImportSumma
 	return summary, nil
 }
 
-func inventoryDocuments(dataDir string) ([]importDocument, error) {
+type cancellableReader struct {
+	ctx    context.Context
+	reader io.Reader
+}
+
+func (r cancellableReader) Read(target []byte) (int, error) {
+	if err := r.ctx.Err(); err != nil {
+		return 0, err
+	}
+	return r.reader.Read(target)
+}
+
+func sourceDigest(ctx context.Context, filename string) (string, error) {
+	file, err := os.Open(filename)
+	if err != nil {
+		return "", err
+	}
+	defer file.Close()
+	hasher := sha256.New()
+	if _, err := io.Copy(hasher, cancellableReader{ctx, file}); err != nil {
+		return "", err
+	}
+	return hex.EncodeToString(hasher.Sum(nil)), nil
+}
+
+// VerifyFinancialArchive validates the reviewed issuer and byte hashes for legacy adoption.
+func VerifyFinancialArchive(ctx context.Context, dataDir, issuer string) (map[string]string, error) {
+	documents, err := inventoryDocuments(ctx, dataDir, issuer)
+	if err != nil {
+		return nil, err
+	}
+	hashes := make(map[string]string, len(documents))
+	for _, document := range documents {
+		hashes[document.LocalPath] = document.SHA256
+	}
+	return hashes, nil
+}
+
+func inventoryDocuments(ctx context.Context, dataDir, issuer string) ([]importDocument, error) {
 	root, err := filepath.Abs(dataDir)
 	if err != nil {
 		return nil, fmt.Errorf("resolve data directory: %w", err)
 	}
 	metadata, err := readManifest(filepath.Join(root, "manifest.csv"))
-	if err != nil && !os.IsNotExist(err) {
+	if err != nil && (issuer != "" || !os.IsNotExist(err)) {
 		return nil, err
 	}
 	var documents []importDocument
 	err = filepath.WalkDir(root, func(filename string, entry os.DirEntry, walkErr error) error {
 		if walkErr != nil {
 			return walkErr
+		}
+		if err := ctx.Err(); err != nil {
+			return err
 		}
 		if entry.IsDir() {
 			if filename != root && (entry.Name() == "extracted" || entry.Name() == "review") {
@@ -190,24 +265,24 @@ func inventoryDocuments(dataDir string) ([]importDocument, error) {
 			return err
 		}
 		meta, ok := metadata[filepath.ToSlash(relative)]
-		if !ok {
+		if issuer != "" {
+			source, sourceErr := url.Parse(meta.SourceURL)
+			if !ok || meta.Issuer != issuer || len(meta.SHA256) != 64 || sourceErr != nil ||
+				source.Scheme != "https" || source.Hostname() == "" {
+				return fmt.Errorf("document %s requires a reviewed manifest entry for %s with an HTTPS source and SHA-256", relative, issuer)
+			}
+		} else if !ok {
 			meta = sourceMetadata{Format: strings.TrimPrefix(strings.ToUpper(ext), ".")}
 			meta.Period = inferPeriod(filepath.Base(filename))
 			meta.DocumentType = "financial report"
 		}
-		file, err := os.Open(filename)
+		hash, err := sourceDigest(ctx, filename)
 		if err != nil {
-			return fmt.Errorf("open %s: %w", relative, err)
-		}
-		hasher := sha256.New()
-		if _, err := io.Copy(hasher, file); err != nil {
-			_ = file.Close()
 			return fmt.Errorf("hash %s: %w", relative, err)
 		}
-		if err := file.Close(); err != nil {
-			return fmt.Errorf("close %s: %w", relative, err)
+		if issuer != "" && meta.SHA256 != hash {
+			return fmt.Errorf("source SHA-256 does not match the reviewed manifest for %s", relative)
 		}
-		hash := hex.EncodeToString(hasher.Sum(nil))
 		doc := Document{
 			ID: hash, SHA256: hash, LocalPath: filepath.ToSlash(relative), SourceURL: meta.SourceURL,
 			Period: meta.Period, DocumentType: meta.DocumentType, Format: meta.Format,
@@ -218,6 +293,21 @@ func inventoryDocuments(dataDir string) ([]importDocument, error) {
 	})
 	if err != nil {
 		return nil, fmt.Errorf("inventory data directory: %w", err)
+	}
+	if issuer != "" {
+		for name := range metadata {
+			extension := strings.ToLower(filepath.Ext(name))
+			if extension != ".pdf" && extension != ".xlsx" && extension != ".xlsm" {
+				continue
+			}
+			info, err := os.Lstat(filepath.Join(root, filepath.FromSlash(name)))
+			if err != nil || !info.Mode().IsRegular() {
+				return nil, fmt.Errorf("reviewed %s document is missing from the archive: %s", issuer, name)
+			}
+		}
+		if len(documents) == 0 {
+			return nil, fmt.Errorf("no importable source documents for %s", issuer)
+		}
 	}
 	sortDocuments(documents)
 	return documents, nil
@@ -260,7 +350,11 @@ func readManifest(filename string) (map[string]sourceMetadata, error) {
 			continue
 		}
 		docType, period, format := get(row, "document_type"), get(row, "period"), get(row, "format")
+		if _, exists := result[local]; exists {
+			return nil, fmt.Errorf("duplicate manifest document %q", local)
+		}
 		result[local] = sourceMetadata{
+			Issuer: get(row, "issuer"), SHA256: get(row, "sha256"),
 			Period: period, DocumentType: docType, SourceURL: get(row, "direct_source_url"),
 			Format: strings.ToUpper(format), Audited: strings.HasPrefix(strings.ToLower(docType), "audited"),
 		}
@@ -275,31 +369,46 @@ func documentParserVersion(document importDocument, skipOCR bool) string {
 	return statementParserVersion
 }
 
-func registerDocument(ctx context.Context, db *sql.DB, document importDocument, parserVersion string) (bool, error) {
+func documentCanBeSkipped(ctx context.Context, db *sql.DB, document importDocument, parserVersion string) (bool, error) {
 	var status, version string
-	err := db.QueryRowContext(ctx, `SELECT d.extraction_status, COALESCE(p.version, '') FROM financial_documents d
-		LEFT JOIN financial_document_parsers p ON p.document_id = d.id WHERE d.sha256 = ?`, document.SHA256).Scan(&status, &version)
-	processed := err == nil && status == "processed" &&
-		(version == parserVersion || (version == statementParserVersion && parserVersion != version))
-	if err != nil && err != sql.ErrNoRows {
+	var metadataMatches, verified bool
+	err := db.QueryRowContext(ctx, `SELECT d.extraction_status, COALESCE(p.version, ''),
+		d.local_path = ? AND d.source_url = ? AND d.period = ? AND d.document_type = ? AND d.format = ? AND d.audited = ?,
+		EXISTS (SELECT 1 FROM verified_financial_documents WHERE document_id = d.id)
+		FROM financial_documents d LEFT JOIN financial_document_parsers p ON p.document_id = d.id
+		WHERE d.sha256 = ?`, document.LocalPath, document.SourceURL, document.Period, document.DocumentType,
+		document.Format, boolInt(document.Audited), document.SHA256).Scan(&status, &version, &metadataMatches, &verified)
+	if err == sql.ErrNoRows {
+		return false, nil
+	}
+	if err != nil {
 		return false, fmt.Errorf("check document %s: %w", document.LocalPath, err)
 	}
-	_, err = db.ExecContext(ctx, `INSERT INTO financial_documents
+	return status == "processed" && metadataMatches && (verified || document.Metadata.Issuer == "") &&
+		(version == parserVersion || (version == statementParserVersion && parserVersion == statementParserVersion+":text-only")), nil
+}
+
+func registerDocument(ctx context.Context, tx *sql.Tx, document importDocument) error {
+	result, err := tx.ExecContext(ctx, `INSERT INTO financial_documents
 		(id, sha256, local_path, source_url, period, document_type, format, audited, extraction_status)
 		VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'pending')
 		ON CONFLICT(sha256) DO UPDATE SET local_path = excluded.local_path,
 			source_url = excluded.source_url, period = excluded.period,
 			document_type = excluded.document_type, format = excluded.format,
-			audited = excluded.audited,
-		extraction_status = financial_documents.extraction_status
-      WHERE NOT EXISTS (SELECT 1 FROM financial_facts f
-        WHERE f.document_id = financial_documents.id AND f.status IN ('approved', 'rejected'))`,
+			audited = excluded.audited
+		WHERE (local_path = excluded.local_path AND source_url = excluded.source_url AND period = excluded.period
+			AND document_type = excluded.document_type AND format = excluded.format AND audited = excluded.audited)
+			OR NOT EXISTS (SELECT 1 FROM financial_facts f WHERE f.document_id = financial_documents.id AND f.status IN ('approved', 'rejected'))`,
 		document.ID, document.SHA256, document.LocalPath, document.SourceURL,
 		document.Period, document.DocumentType, document.Format, boolInt(document.Audited))
 	if err != nil {
-		return false, fmt.Errorf("register document %s: %w", document.LocalPath, err)
+		return fmt.Errorf("register document %s: %w", document.LocalPath, err)
 	}
-	return processed, nil
+	count, err := result.RowsAffected()
+	if err == nil && count == 0 {
+		return fmt.Errorf("source metadata changed for decided document %s; rebuild from the verified archive and review the replacement", document.LocalPath)
+	}
+	return err
 }
 
 func extractDocument(ctx context.Context, db *sql.DB, document importDocument, options ImportOptions) ([]Page, []factCandidate, error) {
@@ -324,9 +433,14 @@ func extractDocument(ctx context.Context, db *sql.DB, document importDocument, o
 				return nil, nil, err
 			}
 		}
+		if options.Issuer != "" {
+			if err := verifyStatementIssuer(pages, options.Issuer); err != nil {
+				return nil, nil, err
+			}
+		}
 		facts = parseStatements(document, pages)
 	case ".xlsx", ".xlsm":
-		workbookFacts, err := extractXLSX(filename)
+		workbookFacts, err := extractXLSX(ctx, filename)
 		if err != nil {
 			return nil, nil, err
 		}
@@ -480,6 +594,14 @@ func storeExtractedDocument(ctx context.Context, db *sql.DB, document importDocu
 		return fmt.Errorf("begin document import: %w", err)
 	}
 	defer func() { _ = tx.Rollback() }()
+	if err := registerDocument(ctx, tx, document); err != nil {
+		return err
+	}
+	if document.Metadata.Issuer != "" {
+		if _, err := tx.ExecContext(ctx, "INSERT OR IGNORE INTO verified_financial_documents(document_id) VALUES (?)", document.ID); err != nil {
+			return err
+		}
+	}
 	if _, err := tx.ExecContext(ctx, `DELETE FROM financial_fact_sources WHERE fact_id IN
 		(SELECT id FROM financial_facts WHERE document_id = ? AND status = 'pending')`, document.ID); err != nil {
 		return fmt.Errorf("replace pending fact sources: %w", err)
@@ -526,7 +648,7 @@ func storeExtractedDocument(ctx context.Context, db *sql.DB, document importDocu
 	return nil
 }
 
-func writeExtractedPages(root, documentHash string, pages []Page) error {
+func writeExtractedPages(ctx context.Context, root, documentHash string, pages []Page) error {
 	if len(pages) == 0 {
 		return nil
 	}
@@ -534,14 +656,21 @@ func writeExtractedPages(root, documentHash string, pages []Page) error {
 	if err := os.MkdirAll(dir, 0o755); err != nil {
 		return fmt.Errorf("create extraction directory: %w", err)
 	}
+	marker := filepath.Join(dir, ".complete")
+	if err := os.Remove(marker); err != nil && !os.IsNotExist(err) {
+		return err
+	}
 	for _, page := range pages {
+		if err := ctx.Err(); err != nil {
+			return err
+		}
 		filename := filepath.Join(dir, fmt.Sprintf("page-%04d.txt", page.Number))
 		contents := fmt.Sprintf("[method=%s]\n%s", page.ExtractionMethod, page.Text)
 		if err := os.WriteFile(filename, []byte(contents), 0o644); err != nil {
 			return fmt.Errorf("write extracted page %d: %w", page.Number, err)
 		}
 	}
-	return nil
+	return os.WriteFile(marker, nil, 0o644)
 }
 
 var filenamePeriod = regexp.MustCompile(`(?:19|20)\d{2}(?:-(?:0[1-9]|1[0-2]))?`)

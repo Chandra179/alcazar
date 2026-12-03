@@ -20,6 +20,9 @@ var bbcaFinancialReviewSchema string
 //go:embed migrations/sqlite/00005_financial_issuer.sql
 var financialIssuerSchema string
 
+//go:embed migrations/sqlite/00006_verified_financial_documents.sql
+var verifiedFinancialDocumentsSchema string
+
 //go:embed migrations/sqlite/00001_create_examples.sql
 var exampleSchema string
 
@@ -37,7 +40,7 @@ func EnsureFinancialSchema(ctx context.Context, db *sql.DB) error {
 		return err
 	}
 	defer tx.Rollback()
-	for _, migration := range []string{bbcaFinancialSchema, bbcaFinancialFactSourcesSchema, bbcaFinancialReviewSchema, financialIssuerSchema} {
+	for _, migration := range []string{bbcaFinancialSchema, bbcaFinancialFactSourcesSchema, bbcaFinancialReviewSchema, financialIssuerSchema, verifiedFinancialDocumentsSchema} {
 		up := strings.SplitN(migration, "-- +goose Down", 2)[0]
 		if _, err := tx.ExecContext(ctx, up); err != nil {
 			return fmt.Errorf("ensure financial schema: %w", err)

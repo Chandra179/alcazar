@@ -21,6 +21,10 @@ function reportSource(company: string) {
 }
 
 function loadReports() {
+  const catalogHash = (filename: string) =>
+    createHash("sha256").update(fs.readFileSync(path.join(rootDirectory, "..", filename))).digest("hex")
+  const fundamental = catalogHash("fundamental-analysis.yaml")
+  const overlay = catalogHash("bank-analysis.yaml")
   const files = new Map<string, string>()
   const reports: Record<string, string> = {}
   for (const company of companies) {
@@ -31,8 +35,9 @@ function loadReports() {
         !Array.isArray(report.rules) || report.rules.length === 0 ||
         !report.sources || Object.keys(report.sources).length === 0 ||
         !/^[a-f0-9]{64}$/.test(report.facts_hash) ||
-        !/^[a-f0-9]{64}$/.test(report.catalog_hash) ||
-        report.reviewed_catalog_hash !== report.catalog_hash) {
+        report.catalog_hash !== fundamental ||
+        report.bank_catalog_hash !== overlay ||
+        report.reviewed_catalog_hash !== fundamental) {
       throw new Error(`Report snapshot failed validation: ${source}`)
     }
     const publicReport = Object.fromEntries(publicFields.map((field) => [field, report[field]]))
@@ -63,8 +68,11 @@ function alcazarDataPlugin(): Plugin {
         if (!route.startsWith("__alcazar/reports") && !route.startsWith("__alcazar/versions/")) return next()
         try {
           const canonical = route === "__alcazar/reports" ? route + ".json" : route
-          const key = companies.map((company) => {
-            const stat = fs.statSync(reportSource(company))
+          const snapshotFiles = [...companies.map(reportSource),
+            path.resolve(rootDirectory, "../fundamental-analysis.yaml"),
+            path.resolve(rootDirectory, "../bank-analysis.yaml")]
+          const key = snapshotFiles.map((filename) => {
+            const stat = fs.statSync(filename)
             return `${stat.mtimeMs}:${stat.size}`
           }).join("|")
           if (key !== snapshotKey) {

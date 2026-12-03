@@ -206,19 +206,26 @@ func annualMarketMetrics(report *AnalysisReport, row analysisPeriod, prior strin
 		return results
 	}
 	rights := report.findObservation("Rights entitlements per opening share", ticker, period, "market", "shares/share")
-	if rights.Value != nil && *rights.Value > 0 {
-		for _, id := range []string{"nominal-shareholder-return", "real-return-after-inflation"} {
-			results[id] = Metric{EntityID: id, Period: period, Unit: "%", Status: "incomplete_corporate_action",
-				Reason: "A rights issue occurred. A full shareholder return requires a reviewed rights valuation and a holding-period convention.",
-				Inputs: map[string]any{"rights_entitlement": rights}}
-		}
-		return results
-	}
 	open, earned := find("Year-end close", prior), find("Dividends earned", period)
 	if open.Value != nil && *open.Value > 0 && earned.Value != nil && *earned.Value >= 0 {
+		inputs := map[string]any{"opening_close": open, "ending_close": close, "dividends_earned": earned}
 		nominal := shareholderReturn(*open.Value, *close.Value, *earned.Value)
-		nominalMetric := derived("nominal-shareholder-return", period, "%", nominal*100,
-			map[string]any{"opening_close": open, "ending_close": close, "dividends_earned": earned})
+		if rights.Value != nil && *rights.Value > 0 {
+			exercise := find("Rights subscription price", period)
+			if exercise.Value == nil || *exercise.Value <= 0 || rights.ShareBasis != report.shareBasis() {
+				for _, id := range []string{"nominal-shareholder-return", "real-return-after-inflation"} {
+					results[id] = Metric{EntityID: id, Period: period, Unit: "%", Status: "incomplete_corporate_action",
+						Reason: "A rights issue occurred. A full shareholder return requires matched rights terms and a share-price basis.",
+						Inputs: map[string]any{"rights_entitlement": rights}}
+				}
+				return results
+			}
+			// Measure wealth created per opening share after paying for all new shares.
+			// Earned dividends are expressed per opening share for this holding period.
+			nominal += *rights.Value * (*close.Value - *exercise.Value) / *open.Value
+			inputs["rights_entitlement"], inputs["rights_subscription_price"] = rights, exercise
+		}
+		nominalMetric := derived("nominal-shareholder-return", period, "%", nominal*100, inputs)
 		results["nominal-shareholder-return"] = nominalMetric
 		inflation := report.findObservation("CPI growth", report.companyTicker(), period, report.cpiKey(), "%")
 		if inflation.Value != nil && *inflation.Value > -100 {

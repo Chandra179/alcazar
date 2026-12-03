@@ -8,7 +8,7 @@ import (
 	"time"
 )
 
-const statementParserVersion = "statements-v9"
+const statementParserVersion = "statements-v10"
 
 // Unchanged rows retain the IDs used by published review decisions.
 const statementCandidateVersion = "statements-v4"
@@ -118,6 +118,49 @@ func parseStatements(document importDocument, pages []Page) []factCandidate {
 		facts = append(facts, statementPageFacts(document, page, lines, headerRow, kind, columns, currency, unit, layout)...)
 	}
 	return facts
+}
+
+// Confirm grouping from an unambiguous monetary token on the same printed row.
+func hasMatchingThousandsGrouping(raw string, amounts []string) bool {
+	separator := "."
+	if strings.Contains(raw, ",") {
+		separator = ","
+	}
+	for _, amount := range amounts {
+		groups := strings.Split(strings.Trim(amount, "()-"), separator)
+		if len(groups) >= 3 && len(groups[1]) == 3 && len(groups[2]) == 3 &&
+			!strings.ContainsAny(groups[1]+groups[2], ",.") {
+			return true
+		}
+	}
+	return false
+}
+
+func verifyStatementIssuer(pages []Page, issuer string) error {
+	issuers := []struct {
+		ticker  string
+		heading *regexp.Regexp
+	}{{"BBCA", bbcaStatementHeading}, {"BBRI", bbriHeading}, {"BMRI", bmriStatementHeading},
+		{"BNGA", bngaHeading}, {"NISP", nispHeading}}
+	for _, page := range pages {
+		lines := strings.SplitN(page.Text, "\n", 16)
+		header := strings.Join(lines[:min(len(lines), 15)], "\n")
+		kind, layout := statementPageLayout(header, strings.ToLower(header))
+		if layout == nil || kind == "highlights" || kind == "eps_note" {
+			continue
+		}
+		for _, line := range lines[:min(len(lines), 15)] {
+			for _, source := range issuers {
+				if source.heading.MatchString(strings.TrimSpace(line)) {
+					if source.ticker != issuer {
+						return fmt.Errorf("statement on page %d identifies %s, expected %s", page.Number, source.ticker, issuer)
+					}
+					break
+				}
+			}
+		}
+	}
+	return nil
 }
 
 func statementPageLayout(header, lower string) (string, statementLayout) {
@@ -426,7 +469,7 @@ func statementPageFacts(document importDocument, page Page, lines []string, head
 				column.start, column.kind = "", "instant"
 			}
 			normalized := strconv.FormatFloat(value, 'f', -1, 64)
-			if amountUnit == "per share" && ambiguousThreeDigitSeparator(raw) {
+			if ambiguousThreeDigitSeparator(raw) && (amountUnit == "per share" || !hasMatchingThousandsGrouping(raw, amounts)) {
 				// Keep the exact source token for a reviewer to resolve.
 				normalized = ""
 			}

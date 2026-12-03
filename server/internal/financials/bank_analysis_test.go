@@ -416,3 +416,16 @@ func findBankMetric(metrics []Metric, id, period, basis string) Metric {
 	}
 	return Metric{EntityID: id, Period: period, Basis: basis, Status: "missing metric"}
 }
+
+func TestFirstQuarterRiskTableHasOnePriorYearEnd(t *testing.T) {
+	report := AnalysisReport{Company: &CompanyProfile{
+		Ticker: "BBCA", LatestFiscalYear: 2026, GroupInterimMonth: 3,
+	}}
+	section := report.yearlyBankRisk()
+	for _, table := range section.Tables[:2] {
+		if len(table.Periods) != 3 || table.Periods[1] != "2026-12" ||
+			table.Periods[2] != "2027-03" || table.CurrentColumn != 2 {
+			t.Fatalf("bad March risk columns: %v, current %d", table.Periods, table.CurrentColumn)
+		}
+	}
+}

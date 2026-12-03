@@ -6,6 +6,7 @@ import (
 )
 
 type dependencies struct {
+	metricsToken      string
 	logger            *zap.Logger
 	requestLog        gin.HandlerFunc
 	requestBodyLimit  gin.HandlerFunc
@@ -19,6 +20,7 @@ type dependencies struct {
 }
 
 type DependenciesConfig struct {
+	MetricsToken      string
 	Logger            *zap.Logger
 	RequestLog        gin.HandlerFunc
 	RequestBodyLimit  gin.HandlerFunc
@@ -33,6 +35,7 @@ type DependenciesConfig struct {
 
 func NewDependencies(deps *DependenciesConfig) *dependencies {
 	return &dependencies{
+		metricsToken:      deps.MetricsToken,
 		logger:            deps.Logger,
 		requestLog:        deps.RequestLog,
 		requestBodyLimit:  deps.RequestBodyLimit,

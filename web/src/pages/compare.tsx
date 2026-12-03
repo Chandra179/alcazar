@@ -50,7 +50,7 @@ function formatPct(val: number | null): string {
 }
 
 export function ComparePage() {
-  const { companies, activeCompany, reportsByCompany, loadReports, reportErrors, loading } = useReport()
+  const { companies, activeCompany, reportsByCompany, loadReports, reportErrors, loading, indexError, retryIndex } = useReport()
   const [searchParams, setSearchParams] = useSearchParams()
 
   const [span, setSpan] = useState<CompareSpan>("10")
@@ -195,6 +195,15 @@ export function ComparePage() {
     )
   }
 
+  if (indexError && companies.length === 0) {
+    return (
+      <div role="status" className="space-y-3 py-12">
+        <p>The bank report index is unavailable.</p>
+        <Button onClick={retryIndex}>Retry loading reports</Button>
+      </div>
+    )
+  }
+
   if (companies.length < 2) {
     return (
       <div className="flex min-h-[50vh] flex-col items-start justify-center space-y-3">
@@ -224,6 +233,7 @@ export function ComparePage() {
               <p role="status" className="mt-2 text-sm text-muted-foreground">
                 Partial comparison. Could not load {failedIds.map((id) => id.toUpperCase()).join(", ")}.{" "}
                 <button type="button" className="underline" onClick={() => void loadReports(failedIds)}>Retry</button>
+                {" · "}<button type="button" className="underline" onClick={retryIndex}>Refresh report index</button>
               </p>
             )}
             <h1 className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl">
@@ -417,6 +427,9 @@ export function ComparePage() {
                           >
                             {cell.display}
                           </span>
+                          {periodMode === "interim" && cell.period && cell.display !== "—" && (
+                            <div className="text-[10px] text-muted-foreground">{cell.period}</div>
+                          )}
                           {showDeltas && cell.delta ? (
                             <div className="text-[10px] text-muted-foreground">{cell.delta}</div>
                           ) : null}

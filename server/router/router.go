@@ -16,16 +16,22 @@ func (d *dependencies) New() *gin.Engine {
 	r := gin.New()
 
 	middlewareChain := []gin.HandlerFunc{middleware.RequestID}
+	var metrics *requestMetrics
+	if d.metricsToken != "" {
+		metrics = &requestMetrics{totals: make(map[requestLabels]requestTotals)}
+		middlewareChain = append(middlewareChain, metrics.record)
+	}
 	if d.requestLog != nil {
 		middlewareChain = append(middlewareChain, d.requestLog)
 	}
-	middlewareChain = append(middlewareChain, gin.CustomRecovery(func(c *gin.Context, err any) {
+	middlewareChain = append(middlewareChain, gin.CustomRecoveryWithWriter(nil, func(c *gin.Context, err any) {
+		c.Set(recoveredPanic, true)
 		path := c.FullPath()
 		if path == "" {
 			path = "<unmatched>"
 		}
 		fields := []zap.Field{
-			zap.String("panic", fmt.Sprintf("%v", err)),
+			zap.String("panic_type", fmt.Sprintf("%T", err)),
 			zap.String("stack", string(debug.Stack())),
 			zap.String("method", c.Request.Method),
 			zap.String("path", path),
@@ -44,6 +50,9 @@ func (d *dependencies) New() *gin.Engine {
 	r.GET("/health", func(c *gin.Context) {
 		c.JSON(http.StatusOK, gin.H{"status": "ok"})
 	})
+	if metrics != nil {
+		r.GET("/metrics", metrics.serve(d.metricsToken))
+	}
 	if d.readiness != nil {
 		r.GET("/ready", d.readiness)
 	}

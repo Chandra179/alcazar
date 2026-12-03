@@ -73,7 +73,15 @@ func run(args []string) error {
 	}
 	switch command {
 	case "bind-issuer":
-		return store.BindFinancialIssuer(ctx, db, strings.ToUpper(strings.TrimSpace(*issuer)), true)
+		ticker := strings.ToUpper(strings.TrimSpace(*issuer))
+		if ticker == "" {
+			return errors.New("bind-issuer requires --issuer and its verified --data archive")
+		}
+		archive, err := financials.VerifyFinancialArchive(ctx, *dataDir, ticker)
+		if err != nil {
+			return err
+		}
+		return store.BindFinancialIssuer(ctx, db, ticker, archive)
 	case "catalog":
 		return financials.Initialize(ctx, db, *catalogPath)
 	case "import":
@@ -81,14 +89,9 @@ func run(args []string) error {
 		ticker := strings.ToUpper(strings.TrimSpace(*issuer))
 		if ticker == "" {
 			ticker = dataTicker
-		} else if dataTicker != ticker && strings.EqualFold(filepath.Base(filepath.Dir(filepath.Clean(*dataDir))), "data") {
-			return fmt.Errorf("data directory issuer %s does not match %s", dataTicker, ticker)
-		}
-		if err := store.BindFinancialIssuer(ctx, db, ticker, false); err != nil {
-			return err
 		}
 		summary, err := financials.Import(ctx, db, financials.ImportOptions{
-			DataDir: *dataDir, CatalogPath: *catalogPath,
+			DataDir: *dataDir, Issuer: ticker, CatalogPath: *catalogPath,
 			ExtractedDir: *extractedDir, OCRLanguage: *ocrLanguage,
 			MinPageChars: *minPageChars, Force: *force,
 			SkipOCR: *skipOCR,

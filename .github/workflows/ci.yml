@@ -11,16 +11,22 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /web/
+            /scripts/verify_bank_report.py
+            /fundamental-analysis.yaml
+            /bank-analysis.yaml
             /data/*/analysis/analysis.json
+            /data/*/analysis/evidence.yaml
+            /data/*/analysis/bank-analysis.yaml
       - uses: actions/setup-node@v4
         with:
           node-version: '22.22.0'
           cache: npm
           cache-dependency-path: web/package-lock.json
       - run: npm ci --prefix web
-      - run: npm audit --prefix web --omit=dev --audit-level=high
+      - run: npm audit --prefix web --audit-level=high
       - run: npm run lint --prefix web && npm run typecheck --prefix web && npm run build --prefix web
       - run: npm test --prefix web
+      - run: python3 scripts/verify_bank_report.py --snapshots-only --assets web/dist bbca bbri bmri bnga nisp
 
   backend:
     runs-on: ubuntu-latest
@@ -39,4 +45,13 @@ jobs:
       - run: make test build
       - run: make migrate-up SQLITE_DSN=/tmp/alcazar-ci.db
       - run: go run golang.org/x/vuln/cmd/govulncheck@v1.10.0 ./server/...
-      - run: podman build .
+      - name: Build and check the API and ingestion images
+        run: |
+          podman build -t alcazar-ci .
+          podman build -f Containerfile.ingest -t alcazar-ingest-ci .
+          podman run --rm --entrypoint sh alcazar-ingest-ci -ec 'command -v bbca && pdftotext -v && tesseract --list-langs | grep -Fx ind'
+          podman run --detach --name alcazar-ci --publish 127.0.0.1::8080 alcazar-ci
+          trap 'podman rm -f alcazar-ci' EXIT
+          addr=$(podman port alcazar-ci 8080/tcp)
+          curl --fail --retry 5 --retry-connrefused "http://$addr/health"
+          test "$(curl --silent --output /dev/null --write-out '%{http_code}' "http://$addr/ready")" = 503

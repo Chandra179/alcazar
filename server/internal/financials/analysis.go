@@ -227,19 +227,21 @@ func BuildAnalysisWithProfile(ctx context.Context, db *sql.DB, catalogPath, evid
 		return nil, err
 	}
 	defer func() { _ = tx.Rollback() }()
-	var haveIssuerTable bool
-	if err := tx.QueryRowContext(ctx, "SELECT EXISTS (SELECT 1 FROM sqlite_schema WHERE name = 'financial_issuer')").Scan(&haveIssuerTable); err != nil {
-		return nil, err
+	var issuer string
+	if err := tx.QueryRowContext(ctx, "SELECT ticker FROM financial_issuer WHERE singleton = 1").Scan(&issuer); err != nil {
+		return nil, fmt.Errorf("verify and bind the report database with bind-issuer before generating: %w", err)
 	}
-	if haveIssuerTable {
-		var issuer string
-		err := tx.QueryRowContext(ctx, "SELECT ticker FROM financial_issuer WHERE singleton = 1").Scan(&issuer)
-		if err != nil && err != sql.ErrNoRows {
-			return nil, err
-		}
-		if err == nil && issuer != profile.Ticker {
-			return nil, fmt.Errorf("database issuer %s does not match profile %s", issuer, profile.Ticker)
-		}
+	if issuer != profile.Ticker {
+		return nil, fmt.Errorf("database issuer %s does not match profile %s", issuer, profile.Ticker)
+	}
+	var unverified bool
+	if err := tx.QueryRowContext(ctx, `SELECT EXISTS (
+		SELECT 1 FROM financial_facts f WHERE f.status = 'approved'
+		AND NOT EXISTS (SELECT 1 FROM verified_financial_documents v WHERE v.document_id = f.document_id))`).Scan(&unverified); err != nil {
+		return nil, fmt.Errorf("check report source verification: %w", err)
+	}
+	if unverified {
+		return nil, fmt.Errorf("approved facts have unverified sources; run bind-issuer against the reviewed archive")
 	}
 	var storedHash string
 	if err := tx.QueryRowContext(ctx, "SELECT catalog_hash FROM fundamental_entities LIMIT 1").Scan(&storedHash); err != nil {

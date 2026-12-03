@@ -184,7 +184,9 @@ func ApplyReviewCSV(ctx context.Context, db *sql.DB, filename string) (int, erro
         FROM financial_facts f
         JOIN financial_documents d ON d.id = f.document_id
         LEFT JOIN financial_fact_sources s ON s.fact_id = f.id
-        WHERE f.id = ? AND f.status = 'pending'`,
+        WHERE f.id = ? AND f.status = 'pending'
+		AND (NOT EXISTS (SELECT 1 FROM financial_issuer) OR EXISTS (
+			SELECT 1 FROM verified_financial_documents v WHERE v.document_id = d.id))`,
 			get(row, "document_path"), get(row, "source_url"), get(row, "page_number"),
 			get(row, "source_locator"), id).Scan(&observation, &legacyObservation, &extractedKind, &legacySourceMatches)
 		if err != nil && err != sql.ErrNoRows {

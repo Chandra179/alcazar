@@ -33,7 +33,7 @@ export function OverviewPage() {
   const [span, setSpan] = useState<"5" | "10" | "all">("10")
   const [chartMode, setChartMode] = useState<"profit" | "compounding">("profit")
   const [showInterimTables, setShowInterimTables] = useState(false)
-  const { report, companies, activeCompany, loading } = useReport()
+  const { report, companies, activeCompany, loading, indexError, retryIndex } = useReport()
   const comparePeer = companies.find((c) => c !== activeCompany)
   const compareHref =
     activeCompany && comparePeer
@@ -82,8 +82,9 @@ export function OverviewPage() {
           No financial analysis report
         </h1>
         <p className="max-w-md text-sm text-muted-foreground">
-          No report could be loaded from <code className="font-mono">data/</code>.
+          {indexError ? "The bank report index is unavailable." : "No financial report could be loaded."}
         </p>
+        {indexError && <Button onClick={retryIndex}>Retry loading reports</Button>}
       </div>
     )
   }

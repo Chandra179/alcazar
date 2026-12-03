@@ -2,10 +2,18 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 1113e2466980ce24c5972b91d2b0f24b0481327f14491411446c6d6225f8652f
 partial_rule_assessments: true
 sources:
+  bri-october-2025-profit:
+    title: BRI October 2025 monthly publication
+    url: https://www.ir-bri.com/misc/QR/2025/BRI_Lapkeu_M10_2025_Eng.pdf#page=3
+    where: Individual-bank profit for January to October, in IDR millions
+  bri-october-2026-profit:
+    title: BRI October 2026 monthly publication
+    url: https://www.ir-bri.com/misc/QR/2026/BRI_Lapkeu_M10_2026_Eng.pdf#page=4
+    where: Individual-bank profit for January to October, in IDR millions
   rights-bbri-2021:
     title: BBRI 2021 annual report
     url: https://ir-bri.com/misc/AR/Final-AR-BRI-2021-English-Version-R.pdf#page=39
-    where: PDF pages 39 and 42, September rights issue and entitlement ratio
+    where: PDF pages 39 and 182, closing prices and exact entitlement and exercise terms
   consolidated-capital-2017:
     title: BBRI published capital 2017-12
     url: https://ir-bri.com/misc/MR/BRI_Quarterly_Publication_December_31_2017.pdf#page=11
@@ -530,9 +538,18 @@ observations:
   period: '2021'
   basis: market
   unit: shares/share
-  value: 0.23
+  value: 0.230128553
   source: rights-bbri-2021
   subject: BBRI
+  share_basis: november-2017-split-share-basis
+- key: Rights subscription price
+  period: '2021'
+  basis: market
+  unit: IDR/share
+  value: 3400
+  source: rights-bbri-2021
+  subject: BBRI
+  share_basis: november-2017-split-share-basis
 - key: Capital adequacy ratio
   period: '2017'
   basis: consolidated
@@ -2348,6 +2365,20 @@ observations:
   source: bps-dec-series
   subject: BBRI
 statement_inputs:
+- period: 2025-10
+  basis: unconsolidated
+  audit: unaudited
+  unit: millions
+  source: bri-october-2025-profit
+  values:
+    net_earnings: 40684347
+- period: 2026-10
+  basis: unconsolidated
+  audit: unaudited
+  unit: millions
+  source: bri-october-2026-profit
+  values:
+    net_earnings: 44298827
 - period: '2009'
   basis: consolidated
   audit: audited
