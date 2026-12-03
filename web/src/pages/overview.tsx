@@ -32,7 +32,7 @@ function splitTitleSummary(title?: string): { label: string; summary?: string } 
 export function OverviewPage() {
   const [span, setSpan] = useState<"5" | "10" | "all">("10")
   const [chartMode, setChartMode] = useState<"profit" | "compounding">("profit")
-  const [showInterimTables, setShowInterimTables] = useState(false)
+  const [showInterimTables, setShowInterimTables] = useState(true)
   const { report, companies, activeCompany, loading, indexError, retryIndex } = useReport()
   const comparePeer = companies.find((c) => c !== activeCompany)
   const compareHref =
@@ -327,7 +327,7 @@ export function OverviewPage() {
             <div className="space-y-3 min-w-0">
               <div className="flex items-center justify-between gap-3">
                 <div className="flex items-center gap-1.5">
-                  <h3 className="text-sm font-medium text-foreground/90">
+                  <h3 className="text-xl font-semibold tracking-tight">
                     {interimHeading.label || "Latest interim"}
                   </h3>
                 </div>

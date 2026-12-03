@@ -43,16 +43,19 @@ export function extractScenarioInputs(scenarios?: BankScenarios): BankSimulation
 export function scenarioValidationError(item: BankScenarioCase): string | null {
   const roe = item.normalized_roe ?? item.roe ?? 0
   const stress = item.one_year_stress
-  const rates = [
-    roe, item.cost_of_equity, item.terminal_growth, item.earnings_growth,
-    item.rwa_growth, item.payout, item.cet1_target,
+  const nonNegativeRates = [
+    roe, item.cost_of_equity, item.payout, item.cet1_target,
     ...(stress ? [stress.affected_loan_share, stress.incremental_loss_severity,
       stress.policy_rate_increase, stress.deposit_beta, stress.deposit_repricing_share,
       stress.deposit_runoff_share, stress.replacement_funding_spread, stress.rwa_increase,
       stress.tax_rate] : []),
   ]
-  if (rates.some((value) => !Number.isFinite(value) || value < 0 || value > 1)) {
+  if (nonNegativeRates.some((value) => !Number.isFinite(value) || value < 0 || value > 1)) {
     return "Enter rates between 0% and 100%."
+  }
+  const growthRates = [item.earnings_growth, item.rwa_growth, item.terminal_growth]
+  if (growthRates.some((value) => !Number.isFinite(value) || value < -1 || value > 1)) {
+    return "Enter growth rates between -100% and 100%."
   }
   if (roe === 0 || item.cet1_target === 0) return "ROE and the CET1 target must be greater than zero."
   if (!Number.isFinite(stress?.cet1_adjustment_idr_million ?? 0)) return "Enter a finite CET1 adjustment."
@@ -181,7 +184,9 @@ export function buildScenarioOutputTables(
   baselineResults?: BankScenarioResult[],
   currencySymbol = "Rp",
   cases?: BankScenarioCase[],
+  sharePrice?: number | null,
 ): ReportTable[] {
+  const hasSharePrice = typeof sharePrice === "number" && Number.isFinite(sharePrice) && sharePrice > 0
   const stress: ReportTable = {
     title: "One-year stress",
     headers: ["Case", "Credit hit", "Funding hit", "Closing CET1 / target", "CET1 gap vs target"],
@@ -190,15 +195,24 @@ export function buildScenarioOutputTables(
   }
 
   const values: ReportTable = {
-    title: "Valuation in rupiah per share",
-    headers: [
-      "Case",
-      "Dividend value",
-      "Residual income",
-      "Normalized earnings (total)",
-      "Year 1 dividend",
-    ],
-    numeric_columns: [1, 2, 3, 4],
+    title: "Valuation",
+    headers: hasSharePrice
+      ? [
+          "Case",
+          "Dividend value (per share)",
+          "Residual income (per share)",
+          "Margin of safety",
+          "Normalized earnings (total)",
+          "Year 1 dividend (per share)",
+        ]
+      : [
+          "Case",
+          "Dividend value (per share)",
+          "Residual income (per share)",
+          "Normalized earnings (total)",
+          "Year 1 dividend (per share)",
+        ],
+    numeric_columns: hasSharePrice ? [1, 2, 3, 4, 5] : [1, 2, 3, 4],
     rows: [],
   }
 
@@ -206,7 +220,11 @@ export function buildScenarioOutputTables(
     if (!row) {
       const label = cases?.[index]?.name ?? "Unavailable"
       stress.rows.push(cells(label, "—", "—", "—", "—"))
-      values.rows.push(cells(label, "—", "—", "—", "—"))
+      values.rows.push(
+        hasSharePrice
+          ? cells(label, "—", "—", "—", "—", "—")
+          : cells(label, "—", "—", "—", "—"),
+      )
       continue
     }
     const item = row.assumptions ?? row.case
@@ -238,14 +256,28 @@ export function buildScenarioOutputTables(
       ),
     )
 
+    const mosText =
+      hasSharePrice && resVal > 0
+        ? `${((resVal - sharePrice) / resVal) * 100 >= 0 ? "+" : ""}${(((resVal - sharePrice) / resVal) * 100).toFixed(1)}%`
+        : "—"
+
     values.rows.push(
-      cells(
-        item.name,
-        `${currencySymbol}${Math.round(divVal)}`,
-        `${currencySymbol}${Math.round(resVal)}`,
-        `${(normInc / 1e6).toFixed(2)}T`,
-        `${currencySymbol}${Math.round(y1Dps)}`,
-      ),
+      hasSharePrice
+        ? cells(
+            item.name,
+            `${currencySymbol}${Math.round(divVal)}`,
+            `${currencySymbol}${Math.round(resVal)}`,
+            mosText,
+            `${(normInc / 1e6).toFixed(2)}T`,
+            `${currencySymbol}${Math.round(y1Dps)}`,
+          )
+        : cells(
+            item.name,
+            `${currencySymbol}${Math.round(divVal)}`,
+            `${currencySymbol}${Math.round(resVal)}`,
+            `${(normInc / 1e6).toFixed(2)}T`,
+            `${currencySymbol}${Math.round(y1Dps)}`,
+          ),
     )
   }
 

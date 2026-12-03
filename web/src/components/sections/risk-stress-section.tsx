@@ -1,5 +1,5 @@
 import { ExternalLink, FileText, RotateCcw } from "lucide-react"
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 
 import { FinancialTable } from "@/components/financial-table"
 import { Button } from "@/components/ui/button"
@@ -112,6 +112,7 @@ function InlinePctInput({
 }
 
 export function RiskStressSection({
+  ticker,
   currencySymbol = "Rp",
   bankRisk,
   scenarioSection,
@@ -124,6 +125,35 @@ export function RiskStressSection({
     cases: BankScenarioCase[]
   } | null>(null)
   const [activePreset, setActivePreset] = useState<"mild" | "severe" | null>(null)
+  const [sharePriceInput, setSharePriceInput] = useState<string>("")
+  const [quoteError, setQuoteError] = useState<string | null>(null)
+  useEffect(() => {
+    if (!ticker) return
+    let cancelled = false
+    fetch(`/api/quote?ticker=${encodeURIComponent(`${ticker}.JK`)}`)
+      .then(async (res) => {
+        const body = (await res.json()) as { price?: number; error?: string }
+        if (!res.ok || typeof body.price !== "number") {
+          throw new Error(body.error || `Failed to load quote (${res.status})`)
+        }
+        if (!cancelled) {
+          setQuoteError(null)
+          setSharePriceInput(String(Math.round(body.price)))
+        }
+      })
+      .catch((err) => {
+        if (!cancelled) {
+          setQuoteError(err instanceof Error ? err.message : "Failed to load live quote")
+        }
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [ticker])
+  const parsedSharePrice = useMemo(() => {
+    const n = Number(sharePriceInput.replace(/,/g, "").trim())
+    return Number.isFinite(n) && n > 0 ? n : null
+  }, [sharePriceInput])
   const customCases = override && override.base === defaultCases ? override.cases : defaultCases
 
   const simInputs = useMemo(() => extractScenarioInputs(scenarios), [scenarios])
@@ -140,9 +170,25 @@ export function RiskStressSection({
   }, [canSimulate, customCases, scenarios?.results, simInputs])
 
   const outputTables = useMemo(() => {
-    if (canSimulate) return buildScenarioOutputTables(liveResults, scenarios?.results, currencySymbol, customCases)
+    if (canSimulate) {
+      return buildScenarioOutputTables(
+        liveResults,
+        scenarios?.results,
+        currencySymbol,
+        customCases,
+        parsedSharePrice,
+      )
+    }
     return scenarioSection?.tables ?? []
-  }, [canSimulate, currencySymbol, customCases, liveResults, scenarioSection?.tables, scenarios?.results])
+  }, [
+    canSimulate,
+    currencySymbol,
+    customCases,
+    liveResults,
+    parsedSharePrice,
+    scenarioSection?.tables,
+    scenarios?.results,
+  ])
 
   const sourceLinks = useMemo(() => {
     const seen = new Set<string>()
@@ -186,8 +232,23 @@ export function RiskStressSection({
             <h2 className="text-xl font-semibold tracking-tight">Risk &amp; Stress</h2>
             {scenarios?.period ? (
               <span className="font-mono text-xs text-muted-foreground">
-                As of {scenarios.period} (latest balance sheet)
+                As of {scenarios.period}
               </span>
+            ) : null}
+            <label className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+              <span>Current share price:</span>
+              <span className="font-mono text-foreground">{currencySymbol}</span>
+              <input
+                type="text"
+                inputMode="numeric"
+                value={sharePriceInput}
+                onChange={(e) => setSharePriceInput(e.target.value)}
+                placeholder="e.g. 3950"
+                className="w-20 border-b border-border bg-transparent px-1 py-0.5 font-mono text-xs text-foreground placeholder:text-muted-foreground/50 focus:border-foreground focus:outline-none"
+              />
+            </label>
+            {quoteError ? (
+              <span className="text-xs text-destructive">{quoteError}</span>
             ) : null}
             <Popover>
               <PopoverTrigger asChild>

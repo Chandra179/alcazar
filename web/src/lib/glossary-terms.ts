@@ -30,7 +30,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     term: "Capital adequacy",
     group: "Risk & Stress",
     meaning:
-      "Regulators and investors use it to verify that a bank holds enough total capital relative to the riskiness of its loans and investments. Above 15% is generally a strong buffer.",
+      "Checks if the bank holds enough safety cash compared to the riskiness of its loans. Above 15% is generally a strong buffer.",
     includes: ["capital adequacy"],
   },
   {
@@ -156,7 +156,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     ruleId: "bank-value-at-plus-1pp-cost",
     group: "Valuation",
     meaning:
-      "Estimated fair value per share (in rupiah) if the bank's cost of equity increases by 1 percentage point.",
+      "What 1 share would be worth (in rupiah) if investors demanded 1% higher yearly return.",
     includes: ["value at +1 pp cost", "value / share (+1 pp cost)"],
   },
   {
@@ -164,7 +164,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     ruleId: "bank-payout-target",
     group: "Valuation",
     meaning:
-      "Share of annual profit paid out to shareholders as cash dividends rather than retained to grow capital.",
+      "How much of the bank's yearly profit is paid out to shareholders as cash dividends (the rest stays in the bank).",
     includes: ["payout target"],
   },
   {
@@ -172,7 +172,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     ruleId: "bank-credit-hit",
     group: "Risk & Stress",
     meaning:
-      "Estimated 1-year capital loss from bad loans and higher credit provisions under the stress scenario.",
+      "Extra money the bank loses because borrowers can't pay back their loans during a bad year.",
     includes: ["credit hit"],
   },
   {
@@ -180,7 +180,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     ruleId: "bank-funding-hit",
     group: "Risk & Stress",
     meaning:
-      "Estimated 1-year hit to net interest income when funding or deposit costs rise under stress.",
+      "Extra cost the bank pays to keep or borrow cash (e.g., offering higher interest rates to depositors or replacing deposits if customers pull money out).",
     includes: ["funding hit"],
   },
   {
@@ -188,7 +188,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     ruleId: "bank-year-1-dividend",
     group: "Valuation",
     meaning:
-      "Projected cash dividend per share (in rupiah) in the first forecast year under the scenario's payout target.",
+      "Estimated cash dividend per 1 share (in rupiah) next year under this scenario.",
     includes: ["year 1 dividend"],
   },
   {
@@ -281,21 +281,21 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     term: "CET1 available after minimum capital",
     group: "Risk & Stress",
     meaning:
-      "Surplus CET1 capital ratio remaining above the regulatory minimum Pillar 1 requirement (used to absorb capital conservation and systemic buffers).",
+      "Extra safety cash the bank has left over above the bare-minimum legal requirement.",
     includes: ["cet1 available after minimum capital"],
   },
   {
     term: "Bank-specific CET1 buffer requirements",
     group: "Risk & Stress",
     meaning:
-      "Combined regulatory capital buffers (conservation, countercyclical, and D-SIB surcharge) required on top of the minimum CET1 ratio.",
+      "Extra safety cash regulators require this specific bank to hold on top of the basic minimum.",
     includes: ["cet1 buffer requirements"],
   },
   {
     term: "Closing CET1 / target",
     group: "Risk & Stress",
     meaning:
-      "Projected year-end CET1 ratio after stress losses compared against the scenario's target CET1 ratio.",
+      "Where the bank's safety cash ratio ends up after a 1-year crisis, compared to its target.",
     includes: ["closing cet1 / target"],
   },
   {
@@ -314,7 +314,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     term: "Maximum EVE reduction / Tier 1 capital",
     group: "Risk & Stress",
     meaning:
-      "Worst-case Economic Value of Equity (EVE) loss under standardized interest-rate shock scenarios, expressed as a percentage of Tier 1 capital.",
+      "Worst-case drop in the bank's net worth if interest rates suddenly jump or drop, as a % of its core safety cash.",
     includes: ["maximum eve reduction"],
   },
   {
@@ -327,7 +327,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     term: "Maximum NII reduction / projected income",
     group: "Risk & Stress",
     meaning:
-      "Worst-case 12-month Net Interest Income (NII) decline under standardized interest-rate shocks, expressed as a percentage of projected NII.",
+      "Worst-case drop in the bank's 1-year lending profit if interest rates suddenly change.",
     includes: ["maximum nii reduction"],
   },
   {
@@ -346,7 +346,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     term: "Published regulatory loan-to-deposit ratio",
     group: "Funding",
     meaning:
-      "Bank-only regulatory LDR (RIM / OJK definition) as disclosed in published financial ratios, which may include or exclude specific funding instruments compared with accounting LDR.",
+      "The bank's official loan-to-deposit ratio reported to regulators (may count funding slightly differently than the accounting ratio).",
     includes: ["published regulatory loan-to-deposit"],
   },
   {
@@ -395,7 +395,8 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   {
     term: "Residual income",
     group: "Valuation",
-    meaning: "Extra profit left over after paying a fair return to shareholders.",
+    meaning:
+      "What one share is estimated to be worth: the bank's net worth today plus any bonus profit it earns above a normal return.",
     includes: ["residual income"],
   },
   {
@@ -414,7 +415,7 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     term: "CASA to total funding",
     group: "Funding",
     meaning:
-      "Current and savings account (CASA) deposits as a share of total interest-bearing funding (customer deposits plus other borrowings).",
+      "How much of the bank's funding comes from cheap everyday savings and checking accounts vs. all borrowed money.",
     includes: ["casa to total funding"],
   },
   {
