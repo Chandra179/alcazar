@@ -8,7 +8,7 @@ async function readQuote(provider, url, options, parse) {
   try {
     const response = await fetch(url, {
       ...options,
-      redirect: "error",
+      redirect: "manual",
       signal: AbortSignal.timeout(3000),
     })
     if (!response.ok) return { provider, failure: `HTTP ${response.status}` }
