@@ -193,3 +193,17 @@ entries:
     applies_when: Use consolidated Pillar 3 liquidity disclosures and compare against the 100% regulatory minimum.
     depends_on: [bank-deposit-franchise-resilience, bank-rate-liquidity-and-contingent-risk]
     source: "BCA Capital and Risk Exposure (Pillar 3) reports and Basel III NSFR standard."
+
+  - id: bank-distributable-earnings
+    type: formula
+    name: Year 1 distributable earnings
+    description: Estimated Year 1 common earnings available for distribution after retaining enough earnings to meet the scenario’s closing CET1 target.
+    formula: max(0, year_one_common_earnings - max(0, year_one_required_cet1 - opening_cet1))
+    formula_latex: '\max\!\left(0,\text{Year 1 common earnings}-\max\!\left(0,\text{Year 1 required CET1}-\text{opening CET1}\right)\right)'
+    applies_when: >-
+      Use consolidated opening CET1 and forecast common earnings based on normalized ROE after ordinary credit losses.
+      Required CET1 is the scenario target ratio times forecast Year 1 risk-weighted assets. Opening capital above the target
+      can cover capital needs but is excluded from distributable earnings. This estimate uses CET1 only. Payout policy,
+      liquidity, other regulatory requirements, and restrictions on upstreaming capital can limit actual distributions.
+    depends_on: [bank-through-cycle-earnings-and-value, bank-capital-loss-resilience]
+    source: "Aswath Damodaran, Valuing Financial Service Firms, on earnings available after regulatory capital reinvestment. Alcazar defines the Year 1 scenario implementation."

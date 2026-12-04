@@ -135,6 +135,8 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 - **Valuation.** Both methods share the five-year earnings and distributions. The dividend model caps terminal payouts by modeled capital needs and payout policy. Residual income uses common book equity and assumes terminal residual income grows at the stated rate.
 
+- **Distributable earnings.** The Year 1 estimate uses normalized earnings after ordinary credit losses and the scenario’s CET1 target. Actual distributions also depend on payout policy, liquidity, and regulatory restrictions.
+
 ### Valuation assumptions
 
 | Case | Earnings / RWA growth | Cost of equity / terminal growth | Payout target | Value at +1 pp cost |
@@ -153,11 +155,11 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 ### Valuation in rupiah per share
 
-| Case | Dividend value | Residual income | Normalized earnings | Year 1 dividend |
-| --- | ---: | ---: | ---: | ---: |
-| Downside | Rp1951 | Rp2425 | 45.35T | Rp35 |
-| Base | Rp3975 | Rp4767 | 53.85T | Rp216 |
-| Favorable | Rp6265 | Rp7210 | 59.52T | Rp363 |
+| Case | Dividend value | Residual income | Normalized earnings | Year 1 distributable earnings (total) | Year 1 dividend |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Downside | Rp1951 | Rp2425 | 45.35T | 4.27T | Rp35 |
+| Base | Rp3975 | Rp4767 | 53.85T | 26.53T | Rp216 |
+| Favorable | Rp6265 | Rp7210 | 59.52T | 47.06T | Rp363 |
 
 **Sources.**  [BCA September 2026 capital and risk exposure disclosure · Printed PDF p. 2, consolidated KM1 capital and liquidity ratios.](https://www.bca.co.id/-/media/Files/laporan-exposure/20261027-capital-and-risk-exposure-publication-report-30-september-2026-pdf.pdf#page=2) · [BCA September 2026 interim statements · PDF p. 7, equity attributable to owners of parent.](https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=7) · [BCA September 2026 interim statements · PDF p. 102, issued share count after excluding treasury shares.](https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=102) · [BCA 9M26 investor presentation · PDF p. 13, total outstanding group loans including financing.](https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=13) · [BCA consolidated interim statements 2026-09 · PDF p. 6, consolidated customer deposits, current date and December 2025 comparative.](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=6)
 

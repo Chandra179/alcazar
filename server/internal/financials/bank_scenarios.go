@@ -10,6 +10,11 @@ import (
 	"gopkg.in/yaml.v3"
 )
 
+const (
+	bankDistributableEarningsRule    = "bank-distributable-earnings"
+	bankDistributableEarningsFormula = "max(0, year_one_common_earnings - max(0, year_one_required_cet1 - opening_cet1))"
+)
+
 type bankScenarioConfig struct {
 	Period string             `yaml:"period" json:"period"`
 	Cases  []bankScenarioCase `yaml:"cases" json:"cases"`
@@ -41,19 +46,21 @@ type bankStressAssumptions struct {
 }
 
 type bankScenarioResult struct {
-	Case                    bankScenarioCase    `json:"assumptions"`
-	NormalizedIncome        float64             `json:"normalized_common_earnings_idr_million"`
-	DividendValue           float64             `json:"dividend_value_per_share"`
-	DividendValueHigherRate float64             `json:"dividend_value_at_cost_plus_1pp"`
-	ResidualValue           float64             `json:"residual_income_value_per_share"`
-	Forecast                []bankValuationYear `json:"forecast"`
-	CreditLoss              float64             `json:"incremental_credit_loss_idr_million"`
-	FundingCost             float64             `json:"incremental_funding_cost_idr_million"`
-	StressedIncome          float64             `json:"stressed_common_earnings_idr_million"`
-	StressedCET1            float64             `json:"stressed_cet1_idr_million"`
-	StressedRWA             float64             `json:"stressed_rwa_idr_million"`
-	StressedPayout          float64             `json:"stressed_distribution_idr_million"`
-	CET1Headroom            float64             `json:"cet1_headroom_idr_million"`
+	Case                         bankScenarioCase    `json:"assumptions"`
+	NormalizedIncome             float64             `json:"normalized_common_earnings_idr_million"`
+	YearOneRequiredRetention     float64             `json:"year_one_required_cet1_retention_idr_million"`
+	YearOneDistributableEarnings float64             `json:"year_one_distributable_earnings_idr_million"`
+	DividendValue                float64             `json:"dividend_value_per_share"`
+	DividendValueHigherRate      float64             `json:"dividend_value_at_cost_plus_1pp"`
+	ResidualValue                float64             `json:"residual_income_value_per_share"`
+	Forecast                     []bankValuationYear `json:"forecast"`
+	CreditLoss                   float64             `json:"incremental_credit_loss_idr_million"`
+	FundingCost                  float64             `json:"incremental_funding_cost_idr_million"`
+	StressedIncome               float64             `json:"stressed_common_earnings_idr_million"`
+	StressedCET1                 float64             `json:"stressed_cet1_idr_million"`
+	StressedRWA                  float64             `json:"stressed_rwa_idr_million"`
+	StressedPayout               float64             `json:"stressed_distribution_idr_million"`
+	CET1Headroom                 float64             `json:"cet1_headroom_idr_million"`
 }
 
 type bankScenarioAnalysis struct {
@@ -135,6 +142,9 @@ func evaluateBankScenario(item bankScenarioCase, inputs bankValuationInputs, loa
 		Terminal: item.TerminalGrowth, Discount: item.CostOfEquity, Payout: item.Payout, CapitalTarget: item.CET1Target,
 	}
 	dividendValue, forecast, _ := bankDividendValue(inputs, model)
+	yearOne := forecast[0]
+	requiredRetention := max(0, yearOne.RequiredCET1-inputs.CET1)
+	distributableEarnings := max(0, yearOne.Earnings-requiredRetention)
 	model.Discount += .01
 	valueAtHigherRate, _, _ := bankDividendValue(inputs, model)
 
@@ -159,6 +169,7 @@ func evaluateBankScenario(item bankScenarioCase, inputs bankValuationInputs, loa
 	capital := available - payout
 	return bankScenarioResult{
 		Case: item, NormalizedIncome: inputs.CommonEquity * item.NormalizedROE, DividendValue: dividendValue,
+		YearOneRequiredRetention: requiredRetention, YearOneDistributableEarnings: distributableEarnings,
 		DividendValueHigherRate: valueAtHigherRate, ResidualValue: residual * 1e6 / inputs.Shares, Forecast: forecast, CreditLoss: credit, FundingCost: funding,
 		StressedIncome: earnings, StressedCET1: capital, StressedRWA: rwa, StressedPayout: payout, CET1Headroom: capital - required,
 	}

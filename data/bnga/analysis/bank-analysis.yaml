@@ -1,4 +1,4 @@
-catalog_hash: b6d0eea5f07a30e44e11b71f6449bfbf1bb958397ad090c2b2c09ff994c3b494
+catalog_hash: 665bd60ed67053d90b68f9959168c60585c1232bec98715bd7f0ff5df18047db
 facts_hash: 5df432fe2ece62f01cedb839b16cd07a2dfc1a5bf62be696e212b5b4df2c8202
 sources:
   km1-september:
@@ -979,6 +979,11 @@ observations:
   period_end: '2026-09-30'
   source: bank-peer-bri
 rules:
+  bank-distributable-earnings:
+    status: partial
+    finding: The scenario estimates what can be distributed from Year 1 common earnings after meeting its CET1 target.
+    gap: Normalized ROE and capital targets are illustrative. Liquidity and other binding payout limits are outside this estimate.
+    sources: [km1-september, parent-equity-2026-09]
   bank-credit-cost-ratio:
     status: unreviewed
     finding: Inputs are scoped and linked to individual issuer disclosures.

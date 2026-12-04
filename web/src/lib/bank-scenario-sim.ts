@@ -74,7 +74,9 @@ function bankDividendValue(
   let rwa = inputs.rwa
   let capital = inputs.cet1
 
-  const forecast: { year: number; earnings: number; rwa: number; capital: number; dividendPerShare: number }[] = []
+  const forecast: {
+    year: number; earnings: number; rwa: number; requiredCET1: number; capital: number; dividendPerShare: number
+  }[] = []
   let value = 0
 
   for (let year = 1; year <= 5; year++) {
@@ -85,7 +87,7 @@ function bankDividendValue(
     capital += earnings - dividend
     const dps = (dividend * 1e6) / inputs.shares
     value += dps / Math.pow(1 + discount, year)
-    forecast.push({ year, earnings, rwa, capital, dividendPerShare: dps })
+    forecast.push({ year, earnings, rwa, requiredCET1: required, capital, dividendPerShare: dps })
   }
 
   const terminalEarnings = earnings * (1 + item.terminal_growth)
@@ -113,6 +115,8 @@ export function evaluateBankScenario(
   if (scenarioValidationError(item)) return null
   const roe = item.normalized_roe ?? item.roe ?? 0
   const base = bankDividendValue(inputs, item)
+  const yearOne = base.forecast[0]
+  const requiredRetention = Math.max(0, yearOne.requiredCET1 - inputs.cet1)
   const higherRate = bankDividendValue(inputs, item, item.cost_of_equity + 0.01)
 
   let book = inputs.commonEquity
@@ -156,6 +160,8 @@ export function evaluateBankScenario(
   return {
     assumptions: item,
     normalized_common_earnings_idr_million: inputs.commonEquity * roe,
+    year_one_required_cet1_retention_idr_million: requiredRetention,
+    year_one_distributable_earnings_idr_million: Math.max(0, yearOne.earnings - requiredRetention),
     dividend_value_per_share: base.value,
     dividend_value_at_cost_plus_1pp: higherRate.value,
     residual_income_value_per_share: (residual * 1e6) / inputs.shares,
@@ -178,7 +184,7 @@ function cells(...texts: string[]): ReportCell[] {
   return texts.map((text) => ({ text }))
 }
 
-/** Build the `One-year stress` and `Valuation in rupiah per share` tables from live results. */
+/** Build the stress and valuation tables from live results. */
 export function buildScenarioOutputTables(
   results: (BankScenarioResult | null)[],
   baselineResults?: BankScenarioResult[],
@@ -194,25 +200,19 @@ export function buildScenarioOutputTables(
     rows: [],
   }
 
+  const valuationHeaders = [
+    "Case",
+    "Dividend value (per share)",
+    "Residual income (per share)",
+    ...(hasSharePrice ? ["Margin of safety"] : []),
+    "Normalized earnings (total)",
+    "Year 1 distributable earnings (total)",
+    "Year 1 dividend (per share)",
+  ]
   const values: ReportTable = {
     title: "Valuation",
-    headers: hasSharePrice
-      ? [
-          "Case",
-          "Dividend value (per share)",
-          "Residual income (per share)",
-          "Margin of safety",
-          "Normalized earnings (total)",
-          "Year 1 dividend (per share)",
-        ]
-      : [
-          "Case",
-          "Dividend value (per share)",
-          "Residual income (per share)",
-          "Normalized earnings (total)",
-          "Year 1 dividend (per share)",
-        ],
-    numeric_columns: hasSharePrice ? [1, 2, 3, 4, 5] : [1, 2, 3, 4],
+    headers: valuationHeaders,
+    numeric_columns: valuationHeaders.slice(1).map((_, index) => index + 1),
     rows: [],
   }
 
@@ -220,11 +220,7 @@ export function buildScenarioOutputTables(
     if (!row) {
       const label = cases?.[index]?.name ?? "Unavailable"
       stress.rows.push(cells(label, "—", "—", "—", "—"))
-      values.rows.push(
-        hasSharePrice
-          ? cells(label, "—", "—", "—", "—", "—")
-          : cells(label, "—", "—", "—", "—"),
-      )
+      values.rows.push(cells(label, ...valuationHeaders.slice(1).map(() => "—")))
       continue
     }
     const item = row.assumptions ?? row.case
@@ -232,6 +228,7 @@ export function buildScenarioOutputTables(
     const divVal = row.dividend_value_per_share ?? row.dividend_value ?? 0
     const resVal = row.residual_income_value_per_share ?? row.residual_value ?? 0
     const normInc = row.normalized_common_earnings_idr_million ?? row.normalized_income ?? 0
+    const distributable = row.year_one_distributable_earnings_idr_million
     const y1Dps =
       (row.forecast?.[0] as { dividend_idr_per_share?: number; dividend_per_share?: number } | undefined)
         ?.dividend_idr_per_share ??
@@ -261,28 +258,21 @@ export function buildScenarioOutputTables(
         ? `${((resVal - sharePrice) / resVal) * 100 >= 0 ? "+" : ""}${(((resVal - sharePrice) / resVal) * 100).toFixed(1)}%`
         : "—"
 
-    values.rows.push(
-      hasSharePrice
-        ? cells(
-            item.name,
-            `${currencySymbol}${Math.round(divVal)}`,
-            `${currencySymbol}${Math.round(resVal)}`,
-            mosText,
-            `${(normInc / 1e6).toFixed(2)}T`,
-            `${currencySymbol}${Math.round(y1Dps)}`,
-          )
-        : cells(
-            item.name,
-            `${currencySymbol}${Math.round(divVal)}`,
-            `${currencySymbol}${Math.round(resVal)}`,
-            `${(normInc / 1e6).toFixed(2)}T`,
-            `${currencySymbol}${Math.round(y1Dps)}`,
-          ),
-    )
+    values.rows.push(cells(
+      item.name,
+      `${currencySymbol}${Math.round(divVal)}`,
+      `${currencySymbol}${Math.round(resVal)}`,
+      ...(hasSharePrice ? [mosText] : []),
+      `${(normInc / 1e6).toFixed(2)}T`,
+      typeof distributable === "number" && Number.isFinite(distributable)
+        ? `${(distributable / 1e6).toFixed(2)}T`
+        : "—",
+      `${currencySymbol}${Math.round(y1Dps)}`,
+    ))
   }
 
   if (baselineResults?.length) {
-    const baseTables = buildScenarioOutputTables(baselineResults, undefined, currencySymbol)
+    const baseTables = buildScenarioOutputTables(baselineResults, undefined, currencySymbol, undefined, sharePrice)
     ;[stress, values].forEach((table, tIdx) => {
       const baseTable = baseTables[tIdx]
       table.rows.forEach((row, rIdx) => {

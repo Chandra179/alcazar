@@ -112,6 +112,8 @@
           }
         },
         "normalized_common_earnings_idr_million": 4876539.760000001,
+        "year_one_required_cet1_retention_idr_million": 0,
+        "year_one_distributable_earnings_idr_million": 5071601.350400001,
         "dividend_value_per_share": 728.1790959349603,
         "dividend_value_at_cost_plus_1pp": 661.5610228234682,
         "residual_income_value_per_share": 1098.4968258421086,
@@ -189,6 +191,8 @@
           }
         },
         "normalized_common_earnings_idr_million": 6597671.44,
+        "year_one_required_cet1_retention_idr_million": 0,
+        "year_one_distributable_earnings_idr_million": 7125485.155200001,
         "dividend_value_per_share": 2362.8353598151043,
         "dividend_value_at_cost_plus_1pp": 2079.4132728433015,
         "residual_income_value_per_share": 2821.218879623264,
@@ -266,6 +270,8 @@
           }
         },
         "normalized_common_earnings_idr_million": 8031947.840000001,
+        "year_one_required_cet1_retention_idr_million": 0,
+        "year_one_distributable_earnings_idr_million": 8915462.102400001,
         "dividend_value_per_share": 4532.31300012765,
         "dividend_value_at_cost_plus_1pp": 3868.2691166161494,
         "residual_income_value_per_share": 5274.032682899094,
@@ -321,7 +327,7 @@
       }
     ]
   },
-  "bank_catalog_hash": "b6d0eea5f07a30e44e11b71f6449bfbf1bb958397ad090c2b2c09ff994c3b494",
+  "bank_catalog_hash": "665bd60ed67053d90b68f9959168c60585c1232bec98715bd7f0ff5df18047db",
   "facts_hash": "5df432fe2ece62f01cedb839b16cd07a2dfc1a5bf62be696e212b5b4df2c8202",
   "reviewed_catalog_hash": "d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5",
   "history": [
@@ -21974,6 +21980,30 @@
         "basis": "consolidated",
         "related_rule": "bank-nsfr-ratio"
       }
+    },
+    {
+      "number": 125,
+      "rule": {
+        "id": "bank-distributable-earnings",
+        "type": "formula",
+        "description": "Estimated Year 1 common earnings available for distribution after retaining enough earnings to meet the scenario’s closing CET1 target.",
+        "name": "Year 1 distributable earnings",
+        "formula": "max(0, year_one_common_earnings - max(0, year_one_required_cet1 - opening_cet1))",
+        "formula_latex": "\\max\\!\\left(0,\\text{Year 1 common earnings}-\\max\\!\\left(0,\\text{Year 1 required CET1}-\\text{opening CET1}\\right)\\right)",
+        "applies_when": "Use consolidated opening CET1 and forecast common earnings based on normalized ROE after ordinary credit losses. Required CET1 is the scenario target ratio times forecast Year 1 risk-weighted assets. Opening capital above the target can cover capital needs but is excluded from distributable earnings. This estimate uses CET1 only. Payout policy, liquidity, other regulatory requirements, and restrictions on upstreaming capital can limit actual distributions.",
+        "depends_on": [
+          "bank-through-cycle-earnings-and-value",
+          "bank-capital-loss-resilience"
+        ],
+        "source": "Aswath Damodaran, Valuing Financial Service Firms, on earnings available after regulatory capital reinvestment. Alcazar defines the Year 1 scenario implementation."
+      },
+      "status": "partial",
+      "finding": "The scenario estimates what can be distributed from Year 1 common earnings after meeting its CET1 target.",
+      "gap": "Normalized ROE and capital targets are illustrative. Liquidity and other binding payout limits are outside this estimate.",
+      "sources": [
+        "km1-september",
+        "parent-equity-2026-09"
+      ]
     }
   ],
   "sections": null,
@@ -35072,6 +35102,10 @@
           "label": "Valuation"
         },
         {
+          "text": "The Year 1 estimate uses normalized earnings after ordinary credit losses and the scenario’s CET1 target. Actual distributions also depend on payout policy, liquidity, and regulatory restrictions.",
+          "label": "Distributable earnings"
+        },
+        {
           "text": "",
           "links": [
             {
@@ -35262,6 +35296,7 @@
             "Dividend value",
             "Residual income",
             "Normalized earnings",
+            "Year 1 distributable earnings (total)",
             "Year 1 dividend"
           ],
           "rows": [
@@ -35277,6 +35312,9 @@
               },
               {
                 "text": "4.88T"
+              },
+              {
+                "text": "5.07T"
               },
               {
                 "text": "Rp71"
@@ -35296,6 +35334,9 @@
                 "text": "6.60T"
               },
               {
+                "text": "7.13T"
+              },
+              {
                 "text": "Rp156"
               }
             ],
@@ -35313,6 +35354,9 @@
                 "text": "8.03T"
               },
               {
+                "text": "8.92T"
+              },
+              {
                 "text": "Rp220"
               }
             ]
@@ -35321,11 +35365,13 @@
             1,
             2,
             3,
-            4
+            4,
+            5
           ],
           "layout": {
             "column_roles": [
               "",
+              "numeric",
               "numeric",
               "numeric",
               "numeric",

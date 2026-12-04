@@ -23,6 +23,8 @@ func TestBankScenarioSeparatesCapitalGrowthAndFundingRunoff(t *testing.T) {
 	}{
 		{"first year earnings", result.Forecast[0].Earnings, 126},
 		{"first year RWA", result.Forecast[0].RWA, 1100},
+		{"first year required capital retention", result.YearOneRequiredRetention, 30},
+		{"first year distributable earnings", result.YearOneDistributableEarnings, 96},
 		{"incremental credit loss", result.CreditLoss, 16},
 		{"funding cost excluding withdrawn deposits from repricing", result.FundingCost, 14},
 		{"stressed earnings after tax", result.StressedIncome, 103.5},
@@ -36,6 +38,26 @@ func TestBankScenarioSeparatesCapitalGrowthAndFundingRunoff(t *testing.T) {
 	}
 	if result.DividendValueHigherRate >= result.DividendValue || result.ResidualValue <= 0 {
 		t.Fatalf("unexpected values %+v", result)
+	}
+}
+
+func TestBankDistributableEarningsStayWithinCurrentEarnings(t *testing.T) {
+	item := bankScenarioCase{NormalizedROE: .12, CostOfEquity: .10, CET1Target: .30}
+	inputs := bankValuationInputs{CommonEquity: 1000, RWA: 1000, Shares: 1e6}
+	for _, tc := range []struct {
+		name                                     string
+		openingCapital, retention, distributable float64
+	}{
+		{"capital surplus and a zero payout policy", 400, 0, 120},
+		{"capital deficit greater than earnings", 150, 150, 0},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			inputs.CET1 = tc.openingCapital
+			result := evaluateBankScenario(item, inputs, 0, 0)
+			if result.YearOneRequiredRetention != tc.retention || result.YearOneDistributableEarnings != tc.distributable || result.Forecast[0].DividendPerShare != 0 {
+				t.Fatalf("retention = %g, distributable earnings = %g, dividends per share = %g", result.YearOneRequiredRetention, result.YearOneDistributableEarnings, result.Forecast[0].DividendPerShare)
+			}
+		})
 	}
 }
 

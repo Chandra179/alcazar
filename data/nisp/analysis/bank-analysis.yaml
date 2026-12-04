@@ -1,4 +1,4 @@
-catalog_hash: b6d0eea5f07a30e44e11b71f6449bfbf1bb958397ad090c2b2c09ff994c3b494
+catalog_hash: 665bd60ed67053d90b68f9959168c60585c1232bec98715bd7f0ff5df18047db
 facts_hash: ad39a284d81361f1b2645b6963fbee78f57c2444c1d4b517bb433ad2e72de34f
 sources:
   sep-km1:
@@ -895,6 +895,11 @@ observations:
   period_type: balance
   period_end: '2025-12-31'
 rules:
+  bank-distributable-earnings:
+    status: partial
+    finding: The scenario estimates what can be distributed from Year 1 common earnings after meeting its CET1 target.
+    gap: Normalized ROE and capital targets are illustrative. Liquidity and other binding payout limits are outside this estimate.
+    sources: [sep-km1, sep-equity]
   bank-credit-cost-ratio:
     status: reviewed
     finding: Uses the charge on loans from the consolidated allowance note over average group loans. Interim ratios are

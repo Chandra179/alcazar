@@ -131,6 +131,8 @@ export interface BankScenarioResult {
   residual_value?: number
   normalized_common_earnings_idr_million?: number
   normalized_income?: number
+  year_one_required_cet1_retention_idr_million?: number
+  year_one_distributable_earnings_idr_million?: number
   incremental_credit_loss_idr_million?: number
   credit_loss?: number
   incremental_funding_cost_idr_million?: number

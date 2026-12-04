@@ -2,6 +2,7 @@ import type { CatalogRule, GlossaryEntry } from "@/types/analysis"
 
 interface PlainTermDef extends GlossaryEntry {
   ruleId?: string
+  bankOnly?: boolean
   exact?: string[]
   includes?: string[]
 }
@@ -205,6 +206,22 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     meaning:
       "Cash left over from operations after paying for equipment and upkeep (CapEx)—money available for dividends, debt paydown, or growth.",
     includes: ["free cash flow", "fcf"],
+  },
+  {
+    term: "Owner earnings",
+    ruleId: "owner-earnings",
+    group: "Valuation",
+    meaning:
+      "An estimate of what a business earns for its owners after funding the investment needed to maintain its competitive position and current operations.",
+    includes: ["owner earnings"],
+  },
+  {
+    term: "Distributable earnings",
+    bankOnly: true,
+    group: "Valuation",
+    meaning:
+      "The portion of a bank’s sustainable common earnings, after normal credit losses, that could be paid while meeting its scenario CET1 target. Payout policy, liquidity, and other regulatory restrictions can further limit actual distributions.",
+    includes: ["distributable earnings"],
   },
   {
     term: "ROIC",
@@ -512,6 +529,7 @@ export function mergePlainEnglishGlossary(
 
   for (const def of PLAIN_ENGLISH_TERMS) {
     const key = def.term.trim().toLowerCase()
+    if (def.bankOnly && !options?.isBank) continue
     if (options?.isBank && NON_BANK_TERMS.has(key)) continue
     const aliases = GLOSSARY_ALIASES[key] ?? []
     if (seen.has(key) || aliases.some((alias) => seen.has(alias))) continue

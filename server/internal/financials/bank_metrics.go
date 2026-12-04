@@ -87,6 +87,9 @@ var bankFormulaDefinitions = []bankFormulaDefinition{
 }
 
 func bankFormulaMatches(entry CatalogEntry) bool {
+	if entry.ID == bankDistributableEarningsRule {
+		return entry.Type == "formula" && normalizeFormula(entry.Formula) == normalizeFormula(bankDistributableEarningsFormula)
+	}
 	for _, definition := range bankFormulaDefinitions {
 		if entry.ID == definition.id {
 			return entry.Type == "formula" && normalizeFormula(entry.Formula) == normalizeFormula(definition.formula)

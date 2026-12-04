@@ -235,6 +235,16 @@ export function AuditSection({ glossary, rules, sources, industry }: AuditSectio
                   {rule.name && rule.description && rule.description !== rule.name && (
                     <p className="text-sm leading-relaxed text-muted-foreground">{rule.description}</p>
                   )}
+                  {isBank && rule.id === "owner-earnings" && (
+                    <p className="text-sm leading-relaxed text-muted-foreground">
+                      For banks, estimate distributable earnings using sustainable common earnings,
+                      capital needs, and applicable liquidity and payout restrictions. This formula
+                      is shown as a reference.
+                    </p>
+                  )}
+                  {rule.id === "bank-distributable-earnings" && rule.applies_when && (
+                    <p className="text-sm leading-relaxed text-muted-foreground">{rule.applies_when}</p>
+                  )}
                   {rule.source && (
                     <p className="mt-auto text-xs leading-relaxed text-muted-foreground">Source: {rule.source}</p>
                   )}

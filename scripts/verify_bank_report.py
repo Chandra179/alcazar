@@ -259,6 +259,7 @@ def verify_scenarios(block: dict, company: str, sources: dict, errors: list[str]
             continue
         if any(_number(result.get(k)) is None for k in STRESS_RESULTS | {
             "normalized_common_earnings_idr_million", "dividend_value_per_share",
+            "year_one_required_cet1_retention_idr_million", "year_one_distributable_earnings_idr_million",
             "dividend_value_at_cost_plus_1pp", "residual_income_value_per_share",
         }):
             errors.append(f"Bank scenario {name} has incomplete results")
@@ -282,13 +283,21 @@ def verify_scenarios(block: dict, company: str, sources: dict, errors: list[str]
         shares = inputs["Closing common shares ex treasury"]
         if not math.isclose(result["normalized_common_earnings_idr_million"], earnings):
             errors.append(f"Bank scenario {name} normalized earnings do not reconcile to opening equity")
+        year_one_earnings = earnings * (1 + assumptions["earnings_growth"])
+        required_retention = max(0, rwa * (1 + assumptions["rwa_growth"]) * assumptions["cet1_target"] - capital)
+        for key, expected in {
+            "year_one_required_cet1_retention_idr_million": required_retention,
+            "year_one_distributable_earnings_idr_million": max(0, year_one_earnings - required_retention),
+        }.items():
+            if not math.isclose(result[key], expected, abs_tol=1e-6):
+                errors.append(f"Bank scenario {name} {key} does not reconcile to the Year 1 forecast")
         credit_hit = inputs["Gross loans including group financing"] * stress["affected_loan_share"] * stress["incremental_loss_severity"]
         funding_hit = inputs["Customer deposits"] * (
             (1 - stress["deposit_runoff_share"]) * stress["deposit_repricing_share"]
             * stress["policy_rate_increase"] * stress["deposit_beta"]
             + stress["deposit_runoff_share"] * stress["replacement_funding_spread"]
         )
-        stressed_earnings = earnings * (1 + assumptions["earnings_growth"]) - (credit_hit + funding_hit) * (1 - stress["tax_rate"])
+        stressed_earnings = year_one_earnings - (credit_hit + funding_hit) * (1 - stress["tax_rate"])
         stressed_rwa = rwa * (1 + assumptions["rwa_growth"]) * (1 + stress["rwa_increase"])
         stressed_target = stressed_rwa * assumptions["cet1_target"]
         stressed_available = capital + stressed_earnings + stress["cet1_adjustment_idr_million"]

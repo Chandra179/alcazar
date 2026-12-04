@@ -199,8 +199,8 @@ func (r *AnalysisReport) yearlyBankRisk() reportSection {
 
 func (r *AnalysisReport) yearlyBankScenarios() reportSection {
 	scenarios := r.BankScenarios
-	values := reportTable{Title: "Valuation in rupiah per share", Headers: []string{"Case", "Dividend value", "Residual income", "Normalized earnings", "Year 1 dividend"},
-		NumericColumns: []int{1, 2, 3, 4}}
+	values := reportTable{Title: "Valuation in rupiah per share", Headers: []string{"Case", "Dividend value", "Residual income", "Normalized earnings", "Year 1 distributable earnings (total)", "Year 1 dividend"},
+		NumericColumns: []int{1, 2, 3, 4, 5}}
 	stress := reportTable{Title: "One-year stress", Headers: []string{"Case", "Credit hit", "Funding hit", "Closing CET1 / target", "CET1 gap vs target"},
 		NumericColumns: []int{1, 2, 3, 4}}
 	rates := reportTable{Title: "Valuation assumptions", Headers: []string{"Case", "Earnings / RWA growth", "Cost of equity / terminal growth", "Payout target", "Value at +1 pp cost"},
@@ -208,7 +208,8 @@ func (r *AnalysisReport) yearlyBankScenarios() reportSection {
 	for _, row := range scenarios.Results {
 		item := row.Case
 		values.Rows = append(values.Rows, textCells(item.Name, fmt.Sprintf("Rp%.0f", row.DividendValue),
-			fmt.Sprintf("Rp%.0f", row.ResidualValue), fmt.Sprintf("%.2fT", row.NormalizedIncome/1e6), fmt.Sprintf("Rp%.0f", row.Forecast[0].DividendPerShare)))
+			fmt.Sprintf("Rp%.0f", row.ResidualValue), fmt.Sprintf("%.2fT", row.NormalizedIncome/1e6),
+			fmt.Sprintf("%.2fT", row.YearOneDistributableEarnings/1e6), fmt.Sprintf("Rp%.0f", row.Forecast[0].DividendPerShare)))
 		stress.Rows = append(stress.Rows, textCells(item.Name, fmt.Sprintf("%.2fT", row.CreditLoss/1e6),
 			fmt.Sprintf("%.2fT", row.FundingCost/1e6), fmt.Sprintf("%.2f%% / %.0f%%", 100*row.StressedCET1/row.StressedRWA, 100*item.CET1Target),
 			fmt.Sprintf("%+.2fT", row.CET1Headroom/1e6)))
@@ -229,6 +230,7 @@ func (r *AnalysisReport) yearlyBankScenarios() reportSection {
 			{Label: "Starting point", Text: "Consolidated filing balances at " + scenarios.Period + ". ROE, growth, loss severity, funding stress and capital targets are illustrative inputs. T means IDR trillion."},
 			{Label: "Capital", Text: "The one-year stress adds credit and funding costs beyond normalized earnings, then applies the assumed tax rate and stressed RWA. Closing CET1 includes modeled distributions and the case’s regulatory capital adjustments. A CET1 surplus shows additional after-tax loss capacity at fixed stressed RWA and payout."},
 			{Label: "Valuation", Text: "Both methods share the five-year earnings and distributions. The dividend model caps terminal payouts by modeled capital needs and payout policy. Residual income uses common book equity and assumes terminal residual income grows at the stated rate."},
+			{Label: "Distributable earnings", Text: "The Year 1 estimate uses normalized earnings after ordinary credit losses and the scenario’s CET1 target. Actual distributions also depend on payout policy, liquidity, and regulatory restrictions."},
 			{Label: "Sources", Links: r.sourceLinks(sourceIDs...)},
 		},
 		Tables: []reportTable{rates, stress, values},
