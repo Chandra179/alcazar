@@ -9,7 +9,7 @@ COPY fundamental-analysis.yaml ./
 COPY server ./server
 RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/alcazar-server ./server/cmd/example
 
-FROM docker.io/library/alpine:3.22
+FROM docker.io/library/alpine:3.24
 
 RUN addgroup -S alcazar \
     && adduser -S -G alcazar alcazar \
