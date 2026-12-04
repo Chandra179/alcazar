@@ -133,6 +133,7 @@ export interface BankScenarioResult {
   normalized_income?: number
   year_one_required_cet1_retention_idr_million?: number
   year_one_distributable_earnings_idr_million?: number
+  year_one_owner_earnings_sensitivity_idr_million?: { at_depreciation: number; at_cash_purchases: number }
   incremental_credit_loss_idr_million?: number
   credit_loss?: number
   incremental_funding_cost_idr_million?: number
@@ -156,6 +157,12 @@ export interface BankScenarios {
   period: string
   inputs?: { key?: string; value?: number | null; source: string }[]
   results: BankScenarioResult[]
+  owner_earnings_inputs?: BankOwnerEarningsInputs
+}
+
+export interface BankOwnerEarningsInputs {
+  owned_fixed_asset_depreciation: { value: number; period: string; source: string }
+  fixed_asset_cash_purchases: { value: number; period: string; source: string }
 }
 
 export interface PeerComparisonRow {

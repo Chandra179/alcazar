@@ -22,6 +22,7 @@ import {
 } from "@/components/ui/table"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import {
+  buildOwnerEarningsTable,
   buildScenarioOutputTables,
   evaluateBankScenario,
   scenarioValidationError,
@@ -166,8 +167,8 @@ export function RiskStressSection({
 
   const liveResults = useMemo(() => {
     if (!canSimulate || !simInputs) return scenarios?.results ?? []
-    return customCases.map((c) => evaluateBankScenario(c, simInputs))
-  }, [canSimulate, customCases, scenarios?.results, simInputs])
+    return customCases.map((c) => evaluateBankScenario(c, simInputs, scenarios?.owner_earnings_inputs))
+  }, [canSimulate, customCases, scenarios?.owner_earnings_inputs, scenarios?.results, simInputs])
 
   const outputTables = useMemo(() => {
     if (canSimulate) {
@@ -179,7 +180,8 @@ export function RiskStressSection({
         parsedSharePrice,
       )
     }
-    return scenarioSection?.tables ?? []
+    return scenarioSection?.tables?.filter((table) => table.title !== "Owner earnings inputs" &&
+      table.title !== "Year 1 owner earnings sensitivity") ?? []
   }, [
     canSimulate,
     currencySymbol,
@@ -223,6 +225,8 @@ export function RiskStressSection({
   }
 
   const bankRiskTables = bankRisk?.tables ?? []
+  const ownerEarningsEvidence = scenarioSection?.tables?.find((table) => table.title === "Owner earnings inputs")
+  const ownerEarningsNote = scenarioSection?.paragraphs?.find((paragraph) => paragraph.label === "Owner earnings sensitivity")
 
   return (
     <section id="sec-risk" className="scroll-mt-14 space-y-5 border-b pb-10 min-w-0">
@@ -544,6 +548,17 @@ export function RiskStressSection({
         {outputTables.map((table, idx) => (
           <FinancialTable key={table.title ?? idx} table={table} />
         ))}
+
+        {scenarios?.owner_earnings_inputs ? (
+          <details className="space-y-4">
+            <summary className="cursor-pointer text-sm font-medium">Bank owner earnings sensitivity</summary>
+            {ownerEarningsNote?.text ? (
+              <p className="max-w-3xl text-xs leading-relaxed text-muted-foreground">{ownerEarningsNote.text}</p>
+            ) : null}
+            <FinancialTable table={buildOwnerEarningsTable(liveResults, customCases)} />
+            {ownerEarningsEvidence ? <FinancialTable table={ownerEarningsEvidence} /> : null}
+          </details>
+        ) : null}
 
         {bankRiskTables.map((table, idx) => (
           <FinancialTable

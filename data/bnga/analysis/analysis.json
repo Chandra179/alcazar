@@ -114,6 +114,10 @@
         "normalized_common_earnings_idr_million": 4876539.760000001,
         "year_one_required_cet1_retention_idr_million": 0,
         "year_one_distributable_earnings_idr_million": 5071601.350400001,
+        "year_one_owner_earnings_sensitivity_idr_million": {
+          "at_depreciation": 5071601.350400001,
+          "at_cash_purchases": 5131653.350400001
+        },
         "dividend_value_per_share": 728.1790959349603,
         "dividend_value_at_cost_plus_1pp": 661.5610228234682,
         "residual_income_value_per_share": 1098.4968258421086,
@@ -193,6 +197,10 @@
         "normalized_common_earnings_idr_million": 6597671.44,
         "year_one_required_cet1_retention_idr_million": 0,
         "year_one_distributable_earnings_idr_million": 7125485.155200001,
+        "year_one_owner_earnings_sensitivity_idr_million": {
+          "at_depreciation": 7125485.155200001,
+          "at_cash_purchases": 7185537.155200001
+        },
         "dividend_value_per_share": 2362.8353598151043,
         "dividend_value_at_cost_plus_1pp": 2079.4132728433015,
         "residual_income_value_per_share": 2821.218879623264,
@@ -272,6 +280,10 @@
         "normalized_common_earnings_idr_million": 8031947.840000001,
         "year_one_required_cet1_retention_idr_million": 0,
         "year_one_distributable_earnings_idr_million": 8915462.102400001,
+        "year_one_owner_earnings_sensitivity_idr_million": {
+          "at_depreciation": 8915462.102400001,
+          "at_cash_purchases": 8975514.102400001
+        },
         "dividend_value_per_share": 4532.31300012765,
         "dividend_value_at_cost_plus_1pp": 3868.2691166161494,
         "residual_income_value_per_share": 5274.032682899094,
@@ -325,9 +337,35 @@
         "stressed_distribution_idr_million": 5292059.311972801,
         "cet1_headroom_idr_million": 10552039.117467202
       }
-    ]
+    ],
+    "owner_earnings_inputs": {
+      "owned_fixed_asset_depreciation": {
+        "key": "Owned fixed-asset depreciation",
+        "period": "2025",
+        "period_type": "annual",
+        "period_start": "2025-01-01",
+        "period_end": "2025-12-31",
+        "basis": "consolidated",
+        "unit": "IDR million",
+        "value": 451845,
+        "source": "owner-fy2025-depreciation",
+        "subject": "BNGA"
+      },
+      "fixed_asset_cash_purchases": {
+        "key": "Fixed-asset cash purchases",
+        "period": "2025",
+        "period_type": "annual",
+        "period_start": "2025-01-01",
+        "period_end": "2025-12-31",
+        "basis": "consolidated",
+        "unit": "IDR million",
+        "value": 391793,
+        "source": "owner-fy2025-capex",
+        "subject": "BNGA"
+      }
+    }
   },
-  "bank_catalog_hash": "665bd60ed67053d90b68f9959168c60585c1232bec98715bd7f0ff5df18047db",
+  "bank_catalog_hash": "36f1031389b290fea27394fd99585ed6326ca6a4914007920aa7125360ae1b80",
   "facts_hash": "5df432fe2ece62f01cedb839b16cd07a2dfc1a5bf62be696e212b5b4df2c8202",
   "reviewed_catalog_hash": "d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5",
   "history": [
@@ -22004,10 +22042,44 @@
         "km1-september",
         "parent-equity-2026-09"
       ]
+    },
+    {
+      "number": 126,
+      "rule": {
+        "id": "bank-owner-earnings-sensitivity",
+        "type": "formula",
+        "description": "Illustrative Year 1 common earnings after required CET1 retention and an adjustment for maintenance spending on owned fixed assets.",
+        "name": "Bank owner earnings sensitivity",
+        "formula": "year_one_common_earnings + owned_fixed_asset_depreciation - assumed_maintenance_capex - required_cet1_retention",
+        "formula_latex": "\\text{Year 1 common earnings}+\\text{owned fixed-asset depreciation}-\\text{assumed maintenance capex}-\\text{required CET1 retention}",
+        "applies_when": "Use matched, audited prior-year consolidated owned fixed-asset depreciation and fixed-asset cash purchases as two alternative annual spending assumptions for Year 1. This sensitivity adjusts only the matched fixed-asset categories from the issuer’s notes. Normal credit losses, leases, and separately reported intangibles remain in normalized earnings. Fixed-asset purchases may include expansion, and maintenance needs can fall outside both assumptions. A negative result shows a shortfall under the stated assumptions.",
+        "depends_on": [
+          "owner-earnings",
+          "bank-distributable-earnings"
+        ],
+        "source": "Warren E. Buffett, Berkshire Hathaway shareholder letter for 1986, on owner earnings. Aswath Damodaran, Valuing Financial Service Firms, on regulatory capital reinvestment. Alcazar defines this sensitivity."
+      },
+      "status": "partial",
+      "finding": "Audited owned fixed-asset depreciation and fixed-asset cash purchases support two illustrative maintenance spending assumptions.",
+      "gap": "The issuer does not quantify maintenance-only capital expenditure. The scenarios do not establish a range of actual maintenance spending.",
+      "sources": [
+        "owner-fy2025-depreciation",
+        "owner-fy2025-capex"
+      ]
     }
   ],
   "sections": null,
   "sources": {
+    "owner-fy2025-capex": {
+      "title": "BNGA FY2025 audited consolidated statements, cash flow",
+      "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+      "locator": "FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow."
+    },
+    "owner-fy2025-depreciation": {
+      "title": "BNGA FY2025 audited consolidated statements, depreciation",
+      "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=151",
+      "locator": "Note 16, 2025 direct-ownership accumulated depreciation roll-forward, total additions of 451,845. Right-of-use assets excluded."
+    },
     "annual-capital-2011": {
       "title": "BNGA published 2012-12",
       "url": "https://investor.cimbniaga.co.id/misc/QR/2012/Quarterly-financial-statement-4Q12.pdf#page=12",
@@ -35130,6 +35202,10 @@
             }
           ],
           "label": "Sources"
+        },
+        {
+          "text": "The two cases assume annual maintenance spending equals either prior-year owned fixed-asset depreciation or total fixed-asset cash purchases. Actual maintenance spending can fall outside both assumptions. The adjustment covers owned fixed assets only. T means IDR trillion.",
+          "label": "Owner earnings sensitivity"
         }
       ],
       "tables": [
@@ -35378,12 +35454,140 @@
               "numeric"
             ]
           }
+        },
+        {
+          "title": "Year 1 owner earnings sensitivity",
+          "headers": [
+            "Case",
+            "Required CET1 retention",
+            "At depreciation",
+            "At cash purchases"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Downside"
+              },
+              {
+                "text": "0.00T"
+              },
+              {
+                "text": "5.07T"
+              },
+              {
+                "text": "5.13T"
+              }
+            ],
+            [
+              {
+                "text": "Base"
+              },
+              {
+                "text": "0.00T"
+              },
+              {
+                "text": "7.13T"
+              },
+              {
+                "text": "7.19T"
+              }
+            ],
+            [
+              {
+                "text": "Favorable"
+              },
+              {
+                "text": "0.00T"
+              },
+              {
+                "text": "8.92T"
+              },
+              {
+                "text": "8.98T"
+              }
+            ]
+          ],
+          "numeric_columns": [
+            1,
+            2,
+            3
+          ],
+          "layout": {
+            "column_roles": [
+              "",
+              "numeric",
+              "numeric",
+              "numeric"
+            ]
+          }
+        },
+        {
+          "title": "Owner earnings inputs",
+          "headers": [
+            "Consolidated disclosure",
+            "Fiscal year",
+            "Amount",
+            "Source"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Owned fixed-asset depreciation"
+              },
+              {
+                "text": "2025"
+              },
+              {
+                "text": "0.452T"
+              },
+              {
+                "text": "",
+                "links": [
+                  {
+                    "text": "BNGA FY2025 audited consolidated statements, depreciation · Note 16, 2025 direct-ownership accumulated depreciation roll-forward, total additions of 451,845. Right-of-use assets excluded.",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=151"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset cash purchases"
+              },
+              {
+                "text": "2025"
+              },
+              {
+                "text": "0.392T"
+              },
+              {
+                "text": "",
+                "links": [
+                  {
+                    "text": "BNGA FY2025 audited consolidated statements, cash flow · FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow.",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                  }
+                ]
+              }
+            ]
+          ],
+          "numeric_columns": [
+            2
+          ],
+          "layout": {
+            "column_roles": [
+              "",
+              "",
+              "numeric",
+              ""
+            ]
+          }
         }
       ],
       "layout": {
         "takeaways": true,
         "source_rows": [
-          3
+          4
         ]
       }
     },

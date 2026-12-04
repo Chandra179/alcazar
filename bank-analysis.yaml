@@ -207,3 +207,16 @@ entries:
       liquidity, other regulatory requirements, and restrictions on upstreaming capital can limit actual distributions.
     depends_on: [bank-through-cycle-earnings-and-value, bank-capital-loss-resilience]
     source: "Aswath Damodaran, Valuing Financial Service Firms, on earnings available after regulatory capital reinvestment. Alcazar defines the Year 1 scenario implementation."
+
+  - id: bank-owner-earnings-sensitivity
+    type: formula
+    name: Bank owner earnings sensitivity
+    description: Illustrative Year 1 common earnings after required CET1 retention and an adjustment for maintenance spending on owned fixed assets.
+    formula: year_one_common_earnings + owned_fixed_asset_depreciation - assumed_maintenance_capex - required_cet1_retention
+    formula_latex: '\text{Year 1 common earnings}+\text{owned fixed-asset depreciation}-\text{assumed maintenance capex}-\text{required CET1 retention}'
+    applies_when: >-
+      Use matched, audited prior-year consolidated owned fixed-asset depreciation and fixed-asset cash purchases as two alternative annual spending assumptions for Year 1.
+      This sensitivity adjusts only the matched fixed-asset categories from the issuer’s notes. Normal credit losses, leases, and separately reported intangibles remain in normalized earnings.
+      Fixed-asset purchases may include expansion, and maintenance needs can fall outside both assumptions. A negative result shows a shortfall under the stated assumptions.
+    depends_on: [owner-earnings, bank-distributable-earnings]
+    source: "Warren E. Buffett, Berkshire Hathaway shareholder letter for 1986, on owner earnings. Aswath Damodaran, Valuing Financial Service Firms, on regulatory capital reinvestment. Alcazar defines this sensitivity."

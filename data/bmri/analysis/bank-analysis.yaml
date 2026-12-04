@@ -1,6 +1,14 @@
-catalog_hash: 665bd60ed67053d90b68f9959168c60585c1232bec98715bd7f0ff5df18047db
+catalog_hash: 36f1031389b290fea27394fd99585ed6326ca6a4914007920aa7125360ae1b80
 facts_hash: 6d905a4b0c84be11222d5609034ef9ac06657cb74637503182288d361e65a48a
 sources:
+  owner-fy2025-depreciation:
+    title: BMRI FY2025 audited consolidated statements, depreciation
+    url: "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=389"
+    where: "2025 general and administrative expenses, depreciation of owned fixed assets (Note 18a). The separately disclosed right-of-use depreciation is excluded."
+  owner-fy2025-capex:
+    title: BMRI FY2025 audited consolidated statements, cash flow
+    url: "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+    where: FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow.
   mandiri-km1:
     title: Mandiri 2026-09 capital and risk exposure
     url: https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Publikasi+Eksposur+Risiko+dan+Permodalan+September+2026.pdf/e01c2aba-9cd0-242c-5449-f7b7d902d184?t=1793350607469#page=4
@@ -205,6 +213,26 @@ sources:
     url: https://www.bankmandiri.co.id/documents/38265486/0/English+-++ANNUAL+REPORT+BMRI+2025.pdf/758cb43b-f140-8f83-99df-4a0e2286ab28?t=1794811031554#page=844
     where: Table 7.3B, consolidated December 2024 and 2025 maximum adverse EVE and NII shocks relative to the disclosed denominators
 observations:
+- key: Owned fixed-asset depreciation
+  period: '2025'
+  period_type: annual
+  period_start: '2025-01-01'
+  period_end: '2025-12-31'
+  basis: consolidated
+  unit: IDR million
+  value: 2494163
+  source: owner-fy2025-depreciation
+  subject: BMRI
+- key: Fixed-asset cash purchases
+  period: '2025'
+  period_type: annual
+  period_start: '2025-01-01'
+  period_end: '2025-12-31'
+  basis: consolidated
+  unit: IDR million
+  value: 5456304
+  source: owner-fy2025-capex
+  subject: BMRI
 - key: Maximum EVE reduction relative to Tier 1
   period: '2024'
   basis: consolidated
@@ -1383,6 +1411,11 @@ observations:
   period_end: '2026-09-30'
   source: bank-peer-bri
 rules:
+  bank-owner-earnings-sensitivity:
+    status: partial
+    finding: Audited owned fixed-asset depreciation and fixed-asset cash purchases support two illustrative maintenance spending assumptions.
+    gap: The issuer does not quantify maintenance-only capital expenditure. The scenarios do not establish a range of actual maintenance spending.
+    sources: [owner-fy2025-depreciation, owner-fy2025-capex]
   bank-distributable-earnings:
     status: partial
     finding: The scenario estimates what can be distributed from Year 1 common earnings after meeting its CET1 target.

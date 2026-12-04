@@ -242,7 +242,7 @@ export function AuditSection({ glossary, rules, sources, industry }: AuditSectio
                       is shown as a reference.
                     </p>
                   )}
-                  {rule.id === "bank-distributable-earnings" && rule.applies_when && (
+                  {(rule.id === "bank-distributable-earnings" || rule.id === "bank-owner-earnings-sensitivity") && rule.applies_when && (
                     <p className="text-sm leading-relaxed text-muted-foreground">{rule.applies_when}</p>
                   )}
                   {rule.source && (

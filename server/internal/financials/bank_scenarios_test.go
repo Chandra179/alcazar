@@ -61,6 +61,18 @@ func TestBankDistributableEarningsStayWithinCurrentEarnings(t *testing.T) {
 	}
 }
 
+func TestBankOwnerEarningsSensitivityPreservesShortfall(t *testing.T) {
+	depreciation, cashPurchases := 30.0, 70.0
+	inputs := bankOwnerEarningsInputs{
+		Depreciation:  analysisObservation{Value: &depreciation},
+		CashPurchases: analysisObservation{Value: &cashPurchases},
+	}
+	estimate := inputs.estimate(100, 110)
+	if estimate.AtDepreciation != -10 || estimate.AtCashPurchases != -50 {
+		t.Fatalf("unexpected owner earnings sensitivity: %+v", estimate)
+	}
+}
+
 func TestBankStageSharesUseMatchedGrossBalances(t *testing.T) {
 	basis, period, end := "unconsolidated", "2026-09", "2026-09-30"
 	observations := []analysisObservation{

@@ -87,6 +87,9 @@ var bankFormulaDefinitions = []bankFormulaDefinition{
 }
 
 func bankFormulaMatches(entry CatalogEntry) bool {
+	if entry.ID == bankOwnerEarningsRule {
+		return entry.Type == "formula" && normalizeFormula(entry.Formula) == normalizeFormula(bankOwnerEarningsFormula)
+	}
 	if entry.ID == bankDistributableEarningsRule {
 		return entry.Type == "formula" && normalizeFormula(entry.Formula) == normalizeFormula(bankDistributableEarningsFormula)
 	}

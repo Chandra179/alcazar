@@ -18,7 +18,7 @@ for (const bank of ["bbca", "bbri", "bmri", "bnga", "nisp"]) {
     const inputs = extractScenarioInputs(bank_scenarios)
     assert.ok(inputs)
     for (const saved of bank_scenarios.results) {
-      const result = evaluateBankScenario(saved.assumptions, inputs)
+      const result = evaluateBankScenario(saved.assumptions, inputs, bank_scenarios.owner_earnings_inputs)
       assert.ok(result)
       near(result.dividend_value_per_share, saved.dividend_value_per_share)
       near(result.residual_income_value_per_share, saved.residual_income_value_per_share)
@@ -27,6 +27,11 @@ for (const bank of ["bbca", "bbri", "bmri", "bnga", "nisp"]) {
       near(result.forecast[0].cet1, saved.forecast[0].closing_cet1_idr_million)
       near(result.year_one_required_cet1_retention_idr_million, saved.year_one_required_cet1_retention_idr_million)
       near(result.year_one_distributable_earnings_idr_million, saved.year_one_distributable_earnings_idr_million)
+      const sensitivity = result.year_one_owner_earnings_sensitivity_idr_million
+      const savedSensitivity = saved.year_one_owner_earnings_sensitivity_idr_million
+      assert.ok(sensitivity && savedSensitivity)
+      near(sensitivity.at_depreciation, savedSensitivity.at_depreciation)
+      near(sensitivity.at_cash_purchases, savedSensitivity.at_cash_purchases)
     }
   })
 }

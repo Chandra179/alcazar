@@ -1,5 +1,6 @@
 import type {
   BankScenarioCase,
+  BankOwnerEarningsInputs,
   BankScenarioResult,
   BankScenarios,
   ReportCell,
@@ -111,12 +112,20 @@ function bankDividendValue(
 export function evaluateBankScenario(
   item: BankScenarioCase,
   inputs: BankSimulationInputs,
+  ownerEarningsInputs?: BankOwnerEarningsInputs,
 ): BankScenarioResult | null {
   if (scenarioValidationError(item)) return null
   const roe = item.normalized_roe ?? item.roe ?? 0
   const base = bankDividendValue(inputs, item)
   const yearOne = base.forecast[0]
   const requiredRetention = Math.max(0, yearOne.requiredCET1 - inputs.cet1)
+  const depreciation = ownerEarningsInputs?.owned_fixed_asset_depreciation.value
+  const purchases = ownerEarningsInputs?.fixed_asset_cash_purchases.value
+  const afterRetention = yearOne.earnings - requiredRetention
+  const ownerEarnings = typeof depreciation === "number" && Number.isFinite(depreciation) && depreciation >= 0 &&
+    typeof purchases === "number" && Number.isFinite(purchases) && purchases >= 0
+    ? { at_depreciation: afterRetention, at_cash_purchases: afterRetention + depreciation - purchases }
+    : undefined
   const higherRate = bankDividendValue(inputs, item, item.cost_of_equity + 0.01)
 
   let book = inputs.commonEquity
@@ -162,6 +171,7 @@ export function evaluateBankScenario(
     normalized_common_earnings_idr_million: inputs.commonEquity * roe,
     year_one_required_cet1_retention_idr_million: requiredRetention,
     year_one_distributable_earnings_idr_million: Math.max(0, yearOne.earnings - requiredRetention),
+    year_one_owner_earnings_sensitivity_idr_million: ownerEarnings,
     dividend_value_per_share: base.value,
     dividend_value_at_cost_plus_1pp: higherRate.value,
     residual_income_value_per_share: (residual * 1e6) / inputs.shares,
@@ -182,6 +192,21 @@ export function evaluateBankScenario(
 
 function cells(...texts: string[]): ReportCell[] {
   return texts.map((text) => ({ text }))
+}
+
+export function buildOwnerEarningsTable(results: (BankScenarioResult | null)[], cases: BankScenarioCase[]): ReportTable {
+  return {
+    title: "Year 1 owner earnings sensitivity",
+    headers: ["Case", "Required CET1 retention", "At depreciation", "At cash purchases"],
+    numeric_columns: [1, 2, 3],
+    rows: results.map((result, i) => {
+      const name = result?.assumptions?.name ?? cases[i]?.name ?? "Unavailable"
+      const estimate = result?.year_one_owner_earnings_sensitivity_idr_million
+      if (!estimate || result?.year_one_required_cet1_retention_idr_million == null) return cells(name, "—", "—", "—")
+      return cells(name, ...[result.year_one_required_cet1_retention_idr_million, estimate.at_depreciation, estimate.at_cash_purchases]
+        .map(value => `${(value / 1e6).toFixed(2)}T`))
+    }),
+  }
 }
 
 /** Build the stress and valuation tables from live results. */

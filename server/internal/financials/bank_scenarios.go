@@ -5,6 +5,7 @@ import (
 	"io"
 	"math"
 	"os"
+	"strconv"
 	"strings"
 
 	"gopkg.in/yaml.v3"
@@ -13,6 +14,8 @@ import (
 const (
 	bankDistributableEarningsRule    = "bank-distributable-earnings"
 	bankDistributableEarningsFormula = "max(0, year_one_common_earnings - max(0, year_one_required_cet1 - opening_cet1))"
+	bankOwnerEarningsRule            = "bank-owner-earnings-sensitivity"
+	bankOwnerEarningsFormula         = "year_one_common_earnings + owned_fixed_asset_depreciation - assumed_maintenance_capex - required_cet1_retention"
 )
 
 type bankScenarioConfig struct {
@@ -50,6 +53,7 @@ type bankScenarioResult struct {
 	NormalizedIncome             float64             `json:"normalized_common_earnings_idr_million"`
 	YearOneRequiredRetention     float64             `json:"year_one_required_cet1_retention_idr_million"`
 	YearOneDistributableEarnings float64             `json:"year_one_distributable_earnings_idr_million"`
+	OwnerEarnings                *bankOwnerEarnings  `json:"year_one_owner_earnings_sensitivity_idr_million,omitempty"`
 	DividendValue                float64             `json:"dividend_value_per_share"`
 	DividendValueHigherRate      float64             `json:"dividend_value_at_cost_plus_1pp"`
 	ResidualValue                float64             `json:"residual_income_value_per_share"`
@@ -64,9 +68,47 @@ type bankScenarioResult struct {
 }
 
 type bankScenarioAnalysis struct {
-	Period  string                `json:"period"`
-	Inputs  []analysisObservation `json:"inputs"`
-	Results []bankScenarioResult  `json:"results"`
+	Period              string                   `json:"period"`
+	Inputs              []analysisObservation    `json:"inputs"`
+	Results             []bankScenarioResult     `json:"results"`
+	OwnerEarningsInputs *bankOwnerEarningsInputs `json:"owner_earnings_inputs,omitempty"`
+}
+
+type bankOwnerEarningsInputs struct {
+	Depreciation  analysisObservation `json:"owned_fixed_asset_depreciation"`
+	CashPurchases analysisObservation `json:"fixed_asset_cash_purchases"`
+}
+
+type bankOwnerEarnings struct {
+	AtDepreciation  float64 `json:"at_depreciation"`
+	AtCashPurchases float64 `json:"at_cash_purchases"`
+}
+
+func ownerEarningsEvidence(period string, evidence bankAnalysisEvidence) *bankOwnerEarningsInputs {
+	yearText, _, _ := strings.Cut(period, "-")
+	year, err := strconv.Atoi(yearText)
+	if err != nil {
+		return nil
+	}
+	priorYear := strconv.Itoa(year - 1)
+	get := func(key string) (analysisObservation, bool) {
+		item, found, _, _ := bankObservation(key, priorYear, "consolidated", evidence.Observations, evidence.InputConflicts)
+		return item, found && item.PeriodType == "annual" && item.Unit == "IDR million" && item.Value != nil && *item.Value >= 0
+	}
+	depreciation, depreciationOK := get("Owned fixed-asset depreciation")
+	purchases, purchasesOK := get("Fixed-asset cash purchases")
+	if !depreciationOK || !purchasesOK {
+		return nil
+	}
+	return &bankOwnerEarningsInputs{Depreciation: depreciation, CashPurchases: purchases}
+}
+
+func (inputs *bankOwnerEarningsInputs) estimate(yearOneEarnings, requiredRetention float64) *bankOwnerEarnings {
+	beforeMaintenance := yearOneEarnings - requiredRetention
+	return &bankOwnerEarnings{
+		AtDepreciation:  beforeMaintenance,
+		AtCashPurchases: beforeMaintenance + *inputs.Depreciation.Value - *inputs.CashPurchases.Value,
+	}
 }
 
 func readBankScenarios(path string) (bankScenarioConfig, error) {
@@ -112,7 +154,7 @@ func bankRatesValid(values ...float64) bool {
 }
 
 func analyzeBankScenarios(config bankScenarioConfig, evidence bankAnalysisEvidence) (*bankScenarioAnalysis, error) {
-	result := &bankScenarioAnalysis{Period: config.Period}
+	result := &bankScenarioAnalysis{Period: config.Period, OwnerEarningsInputs: ownerEarningsEvidence(config.Period, evidence)}
 	values := map[string]float64{}
 	for _, key := range []string{"Common Equity Tier 1 capital", "Risk-weighted assets", "Common equity attributable to parent", "Closing common shares ex treasury", "Gross loans including group financing", "Customer deposits"} {
 		item, ok, reason, _ := bankObservation(key, config.Period, "consolidated", evidence.Observations, evidence.InputConflicts)
@@ -131,7 +173,11 @@ func analyzeBankScenarios(config bankScenarioConfig, evidence bankAnalysisEviden
 		RWA: values["Risk-weighted assets"], Shares: values["Closing common shares ex treasury"],
 	}
 	for _, item := range config.Cases {
-		result.Results = append(result.Results, evaluateBankScenario(item, inputs, values["Gross loans including group financing"], values["Customer deposits"]))
+		row := evaluateBankScenario(item, inputs, values["Gross loans including group financing"], values["Customer deposits"])
+		if result.OwnerEarningsInputs != nil {
+			row.OwnerEarnings = result.OwnerEarningsInputs.estimate(row.Forecast[0].Earnings, row.YearOneRequiredRetention)
+		}
+		result.Results = append(result.Results, row)
 	}
 	return result, nil
 }

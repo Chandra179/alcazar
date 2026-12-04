@@ -1,6 +1,14 @@
-catalog_hash: 665bd60ed67053d90b68f9959168c60585c1232bec98715bd7f0ff5df18047db
+catalog_hash: 36f1031389b290fea27394fd99585ed6326ca6a4914007920aa7125360ae1b80
 facts_hash: 5df432fe2ece62f01cedb839b16cd07a2dfc1a5bf62be696e212b5b4df2c8202
 sources:
+  owner-fy2025-depreciation:
+    title: BNGA FY2025 audited consolidated statements, depreciation
+    url: "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=151"
+    where: "Note 16, 2025 direct-ownership accumulated depreciation roll-forward, total additions of 451,845. Right-of-use assets excluded."
+  owner-fy2025-capex:
+    title: BNGA FY2025 audited consolidated statements, cash flow
+    url: "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+    where: FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow.
   km1-september:
     title: BNGA risiko-permodalan-sep-2026
     url: https://investor.cimbniaga.co.id/misc/QD/Risiko-Permodalan-Sep-2026.pdf#page=1
@@ -124,6 +132,26 @@ sources:
     url: https://www.bri.co.id/web/guest/id/news-detail/2739
     where: Issuer-reported September 2026 CASA ratio.
 observations:
+- key: Owned fixed-asset depreciation
+  period: '2025'
+  period_type: annual
+  period_start: '2025-01-01'
+  period_end: '2025-12-31'
+  basis: consolidated
+  unit: IDR million
+  value: 451845
+  source: owner-fy2025-depreciation
+  subject: BNGA
+- key: Fixed-asset cash purchases
+  period: '2025'
+  period_type: annual
+  period_start: '2025-01-01'
+  period_end: '2025-12-31'
+  basis: consolidated
+  unit: IDR million
+  value: 391793
+  source: owner-fy2025-capex
+  subject: BNGA
 - key: Common Equity Tier 1 capital
   period: 2026-09
   basis: consolidated
@@ -979,6 +1007,11 @@ observations:
   period_end: '2026-09-30'
   source: bank-peer-bri
 rules:
+  bank-owner-earnings-sensitivity:
+    status: partial
+    finding: Audited owned fixed-asset depreciation and fixed-asset cash purchases support two illustrative maintenance spending assumptions.
+    gap: The issuer does not quantify maintenance-only capital expenditure. The scenarios do not establish a range of actual maintenance spending.
+    sources: [owner-fy2025-depreciation, owner-fy2025-capex]
   bank-distributable-earnings:
     status: partial
     finding: The scenario estimates what can be distributed from Year 1 common earnings after meeting its CET1 target.

@@ -244,6 +244,21 @@ def verify_scenarios(block: dict, company: str, sources: dict, errors: list[str]
     for key in REQUIRED_SCENARIO_INPUTS:
         if key not in inputs:
             errors.append(f"Missing bank scenario input: {key}")
+    owner_inputs = {}
+    for key, label in {
+        "owned_fixed_asset_depreciation": "Owned fixed-asset depreciation",
+        "fixed_asset_cash_purchases": "Fixed-asset cash purchases",
+    }.items():
+        item = block.get("owner_earnings_inputs", {}).get(key, {})
+        value = _number(item.get("value"))
+        if (value is None or value < 0 or item.get("key") != label or
+            item.get("period") != str(year - 1) or item.get("period_start") != f"{year - 1}-01-01" or
+            item.get("period_end") != f"{year - 1}-12-31" or item.get("period_type") != "annual" or
+            item.get("basis") != "consolidated" or item.get("unit") != "IDR million" or
+            item.get("source") not in sources or item.get("subject") != company.upper()):
+            errors.append(f"Invalid or unmatched bank owner earnings input: {key}")
+        else:
+            owner_inputs[key] = value
     seen = set()
     for result in block.get("results", []):
         assumptions = result.get("assumptions", {})
@@ -291,6 +306,16 @@ def verify_scenarios(block: dict, company: str, sources: dict, errors: list[str]
         }.items():
             if not math.isclose(result[key], expected, abs_tol=1e-6):
                 errors.append(f"Bank scenario {name} {key} does not reconcile to the Year 1 forecast")
+        if len(owner_inputs) == 2:
+            estimate = result.get("year_one_owner_earnings_sensitivity_idr_million", {})
+            after_retention = year_one_earnings - required_retention
+            for key, expected in {
+                "at_depreciation": after_retention,
+                "at_cash_purchases": after_retention + owner_inputs["owned_fixed_asset_depreciation"] - owner_inputs["fixed_asset_cash_purchases"],
+            }.items():
+                actual = _number(estimate.get(key))
+                if actual is None or not math.isclose(actual, expected, abs_tol=1e-6):
+                    errors.append(f"Bank scenario {name} owner earnings sensitivity {key} does not reconcile")
         credit_hit = inputs["Gross loans including group financing"] * stress["affected_loan_share"] * stress["incremental_loss_severity"]
         funding_hit = inputs["Customer deposits"] * (
             (1 - stress["deposit_runoff_share"]) * stress["deposit_repricing_share"]

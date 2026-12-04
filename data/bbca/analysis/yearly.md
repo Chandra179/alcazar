@@ -137,6 +137,8 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 
 - **Distributable earnings.** The Year 1 estimate uses normalized earnings after ordinary credit losses and the scenario’s CET1 target. Actual distributions also depend on payout policy, liquidity, and regulatory restrictions.
 
+- **Owner earnings sensitivity.** The two cases assume annual maintenance spending equals either prior-year owned fixed-asset depreciation or total fixed-asset cash purchases. Actual maintenance spending can fall outside both assumptions. The adjustment covers owned fixed assets only. T means IDR trillion.
+
 ### Valuation assumptions
 
 | Case | Earnings / RWA growth | Cost of equity / terminal growth | Payout target | Value at +1 pp cost |
@@ -160,6 +162,21 @@ A year-by-year comparison of BCA’s business, financial position and shareholde
 | Downside | Rp1951 | Rp2425 | 45.35T | 4.27T | Rp35 |
 | Base | Rp3975 | Rp4767 | 53.85T | 26.53T | Rp216 |
 | Favorable | Rp6265 | Rp7210 | 59.52T | 47.06T | Rp363 |
+
+### Year 1 owner earnings sensitivity
+
+| Case | Required CET1 retention | At depreciation | At cash purchases |
+| --- | ---: | ---: | ---: |
+| Downside | 42.66T | 4.27T | 4.35T |
+| Base | 30.28T | 26.53T | 26.61T |
+| Favorable | 16.62T | 47.06T | 47.14T |
+
+### Owner earnings inputs
+
+| Consolidated disclosure | Fiscal year | Amount | Source |
+| --- | --- | ---: | --- |
+| Owned fixed-asset depreciation | 2025 | 1.994T | [BBCA FY2025 audited consolidated statements, depreciation · Note 16, 2025 direct-ownership depreciation additions: buildings 344,704 plus office furniture, fixtures and equipment 1,648,961. Right-of-use assets excluded.](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=68) |
+| Fixed-asset cash purchases | 2025 | 1.915T | [BBCA FY2025 audited consolidated statements, cash flow · FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow.](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=13) |
 
 **Sources.**  [BCA September 2026 capital and risk exposure disclosure · Printed PDF p. 2, consolidated KM1 capital and liquidity ratios.](https://www.bca.co.id/-/media/Files/laporan-exposure/20261027-capital-and-risk-exposure-publication-report-30-september-2026-pdf.pdf#page=2) · [BCA September 2026 interim statements · PDF p. 7, equity attributable to owners of parent.](https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=7) · [BCA September 2026 interim statements · PDF p. 102, issued share count after excluding treasury shares.](https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=102) · [BCA 9M26 investor presentation · PDF p. 13, total outstanding group loans including financing.](https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=13) · [BCA consolidated interim statements 2026-09 · PDF p. 6, consolidated customer deposits, current date and December 2025 comparative.](https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=6)
 

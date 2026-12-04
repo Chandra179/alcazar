@@ -1,6 +1,14 @@
-catalog_hash: 665bd60ed67053d90b68f9959168c60585c1232bec98715bd7f0ff5df18047db
+catalog_hash: 36f1031389b290fea27394fd99585ed6326ca6a4914007920aa7125360ae1b80
 facts_hash: 29f0562762e59f152a50d22c1f91363b88d5f5b2b8b41359a61a10a3ebe85007
 sources:
+  owner-fy2025-depreciation:
+    title: BBCA FY2025 audited consolidated statements, depreciation
+    url: "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=68"
+    where: "Note 16, 2025 direct-ownership depreciation additions: buildings 344,704 plus office furniture, fixtures and equipment 1,648,961. Right-of-use assets excluded."
+  owner-fy2025-capex:
+    title: BBCA FY2025 audited consolidated statements, cash flow
+    url: "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=13"
+    where: FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow.
   bank-2026-09-published-ratios:
     title: BCA September 2026 published financial ratios
     url: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-financial-report-september-2026.pdf#page=5
@@ -400,6 +408,26 @@ sources:
     url: https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=12
     where: PDF p. 12, CASA to total funding.
 observations:
+- key: Owned fixed-asset depreciation
+  period: '2025'
+  period_type: annual
+  period_start: '2025-01-01'
+  period_end: '2025-12-31'
+  basis: consolidated
+  unit: IDR million
+  value: 1993665
+  source: owner-fy2025-depreciation
+  subject: BBCA
+- key: Fixed-asset cash purchases
+  period: '2025'
+  period_type: annual
+  period_start: '2025-01-01'
+  period_end: '2025-12-31'
+  basis: consolidated
+  unit: IDR million
+  value: 1914929
+  source: owner-fy2025-capex
+  subject: BBCA
 - key: Published loan-to-deposit ratio
   period: 2026-09
   period_type: balance
@@ -1802,6 +1830,11 @@ observations:
   period_end: '2026-09-30'
   source: bank-2026-09-pub
 rules:
+  bank-owner-earnings-sensitivity:
+    status: partial
+    finding: Audited owned fixed-asset depreciation and fixed-asset cash purchases support two illustrative maintenance spending assumptions.
+    gap: The issuer does not quantify maintenance-only capital expenditure. The scenarios do not establish a range of actual maintenance spending.
+    sources: [owner-fy2025-depreciation, owner-fy2025-capex]
   bank-distributable-earnings:
     status: partial
     finding: The scenario estimates what can be distributed from Year 1 common earnings after meeting its CET1 target.

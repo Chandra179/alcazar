@@ -205,6 +205,8 @@ func (r *AnalysisReport) yearlyBankScenarios() reportSection {
 		NumericColumns: []int{1, 2, 3, 4}}
 	rates := reportTable{Title: "Valuation assumptions", Headers: []string{"Case", "Earnings / RWA growth", "Cost of equity / terminal growth", "Payout target", "Value at +1 pp cost"},
 		NumericColumns: []int{1, 2, 3, 4}}
+	ownerEarnings := reportTable{Title: "Year 1 owner earnings sensitivity", Headers: []string{"Case", "Required CET1 retention", "At depreciation", "At cash purchases"},
+		NumericColumns: []int{1, 2, 3}}
 	for _, row := range scenarios.Results {
 		item := row.Case
 		values.Rows = append(values.Rows, textCells(item.Name, fmt.Sprintf("Rp%.0f", row.DividendValue),
@@ -215,6 +217,10 @@ func (r *AnalysisReport) yearlyBankScenarios() reportSection {
 			fmt.Sprintf("%+.2fT", row.CET1Headroom/1e6)))
 		rates.Rows = append(rates.Rows, textCells(item.Name, fmt.Sprintf("%.1f%% / %.1f%%", 100*item.EarningsGrowth, 100*item.RWAGrowth),
 			fmt.Sprintf("%.1f%% / %.1f%%", 100*item.CostOfEquity, 100*item.TerminalGrowth), fmt.Sprintf("%.0f%%", 100*item.Payout), fmt.Sprintf("Rp%.0f", row.DividendValueHigherRate)))
+		if row.OwnerEarnings != nil {
+			ownerEarnings.Rows = append(ownerEarnings.Rows, textCells(item.Name, fmt.Sprintf("%.2fT", row.YearOneRequiredRetention/1e6),
+				fmt.Sprintf("%.2fT", row.OwnerEarnings.AtDepreciation/1e6), fmt.Sprintf("%.2fT", row.OwnerEarnings.AtCashPurchases/1e6)))
+		}
 	}
 	var sourceIDs []string
 	seen := map[string]bool{}
@@ -224,7 +230,7 @@ func (r *AnalysisReport) yearlyBankScenarios() reportSection {
 			seen[item.Source] = true
 		}
 	}
-	return reportSection{
+	section := reportSection{
 		ID: "yearly-bank-scenarios", Kind: "analysis", Title: "Bank stress and valuation",
 		Paragraphs: []reportCell{
 			{Label: "Starting point", Text: "Consolidated filing balances at " + scenarios.Period + ". ROE, growth, loss severity, funding stress and capital targets are illustrative inputs. T means IDR trillion."},
@@ -235,4 +241,14 @@ func (r *AnalysisReport) yearlyBankScenarios() reportSection {
 		},
 		Tables: []reportTable{rates, stress, values},
 	}
+	if inputs := scenarios.OwnerEarningsInputs; inputs != nil {
+		evidence := reportTable{Title: "Owner earnings inputs", Headers: []string{"Consolidated disclosure", "Fiscal year", "Amount", "Source"}, NumericColumns: []int{2}}
+		for _, item := range []analysisObservation{inputs.Depreciation, inputs.CashPurchases} {
+			row := textCells(item.Key, item.Period, fmt.Sprintf("%.3fT", *item.Value/1e6))
+			evidence.Rows = append(evidence.Rows, append(row, reportCell{Links: r.sourceLinks(item.Source)}))
+		}
+		section.Paragraphs = append(section.Paragraphs, reportCell{Label: "Owner earnings sensitivity", Text: "The two cases assume annual maintenance spending equals either prior-year owned fixed-asset depreciation or total fixed-asset cash purchases. Actual maintenance spending can fall outside both assumptions. The adjustment covers owned fixed assets only. T means IDR trillion."})
+		section.Tables = append(section.Tables, ownerEarnings, evidence)
+	}
+	return section
 }

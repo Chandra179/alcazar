@@ -1,6 +1,14 @@
-catalog_hash: 665bd60ed67053d90b68f9959168c60585c1232bec98715bd7f0ff5df18047db
+catalog_hash: 36f1031389b290fea27394fd99585ed6326ca6a4914007920aa7125360ae1b80
 facts_hash: ad39a284d81361f1b2645b6963fbee78f57c2444c1d4b517bb433ad2e72de34f
 sources:
+  owner-fy2025-depreciation:
+    title: NISP FY2025 audited consolidated statements, depreciation
+    url: "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=130"
+    where: "Note 15, 2025 direct-ownership accumulated depreciation roll-forward, total additions of 357,425. The separately disclosed right-of-use assets are excluded."
+  owner-fy2025-capex:
+    title: NISP FY2025 audited consolidated statements, cash flow
+    url: "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+    where: FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow.
   sep-km1:
     title: NISP laporan publikasi eksposur risiko dan permodalan 30 september 2026 pdf
     url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Informasi-Kuantitatif-Exposure-Risiko/2026/laporan-eksposur-risiko-september-2026.pdf?rev=9f701a9d4f3042358a66953e667ece13#page=2
@@ -103,6 +111,26 @@ sources:
     url: https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2025/2025-Q4-laporan-publikasi-triwulan.pdf?rev=f8b5a8e2af62480aa074af99a922c4db#page=7
     where: Individual gross NPL and regulatory loan to deposit ratios
 observations:
+- key: Owned fixed-asset depreciation
+  period: '2025'
+  period_type: annual
+  period_start: '2025-01-01'
+  period_end: '2025-12-31'
+  basis: consolidated
+  unit: IDR million
+  value: 357425
+  source: owner-fy2025-depreciation
+  subject: NISP
+- key: Fixed-asset cash purchases
+  period: '2025'
+  period_type: annual
+  period_start: '2025-01-01'
+  period_end: '2025-12-31'
+  basis: consolidated
+  unit: IDR million
+  value: 224714
+  source: owner-fy2025-capex
+  subject: NISP
 - key: Maximum EVE reduction relative to Tier 1
   period: '2024'
   basis: consolidated
@@ -895,6 +923,11 @@ observations:
   period_type: balance
   period_end: '2025-12-31'
 rules:
+  bank-owner-earnings-sensitivity:
+    status: partial
+    finding: Audited owned fixed-asset depreciation and fixed-asset cash purchases support two illustrative maintenance spending assumptions.
+    gap: The issuer does not quantify maintenance-only capital expenditure. The scenarios do not establish a range of actual maintenance spending.
+    sources: [owner-fy2025-depreciation, owner-fy2025-capex]
   bank-distributable-earnings:
     status: partial
     finding: The scenario estimates what can be distributed from Year 1 common earnings after meeting its CET1 target.

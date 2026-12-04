@@ -112,6 +112,10 @@
         "normalized_common_earnings_idr_million": 42636014.89,
         "year_one_required_cet1_retention_idr_million": 0,
         "year_one_distributable_earnings_idr_million": 44341455.4856,
+        "year_one_owner_earnings_sensitivity_idr_million": {
+          "at_depreciation": 44341455.4856,
+          "at_cash_purchases": 41379314.4856
+        },
         "dividend_value_per_share": 2694.9982364854372,
         "dividend_value_at_cost_plus_1pp": 2448.4440706822966,
         "residual_income_value_per_share": 3391.653988895195,
@@ -191,6 +195,10 @@
         "normalized_common_earnings_idr_million": 51457259.349999994,
         "year_one_required_cet1_retention_idr_million": 0,
         "year_one_distributable_earnings_idr_million": 55573840.098,
+        "year_one_owner_earnings_sensitivity_idr_million": {
+          "at_depreciation": 55573840.098,
+          "at_cash_purchases": 52611699.098
+        },
         "dividend_value_per_share": 5415.502828386228,
         "dividend_value_at_cost_plus_1pp": 4765.913297212532,
         "residual_income_value_per_share": 6615.375140717205,
@@ -270,6 +278,10 @@
         "normalized_common_earnings_idr_million": 58808296.400000006,
         "year_one_required_cet1_retention_idr_million": 0,
         "year_one_distributable_earnings_idr_million": 65277209.004000016,
+        "year_one_owner_earnings_sensitivity_idr_million": {
+          "at_depreciation": 65277209.004000016,
+          "at_cash_purchases": 62315068.00400001
+        },
         "dividend_value_per_share": 9371.736686554383,
         "dividend_value_at_cost_plus_1pp": 7998.653136408684,
         "residual_income_value_per_share": 11172.07375777069,
@@ -323,9 +335,35 @@
         "stressed_distribution_idr_million": 40697713.91115301,
         "cet1_headroom_idr_million": 27719336.12246701
       }
-    ]
+    ],
+    "owner_earnings_inputs": {
+      "owned_fixed_asset_depreciation": {
+        "key": "Owned fixed-asset depreciation",
+        "period": "2025",
+        "period_type": "annual",
+        "period_start": "2025-01-01",
+        "period_end": "2025-12-31",
+        "basis": "consolidated",
+        "unit": "IDR million",
+        "value": 2494163,
+        "source": "owner-fy2025-depreciation",
+        "subject": "BMRI"
+      },
+      "fixed_asset_cash_purchases": {
+        "key": "Fixed-asset cash purchases",
+        "period": "2025",
+        "period_type": "annual",
+        "period_start": "2025-01-01",
+        "period_end": "2025-12-31",
+        "basis": "consolidated",
+        "unit": "IDR million",
+        "value": 5456304,
+        "source": "owner-fy2025-capex",
+        "subject": "BMRI"
+      }
+    }
   },
-  "bank_catalog_hash": "665bd60ed67053d90b68f9959168c60585c1232bec98715bd7f0ff5df18047db",
+  "bank_catalog_hash": "36f1031389b290fea27394fd99585ed6326ca6a4914007920aa7125360ae1b80",
   "facts_hash": "6d905a4b0c84be11222d5609034ef9ac06657cb74637503182288d361e65a48a",
   "reviewed_catalog_hash": "d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5",
   "history": [
@@ -28597,6 +28635,30 @@
         "mandiri-km1",
         "mandiri-scenario-p11"
       ]
+    },
+    {
+      "number": 126,
+      "rule": {
+        "id": "bank-owner-earnings-sensitivity",
+        "type": "formula",
+        "description": "Illustrative Year 1 common earnings after required CET1 retention and an adjustment for maintenance spending on owned fixed assets.",
+        "name": "Bank owner earnings sensitivity",
+        "formula": "year_one_common_earnings + owned_fixed_asset_depreciation - assumed_maintenance_capex - required_cet1_retention",
+        "formula_latex": "\\text{Year 1 common earnings}+\\text{owned fixed-asset depreciation}-\\text{assumed maintenance capex}-\\text{required CET1 retention}",
+        "applies_when": "Use matched, audited prior-year consolidated owned fixed-asset depreciation and fixed-asset cash purchases as two alternative annual spending assumptions for Year 1. This sensitivity adjusts only the matched fixed-asset categories from the issuer’s notes. Normal credit losses, leases, and separately reported intangibles remain in normalized earnings. Fixed-asset purchases may include expansion, and maintenance needs can fall outside both assumptions. A negative result shows a shortfall under the stated assumptions.",
+        "depends_on": [
+          "owner-earnings",
+          "bank-distributable-earnings"
+        ],
+        "source": "Warren E. Buffett, Berkshire Hathaway shareholder letter for 1986, on owner earnings. Aswath Damodaran, Valuing Financial Service Firms, on regulatory capital reinvestment. Alcazar defines this sensitivity."
+      },
+      "status": "partial",
+      "finding": "Audited owned fixed-asset depreciation and fixed-asset cash purchases support two illustrative maintenance spending assumptions.",
+      "gap": "The issuer does not quantify maintenance-only capital expenditure. The scenarios do not establish a range of actual maintenance spending.",
+      "sources": [
+        "owner-fy2025-depreciation",
+        "owner-fy2025-capex"
+      ]
     }
   ],
   "sections": [
@@ -28611,6 +28673,16 @@
     }
   ],
   "sources": {
+    "owner-fy2025-capex": {
+      "title": "BMRI FY2025 audited consolidated statements, cash flow",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37",
+      "locator": "FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow."
+    },
+    "owner-fy2025-depreciation": {
+      "title": "BMRI FY2025 audited consolidated statements, depreciation",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=389",
+      "locator": "2025 general and administrative expenses, depreciation of owned fixed assets (Note 18a). The separately disclosed right-of-use depreciation is excluded."
+    },
     "annual-highlights-nim-2004": {
       "title": "BMRI AR 2004",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2004+Annual+Report+-+English.pdf/241e02f7-8bb5-b645-ef13-d53404a5266f?t=1531880553483#page=24",
@@ -51471,6 +51543,10 @@
             }
           ],
           "label": "Sources"
+        },
+        {
+          "text": "The two cases assume annual maintenance spending equals either prior-year owned fixed-asset depreciation or total fixed-asset cash purchases. Actual maintenance spending can fall outside both assumptions. The adjustment covers owned fixed assets only. T means IDR trillion.",
+          "label": "Owner earnings sensitivity"
         }
       ],
       "tables": [
@@ -51719,12 +51795,140 @@
               "numeric"
             ]
           }
+        },
+        {
+          "title": "Year 1 owner earnings sensitivity",
+          "headers": [
+            "Case",
+            "Required CET1 retention",
+            "At depreciation",
+            "At cash purchases"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Downside"
+              },
+              {
+                "text": "0.00T"
+              },
+              {
+                "text": "44.34T"
+              },
+              {
+                "text": "41.38T"
+              }
+            ],
+            [
+              {
+                "text": "Base"
+              },
+              {
+                "text": "0.00T"
+              },
+              {
+                "text": "55.57T"
+              },
+              {
+                "text": "52.61T"
+              }
+            ],
+            [
+              {
+                "text": "Favorable"
+              },
+              {
+                "text": "0.00T"
+              },
+              {
+                "text": "65.28T"
+              },
+              {
+                "text": "62.32T"
+              }
+            ]
+          ],
+          "numeric_columns": [
+            1,
+            2,
+            3
+          ],
+          "layout": {
+            "column_roles": [
+              "",
+              "numeric",
+              "numeric",
+              "numeric"
+            ]
+          }
+        },
+        {
+          "title": "Owner earnings inputs",
+          "headers": [
+            "Consolidated disclosure",
+            "Fiscal year",
+            "Amount",
+            "Source"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Owned fixed-asset depreciation"
+              },
+              {
+                "text": "2025"
+              },
+              {
+                "text": "2.494T"
+              },
+              {
+                "text": "",
+                "links": [
+                  {
+                    "text": "BMRI FY2025 audited consolidated statements, depreciation · 2025 general and administrative expenses, depreciation of owned fixed assets (Note 18a). The separately disclosed right-of-use depreciation is excluded.",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=389"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset cash purchases"
+              },
+              {
+                "text": "2025"
+              },
+              {
+                "text": "5.456T"
+              },
+              {
+                "text": "",
+                "links": [
+                  {
+                    "text": "BMRI FY2025 audited consolidated statements, cash flow · FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow.",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                  }
+                ]
+              }
+            ]
+          ],
+          "numeric_columns": [
+            2
+          ],
+          "layout": {
+            "column_roles": [
+              "",
+              "",
+              "numeric",
+              ""
+            ]
+          }
         }
       ],
       "layout": {
         "takeaways": true,
         "source_rows": [
-          3
+          4
         ]
       }
     },

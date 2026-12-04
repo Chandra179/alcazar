@@ -208,6 +208,31 @@ const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
     includes: ["free cash flow", "fcf"],
   },
   {
+    term: "Maintenance capex",
+    group: "Valuation",
+    meaning: "Capital spending needed to keep the business operating at its current scale and competitive position.",
+    includes: ["maintenance capex"],
+  },
+  {
+    term: "Noncash charges",
+    group: "Valuation",
+    meaning: "Expenses recorded without an immediate cash payment. Depreciation measures the use of long-lived assets, and loan provisions reflect expected credit losses.",
+    includes: ["noncash charges"],
+  },
+  {
+    term: "Required CET1 retention",
+    bankOnly: true,
+    group: "Valuation",
+    meaning: "Earnings the bank needs to retain to meet its projected CET1 target given the capital it holds at the start of the scenario.",
+    includes: ["required cet1 retention"],
+  },
+  {
+    term: "Working capital",
+    group: "Valuation",
+    meaning: "Short-term funds tied up in day-to-day operations. The incremental amount is the extra funding needed as operations change. Bank scenarios assess regulatory capital retention and funding needs.",
+    includes: ["working capital"],
+  },
+  {
     term: "Owner earnings",
     ruleId: "owner-earnings",
     group: "Valuation",
