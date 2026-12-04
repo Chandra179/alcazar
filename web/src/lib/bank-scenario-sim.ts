@@ -194,21 +194,6 @@ function cells(...texts: string[]): ReportCell[] {
   return texts.map((text) => ({ text }))
 }
 
-export function buildOwnerEarningsTable(results: (BankScenarioResult | null)[], cases: BankScenarioCase[]): ReportTable {
-  return {
-    title: "Year 1 owner earnings sensitivity",
-    headers: ["Case", "Required CET1 retention", "At depreciation", "At cash purchases"],
-    numeric_columns: [1, 2, 3],
-    rows: results.map((result, i) => {
-      const name = result?.assumptions?.name ?? cases[i]?.name ?? "Unavailable"
-      const estimate = result?.year_one_owner_earnings_sensitivity_idr_million
-      if (!estimate || result?.year_one_required_cet1_retention_idr_million == null) return cells(name, "—", "—", "—")
-      return cells(name, ...[result.year_one_required_cet1_retention_idr_million, estimate.at_depreciation, estimate.at_cash_purchases]
-        .map(value => `${(value / 1e6).toFixed(2)}T`))
-    }),
-  }
-}
-
 /** Build the stress and valuation tables from live results. */
 export function buildScenarioOutputTables(
   results: (BankScenarioResult | null)[],
@@ -232,6 +217,7 @@ export function buildScenarioOutputTables(
     ...(hasSharePrice ? ["Margin of safety"] : []),
     "Normalized earnings (total)",
     "Year 1 distributable earnings (total)",
+    "Year 1 owner earnings (depr. / capex)",
     "Year 1 dividend (per share)",
   ]
   const values: ReportTable = {
@@ -283,6 +269,12 @@ export function buildScenarioOutputTables(
         ? `${((resVal - sharePrice) / resVal) * 100 >= 0 ? "+" : ""}${(((resVal - sharePrice) / resVal) * 100).toFixed(1)}%`
         : "—"
 
+    const ownerEarnings = row.year_one_owner_earnings_sensitivity_idr_million
+    const ownerEarningsText =
+      item.name === "Base" && ownerEarnings
+        ? `${(ownerEarnings.at_depreciation / 1e6).toFixed(2)}T / ${(ownerEarnings.at_cash_purchases / 1e6).toFixed(2)}T`
+        : "—"
+
     values.rows.push(cells(
       item.name,
       `${currencySymbol}${Math.round(divVal)}`,
@@ -292,6 +284,7 @@ export function buildScenarioOutputTables(
       typeof distributable === "number" && Number.isFinite(distributable)
         ? `${(distributable / 1e6).toFixed(2)}T`
         : "—",
+      ownerEarningsText,
       `${currencySymbol}${Math.round(y1Dps)}`,
     ))
   }
@@ -313,4 +306,102 @@ export function buildScenarioOutputTables(
   }
 
   return [stress, values]
+}
+
+/** Build a single History-style comparison table (Measure | Baseline | Active Scenario | Change). */
+export function buildHistoryStyleStressTable(
+  baselineResult: BankScenarioResult | null | undefined,
+  activeResult: BankScenarioResult | null | undefined,
+  scenarioLabel: string,
+  currencySymbol = "Rp",
+  sharePrice?: number | null,
+): ReportTable {
+  const hasSharePrice = typeof sharePrice === "number" && Number.isFinite(sharePrice) && sharePrice > 0
+  const fmtT = (v?: number | null) => (typeof v === "number" && Number.isFinite(v) ? `${(v / 1e6).toFixed(2)}T` : "—")
+  const fmtRp = (v?: number | null) =>
+    typeof v === "number" && Number.isFinite(v) ? `${currencySymbol}${Math.round(v)}` : "—"
+  const fmtDeltaPct = (base?: number | null, curr?: number | null) => {
+    if (typeof base !== "number" || typeof curr !== "number" || !Number.isFinite(base) || !Number.isFinite(curr) || base === 0) {
+      return "—"
+    }
+    const pct = ((curr - base) / Math.abs(base)) * 100
+    return `${pct >= 0 ? "+" : ""}${pct.toFixed(1)}%`
+  }
+  const fmtDeltaT = (base?: number | null, curr?: number | null) => {
+    if (typeof base !== "number" || typeof curr !== "number" || !Number.isFinite(base) || !Number.isFinite(curr)) return "—"
+    const d = (curr - base) / 1e6
+    return `${d >= 0 ? "+" : ""}${d.toFixed(2)}T`
+  }
+
+  const bItem = baselineResult?.assumptions ?? baselineResult?.case
+  const aItem = activeResult?.assumptions ?? activeResult?.case
+
+  const bCet1Pct =
+    baselineResult?.stressed_cet1_idr_million != null && baselineResult?.stressed_rwa_idr_million
+      ? (100 * baselineResult.stressed_cet1_idr_million) / baselineResult.stressed_rwa_idr_million
+      : null
+  const aCet1Pct =
+    activeResult?.stressed_cet1_idr_million != null && activeResult?.stressed_rwa_idr_million
+      ? (100 * activeResult.stressed_cet1_idr_million) / activeResult.stressed_rwa_idr_million
+      : null
+  const cet1Pp = bCet1Pct != null && aCet1Pct != null ? `${aCet1Pct - bCet1Pct >= 0 ? "+" : ""}${(aCet1Pct - bCet1Pct).toFixed(2)} pp` : "—"
+
+  const bMos =
+    hasSharePrice && (baselineResult?.residual_income_value_per_share ?? 0) > 0
+      ? (((baselineResult?.residual_income_value_per_share ?? 0) - sharePrice) / (baselineResult?.residual_income_value_per_share ?? 1)) * 100
+      : null
+  const aMos =
+    hasSharePrice && (activeResult?.residual_income_value_per_share ?? 0) > 0
+      ? (((activeResult?.residual_income_value_per_share ?? 0) - sharePrice) / (activeResult?.residual_income_value_per_share ?? 1)) * 100
+      : null
+
+  const bOe = baselineResult?.year_one_owner_earnings_sensitivity_idr_million
+  const aOe = activeResult?.year_one_owner_earnings_sensitivity_idr_million
+  const bY1Dps =
+    (baselineResult?.forecast?.[0] as { dividend_idr_per_share?: number; dividend_per_share?: number } | undefined)
+      ?.dividend_idr_per_share ?? baselineResult?.forecast?.[0]?.dividend_per_share
+  const aY1Dps =
+    (activeResult?.forecast?.[0] as { dividend_idr_per_share?: number; dividend_per_share?: number } | undefined)
+      ?.dividend_idr_per_share ?? activeResult?.forecast?.[0]?.dividend_per_share
+
+  const rows: ReportTable["rows"] = [
+    cells("One-year stress", "", "", ""),
+    cells("Credit hit", fmtT(baselineResult?.incremental_credit_loss_idr_million), fmtT(activeResult?.incremental_credit_loss_idr_million), fmtDeltaT(baselineResult?.incremental_credit_loss_idr_million, activeResult?.incremental_credit_loss_idr_million)),
+    cells("Funding hit", fmtT(baselineResult?.incremental_funding_cost_idr_million), fmtT(activeResult?.incremental_funding_cost_idr_million), fmtDeltaT(baselineResult?.incremental_funding_cost_idr_million, activeResult?.incremental_funding_cost_idr_million)),
+    cells(
+      "Closing CET1 / target",
+      bCet1Pct != null && bItem ? `${bCet1Pct.toFixed(2)}% / ${(bItem.cet1_target * 100).toFixed(0)}%` : "—",
+      aCet1Pct != null && aItem ? `${aCet1Pct.toFixed(2)}% / ${(aItem.cet1_target * 100).toFixed(0)}%` : "—",
+      cet1Pp,
+    ),
+    cells("CET1 gap vs target", fmtT(baselineResult?.cet1_headroom_idr_million), fmtT(activeResult?.cet1_headroom_idr_million), fmtDeltaT(baselineResult?.cet1_headroom_idr_million, activeResult?.cet1_headroom_idr_million)),
+    cells("Valuation & earnings", "", "", ""),
+    cells("Dividend value (per share)", fmtRp(baselineResult?.dividend_value_per_share), fmtRp(activeResult?.dividend_value_per_share), fmtDeltaPct(baselineResult?.dividend_value_per_share, activeResult?.dividend_value_per_share)),
+    cells("Residual income (per share)", fmtRp(baselineResult?.residual_income_value_per_share), fmtRp(activeResult?.residual_income_value_per_share), fmtDeltaPct(baselineResult?.residual_income_value_per_share, activeResult?.residual_income_value_per_share)),
+    ...(hasSharePrice
+      ? [
+          cells(
+            "Margin of safety",
+            bMos != null ? `${bMos >= 0 ? "+" : ""}${bMos.toFixed(1)}%` : "—",
+            aMos != null ? `${aMos >= 0 ? "+" : ""}${aMos.toFixed(1)}%` : "—",
+            bMos != null && aMos != null ? `${aMos - bMos >= 0 ? "+" : ""}${(aMos - bMos).toFixed(1)} pp` : "—",
+          ),
+        ]
+      : []),
+    cells("Normalized earnings (total)", fmtT(baselineResult?.normalized_common_earnings_idr_million), fmtT(activeResult?.normalized_common_earnings_idr_million), fmtDeltaPct(baselineResult?.normalized_common_earnings_idr_million, activeResult?.normalized_common_earnings_idr_million)),
+    cells("Year 1 distributable earnings", fmtT(baselineResult?.year_one_distributable_earnings_idr_million), fmtT(activeResult?.year_one_distributable_earnings_idr_million), fmtDeltaPct(baselineResult?.year_one_distributable_earnings_idr_million, activeResult?.year_one_distributable_earnings_idr_million)),
+    cells(
+      "Year 1 owner earnings (depr. / capex)",
+      bOe ? `${fmtT(bOe.at_depreciation)} / ${fmtT(bOe.at_cash_purchases)}` : "—",
+      aOe ? `${fmtT(aOe.at_depreciation)} / ${fmtT(aOe.at_cash_purchases)}` : "—",
+      fmtDeltaPct(bOe?.at_depreciation, aOe?.at_depreciation),
+    ),
+    cells("Year 1 dividend (per share)", fmtRp(bY1Dps), fmtRp(aY1Dps), fmtDeltaPct(bY1Dps, aY1Dps)),
+  ]
+
+  return {
+    headers: ["Measure", "Baseline", scenarioLabel, "Change"],
+    numeric_columns: [1, 2, 3],
+    rows,
+  }
 }

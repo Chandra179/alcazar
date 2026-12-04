@@ -24,7 +24,7 @@ function tradingViewQuote(ticker) {
   const symbol = `IDX:${ticker.slice(0, -3)}`
   return readQuote("TradingView", "https://scanner.tradingview.com/indonesia/scan", {
     method: "POST",
-    headers: { Accept: "application/json", "Content-Type": "application/json" },
+    headers: { Accept: "application/json", "Content-Type": "application/json", "User-Agent": "Mozilla/5.0" },
     body: JSON.stringify({ symbols: { tickers: [symbol], query: { types: [] } }, columns: ["close", "currency"] }),
   }, (body) => {
     const row = body?.data?.[0]
@@ -35,7 +35,7 @@ function tradingViewQuote(ticker) {
 function yahooQuote(ticker) {
   const url = new URL(`https://query1.finance.yahoo.com/v8/finance/chart/${ticker}`)
   url.search = "range=1d&interval=1d"
-  return readQuote("Yahoo Finance", url, { headers: { Accept: "application/json" } }, (body) => {
+  return readQuote("Yahoo Finance", url, { headers: { Accept: "application/json", "User-Agent": "Mozilla/5.0" } }, (body) => {
     const quote = body?.chart?.result?.[0]?.meta
     if (quote?.symbol === ticker && quote.currency === "IDR") return quote.regularMarketPrice
   })
@@ -62,6 +62,9 @@ export default {
       })
     }
     console.warn("IDX quote unavailable", { ticker, providers: [primary, quote] })
-    return quoteError("Live quote unavailable.", 502)
+    return Response.json(
+      { error: "Live quote unavailable.", providers: [primary, quote] },
+      { status: 502, headers: { "Cache-Control": "no-store" } },
+    )
   },
 }

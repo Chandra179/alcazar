@@ -9,6 +9,13 @@ interface PlainTermDef extends GlossaryEntry {
 
 const PLAIN_ENGLISH_TERMS: PlainTermDef[] = [
   {
+    term: "Baseline",
+    group: "Valuation & Stress",
+    bankOnly: true,
+    exact: ["baseline"],
+    meaning: "Normal-year projection calculated from the bank's latest reported figures (the un-stressed Base case).",
+  },
+  {
     term: "Scope",
     ruleId: "reporting-scope",
     group: "Reporting",

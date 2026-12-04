@@ -58,7 +58,13 @@ test("an HTML or mismatched upstream quote returns a JSON error", async (t) => {
   const upstream = t.mock.method(globalThis, "fetch", async () => new Response("<!doctype html>"))
   const html = await worker.fetch(new Request(quoteURL), env)
   assert.equal(html.status, 502)
-  assert.deepEqual(await html.json(), { error: "Live quote unavailable." })
+  assert.deepEqual(await html.json(), {
+    error: "Live quote unavailable.",
+    providers: [
+      { provider: "TradingView", failure: "SyntaxError" },
+      { provider: "Yahoo Finance", failure: "SyntaxError" },
+    ],
+  })
 
   upstream.mock.mockImplementation(async (url) => String(url) === scannerURL
     ? Response.json({ data: [{ s: "IDX:BBRI", d: [3000, "IDR"] }] })

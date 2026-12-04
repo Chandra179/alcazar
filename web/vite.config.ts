@@ -63,6 +63,46 @@ function alcazarDataPlugin(): Plugin {
     configureServer(server) {
       let snapshotKey = ""
       let files = new Map<string, string>()
+      server.middlewares.use(async (req, res, next) => {
+        const rawUrl = req.url ?? ""
+        if (!rawUrl.startsWith("/api/quote")) return next()
+        try {
+          const parsed = new URL(rawUrl, "http://localhost")
+          const ticker = parsed.searchParams.get("ticker")?.trim()
+          if (!ticker) {
+            res.statusCode = 400
+            res.setHeader("Content-Type", "application/json")
+            res.end(JSON.stringify({ error: "Missing ticker parameter" }))
+            return
+          }
+          const upstream = await fetch(
+            `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ticker)}?interval=1d&range=1d`,
+            { headers: { "User-Agent": "Mozilla/5.0" } },
+          )
+          if (!upstream.ok) {
+            throw new Error(`Yahoo Finance returned ${upstream.status}`)
+          }
+          const data = (await upstream.json()) as {
+            chart?: { result?: Array<{ meta?: { regularMarketPrice?: number; currency?: string } }> }
+          }
+          const meta = data.chart?.result?.[0]?.meta
+          const price = meta?.regularMarketPrice
+          if (typeof price !== "number" || !Number.isFinite(price) || price <= 0) {
+            throw new Error(`No valid price returned for ${ticker}`)
+          }
+          res.statusCode = 200
+          res.setHeader("Content-Type", "application/json")
+          res.end(JSON.stringify({ ticker, price, currency: meta?.currency ?? "IDR" }))
+        } catch (err) {
+          res.statusCode = 502
+          res.setHeader("Content-Type", "application/json")
+          res.end(
+            JSON.stringify({
+              error: err instanceof Error ? err.message : "Failed to fetch live quote",
+            }),
+          )
+        }
+      })
       server.middlewares.use((req, res, next) => {
         const route = (req.url ?? "").split("?")[0].replace(/^\//, "")
         if (!route.startsWith("__alcazar/reports") && !route.startsWith("__alcazar/versions/")) return next()
