@@ -1,7 +1,44 @@
-/* global URL, Response, AbortSignal, fetch */
+/* global URL, Response, AbortSignal, fetch, console */
 
 function quoteError(error, status, headers = {}) {
   return Response.json({ error }, { status, headers: { "Cache-Control": "no-store", ...headers } })
+}
+
+async function readQuote(provider, url, options, parse) {
+  try {
+    const response = await fetch(url, {
+      ...options,
+      redirect: "error",
+      signal: AbortSignal.timeout(3000),
+    })
+    if (!response.ok) return { provider, failure: `HTTP ${response.status}` }
+    const price = parse(await response.json())
+    if (Number.isFinite(price) && price > 0) return { provider, price }
+    return { provider, failure: "Missing or invalid IDR quote" }
+  } catch (error) {
+    return { provider, failure: error instanceof Error ? error.name : "Request failed" }
+  }
+}
+
+function tradingViewQuote(ticker) {
+  const symbol = `IDX:${ticker.slice(0, -3)}`
+  return readQuote("TradingView", "https://scanner.tradingview.com/indonesia/scan", {
+    method: "POST",
+    headers: { Accept: "application/json", "Content-Type": "application/json" },
+    body: JSON.stringify({ symbols: { tickers: [symbol], query: { types: [] } }, columns: ["close", "currency"] }),
+  }, (body) => {
+    const row = body?.data?.[0]
+    if (row?.s === symbol && row.d?.[1] === "IDR") return row.d[0]
+  })
+}
+
+function yahooQuote(ticker) {
+  const url = new URL(`https://query1.finance.yahoo.com/v8/finance/chart/${ticker}`)
+  url.search = "range=1d&interval=1d"
+  return readQuote("Yahoo Finance", url, { headers: { Accept: "application/json" } }, (body) => {
+    const quote = body?.chart?.result?.[0]?.meta
+    if (quote?.symbol === ticker && quote.currency === "IDR") return quote.regularMarketPrice
+  })
 }
 
 export default {
@@ -17,25 +54,14 @@ export default {
       return quoteError("Enter an IDX ticker such as BBCA.JK.", 400)
     }
 
-    const quoteUrl = new URL(`https://query1.finance.yahoo.com/v8/finance/chart/${ticker}`)
-    quoteUrl.search = "range=1d&interval=1d"
-    try {
-      const response = await fetch(quoteUrl, {
-        headers: { Accept: "application/json" },
-        redirect: "error",
-        signal: AbortSignal.timeout(5000),
+    const primary = await tradingViewQuote(ticker)
+    const quote = primary.price === undefined ? await yahooQuote(ticker) : primary
+    if (quote.price !== undefined) {
+      return Response.json({ price: quote.price, source: quote.provider }, {
+        headers: { "Cache-Control": "public, max-age=60" },
       })
-      if (response.ok) {
-        const body = await response.json()
-        const quote = body?.chart?.result?.[0]?.meta
-        const price = quote?.regularMarketPrice
-        if (quote?.symbol === ticker && quote.currency === "IDR" && Number.isFinite(price) && price > 0) {
-          return Response.json({ price }, { headers: { "Cache-Control": "public, max-age=60" } })
-        }
-      }
-    } catch {
-      // Upstream errors and timeouts use the same response as a missing quote.
     }
+    console.warn("IDX quote unavailable", { ticker, providers: [primary, quote] })
     return quoteError("Live quote unavailable.", 502)
   },
 }

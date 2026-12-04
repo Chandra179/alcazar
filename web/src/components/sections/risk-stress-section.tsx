@@ -127,7 +127,7 @@ export function RiskStressSection({
   } | null>(null)
   const [activePreset, setActivePreset] = useState<"mild" | "severe" | null>(null)
   const [manualPrice, setManualPrice] = useState<{ ticker: string; value: string }>()
-  const [quote, setQuote] = useState<{ ticker: string; price: number | null }>()
+  const [quote, setQuote] = useState<{ ticker: string; price: number | null; source?: string }>()
   const activeQuote = quote?.ticker === ticker ? quote : undefined
   const hasManualPrice = manualPrice?.ticker === ticker
   const sharePriceInput = hasManualPrice ? manualPrice.value : activeQuote?.price?.toString() ?? ""
@@ -140,9 +140,9 @@ export function RiskStressSection({
         if (!res.ok || !res.headers.get("Content-Type")?.includes("application/json")) {
           throw new Error("Live quote unavailable")
         }
-        const { price } = (await res.json()) as { price?: number }
+        const { price, source } = (await res.json()) as { price?: number; source?: string }
         if (typeof price !== "number" || !Number.isFinite(price) || price <= 0) throw new Error("Invalid live quote")
-        if (!controller.signal.aborted) setQuote({ ticker, price })
+        if (!controller.signal.aborted) setQuote({ ticker, price, source: typeof source === "string" ? source : undefined })
       })
       .catch(() => {
         if (!controller.signal.aborted) setQuote({ ticker, price: null })
@@ -253,6 +253,9 @@ export function RiskStressSection({
               <span role="status" className="text-xs text-muted-foreground">
                 Live quote unavailable. Enter a share price to calculate margin of safety.
               </span>
+            ) : null}
+            {activeQuote?.price != null && !hasManualPrice && activeQuote.source ? (
+              <span className="text-xs text-muted-foreground">{activeQuote.source} · may be delayed</span>
             ) : null}
             <Popover>
               <PopoverTrigger asChild>
