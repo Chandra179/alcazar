@@ -126,30 +126,28 @@ export function RiskStressSection({
     cases: BankScenarioCase[]
   } | null>(null)
   const [activePreset, setActivePreset] = useState<"mild" | "severe" | null>(null)
-  const [sharePriceInput, setSharePriceInput] = useState<string>("")
-  const [quoteError, setQuoteError] = useState<string | null>(null)
+  const [manualPrice, setManualPrice] = useState<{ ticker: string; value: string }>()
+  const [quote, setQuote] = useState<{ ticker: string; price: number | null }>()
+  const activeQuote = quote?.ticker === ticker ? quote : undefined
+  const hasManualPrice = manualPrice?.ticker === ticker
+  const sharePriceInput = hasManualPrice ? manualPrice.value : activeQuote?.price?.toString() ?? ""
   useEffect(() => {
     if (!ticker) return
-    let cancelled = false
-    fetch(`/api/quote?ticker=${encodeURIComponent(`${ticker}.JK`)}`)
+    const controller = new AbortController()
+    const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(8000)])
+    fetch(`/api/quote?ticker=${encodeURIComponent(`${ticker}.JK`)}`, { signal, headers: { Accept: "application/json" } })
       .then(async (res) => {
-        const body = (await res.json()) as { price?: number; error?: string }
-        if (!res.ok || typeof body.price !== "number") {
-          throw new Error(body.error || `Failed to load quote (${res.status})`)
+        if (!res.ok || !res.headers.get("Content-Type")?.includes("application/json")) {
+          throw new Error("Live quote unavailable")
         }
-        if (!cancelled) {
-          setQuoteError(null)
-          setSharePriceInput(String(Math.round(body.price)))
-        }
+        const { price } = (await res.json()) as { price?: number }
+        if (typeof price !== "number" || !Number.isFinite(price) || price <= 0) throw new Error("Invalid live quote")
+        if (!controller.signal.aborted) setQuote({ ticker, price })
       })
-      .catch((err) => {
-        if (!cancelled) {
-          setQuoteError(err instanceof Error ? err.message : "Failed to load live quote")
-        }
+      .catch(() => {
+        if (!controller.signal.aborted) setQuote({ ticker, price: null })
       })
-    return () => {
-      cancelled = true
-    }
+    return () => controller.abort()
   }, [ticker])
   const parsedSharePrice = useMemo(() => {
     const n = Number(sharePriceInput.replace(/,/g, "").trim())
@@ -246,13 +244,15 @@ export function RiskStressSection({
                 type="text"
                 inputMode="numeric"
                 value={sharePriceInput}
-                onChange={(e) => setSharePriceInput(e.target.value)}
+                onChange={(e) => setManualPrice({ ticker, value: e.target.value })}
                 placeholder="e.g. 3950"
                 className="w-20 border-b border-border bg-transparent px-1 py-0.5 font-mono text-xs text-foreground placeholder:text-muted-foreground/50 focus:border-foreground focus:outline-none"
               />
             </label>
-            {quoteError ? (
-              <span className="text-xs text-destructive">{quoteError}</span>
+            {activeQuote?.price === null && !hasManualPrice ? (
+              <span role="status" className="text-xs text-muted-foreground">
+                Live quote unavailable. Enter a share price to calculate margin of safety.
+              </span>
             ) : null}
             <Popover>
               <PopoverTrigger asChild>

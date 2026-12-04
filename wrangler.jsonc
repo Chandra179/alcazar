@@ -1,9 +1,12 @@
 {
   "name": "alcazar",
+  "main": "web/worker.mjs",
   "compatibility_date": "2026-10-01",
   "assets": {
     "directory": "./web/dist",
-    "not_found_handling": "single-page-application"
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/quote"]
   },
   "observability": {
     "logs": {
