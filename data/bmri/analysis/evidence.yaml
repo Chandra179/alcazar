@@ -2,6 +2,14 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 6d905a4b0c84be11222d5609034ef9ac06657cb74637503182288d361e65a48a
 partial_rule_assessments: true
 sources:
+  group-cash-flow-2025:
+    title: BMRI FY2025 audited statements
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37
+    where: "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions."
+  group-cash-flow-2026-09:
+    title: BMRI September 2026 interim statements
+    url: https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19
+    where: "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
   restated-2000-parent-income:
     title: BMRI AR 2001
     url: https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2001+Annual+Report+-+English.pdf/84a92fb3-6f5f-5936-c736-c844b9919772?t=1531880549549#page=34
@@ -3887,6 +3895,36 @@ history_notes:
     excluding temporary syirkah funds.
   2026-10: October individual publication. The matching October 2025 statement has not been reviewed.
 statement_inputs:
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-cash-flow-2025
+  values:
+    capital_expenditures: -6141551
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-cash-flow-2025
+  values:
+    capital_expenditures: -5456304
+- period: '2025-09'
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: group-cash-flow-2026-09
+  values:
+    net_cash_from_operating_activities: 110035007
+    capital_expenditures: -3272313
+- period: '2026-09'
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: group-cash-flow-2026-09
+  values:
+    net_cash_from_operating_activities: -95498864
+    capital_expenditures: -2341408
 - period: '2000'
   basis: consolidated
   audit: audited

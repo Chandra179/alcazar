@@ -14562,6 +14562,30 @@
       "period": "2024",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+          "document_path": "BNGA FY2025 audited statements",
+          "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2024",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-512900",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=13",
@@ -14577,6 +14601,30 @@
           "evidence_text": "",
           "canonical_key": "common_shareholders_equity",
           "normalized_value": "52999187",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+          "document_path": "BNGA FY2025 audited statements",
+          "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2024",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "8221937",
           "currency": "IDR",
           "unit": "millions",
           "reporting_basis": "consolidated",
@@ -14852,6 +14900,21 @@
                 "period": "2023"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "BNGA FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2024",
+                      "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -512900
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -14879,8 +14942,7 @@
               "capital_expenditures@2020",
               "capital_expenditures@2021",
               "capital_expenditures@2022",
-              "capital_expenditures@2023",
-              "capital_expenditures@2024"
+              "capital_expenditures@2023"
             ],
             "window_end": "2024",
             "window_start": "2015"
@@ -15056,7 +15118,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -15423,6 +15484,30 @@
       "period": "2025",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+          "document_path": "BNGA FY2025 audited statements",
+          "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-391793",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=13",
@@ -15438,6 +15523,30 @@
           "evidence_text": "",
           "canonical_key": "common_shareholders_equity",
           "normalized_value": "57939857",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+          "document_path": "BNGA FY2025 audited statements",
+          "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "4150199",
           "currency": "IDR",
           "unit": "millions",
           "reporting_basis": "consolidated",
@@ -15695,6 +15804,21 @@
                 "period": "2023"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "BNGA FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2024",
+                      "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -512900
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -15713,6 +15837,21 @@
                 "period": "2024"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "BNGA FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2025",
+                      "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -391793
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -15739,9 +15878,7 @@
               "capital_expenditures@2020",
               "capital_expenditures@2021",
               "capital_expenditures@2022",
-              "capital_expenditures@2023",
-              "capital_expenditures@2024",
-              "capital_expenditures@2025"
+              "capital_expenditures@2023"
             ],
             "window_end": "2025",
             "window_start": "2016"
@@ -15917,7 +16054,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -16986,6 +17122,54 @@
       "period": "2025-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10",
+          "document_path": "BNGA September 2026 interim statements",
+          "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10",
+          "page_number": 0,
+          "source_locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025-09",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-350006",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10",
+          "document_path": "BNGA September 2026 interim statements",
+          "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10",
+          "page_number": 0,
+          "source_locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025-09",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "3195958",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "net_earnings": {
           "id": "",
           "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=6",
@@ -17173,7 +17357,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -18114,6 +18297,54 @@
       "period": "2026-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10",
+          "document_path": "BNGA September 2026 interim statements",
+          "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10",
+          "page_number": 0,
+          "source_locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2026-09",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-568560",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10",
+          "document_path": "BNGA September 2026 interim statements",
+          "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10",
+          "page_number": 0,
+          "source_locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2026-09",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "2028268",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "net_earnings": {
           "id": "",
           "document_id": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=6",
@@ -18358,7 +18589,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -19550,6 +19780,21 @@
               "period": "2023"
             },
             {
+              "capital_expenditures": {
+                "currency": "IDR",
+                "source_facts": [
+                  {
+                    "document_path": "BNGA FY2025 audited statements",
+                    "fact_id": "",
+                    "page_number": 0,
+                    "period": "2024",
+                    "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                    "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                  }
+                ],
+                "unit": "millions",
+                "value": -512900
+              },
               "net_earnings": {
                 "currency": "IDR",
                 "source_facts": [
@@ -19568,6 +19813,21 @@
               "period": "2024"
             },
             {
+              "capital_expenditures": {
+                "currency": "IDR",
+                "source_facts": [
+                  {
+                    "document_path": "BNGA FY2025 audited statements",
+                    "fact_id": "",
+                    "page_number": 0,
+                    "period": "2025",
+                    "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                    "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                  }
+                ],
+                "unit": "millions",
+                "value": -391793
+              },
               "net_earnings": {
                 "currency": "IDR",
                 "source_facts": [
@@ -19594,9 +19854,7 @@
             "capital_expenditures@2020",
             "capital_expenditures@2021",
             "capital_expenditures@2022",
-            "capital_expenditures@2023",
-            "capital_expenditures@2024",
-            "capital_expenditures@2025"
+            "capital_expenditures@2023"
           ],
           "window_end": "2025",
           "window_start": "2016"
@@ -19649,7 +19907,6 @@
         "reason": "Required approved inputs are missing or conflicting.",
         "inputs": {
           "missing": [
-            "net_cash_from_operating_activities",
             "net_cash_from_investing_activities",
             "net_cash_from_financing_activities"
           ]
@@ -22050,6 +22307,16 @@
       "title": "BNGA consolidated 2026-09",
       "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=3",
       "locator": "Consolidated loans and financing before allowances"
+    },
+    "group-cash-flow-2025": {
+      "title": "BNGA FY2025 audited statements",
+      "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19",
+      "locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
+    },
+    "group-cash-flow-2026-09": {
+      "title": "BNGA September 2026 interim statements",
+      "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10",
+      "locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
     },
     "group-deposits-2026-06": {
       "title": "BNGA consolidated 2026-06",
@@ -26245,6 +26512,21 @@
             "period": "2023"
           },
           {
+            "capital_expenditures": {
+              "currency": "IDR",
+              "source_facts": [
+                {
+                  "document_path": "BNGA FY2025 audited statements",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2024",
+                  "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                  "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                }
+              ],
+              "unit": "millions",
+              "value": -512900
+            },
             "net_earnings": {
               "currency": "IDR",
               "source_facts": [
@@ -26263,6 +26545,21 @@
             "period": "2024"
           },
           {
+            "capital_expenditures": {
+              "currency": "IDR",
+              "source_facts": [
+                {
+                  "document_path": "BNGA FY2025 audited statements",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2025",
+                  "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                  "source_url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                }
+              ],
+              "unit": "millions",
+              "value": -391793
+            },
             "net_earnings": {
               "currency": "IDR",
               "source_facts": [
@@ -26289,9 +26586,7 @@
           "capital_expenditures@2020",
           "capital_expenditures@2021",
           "capital_expenditures@2022",
-          "capital_expenditures@2023",
-          "capital_expenditures@2024",
-          "capital_expenditures@2025"
+          "capital_expenditures@2023"
         ],
         "window_end": "2025",
         "window_start": "2016"
@@ -26425,7 +26720,6 @@
       "reason": "Required approved inputs are missing or conflicting.",
       "inputs": {
         "missing": [
-          "net_cash_from_operating_activities",
           "net_cash_from_investing_activities",
           "net_cash_from_financing_activities"
         ]
@@ -28803,9 +29097,12 @@
         "period": "2025",
         "approved": 1,
         "pending": 8,
-        "reviewed_statement_inputs": 3,
+        "reviewed_statement_inputs": 7,
         "rules": [
           "balance-sheet",
+          "capital-expenditure-to-net-earnings",
+          "cash-flow-statement",
+          "net-change-in-cash",
           "return-on-assets",
           "return-on-equity",
           "total-liabilities-to-equity"
@@ -29163,13 +29460,15 @@
         "period": "2026-09",
         "approved": 0,
         "pending": 6,
-        "reviewed_statement_inputs": 6,
+        "reviewed_statement_inputs": 10,
         "rules": [
           "balance-sheet",
           "capital-expenditure-to-net-earnings",
+          "cash-flow-statement",
           "earnings-per-share",
           "income-before-tax",
           "income-statement",
+          "net-change-in-cash",
           "net-profit-margin",
           "return-on-assets",
           "return-on-equity",
@@ -33802,6 +34101,62 @@
               {
                 "text": "-31 Rp"
               }
+            ],
+            [
+              {
+                "text": "Group · January–September operating cash flow"
+              },
+              {
+                "text": "3.20T",
+                "value": 3.195958,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "2.03T",
+                "value": 2.028268,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "-36.5%"
+              }
+            ],
+            [
+              {
+                "text": "Group · January–September fixed-asset capex"
+              },
+              {
+                "text": "0.35T",
+                "value": 0.350006,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "0.57T",
+                "value": 0.56856,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "+62.4%"
+              }
             ]
           ],
           "numeric_columns": [
@@ -35346,6 +35701,62 @@
             ],
             [
               {
+                "text": "Operating cash flow"
+              },
+              {
+                "text": "8.22T",
+                "value": 8.221937,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "4.15T",
+                "value": 4.150199,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "-49.5%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.51T",
+                "value": 0.5129,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "0.39T",
+                "value": 0.391793,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "-23.6%"
+              }
+            ],
+            [
+              {
                 "text": "Credit risk"
               },
               {
@@ -35699,9 +36110,9 @@
             "group_rows": [
               0,
               6,
-              12,
               14,
-              16
+              16,
+              18
             ]
           }
         }
@@ -36073,6 +36484,48 @@
             ],
             [
               {
+                "text": "Operating cash flow"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "8.22T",
+                "value": 8.221937,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "0.51T",
+                "value": 0.5129,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
                 "text": "Credit risk"
               },
               {
@@ -36422,9 +36875,9 @@
             "group_rows": [
               0,
               6,
-              12,
               14,
-              16
+              16,
+              18
             ]
           }
         }

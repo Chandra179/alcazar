@@ -10310,6 +10310,30 @@
       "period": "2024",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19",
+          "document_path": "NISP FY2025 audited statements",
+          "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2024",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-377804",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2024/laporan-keuangan-triwulan-iv-2024-diaudit.pdf?rev=7d47cdc7f5344518a37e8a2ef24d16dd#page=15",
@@ -10325,6 +10349,30 @@
           "evidence_text": "",
           "canonical_key": "common_shareholders_equity",
           "normalized_value": "40691003",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19",
+          "document_path": "NISP FY2025 audited statements",
+          "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2024",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "36996784",
           "currency": "IDR",
           "unit": "millions",
           "reporting_basis": "consolidated",
@@ -10600,6 +10648,21 @@
                 "period": "2023"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "NISP FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2024",
+                      "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -377804
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -10627,8 +10690,7 @@
               "capital_expenditures@2020",
               "capital_expenditures@2021",
               "capital_expenditures@2022",
-              "capital_expenditures@2023",
-              "capital_expenditures@2024"
+              "capital_expenditures@2023"
             ],
             "window_end": "2024",
             "window_start": "2015"
@@ -10804,7 +10866,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -11195,6 +11256,30 @@
       "period": "2025",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19",
+          "document_path": "NISP FY2025 audited statements",
+          "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-224714",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=14",
@@ -11210,6 +11295,30 @@
           "evidence_text": "",
           "canonical_key": "common_shareholders_equity",
           "normalized_value": "43856347",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19",
+          "document_path": "NISP FY2025 audited statements",
+          "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "29435124",
           "currency": "IDR",
           "unit": "millions",
           "reporting_basis": "consolidated",
@@ -11467,6 +11576,21 @@
                 "period": "2023"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "NISP FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2024",
+                      "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -377804
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -11485,6 +11609,21 @@
                 "period": "2024"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "NISP FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2025",
+                      "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -224714
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -11511,9 +11650,7 @@
               "capital_expenditures@2020",
               "capital_expenditures@2021",
               "capital_expenditures@2022",
-              "capital_expenditures@2023",
-              "capital_expenditures@2024",
-              "capital_expenditures@2025"
+              "capital_expenditures@2023"
             ],
             "window_end": "2025",
             "window_start": "2016"
@@ -11689,7 +11826,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -12759,6 +12895,54 @@
       "period": "2025-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10",
+          "document_path": "NISP September 2026 interim statements",
+          "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10",
+          "page_number": 0,
+          "source_locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025-09",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-159171",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10",
+          "document_path": "NISP September 2026 interim statements",
+          "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10",
+          "page_number": 0,
+          "source_locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025-09",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "16785073",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "net_earnings": {
           "id": "52e6653e2c0cf420d89ca382d76d62b9d15066e2521b76ff84c36032f449f831",
           "document_id": "10955517aa470048a9d3316328091d0780247b8aebcb8ae57751e3b3c51ee91e",
@@ -12946,7 +13130,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -14184,6 +14367,54 @@
       "period": "2026-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10",
+          "document_path": "NISP September 2026 interim statements",
+          "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10",
+          "page_number": 0,
+          "source_locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2026-09",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-282773",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10",
+          "document_path": "NISP September 2026 interim statements",
+          "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10",
+          "page_number": 0,
+          "source_locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2026-09",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "14752409",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "net_earnings": {
           "id": "d2fc8bedbc0b456342cdca5625a9b83bda933f8325c4eb4f1a1f25a7c4cf6fba",
           "document_id": "10955517aa470048a9d3316328091d0780247b8aebcb8ae57751e3b3c51ee91e",
@@ -14451,7 +14682,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -16030,6 +16260,21 @@
               "period": "2023"
             },
             {
+              "capital_expenditures": {
+                "currency": "IDR",
+                "source_facts": [
+                  {
+                    "document_path": "NISP FY2025 audited statements",
+                    "fact_id": "",
+                    "page_number": 0,
+                    "period": "2024",
+                    "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                    "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                  }
+                ],
+                "unit": "millions",
+                "value": -377804
+              },
               "net_earnings": {
                 "currency": "IDR",
                 "source_facts": [
@@ -16048,6 +16293,21 @@
               "period": "2024"
             },
             {
+              "capital_expenditures": {
+                "currency": "IDR",
+                "source_facts": [
+                  {
+                    "document_path": "NISP FY2025 audited statements",
+                    "fact_id": "",
+                    "page_number": 0,
+                    "period": "2025",
+                    "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                    "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                  }
+                ],
+                "unit": "millions",
+                "value": -224714
+              },
               "net_earnings": {
                 "currency": "IDR",
                 "source_facts": [
@@ -16074,9 +16334,7 @@
             "capital_expenditures@2020",
             "capital_expenditures@2021",
             "capital_expenditures@2022",
-            "capital_expenditures@2023",
-            "capital_expenditures@2024",
-            "capital_expenditures@2025"
+            "capital_expenditures@2023"
           ],
           "window_end": "2025",
           "window_start": "2016"
@@ -16129,7 +16387,6 @@
         "reason": "Required approved inputs are missing or conflicting.",
         "inputs": {
           "missing": [
-            "net_cash_from_operating_activities",
             "net_cash_from_investing_activities",
             "net_cash_from_financing_activities"
           ]
@@ -18361,6 +18618,16 @@
       "title": "NISP published 2019-12",
       "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Publikasi-Triwulan/2019/Laporan-Publikasi-Triwulan-Iv--2019-Audited.pdf?rev=-1#page=8",
       "locator": "December 2018 consolidated comparative in regulatory capital table"
+    },
+    "group-cash-flow-2025": {
+      "title": "NISP FY2025 audited statements",
+      "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19",
+      "locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
+    },
+    "group-cash-flow-2026-09": {
+      "title": "NISP September 2026 interim statements",
+      "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10",
+      "locator": "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
     },
     "historical-shares": {
       "title": "NISP AR 2025",
@@ -21716,6 +21983,21 @@
             "period": "2023"
           },
           {
+            "capital_expenditures": {
+              "currency": "IDR",
+              "source_facts": [
+                {
+                  "document_path": "NISP FY2025 audited statements",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2024",
+                  "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                  "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                }
+              ],
+              "unit": "millions",
+              "value": -377804
+            },
             "net_earnings": {
               "currency": "IDR",
               "source_facts": [
@@ -21734,6 +22016,21 @@
             "period": "2024"
           },
           {
+            "capital_expenditures": {
+              "currency": "IDR",
+              "source_facts": [
+                {
+                  "document_path": "NISP FY2025 audited statements",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2025",
+                  "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                  "source_url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                }
+              ],
+              "unit": "millions",
+              "value": -224714
+            },
             "net_earnings": {
               "currency": "IDR",
               "source_facts": [
@@ -21760,9 +22057,7 @@
           "capital_expenditures@2020",
           "capital_expenditures@2021",
           "capital_expenditures@2022",
-          "capital_expenditures@2023",
-          "capital_expenditures@2024",
-          "capital_expenditures@2025"
+          "capital_expenditures@2023"
         ],
         "window_end": "2025",
         "window_start": "2016"
@@ -21896,7 +22191,6 @@
       "reason": "Required approved inputs are missing or conflicting.",
       "inputs": {
         "missing": [
-          "net_cash_from_operating_activities",
           "net_cash_from_investing_activities",
           "net_cash_from_financing_activities"
         ]
@@ -24168,13 +24462,15 @@
         "period": "2025",
         "approved": 1,
         "pending": 13,
-        "reviewed_statement_inputs": 1,
+        "reviewed_statement_inputs": 5,
         "rules": [
           "balance-sheet",
           "capital-expenditure-to-net-earnings",
+          "cash-flow-statement",
           "effective-tax-rate",
           "income-before-tax",
           "income-statement",
+          "net-change-in-cash",
           "net-profit-margin",
           "return-on-assets",
           "return-on-equity",
@@ -24760,7 +25056,7 @@
         "period": "2026-09",
         "approved": 2,
         "pending": 4,
-        "reviewed_statement_inputs": 7,
+        "reviewed_statement_inputs": 11,
         "rules": [
           "balance-sheet",
           "bank-cost-to-income-ratio",
@@ -24769,10 +25065,12 @@
           "bank-stage-2-loan-share",
           "bank-stage-3-loan-share",
           "capital-expenditure-to-net-earnings",
+          "cash-flow-statement",
           "earnings-per-share",
           "effective-tax-rate",
           "income-before-tax",
           "income-statement",
+          "net-change-in-cash",
           "net-profit-margin",
           "return-on-assets",
           "return-on-equity",
@@ -29605,6 +29903,62 @@
               {
                 "text": "+4.5%"
               }
+            ],
+            [
+              {
+                "text": "Group · January–September operating cash flow"
+              },
+              {
+                "text": "16.79T",
+                "value": 16.785073,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "14.75T",
+                "value": 14.752409,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "-12.1%"
+              }
+            ],
+            [
+              {
+                "text": "Group · January–September fixed-asset capex"
+              },
+              {
+                "text": "0.16T",
+                "value": 0.159171,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "0.28T",
+                "value": 0.282773,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2026/laporan-keuangan-triwulan-iii-2026-tidak-diaudit.pdf?rev=cd55362b0719405f9e5f97c78c28532f#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "+77.7%"
+              }
             ]
           ],
           "numeric_columns": [
@@ -31144,6 +31498,62 @@
             ],
             [
               {
+                "text": "Operating cash flow"
+              },
+              {
+                "text": "37.00T",
+                "value": 36.996784,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "29.44T",
+                "value": 29.435124,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "-20.4%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.38T",
+                "value": 0.377804,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "0.22T",
+                "value": 0.224714,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "-40.5%"
+              }
+            ],
+            [
+              {
                 "text": "Credit risk"
               },
               {
@@ -31493,9 +31903,9 @@
             "group_rows": [
               0,
               6,
-              12,
               14,
-              16
+              16,
+              18
             ]
           }
         }
@@ -31875,6 +32285,48 @@
             ],
             [
               {
+                "text": "Operating cash flow"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "37.00T",
+                "value": 36.996784,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "0.38T",
+                "value": 0.377804,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.ocbc.id/asset/media/Feature/AboutOCBC/Hubungan-Investor/Informasi-Keuangan/Laporan-Keuangan/Laporan-Keuangan-Triwulan/2025/laporan-keuangan-triwulan-iv-2025-diaudit.pdf?rev=be3c779f8e2b49e78948d1001ee51ca2#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
                 "text": "Credit risk"
               },
               {
@@ -32232,9 +32684,9 @@
             "group_rows": [
               0,
               6,
-              12,
               14,
-              16
+              16,
+              18
             ]
           }
         }

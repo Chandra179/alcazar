@@ -3982,6 +3982,30 @@
       "period": "2003",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "692de1b52a1478248c0948883ec5d6d6d885ad028d9fafd52720b8fa3f97ff71",
+          "document_id": "18abe059dd90a77504c4635a5d652c22540481ba68efcbb31cf2ec24faf430e2",
+          "document_path": "annual_reports/BCA_AR_2003.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf",
+          "page_number": 73,
+          "source_locator": "page:73/cash/row:37/column:1",
+          "period": "2003",
+          "period_start": "2003-01-01",
+          "period_end": "2003-12-31",
+          "period_type": "annual",
+          "raw_label": "perolehan aktiva tetap",
+          "raw_value": "(217.243)",
+          "evidence_text": "Perolehan aktiva tetap                                                   (217.243)           (315.463)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-217243",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the issuer statement, reporting column and source scale."
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=69",
@@ -7928,6 +7952,30 @@
       "period": "2007",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "b314143bbe5c9d4f99b9141057837dc65b995ca9040113ffcee44b6535295ae8",
+          "document_id": "61ff04a384fcc1119577440d004ed744da7610565298cdd7373514619d8ba2a7",
+          "document_path": "annual_reports/BCA_AR_2008.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf",
+          "page_number": 108,
+          "source_locator": "page:108/cash/row:38/column:2",
+          "period": "2007",
+          "period_start": "2007-01-01",
+          "period_end": "2007-12-31",
+          "period_type": "annual",
+          "raw_label": "perolehan aktiva tetap",
+          "raw_value": "(441.223)",
+          "evidence_text": "Perolehan aktiva tetap                                                                     (1.014.455)                (441.223)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-441223",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the issuer statement, reporting column and source scale."
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://id.scribd.com/document/594932766/FY-2007-BBCA-Bank-Central-Asia-Tbk",
@@ -8989,6 +9037,30 @@
       "period": "2008",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "c4f9ae738fd1c6de2776eb08d62574e0eaa0023e8dd001e5c4cb4e96ccc20dfc",
+          "document_id": "61ff04a384fcc1119577440d004ed744da7610565298cdd7373514619d8ba2a7",
+          "document_path": "annual_reports/BCA_AR_2008.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf",
+          "page_number": 108,
+          "source_locator": "page:108/cash/row:38/column:1",
+          "period": "2008",
+          "period_start": "2008-01-01",
+          "period_end": "2008-12-31",
+          "period_type": "annual",
+          "raw_label": "perolehan aktiva tetap",
+          "raw_value": "(1.014.455)",
+          "evidence_text": "Perolehan aktiva tetap                                                                     (1.014.455)                (441.223)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-1014455",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the issuer statement, reporting column and source scale."
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=103",
@@ -10073,6 +10145,30 @@
       "period": "2009",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "ad0ee56d8207f87eabbb86330cd18650599180f2f70d7b532c6eade7fe2d2303",
+          "document_id": "8c59d757ea2b3d1292e99055a661ce8942ab1cc46f8bb12ae1f0266ad548043d",
+          "document_path": "annual_reports/BCA_AR_2009.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf",
+          "page_number": 132,
+          "source_locator": "page:132/cash/row:38/column:1",
+          "period": "2009",
+          "period_start": "2009-01-01",
+          "period_end": "2009-12-31",
+          "period_type": "annual",
+          "raw_label": "perolehan aset tetap",
+          "raw_value": "(930.497)",
+          "evidence_text": "Perolehan aset tetap                                                                       (930.497)             (1.014.455)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-930497",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the issuer statement, reporting column and source scale."
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=127",
@@ -15480,6 +15576,30 @@
       "period": "2014",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "06552acff20d3cc148a4d526cf34df9a7fd7faba887a5d217620dd5846e2afd4",
+          "document_id": "b81c34d7be698abdf823cd733dc7686f42cc9d40cc572faf1b9679f7cc07c3bd",
+          "document_path": "annual_reports/BCA_AR_2015.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf",
+          "page_number": 409,
+          "source_locator": "page:409/cash/row:60/column:2",
+          "period": "2014",
+          "period_start": "2014-01-01",
+          "period_end": "2014-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(2,661,220)",
+          "evidence_text": "Acquisition of fixed assets                                                             (2,533,375)          (2,661,220)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-2661220",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the issuer statement, reporting column and source scale."
+        },
         "common_shareholders_equity": {
           "id": "f449fc5a3fbfa21b850904b19e4cbb17cf05fce5f67c0880d4e54c5ec2be8018",
           "document_id": "b81c34d7be698abdf823cd733dc7686f42cc9d40cc572faf1b9679f7cc07c3bd",
@@ -16587,6 +16707,30 @@
       "period": "2015",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "91546f8bba5970438a91ba3c373e75243446e922d8ebf91119df82e707beb854",
+          "document_id": "b81c34d7be698abdf823cd733dc7686f42cc9d40cc572faf1b9679f7cc07c3bd",
+          "document_path": "annual_reports/BCA_AR_2015.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf",
+          "page_number": 409,
+          "source_locator": "page:409/cash/row:60/column:1",
+          "period": "2015",
+          "period_start": "2015-01-01",
+          "period_end": "2015-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(2,533,375)",
+          "evidence_text": "Acquisition of fixed assets                                                             (2,533,375)          (2,661,220)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-2533375",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the issuer statement, reporting column and source scale."
+        },
         "common_shareholders_equity": {
           "id": "a11d7dfb35e8704df8b73bbc53d16c5f89b550440c323016e1401c0610d0a37e",
           "document_id": "b81c34d7be698abdf823cd733dc7686f42cc9d40cc572faf1b9679f7cc07c3bd",
@@ -17693,6 +17837,30 @@
       "period": "2016",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "6101e3c6b952034b0e4827160f3f613d9264dc00d0887ef0d23d02125e9d1cde",
+          "document_id": "e64e2d33657158429f2c42b0f4deb4f4bb610573db2b0d81ca1d231671b264d6",
+          "document_path": "annual_reports/BCA_AR_2016.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf",
+          "page_number": 455,
+          "source_locator": "page:455/cash/row:55/column:1",
+          "period": "2016",
+          "period_start": "2016-01-01",
+          "period_end": "2016-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(2,728,366)",
+          "evidence_text": "Acquisition of fixed assets                                                     (2,728,366)           (2,533,375)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-2728366",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column. Audit scope confirmed in annual report."
+        },
         "common_shareholders_equity": {
           "id": "a17ed21760840277a7ca3af213a4f2653ecd9cb9e31bfd63bfe90d3dbc0a22b3",
           "document_id": "e64e2d33657158429f2c42b0f4deb4f4bb610573db2b0d81ca1d231671b264d6",
@@ -18800,6 +18968,30 @@
       "period": "2017",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "414ef76aae1cf22c0eb79ab103f9ecb18ddc2a8828134a05745d0bbf24a6740f",
+          "document_id": "c371e960b90658f788ef4d714bdb7a501dd80bfb34219a52a7cb7a43fe0c478b",
+          "document_path": "audited_statements/BCA_audited_2018.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf",
+          "page_number": 10,
+          "source_locator": "page:10/cash/row:50/column:2",
+          "period": "2017",
+          "period_start": "2017-01-01",
+          "period_end": "2017-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(1,736,651)",
+          "evidence_text": "Acquisition of fixed assets                                                             (2,347,223)       (1,736,651)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-1736651",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column."
+        },
         "common_shareholders_equity": {
           "id": "d47af48ac444faf9403d6afc48a5418f483d890b1083800b188258611298a1e8",
           "document_id": "c371e960b90658f788ef4d714bdb7a501dd80bfb34219a52a7cb7a43fe0c478b",
@@ -19907,6 +20099,30 @@
       "period": "2018",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "60b513bb8b7d7e5b613d4d3919c9d5c8fc0656e9cd4ddf7512e6dd35230105a6",
+          "document_id": "c371e960b90658f788ef4d714bdb7a501dd80bfb34219a52a7cb7a43fe0c478b",
+          "document_path": "audited_statements/BCA_audited_2018.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf",
+          "page_number": 10,
+          "source_locator": "page:10/cash/row:50/column:1",
+          "period": "2018",
+          "period_start": "2018-01-01",
+          "period_end": "2018-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(2,347,223)",
+          "evidence_text": "Acquisition of fixed assets                                                             (2,347,223)       (1,736,651)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-2347223",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column."
+        },
         "common_shareholders_equity": {
           "id": "c0acc0052c8d0a2d497fdfc733e434f8ee408b0fd6c3c477ce258e72cc1988d2",
           "document_id": "c371e960b90658f788ef4d714bdb7a501dd80bfb34219a52a7cb7a43fe0c478b",
@@ -21005,6 +21221,30 @@
       "period": "2019",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "9aeb8440ff45ad95cab9d9d9ca144c728826db929c815fe1aeb428b69646086a",
+          "document_id": "e0178a799867c9f549f47bdd4c9579c500e372e106388753870d00ee5e7ca867",
+          "document_path": "audited_statements/BCA_audited_2019.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf",
+          "page_number": 10,
+          "source_locator": "page:10/cash/row:51/column:1",
+          "period": "2019",
+          "period_start": "2019-01-01",
+          "period_end": "2019-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(2,675,281)",
+          "evidence_text": "Acquisition of fixed assets                                                             (2,675,281)        (2,347,223)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-2675281",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column."
+        },
         "common_shareholders_equity": {
           "id": "d21e89dc71f30d6c1dd799a3cf42208a7dadc828e00467e9fe102db518d204f7",
           "document_id": "e0178a799867c9f549f47bdd4c9579c500e372e106388753870d00ee5e7ca867",
@@ -22103,6 +22343,30 @@
       "period": "2020",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "c7b451e82ddadb78cb48d2d519a0782170a8b035f1f8bc0a0b5fb9e8e6cf3df5",
+          "document_id": "c9a19e891802aaa4cde986ee6c70d02519f8c08cd8ba3aa280cb64fafe7c1a85",
+          "document_path": "audited_statements/BCA_audited_2021.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf",
+          "page_number": 10,
+          "source_locator": "page:10/cash/row:51/column:2",
+          "period": "2020",
+          "period_start": "2020-01-01",
+          "period_end": "2020-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(2,282,555)",
+          "evidence_text": "Acquisition of fixed assets                                                             (3,061,820)       (2,282,555)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-2282555",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "FY2021 comparative splits FY2020 purchases into fixed assets and right-of-use assets. Approved on the fixed-assets-only basis."
+        },
         "common_shareholders_equity": {
           "id": "e313f40142b029d23000912cf16a06e5a3cfd270db6459b531c82a92755cae7e",
           "document_id": "34cf369049dbba9902d344bd4553a71dcae28bd4c03124bccd18c760ea13cba9",
@@ -23292,6 +23556,30 @@
       "period": "2021",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "386068d32cd737c1f5300750bd38ef46ec515ccb20263f91622d0a2f24588556",
+          "document_id": "c9a19e891802aaa4cde986ee6c70d02519f8c08cd8ba3aa280cb64fafe7c1a85",
+          "document_path": "audited_statements/BCA_audited_2021.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf",
+          "page_number": 10,
+          "source_locator": "page:10/cash/row:51/column:1",
+          "period": "2021",
+          "period_start": "2021-01-01",
+          "period_end": "2021-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(3,061,820)",
+          "evidence_text": "Acquisition of fixed assets                                                             (3,061,820)       (2,282,555)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-3061820",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column."
+        },
         "common_shareholders_equity": {
           "id": "4e3fa5d093f7dc958fd8d03469ec6f6e29440afda9a247aa600f60b875ef0179",
           "document_id": "c9a19e891802aaa4cde986ee6c70d02519f8c08cd8ba3aa280cb64fafe7c1a85",
@@ -24408,6 +24696,30 @@
       "period": "2022",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "a1b53edfde1ca83276f4c7ea29cfba2ada28273f105d157b27476584fdcfb664",
+          "document_id": "0756f75722f7c146682ab5bc2096addcf5e21be68eb3412909b0c3e6cef752cd",
+          "document_path": "audited_statements/BCA_audited_2022.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf",
+          "page_number": 13,
+          "source_locator": "page:13/cash/row:50/column:1",
+          "period": "2022",
+          "period_start": "2022-01-01",
+          "period_end": "2022-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(2,631,226)",
+          "evidence_text": "Acquisition of fixed assets                                                            (2,631,226)         (3,061,820)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-2631226",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column."
+        },
         "common_shareholders_equity": {
           "id": "98b5e2371ac1982320ee331bd6f25c362c5905b573449e84313c0d601519fd2b",
           "document_id": "0756f75722f7c146682ab5bc2096addcf5e21be68eb3412909b0c3e6cef752cd",
@@ -25518,6 +25830,30 @@
       "period": "2023",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "643e67ab0d622af99c3947f947ae12d385c1cfe9aeb6fbe7f5b04381f4f56b90",
+          "document_id": "85f2ba8c5429e213b35d19994981564be0165796271b8f6d2f20a608291bb900",
+          "document_path": "audited_statements/BCA_audited_2023.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2024/20240125-final-lk-bca-1223-english.pdf",
+          "page_number": 14,
+          "source_locator": "page:14/cash/row:50/column:1",
+          "period": "2023",
+          "period_start": "2023-01-01",
+          "period_end": "2023-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(4,697,731)",
+          "evidence_text": "Acquisition of fixed assets                                                             (4,697,731)        (2,631,226)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-4697731",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column."
+        },
         "common_shareholders_equity": {
           "id": "83dbc195fc8d8d47ffe8c47ce1a6d4bc87f3a4701ec6ecc5c57263e836673b3c",
           "document_id": "85f2ba8c5429e213b35d19994981564be0165796271b8f6d2f20a608291bb900",
@@ -26629,6 +26965,30 @@
       "period": "2024",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "2fdbeb2a8cac85e8e397c0afe3c8d5bd3cddd80f7be2af39b3f6a8d569dd3a17",
+          "document_id": "612d7f4dbbd50f4d714545d404cec90524f46053ff1c62576d4c5a9209b9a8e6",
+          "document_path": "audited_statements/BCA_audited_2025.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf",
+          "page_number": 13,
+          "source_locator": "page:13/cash/row:48/column:2",
+          "period": "2024",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(3,565,731)",
+          "evidence_text": "Acquisition of fixed assets                                                            (1,914,929)        (3,565,731)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-3565731",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column. FY2025 comparative column."
+        },
         "common_shareholders_equity": {
           "id": "e6e842aa1f211f729c46b8cf21756e7fd2f0453abf404c19e8bb02901fd8b255",
           "document_id": "612d7f4dbbd50f4d714545d404cec90524f46053ff1c62576d4c5a9209b9a8e6",
@@ -27794,6 +28154,30 @@
       "period": "2025",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "8c87f49b7151364776ec22890fb642881e2d990154429620811056240ad4abe1",
+          "document_id": "612d7f4dbbd50f4d714545d404cec90524f46053ff1c62576d4c5a9209b9a8e6",
+          "document_path": "audited_statements/BCA_audited_2025.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf",
+          "page_number": 13,
+          "source_locator": "page:13/cash/row:48/column:1",
+          "period": "2025",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "period_type": "annual",
+          "raw_label": "acquisition of fixed assets",
+          "raw_value": "(1,914,929)",
+          "evidence_text": "Acquisition of fixed assets                                                            (1,914,929)        (3,565,731)",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-1914929",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column."
+        },
         "common_shareholders_equity": {
           "id": "ef6348b8dc1ee1d340be3973e4fe327f0d810478192049be3a40472ca5fc10cc",
           "document_id": "612d7f4dbbd50f4d714545d404cec90524f46053ff1c62576d4c5a9209b9a8e6",
@@ -28977,6 +29361,30 @@
       "period": "2025-03",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "ed8e80bbc917c2ae5d326c81bbcb54a198203388f36231611a7c49a8d58971d8",
+          "document_id": "4c7e60003600d5588b69b605c2136f9e3491b29b37fca542b0c5a63773b7b2ee",
+          "document_path": "2026_interim/BCA_unaudited_consolidated_2026-03.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20260423-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-31-maret-2026-billingual.pdf",
+          "page_number": 13,
+          "source_locator": "page:13/cash/row:20/column:2",
+          "period": "2025-03",
+          "period_start": "2025-01-01",
+          "period_end": "2025-03-31",
+          "period_type": "interim",
+          "raw_label": "perolehan aset tetap",
+          "raw_value": "(311.014)",
+          "evidence_text": "Perolehan aset tetap                                                          (238.418)            (311.014)                         Acquisition of fixed assets",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-311014",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the issuer statement, reporting column and source scale."
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2025/04/20250423-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-31-maret-2025-billingual.pdf#page=7",
@@ -29624,6 +30032,30 @@
       "period": "2025-06",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "072f90fa224d978f7ef610a6c99088d9fc8abbb88569cc8f0f0f3b6166cd2304",
+          "document_id": "450f3bc9185b59253b4b9ba321cdfdf75e6536f0834f29b25fb9d8a899fbbf73",
+          "document_path": "2026_interim/BCA_unaudited_consolidated_2025-06.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2025/07/20250730-Laporan-Keuangan-Konsolidasi-PT-BCA-Tbk-Billingual.pdf",
+          "page_number": 13,
+          "source_locator": "page:13/cash/row:22/column:1",
+          "period": "2025-06",
+          "period_start": "2025-01-01",
+          "period_end": "2025-06-30",
+          "period_type": "interim",
+          "raw_label": "perolehan aset tetap",
+          "raw_value": "(404.314)",
+          "evidence_text": "Perolehan aset tetap                                                          (404.314)            (473.687)                         Acquisition of fixed assets",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-404314",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the as-filed consolidated statement and reporting column. Matching 2026 comparatives corroborate the income and cash-flow values where available."
+        },
         "common_shareholders_equity": {
           "id": "25576d00dd7a847f0619b0b44807af0515463a93a789d9368f04e9a74574186e",
           "document_id": "450f3bc9185b59253b4b9ba321cdfdf75e6536f0834f29b25fb9d8a899fbbf73",
@@ -30375,6 +30807,30 @@
       "period": "2025-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "ff0997ad11c5af24abdc4c33a39d408f07270459c5338b938413ef19444e06d9",
+          "document_id": "a07801b7be96b0a1e9279b744154e6f7825660fd47a39e4903e8ec1a4c37c69e",
+          "document_path": "2026_interim/BCA_unaudited_consolidated_2025-09.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2025/10/20251020-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2025-billingual.pdf",
+          "page_number": 13,
+          "source_locator": "page:13/cash/row:22/column:1",
+          "period": "2025-09",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "period_type": "interim",
+          "raw_label": "perolehan aset tetap",
+          "raw_value": "(803.533)",
+          "evidence_text": "Perolehan aset tetap                                                          (803.533)           (1.858.948)                         Acquisition of fixed assets",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-803533",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the as-filed consolidated statement and reporting column. Matching 2026 comparatives corroborate the income and cash-flow values where available."
+        },
         "common_shareholders_equity": {
           "id": "90341b8c2c591d2d52c30199a94b7d24fe2dd42849259b12c4a82e210f427aba",
           "document_id": "a07801b7be96b0a1e9279b744154e6f7825660fd47a39e4903e8ec1a4c37c69e",
@@ -31646,6 +32102,30 @@
       "period": "2026-03",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "925e4c69d3ab6b5963a116c0df9e0c066eaddf2961a6150a8719deebee44af60",
+          "document_id": "4c7e60003600d5588b69b605c2136f9e3491b29b37fca542b0c5a63773b7b2ee",
+          "document_path": "2026_interim/BCA_unaudited_consolidated_2026-03.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20260423-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-31-maret-2026-billingual.pdf",
+          "page_number": 13,
+          "source_locator": "page:13/cash/row:20/column:1",
+          "period": "2026-03",
+          "period_start": "2026-01-01",
+          "period_end": "2026-03-31",
+          "period_type": "interim",
+          "raw_label": "perolehan aset tetap",
+          "raw_value": "(238.418)",
+          "evidence_text": "Perolehan aset tetap                                                          (238.418)            (311.014)                         Acquisition of fixed assets",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-238418",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the issuer statement, reporting column and source scale."
+        },
         "common_shareholders_equity": {
           "id": "9a911d1e633a73aafe07159dcda3b8fe029d0684b3ce74076186b8a39a5ba026",
           "document_id": "4c7e60003600d5588b69b605c2136f9e3491b29b37fca542b0c5a63773b7b2ee",
@@ -32350,6 +32830,30 @@
       "period": "2026-06",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "08c986a570c58d3f0b8bd21e72ebe67b6d57475bd97a1e59430485c222028150",
+          "document_id": "18dab89c5bbacf1da39450cba64eb8a3ec6a865469437fa7188990948a68d9c5",
+          "document_path": "2026_interim/BCA_unaudited_consolidated_2026-06.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20260728-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-juni-2026-billingual.pdf",
+          "page_number": 13,
+          "source_locator": "page:13/cash/row:22/column:1",
+          "period": "2026-06",
+          "period_start": "2026-01-01",
+          "period_end": "2026-06-30",
+          "period_type": "interim",
+          "raw_label": "perolehan aset tetap",
+          "raw_value": "(927.741)",
+          "evidence_text": "Perolehan aset tetap                                                          (927.741)            (404.314)                          Acquisition of fixed assets",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-927741",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the issuer statement, reporting column and source scale."
+        },
         "common_shareholders_equity": {
           "id": "3fb8f195fa5e4d5a5e4c7a45a5288c982ac212cccd4f683e3dd5742497a3a5f5",
           "document_id": "18dab89c5bbacf1da39450cba64eb8a3ec6a865469437fa7188990948a68d9c5",
@@ -33054,6 +33558,30 @@
       "period": "2026-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "fb82abcb8b529b6381f7fedd1bfd8b84a4f9caab9a7af42a3b697e172937fc90",
+          "document_id": "18b3b51562e884f671f94410d36bfd27be0930b0c249b4d9219e383bb42d4007",
+          "document_path": "2026_interim/BCA_unaudited_consolidated_2026-09.pdf",
+          "source_url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf",
+          "page_number": 13,
+          "source_locator": "page:13/cash/row:22/column:1",
+          "period": "2026-09",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "period_type": "interim",
+          "raw_label": "perolehan aset tetap",
+          "raw_value": "(1.575.983)",
+          "evidence_text": "Perolehan aset tetap                                                        (1.575.983)             (803.533)                          Acquisition of fixed assets",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-1575983",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "pdftotext",
+          "status": "approved",
+          "review_note": "Checked against the original PDF page and reporting column."
+        },
         "common_shareholders_equity": {
           "id": "11d72caa4f0312a0795d944a04cc146731415cd13d0ec87f80d67d1d6570a086",
           "document_id": "18b3b51562e884f671f94410d36bfd27be0930b0c249b4d9219e383bb42d4007",
@@ -77141,6 +77669,62 @@
               {
                 "text": "+4.4%"
               }
+            ],
+            [
+              {
+                "text": "Group · January–September operating cash flow"
+              },
+              {
+                "text": "65.93T",
+                "value": 65.93198,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2025/10/20251020-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2025-billingual.pdf#page=12"
+                  }
+                ]
+              },
+              {
+                "text": "40.78T",
+                "value": 40.780546,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=12"
+                  }
+                ]
+              },
+              {
+                "text": "-38.1%"
+              }
+            ],
+            [
+              {
+                "text": "Group · January–September fixed-asset capex"
+              },
+              {
+                "text": "0.80T",
+                "value": 0.803533,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2025/10/20251020-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2025-billingual.pdf#page=13"
+                  }
+                ]
+              },
+              {
+                "text": "1.58T",
+                "value": 1.575983,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf#page=13"
+                  }
+                ]
+              },
+              {
+                "text": "+96.1%"
+              }
             ]
           ],
           "numeric_columns": [
@@ -78780,6 +79364,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "3.57T",
+                "value": 3.565731,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=13"
+                  }
+                ]
+              },
+              {
+                "text": "1.91T",
+                "value": 1.914929,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=13"
+                  }
+                ]
+              },
+              {
+                "text": "-46.3%"
+              }
+            ],
+            [
+              {
                 "text": "Capital spending / earnings (10-year)"
               },
               {
@@ -79371,9 +79983,9 @@
             "group_rows": [
               0,
               6,
-              14,
-              18,
-              22
+              15,
+              19,
+              23
             ]
           }
         }
@@ -79805,6 +80417,34 @@
               },
               {
                 "text": "-7.4%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "4.70T",
+                "value": 4.697731,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2024/20240125-final-lk-bca-1223-english.pdf#page=14"
+                  }
+                ]
+              },
+              {
+                "text": "3.57T",
+                "value": 3.565731,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2026/20260127-audited-financial-statement-bca-31-december-2025-english-combined.pdf#page=13"
+                  }
+                ]
+              },
+              {
+                "text": "-24.1%"
               }
             ],
             [
@@ -80380,9 +81020,9 @@
             "group_rows": [
               0,
               6,
-              14,
-              18,
-              22
+              15,
+              19,
+              23
             ]
           }
         }
@@ -80810,6 +81450,34 @@
               },
               {
                 "text": "+72.0%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "2.63T",
+                "value": 2.631226,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=13"
+                  }
+                ]
+              },
+              {
+                "text": "4.70T",
+                "value": 4.697731,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2024/20240125-final-lk-bca-1223-english.pdf#page=14"
+                  }
+                ]
+              },
+              {
+                "text": "+78.5%"
               }
             ],
             [
@@ -81377,9 +82045,9 @@
             "group_rows": [
               0,
               6,
-              14,
-              17,
-              21
+              15,
+              18,
+              22
             ]
           }
         }
@@ -81807,6 +82475,34 @@
               },
               {
                 "text": "-73.2%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "3.06T",
+                "value": 3.06182,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "2.63T",
+                "value": 2.631226,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2022.pdf#page=13"
+                  }
+                ]
+              },
+              {
+                "text": "-14.1%"
               }
             ],
             [
@@ -82378,9 +83074,9 @@
             "group_rows": [
               0,
               6,
-              14,
-              17,
-              21
+              15,
+              18,
+              22
             ]
           }
         }
@@ -82798,6 +83494,34 @@
               },
               {
                 "text": "+147.5%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "2.28T",
+                "value": 2.282555,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "3.06T",
+                "value": 3.06182,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "+34.1%"
               }
             ],
             [
@@ -83341,9 +84065,9 @@
             "group_rows": [
               0,
               6,
-              14,
-              17,
-              21
+              15,
+              18,
+              22
             ]
           }
         }
@@ -83723,6 +84447,34 @@
               },
               {
                 "text": "-1.9%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "2.68T",
+                "value": 2.675281,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "2.28T",
+                "value": 2.282555,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2021.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "-14.7%"
               }
             ],
             [
@@ -84192,9 +84944,9 @@
             "group_rows": [
               0,
               4,
-              12,
-              14,
-              16
+              13,
+              15,
+              17
             ]
           }
         }
@@ -84562,6 +85314,34 @@
               },
               {
                 "text": "+957.3%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "2.35T",
+                "value": 2.347223,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "2.68T",
+                "value": 2.675281,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2019.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "+14.0%"
               }
             ],
             [
@@ -85031,9 +85811,9 @@
             "group_rows": [
               0,
               4,
-              12,
-              14,
-              16
+              13,
+              15,
+              17
             ]
           }
         }
@@ -85401,6 +86181,34 @@
               },
               {
                 "text": "-49.1%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "1.74T",
+                "value": 1.736651,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "2.35T",
+                "value": 2.347223,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "+35.2%"
               }
             ],
             [
@@ -85878,9 +86686,9 @@
             "group_rows": [
               0,
               4,
-              12,
-              14,
-              16
+              13,
+              15,
+              17
             ]
           }
         }
@@ -86256,6 +87064,34 @@
               },
               {
                 "text": "-77.8%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "2.73T",
+                "value": 2.728366,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=455"
+                  }
+                ]
+              },
+              {
+                "text": "1.74T",
+                "value": 1.736651,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Diaudit/2023/audited-financial-report-pt-bca-tbk-december-2018.pdf#page=10"
+                  }
+                ]
+              },
+              {
+                "text": "-36.3%"
               }
             ],
             [
@@ -86741,9 +87577,9 @@
             "group_rows": [
               0,
               4,
-              12,
-              14,
-              16
+              13,
+              15,
+              17
             ]
           }
         }
@@ -87097,6 +87933,34 @@
               },
               {
                 "text": "+47.6%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "2.53T",
+                "value": 2.533375,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
+                  }
+                ]
+              },
+              {
+                "text": "2.73T",
+                "value": 2.728366,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/20170315-buku-bca-ar16-EN.pdf#page=455"
+                  }
+                ]
+              },
+              {
+                "text": "+7.7%"
               }
             ],
             [
@@ -87564,9 +88428,9 @@
             "group_rows": [
               0,
               4,
-              12,
-              14,
-              16
+              13,
+              15,
+              17
             ]
           }
         }
@@ -87866,6 +88730,34 @@
               },
               {
                 "text": "-16.2%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "2.66T",
+                "value": 2.66122,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
+                  }
+                ]
+              },
+              {
+                "text": "2.53T",
+                "value": 2.533375,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
+                  }
+                ]
+              },
+              {
+                "text": "-4.8%"
               }
             ],
             [
@@ -88271,7 +89163,7 @@
             "group_rows": [
               0,
               3,
-              10
+              11
             ]
           }
         }
@@ -88568,6 +89460,34 @@
               },
               {
                 "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "2.94T",
+                "value": 2.937296,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/annual_report2014_eng.pdf#page=363"
+                  }
+                ]
+              },
+              {
+                "text": "2.66T",
+                "value": 2.66122,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/BCA-AR-2015-Eng.pdf#page=409"
+                  }
+                ]
+              },
+              {
+                "text": "-9.4%"
               }
             ],
             [
@@ -88969,7 +89889,7 @@
             "group_rows": [
               0,
               3,
-              10
+              11
             ]
           }
         }
@@ -89249,6 +90169,34 @@
               },
               {
                 "text": "-0.34 pp"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "3.21T",
+                "value": 3.211877,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=349"
+                  }
+                ]
+              },
+              {
+                "text": "2.94T",
+                "value": 2.937296,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/annual_report2014_eng.pdf#page=363"
+                  }
+                ]
+              },
+              {
+                "text": "-8.5%"
               }
             ],
             [
@@ -89638,7 +90586,7 @@
             "group_rows": [
               0,
               3,
-              9
+              10
             ]
           }
         }
@@ -89922,6 +90870,34 @@
               },
               {
                 "text": "-3.45 pp"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "1.73T",
+                "value": 1.727384,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                  }
+                ]
+              },
+              {
+                "text": "3.21T",
+                "value": 3.211877,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2013.pdf#page=349"
+                  }
+                ]
+              },
+              {
+                "text": "+85.9%"
               }
             ],
             [
@@ -90315,7 +91291,7 @@
             "group_rows": [
               0,
               3,
-              9
+              10
             ]
           }
         }
@@ -90599,6 +91575,34 @@
               },
               {
                 "text": "+1.06 pp"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "1.12T",
+                "value": 1.118823,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                  }
+                ]
+              },
+              {
+                "text": "1.73T",
+                "value": 1.727384,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                  }
+                ]
+              },
+              {
+                "text": "+54.4%"
               }
             ],
             [
@@ -91000,7 +92004,7 @@
             "group_rows": [
               0,
               3,
-              9
+              10
             ]
           }
         }
@@ -91292,6 +92296,34 @@
               },
               {
                 "text": "+0.74 pp"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.93T",
+                "value": 0.930497,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=132"
+                  }
+                ]
+              },
+              {
+                "text": "1.12T",
+                "value": 1.118823,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2011.pdf#page=153"
+                  }
+                ]
+              },
+              {
+                "text": "+20.2%"
               }
             ],
             [
@@ -91701,7 +92733,7 @@
             "group_rows": [
               0,
               3,
-              9
+              10
             ]
           }
         }
@@ -91981,6 +93013,34 @@
               },
               {
                 "text": "+0.20 pp"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "1.01T",
+                "value": 1.014455,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=108"
+                  }
+                ]
+              },
+              {
+                "text": "0.93T",
+                "value": 0.930497,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2009.pdf#page=132"
+                  }
+                ]
+              },
+              {
+                "text": "-8.3%"
               }
             ],
             [
@@ -92378,7 +93438,7 @@
             "group_rows": [
               0,
               3,
-              9
+              10
             ]
           }
         }
@@ -92658,6 +93718,34 @@
               },
               {
                 "text": "+3.11 pp"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.44T",
+                "value": 0.441223,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=108"
+                  }
+                ]
+              },
+              {
+                "text": "1.01T",
+                "value": 1.014455,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=108"
+                  }
+                ]
+              },
+              {
+                "text": "+129.9%"
               }
             ],
             [
@@ -92996,7 +94084,7 @@
             "group_rows": [
               0,
               3,
-              9
+              10
             ]
           }
         }
@@ -93288,6 +94376,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.58T",
+                "value": 0.583707,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2006.pdf#page=78"
+                  }
+                ]
+              },
+              {
+                "text": "0.44T",
+                "value": 0.441223,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2008.pdf#page=108"
+                  }
+                ]
+              },
+              {
+                "text": "-24.4%"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -93561,7 +94677,7 @@
             "group_rows": [
               0,
               3,
-              8
+              9
             ]
           }
         }
@@ -93845,6 +94961,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.43T",
+                "value": 0.434345,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=85"
+                  }
+                ]
+              },
+              {
+                "text": "0.58T",
+                "value": 0.583707,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2006.pdf#page=78"
+                  }
+                ]
+              },
+              {
+                "text": "+34.4%"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -94118,7 +95262,7 @@
             "group_rows": [
               0,
               3,
-              8
+              9
             ]
           }
         }
@@ -94402,6 +95546,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.42T",
+                "value": 0.418197,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=85"
+                  }
+                ]
+              },
+              {
+                "text": "0.43T",
+                "value": 0.434345,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=85"
+                  }
+                ]
+              },
+              {
+                "text": "+3.9%"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -94675,7 +95847,7 @@
             "group_rows": [
               0,
               3,
-              8
+              9
             ]
           }
         }
@@ -94967,6 +96139,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.22T",
+                "value": 0.217243,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=73"
+                  }
+                ]
+              },
+              {
+                "text": "0.42T",
+                "value": 0.418197,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2005.pdf#page=85"
+                  }
+                ]
+              },
+              {
+                "text": "+92.5%"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -95240,7 +96440,7 @@
             "group_rows": [
               0,
               3,
-              8
+              9
             ]
           }
         }
@@ -95524,6 +96724,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.32T",
+                "value": 0.315463,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=100"
+                  }
+                ]
+              },
+              {
+                "text": "0.22T",
+                "value": 0.217243,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2003.pdf#page=73"
+                  }
+                ]
+              },
+              {
+                "text": "-31.1%"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -95789,7 +97017,7 @@
             "group_rows": [
               0,
               3,
-              8
+              9
             ]
           }
         }
@@ -96073,6 +97301,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.26T",
+                "value": 0.257115,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=100"
+                  }
+                ]
+              },
+              {
+                "text": "0.32T",
+                "value": 0.315463,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=100"
+                  }
+                ]
+              },
+              {
+                "text": "+22.7%"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -96338,7 +97594,7 @@
             "group_rows": [
               0,
               3,
-              8
+              9
             ]
           }
         }
@@ -96614,6 +97870,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.25T",
+                "value": 0.247598111,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://studylibid.com/doc/1976703/pt-bank-central-asia-tbk-dan-anak-perusahaan"
+                  }
+                ]
+              },
+              {
+                "text": "0.26T",
+                "value": 0.257115,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Tahunan/AR-2002.pdf#page=100"
+                  }
+                ]
+              },
+              {
+                "text": "+3.8%"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -96847,7 +98131,7 @@
             "group_rows": [
               0,
               3,
-              8
+              9
             ]
           }
         }
@@ -97130,6 +98414,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "0.33T",
+                "value": 0.32832376,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://studylibid.com/doc/1976703/pt-bank-central-asia-tbk-dan-anak-perusahaan"
+                  }
+                ]
+              },
+              {
+                "text": "0.25T",
+                "value": 0.247598111,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://studylibid.com/doc/1976703/pt-bank-central-asia-tbk-dan-anak-perusahaan"
+                  }
+                ]
+              },
+              {
+                "text": "-24.6%"
+              }
+            ],
+            [
+              {
                 "text": "Shareholder outcome"
               },
               {
@@ -97254,7 +98566,7 @@
             "group_rows": [
               0,
               3,
-              9
+              10
             ]
           }
         }
@@ -97490,6 +98802,27 @@
               },
               {
                 "text": "62.37T",
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://studylibid.com/doc/1976703/pt-bank-central-asia-tbk-dan-anak-perusahaan"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "0.33T",
+                "value": 0.32832376,
                 "links": [
                   {
                     "text": "Source",

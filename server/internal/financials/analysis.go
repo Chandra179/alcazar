@@ -131,7 +131,8 @@ type AnalysisReport struct {
 }
 
 var historyKeys = []string{"total_assets", "common_shareholders_equity", "shareholders_equity", "net_earnings",
-	"net_income_available_to_common_shareholders", "reported_earnings_per_share", "net_cash_from_operating_activities"}
+	"net_income_available_to_common_shareholders", "reported_earnings_per_share",
+	"net_cash_from_operating_activities", "capital_expenditures"}
 
 func AnalysisFactsHash(ctx context.Context, db *sql.DB) (string, error) {
 	facts, err := listApprovedFacts(ctx, db, "")

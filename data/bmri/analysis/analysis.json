@@ -20625,6 +20625,30 @@
       "period": "2024",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37",
+          "document_path": "BMRI FY2025 audited statements",
+          "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37",
+          "page_number": 0,
+          "source_locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2024",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-6141551",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Keuangan+Konsolidasian+Bank+Mandiri+-+Audit+31+Desember+2024+%282%29.pdf/03f92121-801c-b88b-7be7-4d9f2cb6a1df?t=1738833744515#page=23",
@@ -20963,6 +20987,21 @@
                 "period": "2023"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "BMRI FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2024",
+                      "source_locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -6141551
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -20990,8 +21029,7 @@
               "capital_expenditures@2020",
               "capital_expenditures@2021",
               "capital_expenditures@2022",
-              "capital_expenditures@2023",
-              "capital_expenditures@2024"
+              "capital_expenditures@2023"
             ],
             "window_end": "2024",
             "window_start": "2015"
@@ -21586,6 +21624,30 @@
       "period": "2025",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37",
+          "document_path": "BMRI FY2025 audited statements",
+          "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37",
+          "page_number": 0,
+          "source_locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-5456304",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=29",
@@ -21906,6 +21968,21 @@
                 "period": "2023"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "BMRI FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2024",
+                      "source_locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -6141551
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -21924,6 +22001,21 @@
                 "period": "2024"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "BMRI FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2025",
+                      "source_locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -5456304
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -21950,9 +22042,7 @@
               "capital_expenditures@2020",
               "capital_expenditures@2021",
               "capital_expenditures@2022",
-              "capital_expenditures@2023",
-              "capital_expenditures@2024",
-              "capital_expenditures@2025"
+              "capital_expenditures@2023"
             ],
             "window_end": "2025",
             "window_start": "2016"
@@ -23226,6 +23316,54 @@
       "period": "2025-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19",
+          "document_path": "BMRI September 2026 interim statements",
+          "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025-09",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-3272313",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19",
+          "document_path": "BMRI September 2026 interim statements",
+          "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025-09",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "110035007",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "net_earnings": {
           "id": "c665b1e63a6b444edb47dce16d3c57f7c4b56bd8ca0787911c70128c5dfaff13",
           "document_id": "0b59410088b8d97e7375cb1a8c961b41469c4e407b82823b8bda6ac206c69930",
@@ -23439,7 +23577,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -24380,6 +24517,54 @@
       "period": "2026-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19",
+          "document_path": "BMRI September 2026 interim statements",
+          "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2026-09",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-2341408",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19",
+          "document_path": "BMRI September 2026 interim statements",
+          "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19",
+          "page_number": 0,
+          "source_locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2026-09",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "-95498864",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "net_earnings": {
           "id": "fa453ccc9abb83a1a71392b52b6891daaa7767442c27534de6f6ea3648e07f84",
           "document_id": "0b59410088b8d97e7375cb1a8c961b41469c4e407b82823b8bda6ac206c69930",
@@ -24650,7 +24835,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -26140,6 +26324,21 @@
               "period": "2023"
             },
             {
+              "capital_expenditures": {
+                "currency": "IDR",
+                "source_facts": [
+                  {
+                    "document_path": "BMRI FY2025 audited statements",
+                    "fact_id": "",
+                    "page_number": 0,
+                    "period": "2024",
+                    "source_locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions.",
+                    "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                  }
+                ],
+                "unit": "millions",
+                "value": -6141551
+              },
               "net_earnings": {
                 "currency": "IDR",
                 "source_facts": [
@@ -26158,6 +26357,21 @@
               "period": "2024"
             },
             {
+              "capital_expenditures": {
+                "currency": "IDR",
+                "source_facts": [
+                  {
+                    "document_path": "BMRI FY2025 audited statements",
+                    "fact_id": "",
+                    "page_number": 0,
+                    "period": "2025",
+                    "source_locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions.",
+                    "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                  }
+                ],
+                "unit": "millions",
+                "value": -5456304
+              },
               "net_earnings": {
                 "currency": "IDR",
                 "source_facts": [
@@ -26184,9 +26398,7 @@
             "capital_expenditures@2020",
             "capital_expenditures@2021",
             "capital_expenditures@2022",
-            "capital_expenditures@2023",
-            "capital_expenditures@2024",
-            "capital_expenditures@2025"
+            "capital_expenditures@2023"
           ],
           "window_end": "2025",
           "window_start": "2016"
@@ -28423,6 +28635,16 @@
       "title": "BMRI AR 2003",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265681/Bank+Mandiri+2003+Annual+Report+-+English.pdf/4e4e1230-5f4e-1790-e046-73ace5d4dbef?t=1531880550884#page=23",
       "locator": "Published historical gross nonperforming loan ratios. FY1999 reflects the post-merger loan book."
+    },
+    "group-cash-flow-2025": {
+      "title": "BMRI FY2025 audited statements",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37",
+      "locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions."
+    },
+    "group-cash-flow-2026-09": {
+      "title": "BMRI September 2026 interim statements",
+      "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19",
+      "locator": "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
     },
     "mandiri-2000-deposit-mix": {
       "title": "Mandiri 2001 annual report",
@@ -35038,6 +35260,21 @@
             "period": "2023"
           },
           {
+            "capital_expenditures": {
+              "currency": "IDR",
+              "source_facts": [
+                {
+                  "document_path": "BMRI FY2025 audited statements",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2024",
+                  "source_locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions.",
+                  "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                }
+              ],
+              "unit": "millions",
+              "value": -6141551
+            },
             "net_earnings": {
               "currency": "IDR",
               "source_facts": [
@@ -35056,6 +35293,21 @@
             "period": "2024"
           },
           {
+            "capital_expenditures": {
+              "currency": "IDR",
+              "source_facts": [
+                {
+                  "document_path": "BMRI FY2025 audited statements",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2025",
+                  "source_locator": "PDF page 37. Consolidated cash flow statement, cash paid to acquire fixed assets. Amounts in IDR millions.",
+                  "source_url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                }
+              ],
+              "unit": "millions",
+              "value": -5456304
+            },
             "net_earnings": {
               "currency": "IDR",
               "source_facts": [
@@ -35082,9 +35334,7 @@
           "capital_expenditures@2020",
           "capital_expenditures@2021",
           "capital_expenditures@2022",
-          "capital_expenditures@2023",
-          "capital_expenditures@2024",
-          "capital_expenditures@2025"
+          "capital_expenditures@2023"
         ],
         "window_end": "2025",
         "window_start": "2016"
@@ -38570,12 +38820,13 @@
         "period": "2025",
         "approved": 5,
         "pending": 13,
-        "reviewed_statement_inputs": 1,
+        "reviewed_statement_inputs": 3,
         "rules": [
           "balance-sheet",
           "bank-stage-2-loan-share",
           "bank-stage-3-loan-share",
           "capital-expenditure-to-net-earnings",
+          "cash-flow-statement",
           "earnings-per-share",
           "effective-tax-rate",
           "income-before-tax",
@@ -38729,10 +38980,12 @@
           "bank-stage-2-loan-share",
           "bank-stage-3-loan-share",
           "capital-expenditure-to-net-earnings",
+          "cash-flow-statement",
           "earnings-per-share",
           "effective-tax-rate",
           "income-before-tax",
           "income-statement",
+          "net-change-in-cash",
           "net-profit-margin",
           "return-on-assets",
           "return-on-equity",
@@ -38745,7 +38998,8 @@
           "2026-09"
         ],
         "corroborated": 0,
-        "role": "Reviewed input or disclosure"
+        "role": "Reviewed input or disclosure",
+        "reviewed_statement_inputs": 4
       },
       {
         "path": "financial_data_archives/BMRI_leverage_ratio_2026-09.pdf",
@@ -50200,6 +50454,62 @@
               {
                 "text": "—"
               }
+            ],
+            [
+              {
+                "text": "Group · January–September operating cash flow"
+              },
+              {
+                "text": "110.04T",
+                "value": 110.035007,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "-95.50T",
+                "value": -95.498864,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "positive to negative"
+              }
+            ],
+            [
+              {
+                "text": "Group · January–September fixed-asset capex"
+              },
+              {
+                "text": "3.27T",
+                "value": 3.272313,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "2.34T",
+                "value": 2.341408,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=19"
+                  }
+                ]
+              },
+              {
+                "text": "-28.4%"
+              }
             ]
           ],
           "numeric_columns": [
@@ -51784,6 +52094,34 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "6.14T",
+                "value": 6.141551,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                  }
+                ]
+              },
+              {
+                "text": "5.46T",
+                "value": 5.456304,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                  }
+                ]
+              },
+              {
+                "text": "-11.2%"
+              }
+            ],
+            [
+              {
                 "text": "Credit risk"
               },
               {
@@ -52141,9 +52479,9 @@
             "group_rows": [
               0,
               6,
-              13,
-              15,
-              17
+              14,
+              16,
+              18
             ]
           }
         }
@@ -52567,6 +52905,27 @@
             ],
             [
               {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "6.14T",
+                "value": 6.141551,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
                 "text": "Credit risk"
               },
               {
@@ -52924,9 +53283,9 @@
             "group_rows": [
               0,
               6,
-              13,
-              15,
-              17
+              14,
+              16,
+              18
             ]
           }
         }

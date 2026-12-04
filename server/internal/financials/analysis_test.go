@@ -69,6 +69,38 @@ func TestYearlyComparisonTableKeepsReportingScopesSeparate(t *testing.T) {
 	}
 }
 
+func TestInterimCashFlowUsesMatchedConsolidatedPeriods(t *testing.T) {
+	period := func(date, basis, cash, capex string) analysisPeriod {
+		start, end, kind := periodBounds(date)
+		fact := func(value string) Fact {
+			return Fact{Period: date, PeriodStart: start, PeriodEnd: end, PeriodType: kind,
+				NormalizedValue: value, Currency: "IDR", Unit: "millions", ReportingBasis: basis,
+				SourceURL: "https://example.test/interim.pdf", PageNumber: 10}
+		}
+		return analysisPeriod{Period: date, Basis: basis, Facts: map[string]Fact{
+			"net_cash_from_operating_activities": fact(cash), "capital_expenditures": fact(capex),
+		}}
+	}
+	report := AnalysisReport{Interim: []analysisPeriod{
+		period("2025-09", "consolidated", "2000000", "-500000"),
+		period("2026-09", "consolidated", "-3000000", "-600000"),
+		period("2026-10", "unconsolidated", "8000000", "-900000"),
+	}}
+	rows := report.interimEarningsTable().Rows
+	if len(rows) != 2 {
+		t.Fatalf("got %d cash-flow rows, want 2", len(rows))
+	}
+	if rows[0][0].Text != "Group · January–September operating cash flow" ||
+		rows[0][1].Text != "2.00T" || rows[0][2].Text != "-3.00T" || rows[0][3].Text != "positive to negative" {
+		t.Fatalf("unexpected cash-flow comparison: %#v", rows[0])
+	}
+	if rows[1][0].Text != "Group · January–September fixed-asset capex" ||
+		rows[1][1].Text != "0.50T" || rows[1][2].Text != "0.60T" || rows[1][3].Text != "+20.0%" ||
+		len(rows[1][2].Links) != 1 || rows[1][2].Links[0].URL != "https://example.test/interim.pdf#page=10" {
+		t.Fatalf("unexpected capex comparison: %#v", rows[1])
+	}
+}
+
 func TestYearlySectionsFollowStandardTemplateOrder(t *testing.T) {
 	stories := map[string]analysisYearStory{
 		"2024": {Title: "An earlier year", Bank: "The bank grew.", Impact: "It mattered.", Sources: []string{"annual"}},

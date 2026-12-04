@@ -174,8 +174,9 @@ def current_cells(section: dict) -> dict[str, dict]:
             continue
         if headers[index].strip().lower() in {"scope", "reported scope", "change"}:
             continue
-        for row in table.get("rows", []):
-            if len(row) > index:
+        group_rows = set(table.get("layout", {}).get("group_rows", []))
+        for row_index, row in enumerate(table.get("rows", [])):
+            if row_index not in group_rows and len(row) > index:
                 values[row[0].get("text", "")] = row[index]
     return values
 
@@ -382,6 +383,8 @@ def verify(company: str, snapshots_only: bool = False) -> tuple[list[str], dict]
         latest_year = int(latest["period_label"])
         require_indicators(latest, REQUIRED_LATEST_ANNUAL_METRICS,
                            f"Latest annual ({latest.get('period_label')})", errors)
+        require_indicators(latest, ["Operating cash flow", "Fixed-asset capex"],
+                           f"Latest annual ({latest.get('period_label')})", errors)
 
         listing_yr = int(comp.get("listing_year") or 2000)
         prev_by_metric: dict[str, tuple[int, float]] = {}
@@ -418,7 +421,8 @@ def verify(company: str, snapshots_only: bool = False) -> tuple[list[str], dict]
     period_match = re.fullmatch(r"[0-9]{4}-(0[1-9]|1[0-2])", scenario_period)
     if period_match:
         month = calendar.month_name[int(period_match[1])]
-        require_indicators(interim_section, [f"Group · January–{month} profit{suffix}" for suffix in ("", " · per share")],
+        require_indicators(interim_section, [f"Group · January–{month} {measure}" for measure in (
+            "profit", "profit · per share", "operating cash flow", "fixed-asset capex")],
                            interim_id, errors)
     if all(_parse_num(interim.get(f"Return on assets ({basis} tax)", "")) is None for basis in ("before", "after")):
         errors.append(f"{interim_id} missing a numeric and scope-labeled return on assets")

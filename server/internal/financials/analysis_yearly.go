@@ -306,6 +306,9 @@ func (r *AnalysisReport) yearlyMeasures() []yearlyMeasure {
 		{group: "Earnings", label: "Operating cash flow", unit: "money", get: func(row analysisPeriod) yearlyValue {
 			return yearlyFact(row.Facts["net_cash_from_operating_activities"], "money", "consolidated")
 		}},
+		{group: "Earnings", label: "Fixed-asset capex", unit: "money", get: func(row analysisPeriod) yearlyValue {
+			return yearlyFixedAssetCapex(row.Facts["capital_expenditures"])
+		}},
 		{group: "Earnings", label: "Capital spending / earnings (10-year)", unit: "percent", get: func(row analysisPeriod) yearlyValue {
 			return r.yearlyMetric(row.Values["capital-expenditure-to-net-earnings"], "percent")
 		}},
@@ -376,6 +379,12 @@ func yearlyFact(fact Fact, display, basis string) yearlyValue {
 		return yearlyValue{}
 	}
 	return yearlyMoneyFact(fact, display, basis)
+}
+
+func yearlyFixedAssetCapex(fact Fact) yearlyValue {
+	value := yearlyFact(fact, "money", "consolidated")
+	value.value = math.Abs(value.value)
+	return value
 }
 
 func yearlyBalanceFact(fact Fact) yearlyValue {
@@ -617,7 +626,36 @@ func (r *AnalysisReport) interimEarningsTable() reportTable {
 			}
 		}
 	}
+	r.addInterimCashFlowRows(&table, groupPeriod, reportPeriod(year-1, groupMonth))
 	return table
+}
+
+func (r *AnalysisReport) addInterimCashFlowRows(table *reportTable, period, priorPeriod string) {
+	current := r.interimPeriod(period, "consolidated")
+	if current == nil {
+		return
+	}
+	var priorFacts map[string]Fact
+	if prior := r.interimPeriod(priorPeriod, "consolidated"); prior != nil {
+		priorFacts = prior.Facts
+	}
+	label := "Group · January–" + periodLabel(period, "January")
+	for _, row := range []struct {
+		name    string
+		current yearlyValue
+		prior   yearlyValue
+	}{
+		{"operating cash flow", yearlyFact(current.Facts["net_cash_from_operating_activities"], "money", "consolidated"),
+			yearlyFact(priorFacts["net_cash_from_operating_activities"], "money", "consolidated")},
+		{"fixed-asset capex", yearlyFixedAssetCapex(current.Facts["capital_expenditures"]),
+			yearlyFixedAssetCapex(priorFacts["capital_expenditures"])},
+	} {
+		if !row.current.valid {
+			continue
+		}
+		table.Rows = append(table.Rows, []reportCell{{Text: label + " " + row.name}, yearlyCitationCell(row.prior, "money"),
+			yearlyCitationCell(row.current, "money"), {Text: yearlyChange(row.prior, row.current, "money", period)}})
+	}
 }
 
 func (r *AnalysisReport) interimRiskTable() reportTable {

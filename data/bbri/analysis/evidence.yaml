@@ -2,6 +2,14 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 1113e2466980ce24c5972b91d2b0f24b0481327f14491411446c6d6225f8652f
 partial_rule_assessments: true
 sources:
+  group-cash-flow-2025:
+    title: BBRI FY2025 audited statements
+    url: https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24
+    where: "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
+  group-cash-flow-2026-09:
+    title: BBRI September 2026 interim statements
+    url: https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17
+    where: "PDF page 17. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
   bri-october-2025-profit:
     title: BRI October 2025 monthly publication
     url: https://www.ir-bri.com/misc/QR/2025/BRI_Lapkeu_M10_2025_Eng.pdf#page=3
@@ -2365,6 +2373,38 @@ observations:
   source: bps-dec-series
   subject: BBRI
 statement_inputs:
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-cash-flow-2025
+  values:
+    net_cash_from_operating_activities: 24283108
+    capital_expenditures: -10334588
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-cash-flow-2025
+  values:
+    net_cash_from_operating_activities: 14617023
+    capital_expenditures: -6344276
+- period: '2025-09'
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: group-cash-flow-2026-09
+  values:
+    net_cash_from_operating_activities: 100637142
+    capital_expenditures: -5607250
+- period: '2026-09'
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: group-cash-flow-2026-09
+  values:
+    net_cash_from_operating_activities: 75347762
+    capital_expenditures: -4179855
 - period: 2025-10
   basis: unconsolidated
   audit: unaudited

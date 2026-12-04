@@ -2,6 +2,14 @@ catalog_hash: d41aec264199313fdc85688bbf27632deffa42ac8674eca2485a93963fadb2a5
 facts_hash: 5df432fe2ece62f01cedb839b16cd07a2dfc1a5bf62be696e212b5b4df2c8202
 partial_rule_assessments: true
 sources:
+  group-cash-flow-2025:
+    title: BNGA FY2025 audited statements
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2025/FY-2025.pdf#page=19
+    where: "PDF page 19. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
+  group-cash-flow-2026-09:
+    title: BNGA September 2026 interim statements
+    url: https://investor.cimbniaga.co.id/misc/Consolidated/2026/Q3-2026.pdf#page=10
+    where: "PDF page 10. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
   as-filed-book-value-2007:
     title: BNGA AR 2007
     url: https://investor.cimbniaga.co.id/misc/AR/AR-2007.pdf#page=180
@@ -2518,6 +2526,38 @@ observations:
   source: bps-dec-series
   subject: BNGA
 statement_inputs:
+- period: '2024'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-cash-flow-2025
+  values:
+    net_cash_from_operating_activities: 8221937
+    capital_expenditures: -512900
+- period: '2025'
+  basis: consolidated
+  audit: audited
+  unit: millions
+  source: group-cash-flow-2025
+  values:
+    net_cash_from_operating_activities: 4150199
+    capital_expenditures: -391793
+- period: '2025-09'
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: group-cash-flow-2026-09
+  values:
+    net_cash_from_operating_activities: 3195958
+    capital_expenditures: -350006
+- period: '2026-09'
+  basis: consolidated
+  audit: unaudited
+  unit: millions
+  source: group-cash-flow-2026-09
+  values:
+    net_cash_from_operating_activities: 2028268
+    capital_expenditures: -568560
 - period: '2006'
   basis: consolidated
   audit: audited

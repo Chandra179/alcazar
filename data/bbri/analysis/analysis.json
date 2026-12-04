@@ -12129,6 +12129,30 @@
       "period": "2024",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24",
+          "document_path": "BBRI FY2025 audited statements",
+          "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24",
+          "page_number": 0,
+          "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2024",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-10334588",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=27",
@@ -12144,6 +12168,30 @@
           "evidence_text": "",
           "canonical_key": "common_shareholders_equity",
           "normalized_value": "317028351",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24",
+          "document_path": "BBRI FY2025 audited statements",
+          "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24",
+          "page_number": 0,
+          "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2024",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "24283108",
           "currency": "IDR",
           "unit": "millions",
           "reporting_basis": "consolidated",
@@ -12419,6 +12467,21 @@
                 "period": "2023"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "BBRI FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2024",
+                      "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -10334588
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -12446,8 +12509,7 @@
               "capital_expenditures@2020",
               "capital_expenditures@2021",
               "capital_expenditures@2022",
-              "capital_expenditures@2023",
-              "capital_expenditures@2024"
+              "capital_expenditures@2023"
             ],
             "window_end": "2024",
             "window_start": "2015"
@@ -12623,7 +12685,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -13014,6 +13075,30 @@
       "period": "2025",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24",
+          "document_path": "BBRI FY2025 audited statements",
+          "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24",
+          "page_number": 0,
+          "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-6344276",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "common_shareholders_equity": {
           "id": "",
           "document_id": "https://ir-bri.com/misc/AR/AR2025-EN.pdf#page=27",
@@ -13029,6 +13114,30 @@
           "evidence_text": "",
           "canonical_key": "common_shareholders_equity",
           "normalized_value": "324033858",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "audited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24",
+          "document_path": "BBRI FY2025 audited statements",
+          "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24",
+          "page_number": 0,
+          "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "period_type": "annual",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "14617023",
           "currency": "IDR",
           "unit": "millions",
           "reporting_basis": "consolidated",
@@ -13286,6 +13395,21 @@
                 "period": "2023"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "BBRI FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2024",
+                      "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -10334588
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -13304,6 +13428,21 @@
                 "period": "2024"
               },
               {
+                "capital_expenditures": {
+                  "currency": "IDR",
+                  "source_facts": [
+                    {
+                      "document_path": "BBRI FY2025 audited statements",
+                      "fact_id": "",
+                      "page_number": 0,
+                      "period": "2025",
+                      "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                      "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                    }
+                  ],
+                  "unit": "millions",
+                  "value": -6344276
+                },
                 "net_earnings": {
                   "currency": "IDR",
                   "source_facts": [
@@ -13330,9 +13469,7 @@
               "capital_expenditures@2020",
               "capital_expenditures@2021",
               "capital_expenditures@2022",
-              "capital_expenditures@2023",
-              "capital_expenditures@2024",
-              "capital_expenditures@2025"
+              "capital_expenditures@2023"
             ],
             "window_end": "2025",
             "window_start": "2016"
@@ -13508,7 +13645,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -14578,6 +14714,54 @@
       "period": "2025-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17",
+          "document_path": "BBRI September 2026 interim statements",
+          "source_url": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17",
+          "page_number": 0,
+          "source_locator": "PDF page 17. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025-09",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-5607250",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17",
+          "document_path": "BBRI September 2026 interim statements",
+          "source_url": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17",
+          "page_number": 0,
+          "source_locator": "PDF page 17. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2025-09",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "100637142",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "net_earnings": {
           "id": "",
           "document_id": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=12",
@@ -14765,7 +14949,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -16003,6 +16186,54 @@
       "period": "2026-09",
       "basis": "consolidated",
       "facts": {
+        "capital_expenditures": {
+          "id": "",
+          "document_id": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17",
+          "document_path": "BBRI September 2026 interim statements",
+          "source_url": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17",
+          "page_number": 0,
+          "source_locator": "PDF page 17. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2026-09",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "capital_expenditures",
+          "normalized_value": "-4179855",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
+        "net_cash_from_operating_activities": {
+          "id": "",
+          "document_id": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17",
+          "document_path": "BBRI September 2026 interim statements",
+          "source_url": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17",
+          "page_number": 0,
+          "source_locator": "PDF page 17. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+          "period": "2026-09",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "period_type": "interim",
+          "raw_label": "",
+          "raw_value": "",
+          "evidence_text": "",
+          "canonical_key": "net_cash_from_operating_activities",
+          "normalized_value": "75347762",
+          "currency": "IDR",
+          "unit": "millions",
+          "reporting_basis": "consolidated",
+          "audited_status": "unaudited",
+          "extraction_method": "",
+          "status": "reviewed",
+          "review_note": "Reviewed statement input"
+        },
         "net_earnings": {
           "id": "",
           "document_id": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=12",
@@ -16247,7 +16478,6 @@
           "reason": "Required approved inputs are missing or conflicting.",
           "inputs": {
             "missing": [
-              "net_cash_from_operating_activities",
               "net_cash_from_investing_activities",
               "net_cash_from_financing_activities"
             ]
@@ -17794,6 +18024,21 @@
               "period": "2023"
             },
             {
+              "capital_expenditures": {
+                "currency": "IDR",
+                "source_facts": [
+                  {
+                    "document_path": "BBRI FY2025 audited statements",
+                    "fact_id": "",
+                    "page_number": 0,
+                    "period": "2024",
+                    "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                    "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                  }
+                ],
+                "unit": "millions",
+                "value": -10334588
+              },
               "net_earnings": {
                 "currency": "IDR",
                 "source_facts": [
@@ -17812,6 +18057,21 @@
               "period": "2024"
             },
             {
+              "capital_expenditures": {
+                "currency": "IDR",
+                "source_facts": [
+                  {
+                    "document_path": "BBRI FY2025 audited statements",
+                    "fact_id": "",
+                    "page_number": 0,
+                    "period": "2025",
+                    "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                    "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                  }
+                ],
+                "unit": "millions",
+                "value": -6344276
+              },
               "net_earnings": {
                 "currency": "IDR",
                 "source_facts": [
@@ -17838,9 +18098,7 @@
             "capital_expenditures@2020",
             "capital_expenditures@2021",
             "capital_expenditures@2022",
-            "capital_expenditures@2023",
-            "capital_expenditures@2024",
-            "capital_expenditures@2025"
+            "capital_expenditures@2023"
           ],
           "window_end": "2025",
           "window_start": "2016"
@@ -17893,7 +18151,6 @@
         "reason": "Required approved inputs are missing or conflicting.",
         "inputs": {
           "missing": [
-            "net_cash_from_operating_activities",
             "net_cash_from_investing_activities",
             "net_cash_from_financing_activities"
           ]
@@ -20421,6 +20678,16 @@
       "title": "BBRI audited 2016",
       "url": "https://ir-bri.com/misc/QR/2016/Full-Year-2016-Financial-Statement-Full-Report-Audited-.pdf#page=8",
       "locator": "Consolidated customer deposits. The figure includes wadiah and mudharabah demand and savings balances."
+    },
+    "group-cash-flow-2025": {
+      "title": "BBRI FY2025 audited statements",
+      "url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24",
+      "locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
+    },
+    "group-cash-flow-2026-09": {
+      "title": "BBRI September 2026 interim statements",
+      "url": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17",
+      "locator": "PDF page 17. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions."
     },
     "group-deposits-2026-06": {
       "title": "BBRI consolidated 2026-06",
@@ -24189,6 +24456,21 @@
             "period": "2023"
           },
           {
+            "capital_expenditures": {
+              "currency": "IDR",
+              "source_facts": [
+                {
+                  "document_path": "BBRI FY2025 audited statements",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2024",
+                  "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                  "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                }
+              ],
+              "unit": "millions",
+              "value": -10334588
+            },
             "net_earnings": {
               "currency": "IDR",
               "source_facts": [
@@ -24207,6 +24489,21 @@
             "period": "2024"
           },
           {
+            "capital_expenditures": {
+              "currency": "IDR",
+              "source_facts": [
+                {
+                  "document_path": "BBRI FY2025 audited statements",
+                  "fact_id": "",
+                  "page_number": 0,
+                  "period": "2025",
+                  "source_locator": "PDF page 24. Consolidated cash flow statement, net operating cash flow and cash paid to acquire fixed assets. Amounts in IDR millions.",
+                  "source_url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                }
+              ],
+              "unit": "millions",
+              "value": -6344276
+            },
             "net_earnings": {
               "currency": "IDR",
               "source_facts": [
@@ -24233,9 +24530,7 @@
           "capital_expenditures@2020",
           "capital_expenditures@2021",
           "capital_expenditures@2022",
-          "capital_expenditures@2023",
-          "capital_expenditures@2024",
-          "capital_expenditures@2025"
+          "capital_expenditures@2023"
         ],
         "window_end": "2025",
         "window_start": "2016"
@@ -24369,7 +24664,6 @@
       "reason": "Required approved inputs are missing or conflicting.",
       "inputs": {
         "missing": [
-          "net_cash_from_operating_activities",
           "net_cash_from_investing_activities",
           "net_cash_from_financing_activities"
         ]
@@ -26729,9 +27023,11 @@
         "pending": 5,
         "rules": [
           "capital-expenditure-to-net-earnings",
+          "cash-flow-statement",
           "effective-tax-rate",
           "income-before-tax",
           "income-statement",
+          "net-change-in-cash",
           "net-profit-margin",
           "return-on-assets",
           "subsidiary-earnings-reconciliation"
@@ -26741,7 +27037,8 @@
           "2025"
         ],
         "corroborated": 0,
-        "role": "Reviewed input or disclosure"
+        "role": "Reviewed input or disclosure",
+        "reviewed_statement_inputs": 4
       },
       {
         "path": "financial_data_archives/BBRI_published_2025-12.pdf",
@@ -26981,12 +27278,14 @@
         "period": "2026-09",
         "approved": 0,
         "pending": 0,
-        "reviewed_statement_inputs": 6,
+        "reviewed_statement_inputs": 10,
         "rules": [
           "capital-expenditure-to-net-earnings",
+          "cash-flow-statement",
           "earnings-per-share",
           "income-before-tax",
           "income-statement",
+          "net-change-in-cash",
           "net-profit-margin",
           "return-on-assets",
           "return-on-equity",
@@ -34339,6 +34638,62 @@
               {
                 "text": "+8.9%"
               }
+            ],
+            [
+              {
+                "text": "Group · January–September operating cash flow"
+              },
+              {
+                "text": "100.64T",
+                "value": 100.637142,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17"
+                  }
+                ]
+              },
+              {
+                "text": "75.35T",
+                "value": 75.347762,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17"
+                  }
+                ]
+              },
+              {
+                "text": "-25.1%"
+              }
+            ],
+            [
+              {
+                "text": "Group · January–September fixed-asset capex"
+              },
+              {
+                "text": "5.61T",
+                "value": 5.60725,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17"
+                  }
+                ]
+              },
+              {
+                "text": "4.18T",
+                "value": 4.179855,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2026/Q3-2026.pdf#page=17"
+                  }
+                ]
+              },
+              {
+                "text": "-25.5%"
+              }
             ]
           ],
           "numeric_columns": [
@@ -35864,6 +36219,62 @@
             ],
             [
               {
+                "text": "Operating cash flow"
+              },
+              {
+                "text": "24.28T",
+                "value": 24.283108,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "14.62T",
+                "value": 14.617023,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "-39.8%"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "10.33T",
+                "value": 10.334588,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "6.34T",
+                "value": 6.344276,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "-38.6%"
+              }
+            ],
+            [
+              {
                 "text": "Credit risk"
               },
               {
@@ -36229,9 +36640,9 @@
             "group_rows": [
               0,
               6,
-              12,
               14,
-              16
+              16,
+              18
             ]
           }
         }
@@ -36603,6 +37014,48 @@
               },
               {
                 "text": "-0.09 pp"
+              }
+            ],
+            [
+              {
+                "text": "Operating cash flow"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "24.28T",
+                "value": 24.283108,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
+              }
+            ],
+            [
+              {
+                "text": "Fixed-asset capex"
+              },
+              {
+                "text": "—"
+              },
+              {
+                "text": "10.33T",
+                "value": 10.334588,
+                "links": [
+                  {
+                    "text": "Source",
+                    "url": "https://ir-bri.com/misc/QR/2025/FY-2025.pdf#page=24"
+                  }
+                ]
+              },
+              {
+                "text": "level only"
               }
             ],
             [
@@ -36980,9 +37433,9 @@
             "group_rows": [
               0,
               6,
-              12,
               14,
-              16
+              16,
+              18
             ]
           }
         }
