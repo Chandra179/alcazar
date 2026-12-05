@@ -365,7 +365,7 @@ export function ComparePage() {
         </div>
 
         <div className="overflow-x-auto">
-          <table className="w-full table-fixed border-collapse text-left text-xs">
+          <table className="min-w-[640px] w-full border-collapse text-left text-xs">
             <thead className="border-b text-[11px] uppercase tracking-wider text-muted-foreground">
               <tr>
                 <th className="w-[40%] py-2.5 pl-0 pr-4 font-medium">Measure</th>
@@ -567,7 +567,7 @@ export function ComparePage() {
         </div>
 
         <div className="overflow-x-auto">
-          <table className="w-full table-fixed border-collapse text-left text-xs">
+          <table className="min-w-[640px] w-full border-collapse text-left text-xs">
             <thead className="border-b text-[11px] uppercase tracking-wider text-muted-foreground">
               <tr>
                 <th className="w-[40%] py-2.5 pl-0 pr-4 font-medium">Pillar 3 / Risk Measure</th>

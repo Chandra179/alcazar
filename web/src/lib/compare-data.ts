@@ -7,7 +7,7 @@ import {
 } from "@/lib/report-data"
 import type { AnalysisReport, AnnualPoint, ReportSection } from "@/types/analysis"
 
-export const PEER_COLORS = ["#0f766e", "#4f46e5", "#d97706", "#e11d48"] as const
+export const PEER_COLORS = ["#0f766e", "#334155", "#64748b", "#94a3b8"] as const
 
 export interface CompareCompanyEntry {
   id: string

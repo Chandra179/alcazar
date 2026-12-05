@@ -85,19 +85,23 @@ export function CompareMultiLineChart({
               return [formatTooltipValue(Number(value), unit), String(name)]
             }}
           />
-          {entries.map((entry) => (
-            <Line
-              key={entry.id}
-              type="monotone"
-              dataKey={entry.id}
-              name={entry.ticker}
-              stroke={entry.color}
-              strokeWidth={2.25}
-              dot={{ r: 2.5, strokeWidth: 0, fill: entry.color }}
-              activeDot={{ r: 4.5 }}
-              connectNulls={false}
-            />
-          ))}
+          {entries.map((entry, idx) => {
+            const dash = [undefined, "6 4", "2 3", "8 3 2 3"][idx % 4]
+            return (
+              <Line
+                key={entry.id}
+                type="monotone"
+                dataKey={entry.id}
+                name={entry.ticker}
+                stroke={entry.color}
+                strokeWidth={idx === 0 ? 2.5 : 1.9}
+                strokeDasharray={dash}
+                dot={{ r: idx === 0 ? 3 : 2.25, strokeWidth: 0, fill: entry.color }}
+                activeDot={{ r: 4.5 }}
+                connectNulls={false}
+              />
+            )
+          })}
         </LineChart>
       </ResponsiveContainer>
     </div>

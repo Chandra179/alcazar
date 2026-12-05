@@ -147,7 +147,7 @@ export function RiskStressSection({
 
   return (
     <section id="sec-risk" className="scroll-mt-14 space-y-5 border-b pb-10 min-w-0">
-      <div className="flex flex-wrap items-start justify-between gap-3">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
         <div className="min-w-0 flex-1 space-y-1">
           <div className="flex flex-wrap items-center gap-2.5">
             <h2 className="text-xl font-semibold tracking-tight">Risk &amp; Stress</h2>
@@ -211,14 +211,14 @@ export function RiskStressSection({
               </PopoverContent>
             </Popover>
           </div>
-          <p className="max-w-3xl text-[13px] leading-relaxed text-muted-foreground">
+          <p className="w-full sm:max-w-3xl text-[13px] leading-relaxed text-muted-foreground">
             Banks earn money by lending out customer deposits—which means a bad economy can quickly
             hurt them. This section compares the bank&apos;s Baseline against a Mild recession or
             Severe crisis to test its capital cushion, dividend capacity, and fair value.
           </p>
         </div>
 
-        <div className="ml-auto flex shrink-0 items-center gap-1.5">
+        <div className="flex shrink-0 items-center gap-1.5 self-start sm:ml-auto sm:self-auto">
           {sourceLinks.length > 0 ? (
             <Sheet>
               <SheetTrigger asChild>
