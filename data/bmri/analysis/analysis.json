@@ -1854,7 +1854,7 @@
           "document_path": "Mandiri 2002 audited financial statement",
           "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=6",
           "page_number": 0,
-          "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+          "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
           "period": "2002",
           "period_end": "2002-12-31",
           "period_type": "instant",
@@ -2320,7 +2320,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2002",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=6"
                 },
                 {
@@ -2403,7 +2403,7 @@
           "document_path": "Mandiri 2003 audited financial statement",
           "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2003.pdf/eec76013-1532-6e64-3a38-e03f34d31146?t=1532058473785#page=8",
           "page_number": 0,
-          "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+          "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
           "period": "2003",
           "period_end": "2003-12-31",
           "period_type": "instant",
@@ -2850,7 +2850,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2003",
           "value": 4.361098996947231,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -2879,7 +2879,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2003",
           "value": 0.9806216896356867,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 254.9403125,
@@ -2899,7 +2899,7 @@
               "document_path": "Mandiri 2003 audited financial statement",
               "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2003.pdf/eec76013-1532-6e64-3a38-e03f34d31146?t=1532058473785#page=8",
               "page_number": 0,
-              "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+              "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
               "period": "2003",
               "period_end": "2003-12-31",
               "period_type": "instant",
@@ -3006,7 +3006,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2003",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2003.pdf/eec76013-1532-6e64-3a38-e03f34d31146?t=1532058473785#page=8"
                 },
                 {
@@ -3014,7 +3014,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2002",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=6"
                 }
               ],
@@ -3089,7 +3089,7 @@
           "document_path": "Mandiri 2004 audited financial statement",
           "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357#page=8",
           "page_number": 0,
-          "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+          "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
           "period": "2004",
           "period_end": "2004-12-31",
           "period_type": "instant",
@@ -3583,7 +3583,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2004",
           "value": 7.343124165554073,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -3612,7 +3612,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2004",
           "value": 1.554289193315967,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 309.62706430023286,
@@ -3632,7 +3632,7 @@
               "document_path": "Mandiri 2004 audited financial statement",
               "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357#page=8",
               "page_number": 0,
-              "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+              "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
               "period": "2004",
               "period_end": "2004-12-31",
               "period_type": "instant",
@@ -3790,7 +3790,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2004",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357#page=8"
                 },
                 {
@@ -3798,7 +3798,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2003",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2003.pdf/eec76013-1532-6e64-3a38-e03f34d31146?t=1532058473785#page=8"
                 }
               ],
@@ -3896,7 +3896,7 @@
           "document_path": "Mandiri 2005 audited financial statement",
           "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280#page=8",
           "page_number": 0,
-          "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+          "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
           "period": "2005",
           "period_end": "2005-12-31",
           "period_type": "instant",
@@ -4404,7 +4404,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2005",
           "value": 54.8494983277592,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -4433,7 +4433,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2005",
           "value": 1.430961631888592,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 286.5206102408766,
@@ -4453,7 +4453,7 @@
               "document_path": "Mandiri 2005 audited financial statement",
               "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280#page=8",
               "page_number": 0,
-              "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+              "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
               "period": "2005",
               "period_end": "2005-12-31",
               "period_type": "instant",
@@ -4611,7 +4611,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2005",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280#page=8"
                 },
                 {
@@ -4619,7 +4619,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2004",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357#page=8"
                 }
               ],
@@ -4717,7 +4717,7 @@
           "document_path": "Mandiri 2006 audited financial statement",
           "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2006.pdf/b73f576c-7b2a-bb71-fc62-56aca0a9f9b0?t=1532058475873#page=9",
           "page_number": 0,
-          "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+          "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
           "period": "2006",
           "period_end": "2006-12-31",
           "period_type": "instant",
@@ -5239,7 +5239,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2006",
           "value": 24.35337588176016,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -5268,7 +5268,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2006",
           "value": 2.2714126350734434,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 319.1846293381907,
@@ -5288,7 +5288,7 @@
               "document_path": "Mandiri 2006 audited financial statement",
               "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2006.pdf/b73f576c-7b2a-bb71-fc62-56aca0a9f9b0?t=1532058475873#page=9",
               "page_number": 0,
-              "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+              "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
               "period": "2006",
               "period_end": "2006-12-31",
               "period_type": "instant",
@@ -5446,7 +5446,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2006",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2006.pdf/b73f576c-7b2a-bb71-fc62-56aca0a9f9b0?t=1532058475873#page=9"
                 },
                 {
@@ -5454,7 +5454,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2005",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280#page=8"
                 }
               ],
@@ -5552,7 +5552,7 @@
           "document_path": "Mandiri 2007 audited financial statement",
           "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2007.pdf/c5beb582-78fe-252c-5ff1-b08e5758d593?t=1532058476439#page=8",
           "page_number": 0,
-          "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+          "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
           "period": "2007",
           "period_end": "2007-12-31",
           "period_type": "instant",
@@ -6088,7 +6088,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2007",
           "value": 16.684145295071026,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -6117,7 +6117,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2007",
           "value": 2.483384511149261,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 352.34173204819876,
@@ -6137,7 +6137,7 @@
               "document_path": "Mandiri 2007 audited financial statement",
               "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2007.pdf/c5beb582-78fe-252c-5ff1-b08e5758d593?t=1532058476439#page=8",
               "page_number": 0,
-              "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+              "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
               "period": "2007",
               "period_end": "2007-12-31",
               "period_type": "instant",
@@ -6295,7 +6295,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2007",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2007.pdf/c5beb582-78fe-252c-5ff1-b08e5758d593?t=1532058476439#page=8"
                 },
                 {
@@ -6303,7 +6303,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2006",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2006.pdf/b73f576c-7b2a-bb71-fc62-56aca0a9f9b0?t=1532058475873#page=9"
                 }
               ],
@@ -6401,7 +6401,7 @@
           "document_path": "Mandiri 2008 audited financial statement",
           "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2008.pdf/47567f86-7cde-08f0-c2fa-33f0675acc0d?t=1532058477243#page=8",
           "page_number": 0,
-          "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+          "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
           "period": "2008",
           "period_end": "2008-12-31",
           "period_type": "instant",
@@ -6951,7 +6951,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2008",
           "value": 7.956465364818672,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -6980,7 +6980,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2008",
           "value": 1.387367061538476,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 364.8998264659753,
@@ -7000,7 +7000,7 @@
               "document_path": "Mandiri 2008 audited financial statement",
               "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2008.pdf/47567f86-7cde-08f0-c2fa-33f0675acc0d?t=1532058477243#page=8",
               "page_number": 0,
-              "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+              "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
               "period": "2008",
               "period_end": "2008-12-31",
               "period_type": "instant",
@@ -7158,7 +7158,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2008",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2008.pdf/47567f86-7cde-08f0-c2fa-33f0675acc0d?t=1532058477243#page=8"
                 },
                 {
@@ -7166,7 +7166,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2007",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2007.pdf/c5beb582-78fe-252c-5ff1-b08e5758d593?t=1532058476439#page=8"
                 }
               ],
@@ -7264,7 +7264,7 @@
           "document_path": "Mandiri 2009 audited financial statement",
           "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2009.pdf/042d9e3b-bca4-3e3c-8dc8-2f81c4aa47a6?t=1532058478095#page=8",
           "page_number": 0,
-          "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+          "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
           "period": "2009",
           "period_end": "2009-12-31",
           "period_type": "instant",
@@ -7814,7 +7814,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2009",
           "value": 13.753950602832727,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -7843,7 +7843,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2009",
           "value": 2.8072630226226387,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 418.5571464202438,
@@ -7863,7 +7863,7 @@
               "document_path": "Mandiri 2009 audited financial statement",
               "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2009.pdf/042d9e3b-bca4-3e3c-8dc8-2f81c4aa47a6?t=1532058478095#page=8",
               "page_number": 0,
-              "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+              "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
               "period": "2009",
               "period_end": "2009-12-31",
               "period_type": "instant",
@@ -8021,7 +8021,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2009",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2009.pdf/042d9e3b-bca4-3e3c-8dc8-2f81c4aa47a6?t=1532058478095#page=8"
                 },
                 {
@@ -8029,7 +8029,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2008",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2008.pdf/47567f86-7cde-08f0-c2fa-33f0675acc0d?t=1532058477243#page=8"
                 }
               ],
@@ -8127,7 +8127,7 @@
           "document_path": "Mandiri 2010 audited financial statement",
           "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2010.pdf/55b73a7c-67f5-de62-8613-14d95dee83f9?t=1532058478697#page=10",
           "page_number": 0,
-          "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+          "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
           "period": "2010",
           "period_end": "2010-12-31",
           "period_type": "instant",
@@ -8677,7 +8677,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2010",
           "value": 14.793572761618645,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -8706,7 +8706,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2010",
           "value": 3.285218847580067,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 494.6398019106079,
@@ -8726,7 +8726,7 @@
               "document_path": "Mandiri 2010 audited financial statement",
               "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2010.pdf/55b73a7c-67f5-de62-8613-14d95dee83f9?t=1532058478697#page=10",
               "page_number": 0,
-              "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+              "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
               "period": "2010",
               "period_end": "2010-12-31",
               "period_type": "instant",
@@ -8884,7 +8884,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2010",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2010.pdf/55b73a7c-67f5-de62-8613-14d95dee83f9?t=1532058478697#page=10"
                 },
                 {
@@ -8892,7 +8892,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2009",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2009.pdf/042d9e3b-bca4-3e3c-8dc8-2f81c4aa47a6?t=1532058478095#page=8"
                 }
               ],
@@ -9563,7 +9563,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2011",
           "value": 12.751969470840496,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -9592,7 +9592,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2011",
           "value": 2.5488233587208007,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 662.0702035808868,
@@ -9778,7 +9778,7 @@
                   "fact_id": "",
                   "page_number": 0,
                   "period": "2010",
-                  "source_locator": "Consolidated shareholders’ equity, after the separately presented minority interest line",
+                  "source_locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line",
                   "source_url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2010.pdf/55b73a7c-67f5-de62-8613-14d95dee83f9?t=1532058478697#page=10"
                 }
               ],
@@ -10448,7 +10448,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2012",
           "value": 12.190350058694277,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -10477,7 +10477,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2012",
           "value": 2.5341873946743445,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 799.0727142971297,
@@ -11333,7 +11333,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2013",
           "value": 10.062038556193603,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -11362,7 +11362,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2013",
           "value": 2.0952672769730305,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 936.6346821562377,
@@ -12218,7 +12218,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2014",
           "value": 11.859192635558792,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -12247,7 +12247,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2014",
           "value": 2.29565099501031,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 1099.9058678728559,
@@ -13103,7 +13103,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2015",
           "value": 10.613884107860011,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -13132,7 +13132,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2015",
           "value": 1.8436217534803236,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 1254.3245357322046,
@@ -13988,7 +13988,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2016",
           "value": 19.561947575670512,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -14017,7 +14017,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2016",
           "value": 1.795123058390635,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 1612.0064785944573,
@@ -14873,7 +14873,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2017",
           "value": 18.08808899339785,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -14902,7 +14902,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2017",
           "value": 2.2392989695112027,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 1786.273317882661,
@@ -15758,7 +15758,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2018",
           "value": 13.758301619282143,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -15787,7 +15787,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2018",
           "value": 1.8993481567463546,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 1941.4555393134494,
@@ -16643,7 +16643,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2019",
           "value": 13.032772966547801,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -16672,7 +16672,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2019",
           "value": 1.7505629199969661,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 2192.151996459888,
@@ -17528,7 +17528,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2020",
           "value": 17.232454228421968,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -17557,7 +17557,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2020",
           "value": 1.5593642720689376,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 2028.0700646065525,
@@ -18465,7 +18465,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2021",
           "value": 11.68768508967491,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -18494,7 +18494,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2021",
           "value": 1.6004204922237417,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 2194.7357066888558,
@@ -19402,7 +19402,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2022",
           "value": 11.246204052032816,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -19431,7 +19431,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2022",
           "value": 2.016584442674867,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 2460.8441357494407,
@@ -20363,7 +20363,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2023",
           "value": 10.255454036919636,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -20392,7 +20392,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2023",
           "value": 2.1646948060121143,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 2794.8512571827837,
@@ -21362,7 +21362,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2024",
           "value": 9.537035487811,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -21391,7 +21391,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2024",
           "value": 1.874583136465047,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 3040.676025043438,
@@ -22375,7 +22375,7 @@
           "entity_id": "price-earnings-ratio",
           "period": "2025",
           "value": 8.454486680039123,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "close": {
@@ -22404,7 +22404,7 @@
           "entity_id": "price-to-book-ratio",
           "period": "2025",
           "value": 1.6189591213942052,
-          "unit": "×",
+          "unit": "\u00d7",
           "status": "calculated",
           "inputs": {
             "book_value_per_share": 3150.1721894052603,
@@ -25385,7 +25385,7 @@
       "rule": {
         "id": "operating-profit",
         "type": "formula",
-        "description": "Profit from operations after subtracting operating expenses such as SG\u0026A, research and development, and depreciation from gross profit, before financing and income-tax items.",
+        "description": "Profit from operations after subtracting operating expenses such as SG&A, research and development, and depreciation from gross profit, before financing and income-tax items.",
         "name": "Operating profit",
         "formula": "gross_profit - operating_expenses",
         "formula_latex": "\\text{gross profit} - \\text{operating expenses}",
@@ -25405,10 +25405,10 @@
         "id": "sga-to-gross-profit",
         "type": "formula",
         "description": "Selling, general, and administrative expenses as a share of gross profit.",
-        "name": "SG\u0026A as a share of gross profit",
+        "name": "SG&A as a share of gross profit",
         "formula": "(selling_general_and_administrative_expense / gross_profit) * 100",
-        "formula_latex": "\\frac{\\text{SG\\\u0026A expense}}{\\text{gross profit}} \\times 100",
-        "applies_when": "Compare the ratio over time and with similar business models to assess how much gross profit SG\u0026A absorbs; when sales fall, check whether SG\u0026A adjusts, since sticky costs can consume a rising share of gross profit. Use only when gross profit is positive and avoid treating a fixed threshold as universal.",
+        "formula_latex": "\\frac{\\text{SG\\&A expense}}{\\text{gross profit}} \\times 100",
+        "applies_when": "Compare the ratio over time and with similar business models to assess how much gross profit SG&A absorbs; when sales fall, check whether SG&A adjusts, since sticky costs can consume a rising share of gross profit. Use only when gross profit is positive and avoid treating a fixed threshold as universal.",
         "depends_on": [
           "gross-profit"
         ],
@@ -25424,10 +25424,10 @@
         "id": "rd-to-gross-profit",
         "type": "formula",
         "description": "Research and development expense as a share of gross profit.",
-        "name": "R\u0026D as a share of gross profit",
+        "name": "R&D as a share of gross profit",
         "formula": "(research_and_development_expense / gross_profit) * 100",
-        "formula_latex": "\\frac{\\text{R\\\u0026D expense}}{\\text{gross profit}} \\times 100",
-        "applies_when": "Compare the ratio over time and with similar businesses to assess R\u0026D burden; a high ratio is not inherently bad, so consider whether the spending sustains an advantage and earns adequate returns. Use only when gross profit is positive.",
+        "formula_latex": "\\frac{\\text{R\\&D expense}}{\\text{gross profit}} \\times 100",
+        "applies_when": "Compare the ratio over time and with similar businesses to assess R&D burden; a high ratio is not inherently bad, so consider whether the spending sustains an advantage and earns adequate returns. Use only when gross profit is positive.",
         "depends_on": [
           "gross-profit"
         ],
@@ -25465,7 +25465,7 @@
         "name": "Interest expense as a share of operating income",
         "formula": "(interest_expense / operating_income) * 100",
         "formula_latex": "\\frac{\\text{interest expense}}{\\text{operating income}} \\times 100",
-        "applies_when": "- Use only when operating income is positive; compare similar industries and business\n  models. Financing is part of operations for financial firms, so this ratio may not be\n  useful for them.\n- Review results through actual downturns where available and stress-test a prolonged\n  decline; peak-year earnings or short averages can hide thin protection. No industry is\n  immune to earnings declines, so consider the business's stability and survival prospects.\n- Calibrate the required cushion to earnings volatility and business durability. Past\n  coverage may not protect a smaller, unstable issuer through prolonged losses; size is a\n  resilience factor, not a substitute for viable economics.\n- For bond safety, supplement this ratio by assessing all fixed claims, issuer size, the\n  equity cushion, and asset security where relevant. A high coupon does not establish\n  repayment capacity, and Graham’s historical coverage cutoffs are not universal.",
+        "applies_when": "- Use only when operating income is positive; compare similar industries and business\n  models. Financing is part of operations for financial firms, so this ratio may not be\n  useful for them.\n- Review results through actual downturns where available and stress-test a prolonged\n  decline; peak-year earnings or short averages can hide thin protection. No industry is\n  immune to earnings declines, so consider the business's stability and survival prospects.\n- Calibrate the required cushion to earnings volatility and business durability. Past\n  coverage may not protect a smaller, unstable issuer through prolonged losses; size is a\n  resilience factor, not a substitute for viable economics.\n- For bond safety, supplement this ratio by assessing all fixed claims, issuer size, the\n  equity cushion, and asset security where relevant. A high coupon does not establish\n  repayment capacity, and Graham\u2019s historical coverage cutoffs are not universal.",
         "depends_on": [
           "operating-profit"
         ],
@@ -25566,7 +25566,7 @@
         "entity_id": "price-earnings-ratio",
         "period": "2025",
         "value": 8.454486680039123,
-        "unit": "×",
+        "unit": "\u00d7",
         "status": "calculated",
         "inputs": {
           "close": {
@@ -25615,7 +25615,7 @@
         "entity_id": "price-to-book-ratio",
         "period": "2025",
         "value": 1.6189591213942052,
-        "unit": "×",
+        "unit": "\u00d7",
         "status": "calculated",
         "inputs": {
           "book_value_per_share": 3150.1721894052603,
@@ -25964,7 +25964,7 @@
         "name": "Net current asset value per share (NCAV)",
         "formula": "(current_assets - total_liabilities - preferred_stock) / diluted_common_shares_outstanding",
         "formula_latex": "\\frac{\\text{Current assets} - \\text{total liabilities} -\\text{preferred stock}}{\\text{Diluted common shares outstanding}}",
-        "applies_when": "- Compare the per-share amount with market price only after reviewing asset quality,\n  collectability, obsolescence, off-balance-sheet claims, liquidation costs, and ongoing\n  losses. Estimate recovery by asset class: cash may be near face value, while receivables,\n  inventory, and fixed assets can require substantial discounts.\n- Graham’s historical approach relied on a substantial discount, a diversified group of\n  bargains, and patience; an individual discount does not ensure realization.\n- Current assets can be overstated or consumed before liquidation, and a low price-to-NCAV\n  does not make a structurally failing business safe.\n- This measure subtracts all liabilities and preferred stock; working capital subtracts\n  current liabilities only.",
+        "applies_when": "- Compare the per-share amount with market price only after reviewing asset quality,\n  collectability, obsolescence, off-balance-sheet claims, liquidation costs, and ongoing\n  losses. Estimate recovery by asset class: cash may be near face value, while receivables,\n  inventory, and fixed assets can require substantial discounts.\n- Graham\u2019s historical approach relied on a substantial discount, a diversified group of\n  bargains, and patience; an individual discount does not ensure realization.\n- Current assets can be overstated or consumed before liquidation, and a low price-to-NCAV\n  does not make a structurally failing business safe.\n- This measure subtracts all liabilities and preferred stock; working capital subtracts\n  current liabilities only.",
         "depends_on": [
           "balance-sheet",
           "working-capital",
@@ -26859,7 +26859,7 @@
         "id": "investment-vs-speculation",
         "type": "concept",
         "description": "An investment operation is based on thorough analysis, provides reasonable protection of principal under normal or reasonably likely conditions, and offers an adequate return. Classification depends on terms, price, evidence, and risk, not solely on a security's label or holding period.",
-        "applies_when": "- Assess the security and its terms, price, timing and market conditions, and the investor’s\n  financial position, knowledge, and needs.\n- Use quantitative evidence and qualitative judgment to estimate value and downside; require\n  a margin of safety and adequate return without depending on extraordinary appreciation.\n- Set minimum safety standards first and exclude fixed-income claims that fail them regardless\n  of coupon or appealing prospects; among eligible issues, weigh additional safety against\n  return.\n- A high coupon alone does not offset weak repayment prospects. If accepting greater principal\n  risk, require a separate, credible opportunity for price appreciation, such as a substantial\n  discount or favorable conversion feature, and assess correlated losses.\n- Diversification or hedging may reduce issue-specific risk, but cannot repair unsound\n  economics. Keep speculative exposure explicit and within a loss the investor can bear;\n  borrowing adds risk.",
+        "applies_when": "- Assess the security and its terms, price, timing and market conditions, and the investor\u2019s\n  financial position, knowledge, and needs.\n- Use quantitative evidence and qualitative judgment to estimate value and downside; require\n  a margin of safety and adequate return without depending on extraordinary appreciation.\n- Set minimum safety standards first and exclude fixed-income claims that fail them regardless\n  of coupon or appealing prospects; among eligible issues, weigh additional safety against\n  return.\n- A high coupon alone does not offset weak repayment prospects. If accepting greater principal\n  risk, require a separate, credible opportunity for price appreciation, such as a substantial\n  discount or favorable conversion feature, and assess correlated losses.\n- Diversification or hedging may reduce issue-specific risk, but cannot repair unsound\n  economics. Keep speculative exposure explicit and within a loss the investor can bear;\n  borrowing adds risk.",
         "depends_on": [
           "intrinsic-business-value",
           "circle-of-competence"
@@ -26876,7 +26876,7 @@
         "id": "security-economic-risk-classification",
         "type": "heuristic",
         "description": "Classify a security by its actual rights, financial backing, price, and likely risk-and-return behavior rather than by its legal name alone.",
-        "applies_when": "- Identify payment, maturity, priority, conversion, voting, and other material terms; assess\n  the issuer’s ability to honor them and the value supporting the claim.\n- Classify the likely payoff as fixed-value, senior variable-value, or common-stock-like. A\n  senior security may behave like equity when its price depends on conversion or its\n  priority offers little practical protection.\n- Classification can change with price and company condition. Treat legal labels as a\n  starting point, not a safety test.\n- For low-priced senior claims of doubtful safety, analyze the issuer and its prospects\n  with the same rigor used for common-stock speculation; contractual priority alone is not\n  evidence of adequate protection.",
+        "applies_when": "- Identify payment, maturity, priority, conversion, voting, and other material terms; assess\n  the issuer\u2019s ability to honor them and the value supporting the claim.\n- Classify the likely payoff as fixed-value, senior variable-value, or common-stock-like. A\n  senior security may behave like equity when its price depends on conversion or its\n  priority offers little practical protection.\n- Classification can change with price and company condition. Treat legal labels as a\n  starting point, not a safety test.\n- For low-priced senior claims of doubtful safety, analyze the issuer and its prospects\n  with the same rigor used for common-stock speculation; contractual priority alone is not\n  evidence of adequate protection.",
         "depends_on": [
           "preferred-stock-priority",
           "convertible-security-analysis",
@@ -26929,7 +26929,7 @@
         "id": "defensive-vs-enterprising-investor-policy",
         "type": "heuristic",
         "description": "Graham's categories describe the effort, knowledge, and discipline an investor brings to security selection. Defensive investing favors simplicity and limited ongoing work; enterprising investing requires sustained analysis and a defensible source of advantage.",
-        "applies_when": "- Choose an approach that fits available time, analytical ability, temperament, cash needs,\n  time horizon, and capacity to withstand loss; age alone does not determine allocation.\n- Maintain accessible reserves and choose stock and bond targets that can be held through a\n  severe decline. Set allocation and rebalancing rules in advance rather than reacting to\n  market forecasts.\n- Use an active approach only when a sound method and plausible source of advantage can be\n  explained; more research or risk does not ensure better returns.\n- Before committing substantial capital to individual selection, compare documented\n  decisions, including losses, with a suitable index after costs.\n- For defensive stock selection, emphasize diversification, financial strength, a long\n  operating and dividend record, and a price justified by normalized earnings. Graham’s\n  numerical screens are historical guidance, not universal cutoffs.",
+        "applies_when": "- Choose an approach that fits available time, analytical ability, temperament, cash needs,\n  time horizon, and capacity to withstand loss; age alone does not determine allocation.\n- Maintain accessible reserves and choose stock and bond targets that can be held through a\n  severe decline. Set allocation and rebalancing rules in advance rather than reacting to\n  market forecasts.\n- Use an active approach only when a sound method and plausible source of advantage can be\n  explained; more research or risk does not ensure better returns.\n- Before committing substantial capital to individual selection, compare documented\n  decisions, including losses, with a suitable index after costs.\n- For defensive stock selection, emphasize diversification, financial strength, a long\n  operating and dividend record, and a price justified by normalized earnings. Graham\u2019s\n  numerical screens are historical guidance, not universal cutoffs.",
         "depends_on": [
           "investment-vs-speculation",
           "portfolio-diversification"
@@ -27210,7 +27210,7 @@
         "id": "durable-advantage-compounding",
         "type": "concept",
         "description": "A durable advantage can support compounding when retained earnings are reinvested at attractive rates. Minority owners may benefit from investee earnings retained for their benefit even when those earnings are not paid as dividends.",
-        "applies_when": "- Assess whether retained earnings earn attractive incremental returns and improve\n  sustainable per-share value; compare retention with distributions and other uses of\n  capital.\n- Strong returns in the existing business do not establish that acquisitions will earn\n  attractive returns. Review each major reinvestment separately.\n- When reinvestment opportunities are poor or capital needs are low, distributions or\n  repurchases of attractively priced shares may be preferable; financial weakness may\n  constrain them.\n- For minority holdings, compare the investor’s share of retained earnings with dividends\n  and assess management’s returns on retained capital.\n- Retained earnings are not a cash reserve and do not guarantee profitable growth. Include\n  maintenance, product renewal, and retooling needs; a larger capital base can also make the\n  same growth rate harder to sustain.",
+        "applies_when": "- Assess whether retained earnings earn attractive incremental returns and improve\n  sustainable per-share value; compare retention with distributions and other uses of\n  capital.\n- Strong returns in the existing business do not establish that acquisitions will earn\n  attractive returns. Review each major reinvestment separately.\n- When reinvestment opportunities are poor or capital needs are low, distributions or\n  repurchases of attractively priced shares may be preferable; financial weakness may\n  constrain them.\n- For minority holdings, compare the investor\u2019s share of retained earnings with dividends\n  and assess management\u2019s returns on retained capital.\n- Retained earnings are not a cash reserve and do not guarantee profitable growth. Include\n  maintenance, product renewal, and retooling needs; a larger capital base can also make the\n  same growth rate harder to sustain.",
         "depends_on": [
           "durable-competitive-advantage"
         ],
@@ -27263,8 +27263,8 @@
       "rule": {
         "id": "financial-consistency-as-durability-evidence",
         "type": "heuristic",
-        "description": "A multi-year pattern of stable or strong margins, manageable debt, consistent earnings, and returns not driven mainly by leverage or shrinking equity can be evidence that a competitive advantage is durable; assess R\u0026D spending in light of the business's need to renew products or defend its position.",
-        "applies_when": "- Review margins, earnings, financial strength, and returns over several years and in the\n  context of the industry and business model.\n- Ask whether stable results fit the business’s underlying economics; a brief record may\n  mislead in cyclical or rapidly changing industries. Treat trends as hypotheses, not facts\n  about the future.\n- Check whether leverage, share-count changes, or repurchases explain reported returns.\n  Assess reinvestment needs, including capital expenditure and R\u0026D, using the related\n  measures rather than one fixed cutoff.\n- Separate operating quality from valuation and treat financial consistency as evidence to\n  investigate, not proof of a durable advantage.",
+        "description": "A multi-year pattern of stable or strong margins, manageable debt, consistent earnings, and returns not driven mainly by leverage or shrinking equity can be evidence that a competitive advantage is durable; assess R&D spending in light of the business's need to renew products or defend its position.",
+        "applies_when": "- Review margins, earnings, financial strength, and returns over several years and in the\n  context of the industry and business model.\n- Ask whether stable results fit the business\u2019s underlying economics; a brief record may\n  mislead in cyclical or rapidly changing industries. Treat trends as hypotheses, not facts\n  about the future.\n- Check whether leverage, share-count changes, or repurchases explain reported returns.\n  Assess reinvestment needs, including capital expenditure and R&D, using the related\n  measures rather than one fixed cutoff.\n- Separate operating quality from valuation and treat financial consistency as evidence to\n  investigate, not proof of a durable advantage.",
         "depends_on": [
           "durable-competitive-advantage",
           "gross-margin",
@@ -27392,7 +27392,7 @@
         "id": "management-owner-alignment",
         "type": "concept",
         "description": "Management is owner-aligned when leaders have incentives and operating freedom to build long-term per-share value, communicate candidly, and make decisions as stewards of the owners' capital.",
-        "applies_when": "- Assess ownership and incentives, including whether they reward durable operating results\n  rather than one-period growth or share-price targets.\n- Compare results with peers and management’s stated plans; persistent underperformance\n  warrants scrutiny of leadership and board oversight.\n- Review compensation, conflicts, succession, retention, and reporting candor. Check whether\n  advisers’ incentives reward sound outcomes or transaction volume. Repeatedly shifting\n  losses out of income while recognizing gains in it, or refusing to explain material\n  reconciliations, is a serious reliability concern that cannot be repaired by a precise\n  earnings haircut.\n- Decentralization works when managers are capable and trustworthy and results are visible;\n  avoid needless head-office interference.",
+        "applies_when": "- Assess ownership and incentives, including whether they reward durable operating results\n  rather than one-period growth or share-price targets.\n- Compare results with peers and management\u2019s stated plans; persistent underperformance\n  warrants scrutiny of leadership and board oversight.\n- Review compensation, conflicts, succession, retention, and reporting candor. Check whether\n  advisers\u2019 incentives reward sound outcomes or transaction volume. Repeatedly shifting\n  losses out of income while recognizing gains in it, or refusing to explain material\n  reconciliations, is a serious reliability concern that cannot be repaired by a precise\n  earnings haircut.\n- Decentralization works when managers are capable and trustworthy and results are visible;\n  avoid needless head-office interference.",
         "depends_on": [
           "long-term-investments-as-capital-allocation",
           "institutional-imperative"
@@ -27749,8 +27749,8 @@
       "rule": {
         "id": "investment-adviser-due-diligence",
         "type": "heuristic",
-        "description": "Assess an investment adviser’s competence, incentives, integrity, and fit before delegating financial decisions; advice does not remove the investor's responsibility to understand the mandate.",
-        "applies_when": "Clarify the adviser’s services, investment approach, fees, third-party compensation, conflicts, qualifications, disciplinary record, and communication practices. Independently verify public disclosures and credentials with relevant regulators or credentialing bodies, and reject pressure, secrecy, or promises of exceptional returns. Agree on goals, asset allocation, and an investment policy before implementation; revisit the relationship if advice or incentives diverge from that plan.",
+        "description": "Assess an investment adviser\u2019s competence, incentives, integrity, and fit before delegating financial decisions; advice does not remove the investor's responsibility to understand the mandate.",
+        "applies_when": "Clarify the adviser\u2019s services, investment approach, fees, third-party compensation, conflicts, qualifications, disciplinary record, and communication practices. Independently verify public disclosures and credentials with relevant regulators or credentialing bodies, and reject pressure, secrecy, or promises of exceptional returns. Agree on goals, asset allocation, and an investment policy before implementation; revisit the relationship if advice or incentives diverge from that plan.",
         "depends_on": [
           "defensive-vs-enterprising-investor-policy",
           "investment-vs-speculation"
@@ -28121,7 +28121,7 @@
         "id": "bank-rate-liquidity-and-contingent-risk",
         "type": "heuristic",
         "description": "Assess whether changes in rates, market values, withdrawals, and contingent obligations could create a sudden funding or capital need.",
-        "applies_when": "Review repricing gaps, net-interest-income and economic-value sensitivity, securities valuation and unrealized losses, pledged assets, liquidity outflows, derivatives, guarantees, and undrawn commitments. Record separately the issuer’s economic value of equity and net interest income sensitivities with their denominators and shock dates. Stress deposit repricing, runoff and replacement funding without repricing withdrawn balances. Consider collateral calls and correlated counterparty failures. LCR and NSFR are useful disclosures but do not replace a scenario analysis of the bank's actual assets and liabilities.",
+        "applies_when": "Review repricing gaps, net-interest-income and economic-value sensitivity, securities valuation and unrealized losses, pledged assets, liquidity outflows, derivatives, guarantees, and undrawn commitments. Record separately the issuer\u2019s economic value of equity and net interest income sensitivities with their denominators and shock dates. Stress deposit repricing, runoff and replacement funding without repricing withdrawn balances. Consider collateral calls and correlated counterparty failures. LCR and NSFR are useful disclosures but do not replace a scenario analysis of the bank's actual assets and liabilities.",
         "depends_on": [
           "liquidity-as-financial-optionality",
           "derivative-counterparty-and-contagion-risk"
@@ -28149,7 +28149,7 @@
           "share-repurchase-value",
           "financial-consistency-as-durability-evidence"
         ],
-        "source": "Warren E. Buffett, Berkshire Hathaway shareholder letter for 1990, discussion of well-managed banks, earning power, and fair purchase prices. Buffett’s 1984 letter on earnings retention and Aswath Damodaran, Valuing Financial Service Firms."
+        "source": "Warren E. Buffett, Berkshire Hathaway shareholder letter for 1990, discussion of well-managed banks, earning power, and fair purchase prices. Buffett\u2019s 1984 letter on earnings retention and Aswath Damodaran, Valuing Financial Service Firms."
       },
       "status": "unreviewed",
       "finding": "Review issuer methodology, coverage and scope in the cited capital and interim materials.",
@@ -28167,14 +28167,14 @@
         "name": "Gross Stage 2 loan share",
         "formula": "(gross_stage_2_loans / gross_staged_loans) * 100",
         "formula_latex": "\\frac{\\text{gross Stage 2 loans}}{\\text{gross staged loans}} \\times 100",
-        "applies_when": "Match reporting date, scope, currency and balance basis. Interpret the share with Stage 1 to Stage 2 transfers, cures, new lending and write-offs. Stage 2 measures increased credit risk under the issuer’s accounting policy.",
+        "applies_when": "Match reporting date, scope, currency and balance basis. Interpret the share with Stage 1 to Stage 2 transfers, cures, new lending and write-offs. Stage 2 measures increased credit risk under the issuer\u2019s accounting policy.",
         "depends_on": [
           "bank-underwriting-and-concentration"
         ],
         "source": "Issuer loan staging disclosures and IFRS Foundation, IFRS 9 expected credit loss model."
       },
       "status": "calculated",
-      "finding": "Matches the conventional Stage 1–3 perimeter in the consolidated gross loan staging table. Sharia balances shown separately are excluded.",
+      "finding": "Matches the conventional Stage 1\u20133 perimeter in the consolidated gross loan staging table. Sharia balances shown separately are excluded.",
       "sources": [
         "mandiri-stage-2026-09",
         "mandiri-stage-2025"
@@ -28229,7 +28229,7 @@
         "source": "Issuer loan staging disclosures and Basel Committee, Prudential treatment of problem assets."
       },
       "status": "calculated",
-      "finding": "Matches the conventional Stage 1–3 perimeter in the consolidated gross loan staging table. Sharia balances shown separately are excluded.",
+      "finding": "Matches the conventional Stage 1\u20133 perimeter in the consolidated gross loan staging table. Sharia balances shown separately are excluded.",
       "sources": [
         "mandiri-stage-2026-09",
         "mandiri-stage-2025"
@@ -28508,7 +28508,7 @@
       "rule": {
         "id": "bank-lcr-ratio",
         "type": "formula",
-        "description": "Liquidity Coverage Ratio — High-Quality Liquid Assets (HQLA) divided by stressed 30-day net cash outflows.",
+        "description": "Liquidity Coverage Ratio \u2014 High-Quality Liquid Assets (HQLA) divided by stressed 30-day net cash outflows.",
         "name": "Liquidity coverage ratio (LCR)",
         "formula": "(high_quality_liquid_assets / net_cash_outflows_30d) * 100",
         "formula_latex": "\\frac{\\text{high quality liquid assets}}{\\text{30-day net cash outflows}} \\times 100",
@@ -28562,7 +28562,7 @@
       "rule": {
         "id": "bank-nsfr-ratio",
         "type": "formula",
-        "description": "Net Stable Funding Ratio — Available Stable Funding (ASF) divided by Required Stable Funding (RSF).",
+        "description": "Net Stable Funding Ratio \u2014 Available Stable Funding (ASF) divided by Required Stable Funding (RSF).",
         "name": "Net stable funding ratio (NSFR)",
         "formula": "(available_stable_funding / required_stable_funding) * 100",
         "formula_latex": "\\frac{\\text{available stable funding}}{\\text{required stable funding}} \\times 100",
@@ -28617,7 +28617,7 @@
       "rule": {
         "id": "bank-distributable-earnings",
         "type": "formula",
-        "description": "Estimated Year 1 common earnings available for distribution after retaining enough earnings to meet the scenario’s closing CET1 target.",
+        "description": "Estimated Year 1 common earnings available for distribution after retaining enough earnings to meet the scenario\u2019s closing CET1 target.",
         "name": "Year 1 distributable earnings",
         "formula": "max(0, year_one_common_earnings - max(0, year_one_required_cet1 - opening_cet1))",
         "formula_latex": "\\max\\!\\left(0,\\text{Year 1 common earnings}-\\max\\!\\left(0,\\text{Year 1 required CET1}-\\text{opening CET1}\\right)\\right)",
@@ -28645,7 +28645,7 @@
         "name": "Bank owner earnings sensitivity",
         "formula": "year_one_common_earnings + owned_fixed_asset_depreciation - assumed_maintenance_capex - required_cet1_retention",
         "formula_latex": "\\text{Year 1 common earnings}+\\text{owned fixed-asset depreciation}-\\text{assumed maintenance capex}-\\text{required CET1 retention}",
-        "applies_when": "Use matched, audited prior-year consolidated owned fixed-asset depreciation and fixed-asset cash purchases as two alternative annual spending assumptions for Year 1. This sensitivity adjusts only the matched fixed-asset categories from the issuer’s notes. Normal credit losses, leases, and separately reported intangibles remain in normalized earnings. Fixed-asset purchases may include expansion, and maintenance needs can fall outside both assumptions. A negative result shows a shortfall under the stated assumptions.",
+        "applies_when": "Use matched, audited prior-year consolidated owned fixed-asset depreciation and fixed-asset cash purchases as two alternative annual spending assumptions for Year 1. This sensitivity adjusts only the matched fixed-asset categories from the issuer\u2019s notes. Normal credit losses, leases, and separately reported intangibles remain in normalized earnings. Fixed-asset purchases may include expansion, and maintenance needs can fall outside both assumptions. A negative result shows a shortfall under the stated assumptions.",
         "depends_on": [
           "owner-earnings",
           "bank-distributable-earnings"
@@ -28726,7 +28726,7 @@
     "bps-dec-early": {
       "title": "Statistics Indonesia historical national inflation",
       "url": "https://web-api.bps.go.id/download.php?f=lj9gE%2BdnYAXWggNoksgV8ytvV3lOUVRQSmp3Tm9Pd0VCdW9UQ2hqL1ViZnBWNTl2SWJUdlIyam5ja0xqZ0IyM29nWWtNTC9TU2VnZDZqYmdPVm5LTkplZEgxaGN0NFdVbHppYytzdjgweTFrRVg1b2RnZDlTV3A5QXp3QlBGbytxUGtoVTNmZmJnOHp5dklRUTh4Sm9VU3drcXVRSU03VWFBeDY1YUF0dFp3MGhZeUU5QmFJc3RLaFRrQStKSElCaWs4M3N4L2NodmFmWTRzWkF5UjdKVHc2bzBrNWZtRTJSSktJc0h3SHlVZVJXMysyZ2JMWFgzRG0vSWpaNHB0R2pDbWJyVUJ6bnJDN1EyRTRjVG5qb0dlNnM0VVluc1k5NXhJcFk2c0hRSDBsZUtSOXpiT29XcTlHa1NJPQ%3D%3D",
-      "locator": "National monthly inflation 1996–2006 table, cumulative row"
+      "locator": "National monthly inflation 1996\u20132006 table, cumulative row"
     },
     "bps-dec-series": {
       "title": "Statistics Indonesia national CPI",
@@ -29031,47 +29031,47 @@
     "mandiri-audited-common-equity-2002": {
       "title": "Mandiri 2002 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2002.pdf/89e375f7-918a-419b-31b3-ed9888ac76f6?t=1532058473270#page=6",
-      "locator": "Consolidated shareholders’ equity, after the separately presented minority interest line"
+      "locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line"
     },
     "mandiri-audited-common-equity-2003": {
       "title": "Mandiri 2003 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2003.pdf/eec76013-1532-6e64-3a38-e03f34d31146?t=1532058473785#page=8",
-      "locator": "Consolidated shareholders’ equity, after the separately presented minority interest line"
+      "locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line"
     },
     "mandiri-audited-common-equity-2004": {
       "title": "Mandiri 2004 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2004.pdf/3d784da2-6345-dfdd-ed87-1afe5a35b481?t=1532058474357#page=8",
-      "locator": "Consolidated shareholders’ equity, after the separately presented minority interest line"
+      "locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line"
     },
     "mandiri-audited-common-equity-2005": {
       "title": "Mandiri 2005 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2005.pdf/4d902e4b-9bd7-13cc-1347-b7141c0f0535?t=1532058475280#page=8",
-      "locator": "Consolidated shareholders’ equity, after the separately presented minority interest line"
+      "locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line"
     },
     "mandiri-audited-common-equity-2006": {
       "title": "Mandiri 2006 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2006.pdf/b73f576c-7b2a-bb71-fc62-56aca0a9f9b0?t=1532058475873#page=9",
-      "locator": "Consolidated shareholders’ equity, after the separately presented minority interest line"
+      "locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line"
     },
     "mandiri-audited-common-equity-2007": {
       "title": "Mandiri 2007 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2007.pdf/c5beb582-78fe-252c-5ff1-b08e5758d593?t=1532058476439#page=8",
-      "locator": "Consolidated shareholders’ equity, after the separately presented minority interest line"
+      "locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line"
     },
     "mandiri-audited-common-equity-2008": {
       "title": "Mandiri 2008 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2008.pdf/47567f86-7cde-08f0-c2fa-33f0675acc0d?t=1532058477243#page=8",
-      "locator": "Consolidated shareholders’ equity, after the separately presented minority interest line"
+      "locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line"
     },
     "mandiri-audited-common-equity-2009": {
       "title": "Mandiri 2009 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2009.pdf/042d9e3b-bca4-3e3c-8dc8-2f81c4aa47a6?t=1532058478095#page=8",
-      "locator": "Consolidated shareholders’ equity, after the separately presented minority interest line"
+      "locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line"
     },
     "mandiri-audited-common-equity-2010": {
       "title": "Mandiri 2010 audited financial statement",
       "url": "https://www.bankmandiri.co.id/documents/38265486/38265684/LF+English+Desember+2010.pdf/55b73a7c-67f5-de62-8613-14d95dee83f9?t=1532058478697#page=10",
-      "locator": "Consolidated shareholders’ equity, after the separately presented minority interest line"
+      "locator": "Consolidated shareholders\u2019 equity, after the separately presented minority interest line"
     },
     "mandiri-audited-common-equity-2011": {
       "title": "Mandiri 2011 audited financial statement",
@@ -30091,7 +30091,7 @@
     "mandiri-ratios-annual": {
       "title": "Mandiri 2025 annual report",
       "url": "https://www.bankmandiri.co.id/documents/38265486/0/English+-++ANNUAL+REPORT+BMRI+2025.pdf/758cb43b-f140-8f83-99df-4a0e2286ab28?t=1794811031554#page=39",
-      "locator": "Bank-only NIM and gross NPL for FY2021–FY2025"
+      "locator": "Bank-only NIM and gross NPL for FY2021\u2013FY2025"
     },
     "mandiri-scenario-p11": {
       "title": "Mandiri 2026-09 interim/monthly financial statement",
@@ -35659,7 +35659,7 @@
       "entity_id": "price-earnings-ratio",
       "period": "2025",
       "value": 8.454486680039123,
-      "unit": "×",
+      "unit": "\u00d7",
       "status": "calculated",
       "inputs": {
         "close": {
@@ -35688,7 +35688,7 @@
       "entity_id": "price-to-book-ratio",
       "period": "2025",
       "value": 1.6189591213942052,
-      "unit": "×",
+      "unit": "\u00d7",
       "status": "calculated",
       "inputs": {
         "book_value_per_share": 3150.1721894052603,
@@ -50229,7 +50229,7 @@
       "kind": "cover",
       "paragraphs": [
         {
-          "text": "A year-by-year comparison of Mandiri’s business, financial position and shareholder outcomes, from the first available annual record through FY2025, with a 2026 update."
+          "text": "A year-by-year comparison of Mandiri\u2019s business, financial position and shareholder outcomes, from the first available annual record through FY2025, with a 2026 update."
         }
       ],
       "tables": [
@@ -50251,7 +50251,7 @@
                 ]
               },
               {
-                "text": "2000–2025"
+                "text": "2000\u20132025"
               }
             ],
             [
@@ -50265,7 +50265,7 @@
                 ]
               },
               {
-                "text": "2000–2025"
+                "text": "2000\u20132025"
               }
             ],
             [
@@ -50321,7 +50321,7 @@
                 ]
               },
               {
-                "text": "2025–1999"
+                "text": "2025\u20131999"
               }
             ],
             [
@@ -50354,11 +50354,11 @@
       "id": "yearly-charts-growth",
       "title": "Long-term growth and compounding",
       "kind": "charts",
-      "period_label": "2000–2025",
+      "period_label": "2000\u20132025",
       "charts": [
         {
           "tag": "Scale vs. Profitability",
-          "title": "Group profit (T) \u0026 Return on equity (2000–2025)",
+          "title": "Group profit (T) & Return on equity (2000\u20132025)",
           "subtitle": "Muted bars show earnings scale; teal line tracks capital efficiency (%).",
           "legend": [
             {
@@ -50372,7 +50372,7 @@
               "kind": "line"
             }
           ],
-          "note": "Note: Pre-reorganization / crisis years (1999–1999) are omitted from the 2000–2025 scale."
+          "note": "Note: Pre-reorganization / crisis years (1999\u20131999) are omitted from the 2000\u20132025 scale."
         },
         {
           "tag": "Multi-Decade Compounding",
@@ -50398,11 +50398,11 @@
       "id": "yearly-charts-outcomes",
       "title": "Long-term ratios and shareholder returns",
       "kind": "charts",
-      "period_label": "2000–2025",
+      "period_label": "2000\u20132025",
       "charts": [
         {
-          "tag": "Profitability \u0026 Valuation Cycles",
-          "title": "Key ratios \u0026 multiples (2000–2025)",
+          "tag": "Profitability & Valuation Cycles",
+          "title": "Key ratios & multiples (2000\u20132025)",
           "subtitle": "One series per panel with dashed historical median and latest endpoint.",
           "legend": [
             {
@@ -50419,7 +50419,7 @@
         },
         {
           "tag": "Annual Shareholder Outcome",
-          "title": "Annual total return including cash dividends (2004–2025)",
+          "title": "Annual total return including cash dividends (2004\u20132025)",
           "subtitle": "Anchored at 0% so positive compounding years and drawdown years stand out.",
           "legend": [
             {
@@ -50439,7 +50439,7 @@
     },
     {
       "id": "year-2026",
-      "title": "2026 interim — September group earnings and prudential ratios",
+      "title": "2026 interim \u2014 September group earnings and prudential ratios",
       "kind": "interim",
       "period_label": "2026 interim",
       "paragraphs": [
@@ -50482,7 +50482,7 @@
           "rows": [
             [
               {
-                "text": "Group · January–September profit"
+                "text": "Group \u00b7 January\u2013September profit"
               },
               {
                 "text": "41.37T",
@@ -50510,7 +50510,7 @@
             ],
             [
               {
-                "text": "Group · January–September profit · per share"
+                "text": "Group \u00b7 January\u2013September profit \u00b7 per share"
               },
               {
                 "text": "404 Rp",
@@ -50538,10 +50538,10 @@
             ],
             [
               {
-                "text": "Bank only · January–October profit"
+                "text": "Bank only \u00b7 January\u2013October profit"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "46.52T",
@@ -50554,12 +50554,12 @@
                 "value": 46.5238
               },
               {
-                "text": "—"
+                "text": "\u2014"
               }
             ],
             [
               {
-                "text": "Group · January–September operating cash flow"
+                "text": "Group \u00b7 January\u2013September operating cash flow"
               },
               {
                 "text": "110.04T",
@@ -50587,7 +50587,7 @@
             ],
             [
               {
-                "text": "Group · January–September fixed-asset capex"
+                "text": "Group \u00b7 January\u2013September fixed-asset capex"
               },
               {
                 "text": "3.27T",
@@ -50640,7 +50640,7 @@
           "rows": [
             [
               {
-                "text": "Loans · group (IDR T)"
+                "text": "Loans \u00b7 group (IDR T)"
               },
               {
                 "text": "1,849.97T",
@@ -50668,7 +50668,7 @@
             ],
             [
               {
-                "text": "Capital adequacy · group"
+                "text": "Capital adequacy \u00b7 group"
               },
               {
                 "text": "20.43%",
@@ -50696,7 +50696,7 @@
             ],
             [
               {
-                "text": "Liquidity coverage · group"
+                "text": "Liquidity coverage \u00b7 group"
               },
               {
                 "text": "140.19%",
@@ -50724,7 +50724,7 @@
             ],
             [
               {
-                "text": "Stable funding · group"
+                "text": "Stable funding \u00b7 group"
               },
               {
                 "text": "111.09%",
@@ -50925,34 +50925,34 @@
           "label": "Capital"
         },
         {
-          "text": "The calculated loan-to-deposit ratio uses accounting balances. Reported CASA comparisons retain each issuer’s definition.",
+          "text": "The calculated loan-to-deposit ratio uses accounting balances. Reported CASA comparisons retain each issuer\u2019s definition.",
           "label": "Funding"
         },
         {
           "text": "",
           "links": [
             {
-              "text": "Mandiri 2026-09 capital and risk exposure · Consolidated KM1, September 2026, June 2026, December 2025, and September 2025 columns",
+              "text": "Mandiri 2026-09 capital and risk exposure \u00b7 Consolidated KM1, September 2026, June 2026, December 2025, and September 2025 columns",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Publikasi+Eksposur+Risiko+dan+Permodalan+September+2026.pdf/e01c2aba-9cd0-242c-5449-f7b7d902d184?t=1793350607469#page=4"
             },
             {
-              "text": "Mandiri 2026-09 capital and risk exposure · Consolidated KM1, September 2026, June 2026, December 2025, and September 2025 columns",
+              "text": "Mandiri 2026-09 capital and risk exposure \u00b7 Consolidated KM1, September 2026, June 2026, December 2025, and September 2025 columns",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Publikasi+Eksposur+Risiko+dan+Permodalan+September+2026.pdf/e01c2aba-9cd0-242c-5449-f7b7d902d184?t=1793350607469#page=4"
             },
             {
-              "text": "Mandiri 2026-09 interim/monthly financial statement · September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
+              "text": "Mandiri 2026-09 interim/monthly financial statement \u00b7 September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=11"
             },
             {
-              "text": "Mandiri 2026-09 interim/monthly financial statement · September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
+              "text": "Mandiri 2026-09 interim/monthly financial statement \u00b7 September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=397"
             },
             {
-              "text": "Mandiri 2026-09 interim/monthly financial statement · September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
+              "text": "Mandiri 2026-09 interim/monthly financial statement \u00b7 September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=5"
             },
             {
-              "text": "Mandiri 2026-09 interim/monthly financial statement · Consolidated statement, gross loans including sharia or customer deposits excluding temporary syirkah",
+              "text": "Mandiri 2026-09 interim/monthly financial statement \u00b7 Consolidated statement, gross loans including sharia or customer deposits excluding temporary syirkah",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=7"
             }
           ],
@@ -51118,10 +51118,10 @@
                 "value": 5.55
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "Group"
@@ -51136,10 +51136,10 @@
                 "value": 3.1
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "Group"
@@ -51189,7 +51189,7 @@
           ]
         },
         {
-          "title": "Bank efficiency, credit \u0026 Pillar 3 ratios",
+          "title": "Bank efficiency, credit & Pillar 3 ratios",
           "headers": [
             "Measure",
             "FY 2025",
@@ -51414,7 +51414,7 @@
                 "text": "BBCA",
                 "links": [
                   {
-                    "text": "BCA 9M26 investor presentation · PDF p. 12, CASA to total funding.",
+                    "text": "BCA 9M26 investor presentation \u00b7 PDF p. 12, CASA to total funding.",
                     "url": "https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf#page=12"
                   }
                 ]
@@ -51431,7 +51431,7 @@
                 "text": "BMRI",
                 "links": [
                   {
-                    "text": "Bank Mandiri 3Q26 results · Key profitability ratios, CASA on consolidated basis excluding BSI.",
+                    "text": "Bank Mandiri 3Q26 results \u00b7 Key profitability ratios, CASA on consolidated basis excluding BSI.",
                     "url": "https://www.bankmandiri.co.id/documents/38265486/0/3Q26%2BAnalyst%2BMeeting%2B-%2BLong%2BForm%2B%2811%29.pdf/f49c0191-00d0-81cd-ce60-29373a0af1f9?t=1793175245796"
                   }
                 ]
@@ -51448,7 +51448,7 @@
                 "text": "BBNI",
                 "links": [
                   {
-                    "text": "BNI 3Q26 corporate presentation · PDF p. 18, consolidated CASA ratio.",
+                    "text": "BNI 3Q26 corporate presentation \u00b7 PDF p. 18, consolidated CASA ratio.",
                     "url": "https://www.bni.co.id/Portals/1/BNI/Perusahaan/HubunganInvestor/Docs/2026/BBNI-Corporate-Presentation-3Q26.pdf#page=18"
                   }
                 ]
@@ -51465,7 +51465,7 @@
                 "text": "BBRI",
                 "links": [
                   {
-                    "text": "BRI 3Q26 results · Issuer-reported September 2026 CASA ratio.",
+                    "text": "BRI 3Q26 results \u00b7 Issuer-reported September 2026 CASA ratio.",
                     "url": "https://www.bri.co.id/web/guest/id/news-detail/2739"
                   }
                 ]
@@ -51507,7 +51507,7 @@
           "label": "Starting point"
         },
         {
-          "text": "The one-year stress adds credit and funding costs beyond normalized earnings, then applies the assumed tax rate and stressed RWA. Closing CET1 includes modeled distributions and the case’s regulatory capital adjustments. A CET1 surplus shows additional after-tax loss capacity at fixed stressed RWA and payout.",
+          "text": "The one-year stress adds credit and funding costs beyond normalized earnings, then applies the assumed tax rate and stressed RWA. Closing CET1 includes modeled distributions and the case\u2019s regulatory capital adjustments. A CET1 surplus shows additional after-tax loss capacity at fixed stressed RWA and payout.",
           "label": "Capital"
         },
         {
@@ -51515,30 +51515,30 @@
           "label": "Valuation"
         },
         {
-          "text": "The Year 1 estimate uses normalized earnings after ordinary credit losses and the scenario’s CET1 target. Actual distributions also depend on payout policy, liquidity, and regulatory restrictions.",
+          "text": "The Year 1 estimate uses normalized earnings after ordinary credit losses and the scenario\u2019s CET1 target. Actual distributions also depend on payout policy, liquidity, and regulatory restrictions.",
           "label": "Distributable earnings"
         },
         {
           "text": "",
           "links": [
             {
-              "text": "Mandiri 2026-09 capital and risk exposure · Consolidated KM1, September 2026, June 2026, December 2025, and September 2025 columns",
+              "text": "Mandiri 2026-09 capital and risk exposure \u00b7 Consolidated KM1, September 2026, June 2026, December 2025, and September 2025 columns",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Laporan+Publikasi+Eksposur+Risiko+dan+Permodalan+September+2026.pdf/e01c2aba-9cd0-242c-5449-f7b7d902d184?t=1793350607469#page=4"
             },
             {
-              "text": "Mandiri 2026-09 interim/monthly financial statement · September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
+              "text": "Mandiri 2026-09 interim/monthly financial statement \u00b7 September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=11"
             },
             {
-              "text": "Mandiri 2026-09 interim/monthly financial statement · September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
+              "text": "Mandiri 2026-09 interim/monthly financial statement \u00b7 September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=397"
             },
             {
-              "text": "Mandiri 2026-09 interim/monthly financial statement · September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
+              "text": "Mandiri 2026-09 interim/monthly financial statement \u00b7 September consolidated balance or equity note. Closing shares use issued shares less nil treasury shares.",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=5"
             },
             {
-              "text": "Mandiri 2026-09 interim/monthly financial statement · Consolidated statement, gross loans including sharia or customer deposits excluding temporary syirkah",
+              "text": "Mandiri 2026-09 interim/monthly financial statement \u00b7 Consolidated statement, gross loans including sharia or customer deposits excluding temporary syirkah",
               "url": "https://www.bankmandiri.co.id/documents/38265486/0/Report+Bank+mandiri+consol+interim+30+September+2026+FINAL+%2B+DS.pdf/9aebd8d9-ee6f-d0f7-58f6-6860f05d3991?t=1792770081500#page=7"
             }
           ],
@@ -51885,7 +51885,7 @@
                 "text": "",
                 "links": [
                   {
-                    "text": "BMRI FY2025 audited consolidated statements, depreciation · 2025 general and administrative expenses, depreciation of owned fixed assets (Note 18a). The separately disclosed right-of-use depreciation is excluded.",
+                    "text": "BMRI FY2025 audited consolidated statements, depreciation \u00b7 2025 general and administrative expenses, depreciation of owned fixed assets (Note 18a). The separately disclosed right-of-use depreciation is excluded.",
                     "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=389"
                   }
                 ]
@@ -51905,7 +51905,7 @@
                 "text": "",
                 "links": [
                   {
-                    "text": "BMRI FY2025 audited consolidated statements, cash flow · FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow.",
+                    "text": "BMRI FY2025 audited consolidated statements, cash flow \u00b7 FY2025 consolidated statement of cash flows, acquisitions of fixed assets or premises and equipment, stated as a positive cash outflow.",
                     "url": "https://www.bankmandiri.co.id/documents/38265486/0/Bank+Mandiri+%28Persero%29_billingual_Tbk+31+Dec+2025_released+-+unlock+%282%29.pdf/a92e80df-c4f1-ce81-21a8-98dbe18c93c4?t=1770371043762#page=37"
                   }
                 ]
@@ -51934,7 +51934,7 @@
     },
     {
       "id": "year-2025",
-      "title": "2025 — Audited financial statements",
+      "title": "2025 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2025",
       "paragraphs": [
@@ -52537,7 +52537,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "9.54×",
+                "text": "9.54\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -52551,7 +52551,7 @@
                 "value": 9.537035487811
               },
               {
-                "text": "8.45×",
+                "text": "8.45\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -52565,7 +52565,7 @@
                 "value": 8.454486680039123
               },
               {
-                "text": "-1.08×"
+                "text": "-1.08\u00d7"
               }
             ],
             [
@@ -52573,7 +52573,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.87×",
+                "text": "1.87\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -52591,7 +52591,7 @@
                 "value": 1.874583136465047
               },
               {
-                "text": "1.62×",
+                "text": "1.62\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -52609,7 +52609,7 @@
                 "value": 1.6189591213942052
               },
               {
-                "text": "-0.26×"
+                "text": "-0.26\u00d7"
               }
             ],
             [
@@ -52745,7 +52745,7 @@
     },
     {
       "id": "year-2024",
-      "title": "2024 — Audited financial statements",
+      "title": "2024 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2024",
       "paragraphs": [
@@ -53158,7 +53158,7 @@
                 "text": "Fixed-asset capex"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "6.14T",
@@ -53341,7 +53341,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "10.26×",
+                "text": "10.26\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -53355,7 +53355,7 @@
                 "value": 10.255454036919636
               },
               {
-                "text": "9.54×",
+                "text": "9.54\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -53369,7 +53369,7 @@
                 "value": 9.537035487811
               },
               {
-                "text": "-0.72×"
+                "text": "-0.72\u00d7"
               }
             ],
             [
@@ -53377,7 +53377,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.16×",
+                "text": "2.16\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -53395,7 +53395,7 @@
                 "value": 2.1646948060121143
               },
               {
-                "text": "1.87×",
+                "text": "1.87\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -53413,7 +53413,7 @@
                 "value": 1.874583136465047
               },
               {
-                "text": "-0.29×"
+                "text": "-0.29\u00d7"
               }
             ],
             [
@@ -53549,7 +53549,7 @@
     },
     {
       "id": "year-2023",
-      "title": "2023 — Audited financial statements",
+      "title": "2023 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2023",
       "paragraphs": [
@@ -54120,7 +54120,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "11.25×",
+                "text": "11.25\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -54134,7 +54134,7 @@
                 "value": 11.246204052032816
               },
               {
-                "text": "10.26×",
+                "text": "10.26\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -54148,7 +54148,7 @@
                 "value": 10.255454036919636
               },
               {
-                "text": "-0.99×"
+                "text": "-0.99\u00d7"
               }
             ],
             [
@@ -54156,7 +54156,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.02×",
+                "text": "2.02\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -54174,7 +54174,7 @@
                 "value": 2.016584442674867
               },
               {
-                "text": "2.16×",
+                "text": "2.16\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -54192,7 +54192,7 @@
                 "value": 2.1646948060121143
               },
               {
-                "text": "+0.15×"
+                "text": "+0.15\u00d7"
               }
             ],
             [
@@ -54328,7 +54328,7 @@
     },
     {
       "id": "year-2022",
-      "title": "2022 — Audited financial statements",
+      "title": "2022 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2022",
       "paragraphs": [
@@ -54899,7 +54899,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "11.69×",
+                "text": "11.69\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -54913,7 +54913,7 @@
                 "value": 11.68768508967491
               },
               {
-                "text": "11.25×",
+                "text": "11.25\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -54927,7 +54927,7 @@
                 "value": 11.246204052032816
               },
               {
-                "text": "-0.44×"
+                "text": "-0.44\u00d7"
               }
             ],
             [
@@ -54935,7 +54935,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.60×",
+                "text": "1.60\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -54953,7 +54953,7 @@
                 "value": 1.6004204922237417
               },
               {
-                "text": "2.02×",
+                "text": "2.02\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -54971,7 +54971,7 @@
                 "value": 2.016584442674867
               },
               {
-                "text": "+0.42×"
+                "text": "+0.42\u00d7"
               }
             ],
             [
@@ -55107,7 +55107,7 @@
     },
     {
       "id": "year-2021",
-      "title": "2021 — Audited financial statements",
+      "title": "2021 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2021",
       "paragraphs": [
@@ -55492,7 +55492,7 @@
                 "text": "Operating cash flow"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "129.89T",
@@ -55675,7 +55675,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "17.23×",
+                "text": "17.23\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -55689,7 +55689,7 @@
                 "value": 17.232454228421968
               },
               {
-                "text": "11.69×",
+                "text": "11.69\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -55703,7 +55703,7 @@
                 "value": 11.68768508967491
               },
               {
-                "text": "-5.54×"
+                "text": "-5.54\u00d7"
               }
             ],
             [
@@ -55711,7 +55711,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.56×",
+                "text": "1.56\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -55729,7 +55729,7 @@
                 "value": 1.5593642720689376
               },
               {
-                "text": "1.60×",
+                "text": "1.60\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -55747,7 +55747,7 @@
                 "value": 1.6004204922237417
               },
               {
-                "text": "+0.04×"
+                "text": "+0.04\u00d7"
               }
             ],
             [
@@ -55883,7 +55883,7 @@
     },
     {
       "id": "year-2020",
-      "title": "2020 — Audited financial statements",
+      "title": "2020 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2020",
       "paragraphs": [
@@ -56438,7 +56438,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "13.03×",
+                "text": "13.03\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -56452,7 +56452,7 @@
                 "value": 13.032772966547801
               },
               {
-                "text": "17.23×",
+                "text": "17.23\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -56466,7 +56466,7 @@
                 "value": 17.232454228421968
               },
               {
-                "text": "+4.20×"
+                "text": "+4.20\u00d7"
               }
             ],
             [
@@ -56474,7 +56474,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.75×",
+                "text": "1.75\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -56492,7 +56492,7 @@
                 "value": 1.7505629199969661
               },
               {
-                "text": "1.56×",
+                "text": "1.56\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -56510,7 +56510,7 @@
                 "value": 1.5593642720689376
               },
               {
-                "text": "-0.19×"
+                "text": "-0.19\u00d7"
               }
             ],
             [
@@ -56646,7 +56646,7 @@
     },
     {
       "id": "year-2019",
-      "title": "2019 — Audited financial statements",
+      "title": "2019 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2019",
       "paragraphs": [
@@ -57201,7 +57201,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "13.76×",
+                "text": "13.76\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -57215,7 +57215,7 @@
                 "value": 13.758301619282143
               },
               {
-                "text": "13.03×",
+                "text": "13.03\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -57229,7 +57229,7 @@
                 "value": 13.032772966547801
               },
               {
-                "text": "-0.73×"
+                "text": "-0.73\u00d7"
               }
             ],
             [
@@ -57237,7 +57237,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.90×",
+                "text": "1.90\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -57251,7 +57251,7 @@
                 "value": 1.8993481567463546
               },
               {
-                "text": "1.75×",
+                "text": "1.75\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -57269,7 +57269,7 @@
                 "value": 1.7505629199969661
               },
               {
-                "text": "-0.15×"
+                "text": "-0.15\u00d7"
               }
             ],
             [
@@ -57405,7 +57405,7 @@
     },
     {
       "id": "year-2018",
-      "title": "2018 — Audited financial statements",
+      "title": "2018 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2018",
       "paragraphs": [
@@ -57952,7 +57952,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "18.09×",
+                "text": "18.09\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -57966,7 +57966,7 @@
                 "value": 18.08808899339785
               },
               {
-                "text": "13.76×",
+                "text": "13.76\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -57980,7 +57980,7 @@
                 "value": 13.758301619282143
               },
               {
-                "text": "-4.33×"
+                "text": "-4.33\u00d7"
               }
             ],
             [
@@ -57988,7 +57988,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.24×",
+                "text": "2.24\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -58002,7 +58002,7 @@
                 "value": 2.2392989695112027
               },
               {
-                "text": "1.90×",
+                "text": "1.90\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -58016,7 +58016,7 @@
                 "value": 1.8993481567463546
               },
               {
-                "text": "-0.34×"
+                "text": "-0.34\u00d7"
               }
             ],
             [
@@ -58152,7 +58152,7 @@
     },
     {
       "id": "year-2017",
-      "title": "2017 — Audited financial statements",
+      "title": "2017 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2017",
       "paragraphs": [
@@ -58699,7 +58699,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "19.56×",
+                "text": "19.56\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -58713,7 +58713,7 @@
                 "value": 19.561947575670512
               },
               {
-                "text": "18.09×",
+                "text": "18.09\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -58727,7 +58727,7 @@
                 "value": 18.08808899339785
               },
               {
-                "text": "-1.47×"
+                "text": "-1.47\u00d7"
               }
             ],
             [
@@ -58735,7 +58735,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.80×",
+                "text": "1.80\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -58749,7 +58749,7 @@
                 "value": 1.795123058390635
               },
               {
-                "text": "2.24×",
+                "text": "2.24\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -58763,7 +58763,7 @@
                 "value": 2.2392989695112027
               },
               {
-                "text": "+0.44×"
+                "text": "+0.44\u00d7"
               }
             ],
             [
@@ -58899,7 +58899,7 @@
     },
     {
       "id": "year-2016",
-      "title": "2016 — Audited financial statements",
+      "title": "2016 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2016",
       "paragraphs": [
@@ -59454,7 +59454,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "10.61×",
+                "text": "10.61\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -59468,7 +59468,7 @@
                 "value": 10.613884107860011
               },
               {
-                "text": "19.56×",
+                "text": "19.56\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -59482,7 +59482,7 @@
                 "value": 19.561947575670512
               },
               {
-                "text": "+8.95×"
+                "text": "+8.95\u00d7"
               }
             ],
             [
@@ -59490,7 +59490,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.84×",
+                "text": "1.84\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -59508,7 +59508,7 @@
                 "value": 1.8436217534803236
               },
               {
-                "text": "1.80×",
+                "text": "1.80\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -59522,7 +59522,7 @@
                 "value": 1.795123058390635
               },
               {
-                "text": "-0.05×"
+                "text": "-0.05\u00d7"
               }
             ],
             [
@@ -59658,7 +59658,7 @@
     },
     {
       "id": "year-2015",
-      "title": "2015 — Audited financial statements",
+      "title": "2015 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2015",
       "paragraphs": [
@@ -60221,7 +60221,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "11.86×",
+                "text": "11.86\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2014 annual report",
@@ -60235,7 +60235,7 @@
                 "value": 11.859192635558792
               },
               {
-                "text": "10.61×",
+                "text": "10.61\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -60249,7 +60249,7 @@
                 "value": 10.613884107860011
               },
               {
-                "text": "-1.25×"
+                "text": "-1.25\u00d7"
               }
             ],
             [
@@ -60257,7 +60257,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.30×",
+                "text": "2.30\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2014 annual report",
@@ -60271,7 +60271,7 @@
                 "value": 2.29565099501031
               },
               {
-                "text": "1.84×",
+                "text": "1.84\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2025 annual report",
@@ -60289,7 +60289,7 @@
                 "value": 1.8436217534803236
               },
               {
-                "text": "-0.45×"
+                "text": "-0.45\u00d7"
               }
             ],
             [
@@ -60425,7 +60425,7 @@
     },
     {
       "id": "year-2014",
-      "title": "2014 — Audited financial statements",
+      "title": "2014 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2014",
       "paragraphs": [
@@ -60988,7 +60988,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "10.06×",
+                "text": "10.06\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2013 annual report",
@@ -61002,7 +61002,7 @@
                 "value": 10.062038556193603
               },
               {
-                "text": "11.86×",
+                "text": "11.86\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2014 annual report",
@@ -61016,7 +61016,7 @@
                 "value": 11.859192635558792
               },
               {
-                "text": "+1.80×"
+                "text": "+1.80\u00d7"
               }
             ],
             [
@@ -61024,7 +61024,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.10×",
+                "text": "2.10\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2013 annual report",
@@ -61038,7 +61038,7 @@
                 "value": 2.0952672769730305
               },
               {
-                "text": "2.30×",
+                "text": "2.30\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2014 annual report",
@@ -61052,7 +61052,7 @@
                 "value": 2.29565099501031
               },
               {
-                "text": "+0.20×"
+                "text": "+0.20\u00d7"
               }
             ],
             [
@@ -61188,7 +61188,7 @@
     },
     {
       "id": "year-2013",
-      "title": "2013 — Audited financial statements",
+      "title": "2013 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2013",
       "paragraphs": [
@@ -61751,7 +61751,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "12.19×",
+                "text": "12.19\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2012 annual report",
@@ -61765,7 +61765,7 @@
                 "value": 12.190350058694277
               },
               {
-                "text": "10.06×",
+                "text": "10.06\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2013 annual report",
@@ -61779,7 +61779,7 @@
                 "value": 10.062038556193603
               },
               {
-                "text": "-2.13×"
+                "text": "-2.13\u00d7"
               }
             ],
             [
@@ -61787,7 +61787,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.53×",
+                "text": "2.53\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2012 annual report",
@@ -61801,7 +61801,7 @@
                 "value": 2.5341873946743445
               },
               {
-                "text": "2.10×",
+                "text": "2.10\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2013 annual report",
@@ -61815,7 +61815,7 @@
                 "value": 2.0952672769730305
               },
               {
-                "text": "-0.44×"
+                "text": "-0.44\u00d7"
               }
             ],
             [
@@ -61951,7 +61951,7 @@
     },
     {
       "id": "year-2012",
-      "title": "2012 — Audited financial statements",
+      "title": "2012 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2012",
       "paragraphs": [
@@ -62506,7 +62506,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "12.75×",
+                "text": "12.75\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2011 annual report",
@@ -62520,7 +62520,7 @@
                 "value": 12.751969470840496
               },
               {
-                "text": "12.19×",
+                "text": "12.19\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2012 annual report",
@@ -62534,7 +62534,7 @@
                 "value": 12.190350058694277
               },
               {
-                "text": "-0.56×"
+                "text": "-0.56\u00d7"
               }
             ],
             [
@@ -62542,7 +62542,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.55×",
+                "text": "2.55\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2011 annual report",
@@ -62556,7 +62556,7 @@
                 "value": 2.5488233587208007
               },
               {
-                "text": "2.53×",
+                "text": "2.53\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2012 annual report",
@@ -62570,7 +62570,7 @@
                 "value": 2.5341873946743445
               },
               {
-                "text": "-0.01×"
+                "text": "-0.01\u00d7"
               }
             ],
             [
@@ -62706,7 +62706,7 @@
     },
     {
       "id": "year-2011",
-      "title": "2011 — Audited financial statements",
+      "title": "2011 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2011",
       "paragraphs": [
@@ -62877,7 +62877,7 @@
                 "text": "Total equity (group)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "62.65T",
@@ -63254,7 +63254,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "14.79×",
+                "text": "14.79\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2011 annual report",
@@ -63268,7 +63268,7 @@
                 "value": 14.793572761618645
               },
               {
-                "text": "12.75×",
+                "text": "12.75\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2011 annual report",
@@ -63282,7 +63282,7 @@
                 "value": 12.751969470840496
               },
               {
-                "text": "-2.04×"
+                "text": "-2.04\u00d7"
               }
             ],
             [
@@ -63290,7 +63290,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "3.29×",
+                "text": "3.29\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2011 annual report",
@@ -63304,7 +63304,7 @@
                 "value": 3.285218847580067
               },
               {
-                "text": "2.55×",
+                "text": "2.55\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2011 annual report",
@@ -63318,7 +63318,7 @@
                 "value": 2.5488233587208007
               },
               {
-                "text": "-0.74×"
+                "text": "-0.74\u00d7"
               }
             ],
             [
@@ -63454,7 +63454,7 @@
     },
     {
       "id": "year-2010",
-      "title": "2010 — Audited financial statements",
+      "title": "2010 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2010",
       "paragraphs": [
@@ -63989,7 +63989,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "13.75×",
+                "text": "13.75\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2009 annual report",
@@ -64003,7 +64003,7 @@
                 "value": 13.753950602832727
               },
               {
-                "text": "14.79×",
+                "text": "14.79\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2011 annual report",
@@ -64017,7 +64017,7 @@
                 "value": 14.793572761618645
               },
               {
-                "text": "+1.04×"
+                "text": "+1.04\u00d7"
               }
             ],
             [
@@ -64025,7 +64025,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.81×",
+                "text": "2.81\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2009 annual report",
@@ -64043,7 +64043,7 @@
                 "value": 2.8072630226226387
               },
               {
-                "text": "3.29×",
+                "text": "3.29\u00d7",
                 "links": [
                   {
                     "text": "Mandiri FY2011 annual report",
@@ -64057,7 +64057,7 @@
                 "value": 3.285218847580067
               },
               {
-                "text": "+0.48×"
+                "text": "+0.48\u00d7"
               }
             ],
             [
@@ -64193,7 +64193,7 @@
     },
     {
       "id": "year-2009",
-      "title": "2009 — Audited financial statements",
+      "title": "2009 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2009",
       "paragraphs": [
@@ -64728,7 +64728,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "7.96×",
+                "text": "7.96\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2008 annual report",
@@ -64742,7 +64742,7 @@
                 "value": 7.956465364818672
               },
               {
-                "text": "13.75×",
+                "text": "13.75\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2009 annual report",
@@ -64756,7 +64756,7 @@
                 "value": 13.753950602832727
               },
               {
-                "text": "+5.80×"
+                "text": "+5.80\u00d7"
               }
             ],
             [
@@ -64764,7 +64764,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.39×",
+                "text": "1.39\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2008 annual report",
@@ -64782,7 +64782,7 @@
                 "value": 1.387367061538476
               },
               {
-                "text": "2.81×",
+                "text": "2.81\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2009 annual report",
@@ -64800,7 +64800,7 @@
                 "value": 2.8072630226226387
               },
               {
-                "text": "+1.42×"
+                "text": "+1.42\u00d7"
               }
             ],
             [
@@ -64936,7 +64936,7 @@
     },
     {
       "id": "year-2008",
-      "title": "2008 — Audited financial statements",
+      "title": "2008 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2008",
       "paragraphs": [
@@ -65349,7 +65349,7 @@
                 "text": "Capital adequacy ratio (group)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "15.71%",
@@ -65456,7 +65456,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "16.68×",
+                "text": "16.68\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2007 annual report",
@@ -65470,7 +65470,7 @@
                 "value": 16.684145295071026
               },
               {
-                "text": "7.96×",
+                "text": "7.96\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2008 annual report",
@@ -65484,7 +65484,7 @@
                 "value": 7.956465364818672
               },
               {
-                "text": "-8.73×"
+                "text": "-8.73\u00d7"
               }
             ],
             [
@@ -65492,7 +65492,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.48×",
+                "text": "2.48\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2007 annual report",
@@ -65510,7 +65510,7 @@
                 "value": 2.483384511149261
               },
               {
-                "text": "1.39×",
+                "text": "1.39\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2008 annual report",
@@ -65528,7 +65528,7 @@
                 "value": 1.387367061538476
               },
               {
-                "text": "-1.10×"
+                "text": "-1.10\u00d7"
               }
             ],
             [
@@ -65664,7 +65664,7 @@
     },
     {
       "id": "year-2007",
-      "title": "2007 — Audited financial statements",
+      "title": "2007 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2007",
       "paragraphs": [
@@ -66191,7 +66191,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "24.35×",
+                "text": "24.35\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2007 annual report",
@@ -66205,7 +66205,7 @@
                 "value": 24.35337588176016
               },
               {
-                "text": "16.68×",
+                "text": "16.68\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2007 annual report",
@@ -66219,7 +66219,7 @@
                 "value": 16.684145295071026
               },
               {
-                "text": "-7.67×"
+                "text": "-7.67\u00d7"
               }
             ],
             [
@@ -66227,7 +66227,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "2.27×",
+                "text": "2.27\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2007 annual report",
@@ -66245,7 +66245,7 @@
                 "value": 2.2714126350734434
               },
               {
-                "text": "2.48×",
+                "text": "2.48\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2007 annual report",
@@ -66263,7 +66263,7 @@
                 "value": 2.483384511149261
               },
               {
-                "text": "+0.21×"
+                "text": "+0.21\u00d7"
               }
             ],
             [
@@ -66399,7 +66399,7 @@
     },
     {
       "id": "year-2006",
-      "title": "2006 — Audited financial statements",
+      "title": "2006 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2006",
       "paragraphs": [
@@ -66934,7 +66934,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "54.85×",
+                "text": "54.85\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2005 annual report",
@@ -66948,7 +66948,7 @@
                 "value": 54.8494983277592
               },
               {
-                "text": "24.35×",
+                "text": "24.35\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2007 annual report",
@@ -66962,7 +66962,7 @@
                 "value": 24.35337588176016
               },
               {
-                "text": "-30.50×"
+                "text": "-30.50\u00d7"
               }
             ],
             [
@@ -66970,7 +66970,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.43×",
+                "text": "1.43\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2005 annual report",
@@ -66988,7 +66988,7 @@
                 "value": 1.430961631888592
               },
               {
-                "text": "2.27×",
+                "text": "2.27\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2007 annual report",
@@ -67006,7 +67006,7 @@
                 "value": 2.2714126350734434
               },
               {
-                "text": "+0.84×"
+                "text": "+0.84\u00d7"
               }
             ],
             [
@@ -67142,7 +67142,7 @@
     },
     {
       "id": "year-2005",
-      "title": "2005 — Audited financial statements",
+      "title": "2005 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2005",
       "paragraphs": [
@@ -67677,7 +67677,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "7.34×",
+                "text": "7.34\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2004 annual report",
@@ -67691,7 +67691,7 @@
                 "value": 7.343124165554073
               },
               {
-                "text": "54.85×",
+                "text": "54.85\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2005 annual report",
@@ -67705,7 +67705,7 @@
                 "value": 54.8494983277592
               },
               {
-                "text": "+47.51×"
+                "text": "+47.51\u00d7"
               }
             ],
             [
@@ -67713,7 +67713,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "1.55×",
+                "text": "1.55\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2004 annual report",
@@ -67731,7 +67731,7 @@
                 "value": 1.554289193315967
               },
               {
-                "text": "1.43×",
+                "text": "1.43\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2005 annual report",
@@ -67749,7 +67749,7 @@
                 "value": 1.430961631888592
               },
               {
-                "text": "-0.12×"
+                "text": "-0.12\u00d7"
               }
             ],
             [
@@ -67885,7 +67885,7 @@
     },
     {
       "id": "year-2004",
-      "title": "2004 — Audited financial statements",
+      "title": "2004 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2004",
       "paragraphs": [
@@ -68340,7 +68340,7 @@
                 "text": "Share-price change"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "+92.50%",
@@ -68365,7 +68365,7 @@
                 "text": "Return including cash dividends"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "+110.00%",
@@ -68394,7 +68394,7 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "4.36×",
+                "text": "4.36\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2003 annual report",
@@ -68408,7 +68408,7 @@
                 "value": 4.361098996947231
               },
               {
-                "text": "7.34×",
+                "text": "7.34\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2004 annual report",
@@ -68422,7 +68422,7 @@
                 "value": 7.343124165554073
               },
               {
-                "text": "+2.98×"
+                "text": "+2.98\u00d7"
               }
             ],
             [
@@ -68430,7 +68430,7 @@
                 "text": "Price / book value"
               },
               {
-                "text": "0.98×",
+                "text": "0.98\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2003 annual report",
@@ -68444,7 +68444,7 @@
                 "value": 0.9806216896356867
               },
               {
-                "text": "1.55×",
+                "text": "1.55\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2004 annual report",
@@ -68462,7 +68462,7 @@
                 "value": 1.554289193315967
               },
               {
-                "text": "+0.57×"
+                "text": "+0.57\u00d7"
               }
             ],
             [
@@ -68542,7 +68542,7 @@
                 "text": "Return after inflation"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "+97.37%",
@@ -68591,7 +68591,7 @@
     },
     {
       "id": "year-2003",
-      "title": "2003 — Audited financial statements",
+      "title": "2003 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2003",
       "paragraphs": [
@@ -68804,7 +68804,7 @@
                 "text": "Earnings per share"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "57 Rp",
@@ -69039,10 +69039,10 @@
                 "text": "Price / earnings"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
-                "text": "4.36×",
+                "text": "4.36\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2003 annual report",
@@ -69064,10 +69064,10 @@
                 "text": "Price / book value"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
-                "text": "0.98×",
+                "text": "0.98\u00d7",
                 "links": [
                   {
                     "text": "Mandiri 2003 annual report",
@@ -69089,7 +69089,7 @@
                 "text": "Dividend yield"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "5.00%",
@@ -69114,7 +69114,7 @@
                 "text": "Dividend payout"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "50.15%",
@@ -69139,7 +69139,7 @@
                 "text": "Year-end share price (listing year)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "250.000 Rp",
@@ -69188,7 +69188,7 @@
     },
     {
       "id": "year-2002",
-      "title": "2002 — Audited financial statements",
+      "title": "2002 \u2014 Audited financial statements",
       "kind": "annual",
       "period_label": "2002",
       "paragraphs": [
@@ -69612,7 +69612,7 @@
     },
     {
       "id": "year-2001",
-      "title": "2001 — Early financial highlights",
+      "title": "2001 \u2014 Early financial highlights",
       "kind": "annual",
       "period_label": "2001",
       "paragraphs": [
@@ -70024,7 +70024,7 @@
     },
     {
       "id": "year-2000",
-      "title": "2000 — Early financial highlights",
+      "title": "2000 \u2014 Early financial highlights",
       "kind": "annual",
       "period_label": "2000",
       "paragraphs": [
@@ -70233,7 +70233,7 @@
                 "text": "Return on assets"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "0.47%",
@@ -70254,7 +70254,7 @@
                 "text": "Return on equity"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "7.90%",
@@ -70279,7 +70279,7 @@
                 "text": "Net interest margin (bank only)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "2.70%",
@@ -70411,7 +70411,7 @@
     },
     {
       "id": "year-1999",
-      "title": "1999 — Early financial highlights",
+      "title": "1999 \u2014 Early financial highlights",
       "kind": "annual",
       "period_label": "1999",
       "paragraphs": [
@@ -70442,7 +70442,7 @@
         {
           "headers": [
             "Measure",
-            "—",
+            "\u2014",
             "1999",
             "Change"
           ],
@@ -70466,7 +70466,7 @@
                 "text": "Total assets (group)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "248.36T",
@@ -70487,7 +70487,7 @@
                 "text": "Loans (group)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "44.01T",
@@ -70508,7 +70508,7 @@
                 "text": "Customer deposits (group)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "146.41T",
@@ -70529,7 +70529,7 @@
                 "text": "Low-cost deposit mix (CASA) (group)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "23.09%",
@@ -70564,7 +70564,7 @@
                 "text": "Group profit"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "-61.03T",
@@ -70599,7 +70599,7 @@
                 "text": "Gross non-performing loans (bank only)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "70.90%",
@@ -70634,7 +70634,7 @@
                 "text": "Capital adequacy ratio (bank only)"
               },
               {
-                "text": "—"
+                "text": "\u2014"
               },
               {
                 "text": "15.90%",
@@ -70770,7 +70770,7 @@
             ],
             [
               {
-                "text": "×"
+                "text": "\u00d7"
               },
               {
                 "text": "Times, used for valuation multiples such as price-to-earnings."
@@ -70781,7 +70781,7 @@
                 "text": "Change"
               },
               {
-                "text": "Money amounts show percentage growth; ratio measures use pp; EPS uses rupiah per share; multiples use ×. Negative-to-positive changes are stated in words."
+                "text": "Money amounts show percentage growth; ratio measures use pp; EPS uses rupiah per share; multiples use \u00d7. Negative-to-positive changes are stated in words."
               }
             ],
             [
@@ -70925,7 +70925,7 @@
                 "text": "ROA / ROE"
               },
               {
-                "text": "ROA describes earnings generated from assets; ROE describes earnings generated on common shareholders’ equity."
+                "text": "ROA describes earnings generated from assets; ROE describes earnings generated on common shareholders\u2019 equity."
               }
             ],
             [
@@ -71005,6 +71005,87 @@
   "yearly_template": {
     "id": "standard-1",
     "title": "BMRI Year by Year",
-    "footer": "BMRI fundamentals · year-by-year comparison"
+    "footer": "BMRI fundamentals \u00b7 year-by-year comparison"
+  },
+  "earning_power_bridge": {
+    "methodology": "Starts with consolidated Group net profit and normalizes credit provisions from actual YTD credit cost to the Base through-the-cycle credit cost assumption, tax-adjusted at 22%.",
+    "periods": [
+      {
+        "id": "fy2025",
+        "label": "FY2025",
+        "reported_profit_t": 61.17,
+        "net_adjustments_t": 0.0,
+        "sustainable_earning_power_t": 61.17,
+        "delta_pct": 0.0,
+        "steps": [
+          {
+            "label": "Reported Group Net Profit",
+            "amount_t": 61.17,
+            "pct_of_reported": 100.0,
+            "kind": "start",
+            "note": "Consolidated net profit attributable to parent (FY2025)."
+          },
+          {
+            "label": "Credit cost normalization",
+            "amount_t": 0.0,
+            "pct_of_reported": 0.0,
+            "kind": "adjustment",
+            "note": "Adjusts actual credit cost (0.48%) to Base through-the-cycle norm (0.48%) on Rp 1,645.3T gross loans."
+          },
+          {
+            "label": "Tax effect of adjustments",
+            "amount_t": -0.0,
+            "pct_of_reported": -0.0,
+            "kind": "adjustment",
+            "note": "Applied at 22% statutory corporate tax rate."
+          },
+          {
+            "label": "Sustainable Earning Power",
+            "amount_t": 61.17,
+            "pct_of_reported": 100.0,
+            "kind": "end",
+            "note": "Normalized core earnings base for valuation & stress testing."
+          }
+        ]
+      },
+      {
+        "id": "ltm2026",
+        "label": "Run-Rate 2026-09",
+        "reported_profit_t": 61.17,
+        "net_adjustments_t": 0.0,
+        "sustainable_earning_power_t": 61.17,
+        "delta_pct": 0.0,
+        "steps": [
+          {
+            "label": "Reported Group Net Profit",
+            "amount_t": 61.17,
+            "pct_of_reported": 100.0,
+            "kind": "start",
+            "note": "Consolidated net profit attributable to parent (Run-Rate 2026-09)."
+          },
+          {
+            "label": "Credit cost normalization",
+            "amount_t": 0.0,
+            "pct_of_reported": 0.0,
+            "kind": "adjustment",
+            "note": "Adjusts actual credit cost (0.48%) to Base through-the-cycle norm (0.48%) on Rp 1,645.3T gross loans."
+          },
+          {
+            "label": "Tax effect of adjustments",
+            "amount_t": -0.0,
+            "pct_of_reported": -0.0,
+            "kind": "adjustment",
+            "note": "Applied at 22% statutory corporate tax rate."
+          },
+          {
+            "label": "Sustainable Earning Power",
+            "amount_t": 61.17,
+            "pct_of_reported": 100.0,
+            "kind": "end",
+            "note": "Normalized core earnings base for valuation & stress testing."
+          }
+        ]
+      }
+    ]
   }
 }

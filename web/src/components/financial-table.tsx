@@ -31,11 +31,6 @@ function TermWithTooltip({ text }: { text: string }) {
       </TooltipTrigger>
       <TooltipContent className="max-w-sm">
         <p>{tip.meaning}</p>
-        {tip.formula ? (
-          <p className="mt-1.5 border-t border-border/40 pt-1.5 font-mono text-[11px] opacity-90">
-            {tip.formula}
-          </p>
-        ) : null}
       </TooltipContent>
     </Tooltip>
   )

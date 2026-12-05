@@ -8,7 +8,9 @@ interface HistorySectionProps {
   annualSections: ReportSection[]
 }
 
-export function HistorySection({ annualSections }: HistorySectionProps) {
+export function HistorySection({
+  annualSections,
+}: HistorySectionProps) {
   const [selectedYear, setSelectedYear] = useState("")
 
   if (annualSections.length === 0) return null

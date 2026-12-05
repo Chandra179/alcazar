@@ -19,7 +19,11 @@ import {
   extractScenarioInputs,
 } from "@/lib/bank-scenario-sim"
 import { getSectionSources } from "@/lib/report-data"
-import type { BankScenarioCase, BankScenarios, ReportSection } from "@/types/analysis"
+import type {
+  BankScenarioCase,
+  BankScenarios,
+  ReportSection,
+} from "@/types/analysis"
 
 interface RiskStressSectionProps {
   ticker: string

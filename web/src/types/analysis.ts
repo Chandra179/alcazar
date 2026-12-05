@@ -182,6 +182,29 @@ export interface CompanyProfile {
   peers?: string[]
 }
 
+export interface EarningPowerBridgeStep {
+  label: string
+  amount_t: number
+  pct_of_reported: number
+  kind: "start" | "adjustment" | "end"
+  note: string
+}
+
+export interface EarningPowerBridgePeriod {
+  id: string
+  label: string
+  reported_profit_t: number
+  net_adjustments_t: number
+  sustainable_earning_power_t: number
+  delta_pct: number
+  steps: EarningPowerBridgeStep[]
+}
+
+export interface EarningPowerBridge {
+  methodology: string
+  periods: EarningPowerBridgePeriod[]
+}
+
 export interface AnalysisReport {
   company?: CompanyProfile
   catalog_hash: string
@@ -191,6 +214,7 @@ export interface AnalysisReport {
   yearly_template?: YearlyTemplate
   yearly_sections?: ReportSection[]
   bank_scenarios?: BankScenarios
+  earning_power_bridge?: EarningPowerBridge
   rules?: AnalysisRule[]
   sections?: AnalysisSectionSummary[]
   sources?: Record<string, AnalysisSource>

@@ -13,7 +13,7 @@ const companies = ["bbca", "bbri", "bmri", "bnga", "nisp"]
 const publicFields = [
   "company", "catalog_hash", "facts_hash", "reviewed_catalog_hash", "bank_catalog_hash",
   "yearly_template", "yearly_sections", "bank_scenarios", "rules", "sections", "sources",
-  "peer_comparisons",
+  "peer_comparisons", "earning_power_bridge",
 ]
 
 function reportSource(company: string) {
